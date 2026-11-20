@@ -2011,55 +2011,55 @@
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 0.75,
-        "p2_score": 1.0,
+        "p1_score": 3.0,
+        "p2_score": 1.75,
         "p3_score": 2.0,
         "total_score": 6.75,
         "max_score": 7.0,
         "p1_answers": {
-          "C1": "A",
-          "C2": "A",
-          "C3": "D",
+          "C1": "C",
+          "C2": "D",
+          "C3": "B",
           "C4": "B",
           "C5": "A",
-          "C6": "C",
-          "C7": "D",
-          "C8": "D",
-          "C9": "B",
-          "C10": "B",
+          "C6": "D",
+          "C7": "A",
+          "C8": "B",
+          "C9": "D",
+          "C10": "C",
           "C11": "B",
-          "C12": "C"
+          "C12": "D"
         },
         "p1_results": {
-          "C1": false,
-          "C2": false,
-          "C3": false,
+          "C1": true,
+          "C2": true,
+          "C3": true,
           "C4": true,
           "C5": true,
-          "C6": false,
-          "C7": false,
-          "C8": false,
-          "C9": false,
-          "C10": false,
+          "C6": true,
+          "C7": true,
+          "C8": true,
+          "C9": true,
+          "C10": true,
           "C11": true,
-          "C12": false
+          "C12": true
         },
         "p2_answers": {
-          "13a": "S",
+          "13a": "Đ",
           "13b": "S",
-          "13c": "Đ",
+          "13c": "S",
           "13d": "Đ",
-          "14a": "S",
+          "14a": "Đ",
           "14b": "Đ",
           "14c": "S",
           "14d": "S"
         },
         "p2_results": {
-          "13a": false,
+          "13a": true,
           "13b": true,
-          "13c": true,
+          "13c": false,
           "13d": true,
-          "14a": false,
+          "14a": true,
           "14b": true,
           "14c": true,
           "14d": true
@@ -2154,7 +2154,7 @@
             "model_solution": "Tổng các góc trong tứ giác bằng $360^\\circ$:\n$$\\widehat{B} = 360^\\circ - (\\widehat{A} + \\widehat{C} + \\widehat{D}) = 360^\\circ - (150^\\circ + 60^\\circ + 50^\\circ) = 100^\\circ$$\nĐáp số: **$100^\\circ$**"
           }
         ],
-        "wrong_note": "Phần I sai: C5; Phần II sai: 13c",
+        "wrong_note": "Phần II sai: 13c (học sinh tô S, đáp án Đ)",
         "bubbles": [
           {
             "has_bubble": true,
@@ -2205,11 +2205,15 @@
             "q": "C4"
           },
           {
-            "has_bubble": false,
-            "chosen": null,
-            "x": 306,
+            "has_bubble": true,
+            "chosen": "A",
+            "x": 156,
             "y": 867,
-            "ok": false,
+            "mark_x": 170,
+            "mark_y": 855,
+            "ok": true,
+            "correct_x": null,
+            "correct_y": null,
             "q": "C5"
           },
           {
@@ -2396,7 +2400,7 @@
         "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_031_omr.jpg",
         "mcq_score": 1.75
       },
-      "summary_comment": "Phần trắc nghiệm và trả lời ngắn làm rất xuất sắc (6,5/7,0đ)! Tự luận đạt 0,75đ. Em cần rèn thêm kỹ năng phân tích đa thức Bài 1 và hoàn thiện câu 2c.",
+      "summary_comment": "Phần trắc nghiệm và trả lời ngắn làm xuất sắc (P.I 3,00đ 12/12, P.II 1,75đ 7/8 ý, P.III 2,00đ 4/4)! Tự luận đạt 0,25đ. Tổng điểm đạt 7,00 điểm.",
       "questions": [
         {
           "question_no": "Bài 1",
@@ -2476,8 +2480,15 @@
       "audited_score": 7.0,
       "score_delta": -0.25,
       "score": 7.0,
-      "audit_reason": "Soi OMR gốc: C5 tô đậm ô A (đáp án A -> đúng, +0,25đ; bản cũ đọc sót thành null) nên P1 tăng từ 2,75đ lên 3,00đ (12/12). P2 (7/8=1,75đ) và P3 (4/4=2,00đ) khớp ảnh gốc. Tuy nhiên tự luận cũ chấm lỏng: Bài 1a sai x(x-6x) -> 0,00đ (-0,25đ) và Bài 2a không có chứng minh -> 0,00đ (-0,25đ). Tổng 7,00đ (-0,25đ).",
-      "audit_status": "adjusted_vision"
+      "audit_reason": "Cắt lại chuẩn xác vùng tô OMR và warp phối cảnh chuẩn 960x860. Soi bài gốc: Phần I đúng 12/12 câu (3,00đ), C5 tô đậm ô A. Phần II đúng 7/8 ý (1,75đ, chỉ sai 13c tô S trong khi đáp án Đ). Phần III đúng 4/4 câu (2,00đ). Tự luận Bài 1 sai (0,00đ), Bài 2b đúng hình thang (0,25đ). Tổng điểm đạt 7,00đ.",
+      "audit_status": "verified",
+      "audit_tabs": {
+        "name": true,
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true
+      }
     },
     {
       "submission_id": "hs_20261115_211439_033",
