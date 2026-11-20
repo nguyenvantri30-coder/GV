@@ -1206,8 +1206,8 @@
     <div class="full-view-container" id="fullViewContainer" style="display:none;">
       <div style="display:flex; flex-direction:column; gap:14px; align-items:center;">
         <div style="display:flex; gap:8px;">
-          <button class="btn btn-dark" onclick="showFullPage(0)">Trang 1</button>
-          <button class="btn btn-dark" onclick="showFullPage(1)">Trang 2</button>
+          <button id="btnFullPage1" class="btn btn-primary" onclick="showFullPage(0)">📄 Trang 1</button>
+          <button id="btnFullPage2" class="btn btn-dark" onclick="showFullPage(1)">📄 Trang 2</button>
         </div>
         <img id="fullPaperImg" class="full-paper-img" src="" alt="Toàn bộ bài thi">
       </div>
@@ -2652,6 +2652,9 @@
             loadedPage2Img.src = p2Url;
           });
         }
+      } else {
+        loadedPage2Url = null;
+        loadedPage2Img = null;
       }
 
       // Reset thanh cuộn 2 cột về đầu bài
@@ -2899,11 +2902,33 @@
        4. CHẾ ĐỘ TOÀN BỘ BÀI SCAN
     ========================================================= */
     function showFullPage(pageIdx) {
+      if (studentsList.length === 0) return;
       const st = studentsList[currentStudentIndex];
       const pages = st.graded_pages || [];
       const img = document.getElementById("fullPaperImg");
-      if (pages[pageIdx]) {
-        img.src = pages[pageIdx] + "?v=" + Date.now();
+      const b1 = document.getElementById("btnFullPage1");
+      const b2 = document.getElementById("btnFullPage2");
+
+      if (b1 && b2) {
+        b1.className = (pageIdx === 0 ? "btn btn-primary" : "btn btn-dark");
+        if (pages.length > 1) {
+          b2.disabled = false;
+          b2.style.opacity = "1";
+          b2.style.cursor = "pointer";
+          b2.textContent = "📄 Trang 2 (Mặt sau)";
+          b2.className = (pageIdx === 1 ? "btn btn-primary" : "btn btn-dark");
+        } else {
+          b2.disabled = true;
+          b2.style.opacity = "0.45";
+          b2.style.cursor = "not-allowed";
+          b2.textContent = "📄 Trang 2 (Không có)";
+          b2.className = "btn btn-dark";
+        }
+      }
+
+      const targetUrl = pages[pageIdx] || pages[0] || "";
+      if (targetUrl && img) {
+        img.src = targetUrl + "?v=" + Date.now();
       }
     }
 

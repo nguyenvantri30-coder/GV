@@ -2004,7 +2004,7 @@
         0
       ],
       "max_score": 10.0,
-      "total_score": 4.0,
+      "total_score": 7.0,
       "essay_score": 0.25,
       "essay_max": 3.0,
       "mcq": {
@@ -6851,7 +6851,7 @@
         90
       ],
       "max_score": 10.0,
-      "total_score": 4.85,
+      "total_score": 5.5,
       "essay_score": 0.0,
       "essay_max": 3.0,
       "mcq": {
@@ -8759,7 +8759,7 @@
         0
       ],
       "max_score": 10.0,
-      "total_score": 6.75,
+      "total_score": 8.25,
       "essay_score": 2.25,
       "essay_max": 3.0,
       "mcq": {
@@ -10715,7 +10715,7 @@
         0
       ],
       "max_score": 10.0,
-      "total_score": 5.7,
+      "total_score": 7.25,
       "essay_score": 1.75,
       "essay_max": 3.0,
       "mcq": {
