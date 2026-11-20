@@ -1758,7 +1758,7 @@
           <span>CHI TIẾT BÀI LÀM TỰ LUẬN & ĐÁNH GIÁ TỪNG CÂU</span>
         </div>
         <div class="card-subtitle">
-          Dưới đây là chi tiết bài làm tự luận của em theo từng câu. Thầy/Cô đã đánh dấu nổi bật màu vàng các câu/ý em làm đúng đạt điểm để em và phụ huynh dễ dàng theo dõi:
+          Dưới đây là chi tiết bài làm tự luận của em theo từng câu. Giáo viên đã đánh dấu nổi bật màu vàng các câu/ý em làm đúng đạt điểm để em và phụ huynh dễ dàng theo dõi:
         </div>
 
         <div id="essayQuestionsContainer">
@@ -1791,7 +1791,7 @@
           Nếu em có thắc mắc về điểm số hoặc muốn Giáo viên xem xét lại câu nào (trắc nghiệm hay tự luận), em hãy ghi rõ ý kiến dưới đây. Ý kiến của em sẽ được lưu trực tiếp vào bảng theo dõi của Giáo viên để xem xét lại bài:
         </div>
 
-        <textarea id="feedbackContent" class="feedback-textarea" placeholder="Ví dụ: Thưa thầy/cô, ở câu 2 tự luận phần ví dụ $A$1 em có làm đúng nhưng..."></textarea>
+        <textarea id="feedbackContent" class="feedback-textarea" placeholder="Ví dụ: Thưa Giáo viên, ở câu 2 tự luận phần ví dụ $A$1 em có làm đúng nhưng..."></textarea>
 
         <div class="feedback-inputs">
           <input type="text" id="feedbackContact" class="form-control" placeholder="Số điện thoại / Zalo để Giáo viên phản hồi (tùy chọn)...">
@@ -1804,19 +1804,19 @@
         <div id="feedbackAlert" class="alert-box" style="margin-top:12px;"></div>
       </div>
 
-      <!-- DANH SÁCH Ý KIẾN PHẢN HỒI & KẾT QUẢ GIẢI ĐÁP CỦA THẦY CHO HỌC SINH NÀY -->
+      <!-- DANH SÁCH Ý KIẾN PHẢN HỒI & KẾT QUẢ GIẢI ĐÁP CỦA GIÁO VIÊN CHO HỌC SINH NÀY -->
       <div class="feedback-history-card" id="feedbackHistoryCard">
         <div class="feedback-history-header">
           <div class="feedback-history-title">
             <span>📋</span>
-            <span>Ý KIẾN &amp; KẾT QUẢ GIẢI ĐÁP CỦA THẦY CHO BÀI THI CỦA EM</span>
+            <span>Ý KIẾN &amp; KẾT QUẢ GIẢI ĐÁP CỦA GIÁO VIÊN CHO BÀI THI CỦA EM</span>
           </div>
-          <button type="button" class="btn-refresh-feedbacks" onclick="taiDanhSachPhanHoi(true)" title="Cập nhật phản hồi mới nhất từ Thầy">
+          <button type="button" class="btn-refresh-feedbacks" onclick="taiDanhSachPhanHoi(true)" title="Cập nhật phản hồi mới nhất từ Giáo viên">
             <span>🔄</span><span>Cập nhật</span>
           </button>
         </div>
         <div style="padding: 12px 20px 0 20px; font-size: 13px; color: #64748b; line-height: 1.5;">
-          Nội dung ý kiến, thắc mắc em đã gửi về bài thi này và phản hồi giải đáp trực tiếp từ Thầy:
+          Nội dung ý kiến, thắc mắc em đã gửi về bài thi này và phản hồi giải đáp trực tiếp từ Giáo viên:
         </div>
         <div class="feedback-list-container" id="feedbackListContainer">
           <div style="text-align: center; padding: 25px; color: #94a3b8; font-size: 13.5px;">
@@ -2909,7 +2909,7 @@
         // Fallback an toàn sư phạm: Chưa bóc tách riêng từng ô viết tay nhưng học sinh có điểm P3
         container.innerHTML = `
           <div style="padding: 16px; background: #eff6ff; border: 1px dashed #93c5fd; border-radius: 8px; text-align: center; color: #1e40af; font-size: 14px; font-weight: 500; line-height: 1.6;">
-            ℹ️ Học sinh đạt <b>${p3Score.toFixed(2).replace('.', ',')} / ${p3Max.toFixed(2).replace('.', ',')}đ</b> phần Trả lời ngắn viết tay (C15 – C22). Chi tiết từng câu và nét chấm sửa bút đỏ của Thầy/Cô được thể hiện trực quan trên ảnh bài làm đã chấm bên dưới.
+            ℹ️ Học sinh đạt <b>${p3Score.toFixed(2).replace('.', ',')} / ${p3Max.toFixed(2).replace('.', ',')}đ</b> phần Trả lời ngắn viết tay (C15 – C22). Chi tiết từng câu và nét chấm sửa bút đỏ của Giáo viên được thể hiện trực quan trên ảnh bài làm đã chấm bên dưới.
           </div>
         `;
         return;
@@ -3713,14 +3713,14 @@
         return false;
       });
 
-      // Nếu học sinh chưa từng gửi ý kiến nào
+      // TRƯỜNG HỢP 1: HỌC SINH KHÔNG CÓ Ý KIẾN
       if (myFeedbacks.length === 0) {
         container.innerHTML = `
           <div style="text-align: center; padding: 26px 16px; color: #64748b; font-size: 13.5px; background: #f8fafc; border: 1.5px dashed #cbd5e1; border-radius: 8px;">
-            <div style="font-size: 26px; margin-bottom: 6px;">📭</div>
-            <div style="font-weight: 700; color: #334155; font-size: 14px; margin-bottom: 4px;">Em chưa gửi ý kiến hoặc thắc mắc nào về bài thi này.</div>
-            <div style="font-size: 12.5px; color: #64748b; max-width: 520px; margin: 0 auto; line-height: 1.5;">
-              Nếu em muốn Thầy xem xét lại câu trắc nghiệm hay tự luận nào, em hãy nhập vào ô <b>"Ý KIẾN / THẮC MẮC CỦA HỌC SINH"</b> ở ngay phía trên và bấm <b>"Gửi Ý Kiến Đến Giáo Viên"</b> nhé!
+            <div style="font-size: 28px; margin-bottom: 6px;">📭</div>
+            <div style="font-weight: 800; color: #334155; font-size: 14.5px; margin-bottom: 5px;">Tình trạng: Không có ý kiến phản hồi nào về bài thi này</div>
+            <div style="font-size: 12.5px; color: #64748b; max-width: 520px; margin: 0 auto; line-height: 1.55;">
+              Nếu em muốn Giáo viên xem xét lại câu trắc nghiệm hay tự luận nào, em hãy nhập vào ô <b>"Ý KIẾN / THẮC MẮC CỦA HỌC SINH"</b> ở ngay phía trên và bấm <b>"Gửi Ý Kiến Đến Giáo Viên"</b> nhé!
             </div>
           </div>
         `;
@@ -3737,21 +3737,25 @@
         const card = document.createElement("div");
         card.className = "fb-item-card is-my-feedback";
 
-        // Trạng thái xử lý
+        // Xác định rõ 2 tình trạng còn lại:
+        // - Có ý kiến nhưng chưa giải đáp
+        // - Có ý kiến và đã giải đáp
         const status = f.trang_thai || "Chờ xem xét";
         const hasTeacherNote = Boolean(f.ghi_chu_gv && f.ghi_chu_gv.trim());
+        const isResolved = hasTeacherNote || status.includes("Đã giải quyết") || status.includes("Đã xử lý") || status.includes("Hoàn thành");
+
         let statusClass = "fb-status-pending";
         let statusIcon = "⏳";
-        let statusText = "Thầy đang kiểm tra lại bài thi";
+        let statusText = "Có ý kiến: Giáo viên đang kiểm tra đối soát";
 
-        if (hasTeacherNote || status.includes("Đã giải quyết") || status.includes("Đã xử lý") || status.includes("Hoàn thành")) {
+        if (isResolved) {
           statusClass = "fb-status-resolved";
           statusIcon = "✅";
-          statusText = "Thầy đã giải đáp";
+          statusText = "Có ý kiến: Giáo viên đã giải đáp";
         } else if (status.includes("Bảo lưu")) {
           statusClass = "fb-status-retained";
           statusIcon = "🔒";
-          statusText = "Đã bảo lưu kết quả";
+          statusText = "Có ý kiến: Đã bảo lưu kết quả";
         }
 
         card.innerHTML = `
@@ -3770,25 +3774,25 @@
             <div style="font-size: 11.5px; font-weight: 700; color: #475569; margin-bottom: 3px; display:flex; align-items:center; gap:5px;">
               <span>🗣️</span> <span>Ý kiến / Thắc mắc của em:</span>
             </div>
-            <div style="font-size: 13.5px; color: #1e293b; line-height: 1.5;">${escapeHtml(f.y_kien || "(Không có nội dung)")}</div>
+            <div style="font-size: 13.5px; color: #1e293b; line-height: 1.5; font-weight: 500;">${escapeHtml(f.y_kien || "(Không có nội dung)")}</div>
           </div>
 
-          ${hasTeacherNote ? `
+          ${isResolved ? `
             <div class="fb-teacher-box">
               <div style="font-size: 12px; font-weight: 800; color: #166534; margin-bottom: 5px; display: flex; align-items: center; gap: 6px;">
-                <span>👨‍🏫</span> <span>GIẢI ĐÁP SƯ PHẠM CỦA THẦY:</span>
+                <span>👨‍🏫</span> <span>GIẢI ĐÁP SƯ PHẠM CỦA GIÁO VIÊN:</span>
               </div>
-              <div style="white-space: pre-line; font-size: 13.5px; color: #14532d; line-height: 1.55;">${escapeHtml(f.ghi_chu_gv)}</div>
+              <div style="white-space: pre-line; font-size: 13.5px; color: #14532d; line-height: 1.55;">${escapeHtml(f.ghi_chu_gv || "Giáo viên đã xem xét và cập nhật lại điểm bài thi của em.")}</div>
             </div>
           ` : `
             <div class="fb-teacher-box pending">
-              <span>⏳ Thầy đã nhận được ý kiến của em và đang kiểm tra đối soát trên ảnh bài thi gốc. Lời giải đáp sẽ được cập nhật sớm tại đây!</span>
+              <span>⏳ Giáo viên đã tiếp nhận ý kiến của em và đang kiểm tra đối soát trên ảnh bài thi gốc. Lời giải đáp sẽ được cập nhật sớm tại đây!</span>
             </div>
           `}
 
           <div class="fb-time-row">
             <span>📅 Gửi lúc: ${escapeHtml(f.timestamp || "---")}</span>
-            ${f.thoi_gian_xu_ly ? `<span>⏱️ Thầy phản hồi: ${escapeHtml(f.thoi_gian_xu_ly)}</span>` : ''}
+            ${f.thoi_gian_xu_ly ? `<span>⏱️ Giáo viên phản hồi: ${escapeHtml(f.thoi_gian_xu_ly)}</span>` : ''}
           </div>
         `;
 
@@ -3796,7 +3800,9 @@
       });
     }
 
-    function capNhatPhanHoiTheoHocSinh(st) {
+    async function capNhatPhanHoiTheoHocSinh(st) {
+      // Đảm bảo luôn nạp danh sách phản hồi mới nhất khi tra cứu học sinh
+      await taiDanhSachPhanHoi(false);
       renderDanhSachPhanHoi();
     }
   </script>
