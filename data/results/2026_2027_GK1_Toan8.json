@@ -58,19 +58,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
-      "total_score": 9.0,
+      "max_score": 10,
+      "total_score": 9,
       "essay_score": 2.5,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 3.0,
+        "p1_score": 3,
         "p2_score": 1.5,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 6.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -121,22 +121,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -239,9 +239,9 @@
             "has_bubble": true,
             "chosen": "B",
             "x": 194,
-            "y": 792,
+            "y": 791,
             "mark_x": 208,
-            "mark_y": 780,
+            "mark_y": 779,
             "ok": true,
             "correct_x": null,
             "correct_y": null,
@@ -251,9 +251,9 @@
             "has_bubble": true,
             "chosen": "B",
             "x": 194,
-            "y": 829,
+            "y": 828,
             "mark_x": 208,
-            "mark_y": 817,
+            "mark_y": 816,
             "ok": true,
             "correct_x": null,
             "correct_y": null,
@@ -263,9 +263,9 @@
             "has_bubble": true,
             "chosen": "A",
             "x": 156,
-            "y": 867,
+            "y": 865,
             "mark_x": 170,
-            "mark_y": 855,
+            "mark_y": 853,
             "ok": true,
             "correct_x": null,
             "correct_y": null,
@@ -275,9 +275,9 @@
             "has_bubble": true,
             "chosen": "D",
             "x": 270,
-            "y": 904,
+            "y": 902,
             "mark_x": 284,
-            "mark_y": 892,
+            "mark_y": 890,
             "ok": true,
             "correct_x": null,
             "correct_y": null,
@@ -287,9 +287,9 @@
             "has_bubble": true,
             "chosen": "A",
             "x": 156,
-            "y": 941,
+            "y": 939,
             "mark_x": 170,
-            "mark_y": 929,
+            "mark_y": 927,
             "ok": true,
             "correct_x": null,
             "correct_y": null,
@@ -299,9 +299,9 @@
             "has_bubble": true,
             "chosen": "B",
             "x": 194,
-            "y": 978,
+            "y": 976,
             "mark_x": 208,
-            "mark_y": 966,
+            "mark_y": 964,
             "ok": true,
             "correct_x": null,
             "correct_y": null,
@@ -311,9 +311,9 @@
             "has_bubble": true,
             "chosen": "D",
             "x": 270,
-            "y": 1014,
+            "y": 1013,
             "mark_x": 284,
-            "mark_y": 1002,
+            "mark_y": 1001,
             "ok": true,
             "correct_x": null,
             "correct_y": null,
@@ -323,9 +323,9 @@
             "has_bubble": true,
             "chosen": "C",
             "x": 232,
-            "y": 1051,
+            "y": 1050,
             "mark_x": 246,
-            "mark_y": 1039,
+            "mark_y": 1038,
             "ok": true,
             "correct_x": null,
             "correct_y": null,
@@ -347,9 +347,9 @@
             "has_bubble": true,
             "chosen": "D",
             "x": 270,
-            "y": 1122,
+            "y": 1124,
             "mark_x": 284,
-            "mark_y": 1110,
+            "mark_y": 1112,
             "ok": true,
             "correct_x": null,
             "correct_y": null,
@@ -369,18 +369,6 @@
           },
           {
             "has_bubble": true,
-            "chosen": "Đ",
-            "x": 602,
-            "y": 711,
-            "mark_x": 616,
-            "mark_y": 699,
-            "ok": true,
-            "correct_x": null,
-            "correct_y": null,
-            "q": "14a"
-          },
-          {
-            "has_bubble": true,
             "chosen": "S",
             "x": 454,
             "y": 747,
@@ -390,6 +378,42 @@
             "correct_x": null,
             "correct_y": null,
             "q": "13b"
+          },
+          {
+            "has_bubble": true,
+            "chosen": "Đ",
+            "x": 416,
+            "y": 783,
+            "mark_x": 430,
+            "mark_y": 771,
+            "ok": true,
+            "correct_x": null,
+            "correct_y": null,
+            "q": "13c"
+          },
+          {
+            "has_bubble": true,
+            "chosen": "Đ",
+            "x": 416,
+            "y": 819,
+            "mark_x": 430,
+            "mark_y": 807,
+            "ok": true,
+            "correct_x": null,
+            "correct_y": null,
+            "q": "13d"
+          },
+          {
+            "has_bubble": true,
+            "chosen": "Đ",
+            "x": 602,
+            "y": 711,
+            "mark_x": 616,
+            "mark_y": 699,
+            "ok": true,
+            "correct_x": null,
+            "correct_y": null,
+            "q": "14a"
           },
           {
             "has_bubble": true,
@@ -405,23 +429,11 @@
           },
           {
             "has_bubble": true,
-            "chosen": "Đ",
-            "x": 416,
-            "y": 784,
-            "mark_x": 430,
-            "mark_y": 772,
-            "ok": true,
-            "correct_x": null,
-            "correct_y": null,
-            "q": "13c"
-          },
-          {
-            "has_bubble": true,
             "chosen": "S",
             "x": 638,
-            "y": 784,
+            "y": 783,
             "mark_x": 652,
-            "mark_y": 772,
+            "mark_y": 771,
             "ok": true,
             "correct_x": null,
             "correct_y": null,
@@ -430,25 +442,13 @@
           {
             "has_bubble": true,
             "chosen": "Đ",
-            "x": 416,
-            "y": 821,
-            "mark_x": 430,
-            "mark_y": 809,
-            "ok": true,
-            "correct_x": null,
-            "correct_y": null,
-            "q": "13d"
-          },
-          {
-            "has_bubble": true,
-            "chosen": "Đ",
             "x": 602,
-            "y": 821,
+            "y": 819,
             "mark_x": 616,
-            "mark_y": 809,
+            "mark_y": 807,
             "ok": false,
             "correct_x": 638,
-            "correct_y": 821,
+            "correct_y": 819,
             "q": "14d"
           }
         ],
@@ -491,7 +491,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "raw_student_text": "Bài 2: Hình vẽ\na) Vì $\\widehat{N}$ và $\\widehat{C}$ là cặp góc đồng vị. Suy ra $MN // BC$\nb) Tứ giác BMNC là hình thang cân vì: $\\Delta ABC$ cân tại A nên cạnh $AC = AB \\Rightarrow$ Hai cạnh bên bằng nhau $\\Rightarrow NC = MB$ (DHNB).\na) Vì trong $\\Delta ABC$, có $\\widehat{AMN} = \\widehat{ABC}$ (Hai góc đồng vị) $\\Rightarrow MN // BC$ (đpcm)\nb) Tứ giác BMNC là hình thang cân vì: (Lấy O là giao điểm của đoạn thẳng NB và MC) Xét $\\Delta NCM$ có: $ON = OM$ (vì O là giao điểm và $\\Delta ABC$ cân tại A). Xét $\\Delta COB$ có: $OC = OB$ (vì O là giao điểm và $\\Delta ABC$ cân tại A). Từ (1) và (2) $\\Rightarrow NB = MC$ nên tứ giác BMNC là hình thang cân\nc) $\\widehat{C} = 50^\\circ$ (vì BMNC là hình thang cân). Tổng 4 góc của một tứ giác bằng $360^\\circ$ nên $\\widehat{N}$ và $\\widehat{M} = 360^\\circ - (50^\\circ + 50^\\circ) = 160^\\circ \\Rightarrow \\widehat{N} = 80^\\circ$ và $\\widehat{M} = 80^\\circ$. Vậy $\\widehat{N} = 80^\\circ, \\widehat{M} = 80^\\circ, \\widehat{C} = 50^\\circ, \\widehat{B} = 50^\\circ$\nBài 1:\na) $x^2 - 6x = x(x - 6)$\nb) $x^2 - 6x + 9 - y^2 = (x-3)^2 - y^2 = (x-3-y)(x-3+y)$\nc) $x^3 - 27 + (x-3)(x+9) = (x-3)(x^2 + 3x + 9) + (x-3)(x+9) = (x-3)(x^2 + 3x + 9 + x + 9) = (x-3)(x^2 + 4x + 18)$\nBổ sung câu b bài 2:\nXét $\\Delta ABC$, ta có: $MN // BC$ (câu a); $\\widehat{B} = \\widehat{C}$ ($\\Delta ABC$ cân tại A) $\\Rightarrow$ Tứ giác BMNC là hình thang cân",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -538,11 +538,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_034_omr.jpg",
       "original_score": 8.75,
-      "audited_score": 9.0,
+      "audited_score": 9,
       "score_delta": 0.25,
-      "score": 9.0,
+      "score": 9,
       "audit_reason": "OMR P1 (12/12=3,00đ), P2 (6/8=1,50đ), P3 (4/4=2,00đ) và Bài 1 (1,50đ) đều khớp ảnh gốc. Phát hiện bỏ sót đoạn 'Bổ sung câu b bài 2' ở cuối Trang 2 chứng minh đủ MN // BC và góc B = góc C nên tăng Bài 2 từ 0,75đ lên 1,00đ (+0,25đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210157_010",
@@ -557,10 +564,10 @@
         0,
         90
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 7.5,
-      "essay_score": 2.0,
-      "essay_max": 3.0,
+      "essay_score": 2,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
@@ -569,7 +576,7 @@
         "p2_score": 1.25,
         "p3_score": 1.5,
         "total_score": 5.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -620,22 +627,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "",
-          "C17": "",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": false,
-          "C17": false,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": false,
           "C18": true
         },
         "p3_details": [
@@ -678,7 +685,7 @@
             "question_no": "Câu 17",
             "prompt": "Để biểu thức $x^3 + 9x^2 + 27x + m$ là lập phương của một tổng thì $m$ nhận giá trị bằng bao nhiêu?",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "",
             "raw_student_text": "1^3",
             "student_answer": "",
@@ -1036,12 +1043,19 @@
         "images/graded_exams/2026_2027/GK1/Toan8/8A10/010_Bai_010_T2_210157_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_010_omr.jpg",
-      "original_score": 8.0,
+      "original_score": 8,
       "audited_score": 7.5,
       "score_delta": -0.5,
       "score": 7.5,
       "audit_reason": "Soi OMR gốc: P1 tô C8=A (đáp án B -> sai, giảm P1 từ 3,00 xuống 2,75đ); P2 đọc nhầm 4 ý 13c=S, 13d=Đ, 14c=S, 14d=Đ (đúng 5/8, giữ 1,25đ). P3 (1,50đ) và Bài 1 (1,25đ, 1c nhầm dấu x^2-4x+18) khớp ảnh gốc. Bài 2 hạ 2c từ 0,25đ xuống 0,00đ -> tổng 7,50đ (-0,50đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211710_039",
@@ -1055,19 +1069,19 @@
       "page_rotations": [
         90
       ],
-      "max_score": 10.0,
-      "total_score": 3.0,
-      "essay_score": 0.0,
-      "essay_max": 3.0,
+      "max_score": 10,
+      "total_score": 3,
+      "essay_score": 0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 1.5,
-        "p2_score": 1.0,
+        "p2_score": 1,
         "p3_score": 0.5,
-        "total_score": 3.0,
-        "max_score": 7.0,
+        "total_score": 3,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -1118,22 +1132,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "",
-          "C16": "",
           "17": "",
-          "C17": "",
           "18": "",
+          "C15": "-19",
+          "C16": "",
+          "C17": "",
           "C18": ""
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": false,
-          "C16": false,
           "17": false,
-          "C17": false,
           "18": false,
+          "C15": true,
+          "C16": false,
+          "C17": false,
           "C18": false
         },
         "p3_details": [
@@ -1159,7 +1173,7 @@
             "question_no": "Câu 16",
             "prompt": "Tìm tổng của hai đơn thức $2x^2y^3$ và $5x^2y^3$.",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "",
             "raw_student_text": "",
             "student_answer": "",
@@ -1176,7 +1190,7 @@
             "question_no": "Câu 17",
             "prompt": "Để biểu thức $x^3 + 9x^2 + 27x + m$ là lập phương của một tổng thì $m$ nhận giá trị bằng bao nhiêu?",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "",
             "raw_student_text": "",
             "student_answer": "",
@@ -1193,7 +1207,7 @@
             "question_no": "Câu 18",
             "prompt": "Tứ giác $ABCD$ có $\\widehat{C} = 60^\\circ, \\widehat{D} = 50^\\circ, \\widehat{A} = 150^\\circ$. Tính số đo của $\\widehat{B}$ (đơn vị: độ).",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "",
             "raw_student_text": "",
             "student_answer": "",
@@ -1447,7 +1461,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "không có T2 (trên T1 cũng không viết gì ở phần tự luận)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -1464,7 +1478,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "không có T2 (trên T1 cũng không viết gì ở phần tự luận)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -1485,11 +1499,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_039_omr.jpg",
       "original_score": 2.75,
-      "audited_score": 3.0,
+      "audited_score": 3,
       "score_delta": 0.25,
-      "score": 3.0,
+      "score": 3,
       "audit_reason": "Soi OMR gốc: HS có tô rõ ô C ở cả C9 (đáp án D -> sai) và C10 (đáp án C -> đúng, +0,25đ) nhưng bản cũ đọc sót thành trống (null). P1 tăng từ 1,25đ lên 1,50đ (6/12 đúng). P2 (4/8=1,00đ), P3 (chỉ làm C15=-19 đạt 0,50đ) và Tự luận bỏ trống (0,00đ) khớp ảnh gốc -> tổng 3,00đ (+0,25đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211802_041",
@@ -1504,19 +1525,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 7.75,
       "essay_score": 1.75,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.5,
         "p2_score": 1.5,
-        "p3_score": 2.0,
-        "total_score": 6.0,
-        "max_score": 7.0,
+        "p3_score": 2,
+        "total_score": 6,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -1567,22 +1588,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -1983,12 +2004,19 @@
         "images/graded_exams/2026_2027/GK1/Toan8/8A10/041_Bai_041_T2_211802_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_041_omr.jpg",
-      "original_score": 8.0,
+      "original_score": 8,
       "audited_score": 7.75,
       "score_delta": -0.25,
       "score": 7.75,
       "audit_reason": "OMR P1 (10/12=2,50đ), P2 (6/8=1,50đ), P3 (4/4=2,00đ) và Bài 1 (1,50đ) đều khớp ảnh gốc. Bài 2 giảm 0,25đ ở câu 2b do chỉ ghi tên hình thang cân mà không giải thích vì sao -> tổng 7,75đ (-0,25đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211339_031",
@@ -2003,19 +2031,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
-      "total_score": 7.0,
+      "max_score": 10,
+      "total_score": 7,
       "essay_score": 0.25,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 3.0,
+        "p1_score": 3,
         "p2_score": 1.75,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 6.75,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -2066,22 +2094,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -2404,7 +2432,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "Bài 1:\na) $x^2 - 6x = x(x - 6x)$\nB) $x^2 - 6x + 9 - y^2 = x^2 - 6x$\nC) $x^3 - 27 + (x-3)(x+9) = (x-3)(x+9)$\nBài 2:\nHình vẽ $\\Delta ABC$\na) Đường thẳng MN và đường thẳng BC là hai đường song song với nhau\nb) Tứ giác BMNC là hình thang vì có MN // BC\nc) (để trống)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -2477,9 +2505,9 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_031_omr.jpg",
       "original_score": 7.25,
-      "audited_score": 7.0,
+      "audited_score": 7,
       "score_delta": -0.25,
-      "score": 7.0,
+      "score": 7,
       "audit_reason": "Cắt lại chuẩn xác vùng tô OMR và warp phối cảnh chuẩn 960x860. Soi bài gốc: Phần I đúng 12/12 câu (3,00đ), C5 tô đậm ô A. Phần II đúng 7/8 ý (1,75đ, chỉ sai 13c tô S trong khi đáp án Đ). Phần III đúng 4/4 câu (2,00đ). Tự luận Bài 1 sai (0,00đ), Bài 2b đúng hình thang (0,25đ). Tổng điểm đạt 7,00đ.",
       "audit_status": "verified",
       "audit_tabs": {
@@ -2503,19 +2531,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 9.25,
       "essay_score": 2.75,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 3.0,
+        "p1_score": 3,
         "p2_score": 1.5,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 6.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -2566,22 +2594,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -2962,7 +2990,14 @@
       "score_delta": 0.5,
       "score": 9.25,
       "audit_reason": "Soi OMR gốc: Phần II HS tô rõ 13c=Đ và 13d=Đ (cả 2 đều khớp đáp án Đ) nhưng bản cũ đọc sót thành trống (null), nên P2 tăng từ 1,00đ lên 1,50đ (+0,50đ). P1 (12/12=3,00đ), P3 (4/4=2,00đ), Bài 1 (1,50đ; lưu ý 1c đã ra đúng (x-3)(x^2+4x+18) rồi viết dở thêm '= (x-3)' ở dưới, khoan dung giữ 0,50đ) và Bài 2 (1,25đ; thiếu hình vẽ và GT/KL) khớp ảnh gốc -> tổng 9,25đ (+0,50đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210013_007",
@@ -2976,19 +3011,19 @@
       "page_rotations": [
         90
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 4.75,
-      "essay_score": 0.0,
-      "essay_max": 3.0,
+      "essay_score": 0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.25,
         "p2_score": 1.5,
-        "p3_score": 1.0,
+        "p3_score": 1,
         "total_score": 4.75,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -3039,22 +3074,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7",
-          "C16": "7",
           "17": "3",
-          "C17": "3",
           "18": "100",
+          "C15": "-19",
+          "C16": "7",
+          "C17": "3",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": false,
-          "C16": false,
           "17": false,
-          "C17": false,
           "18": true,
+          "C15": true,
+          "C16": false,
+          "C17": false,
           "C18": true
         },
         "p3_details": [
@@ -3114,7 +3149,7 @@
             "question_no": "Câu 18",
             "prompt": "Tứ giác $ABCD$ có $\\widehat{C} = 60^\\circ, \\widehat{D} = 50^\\circ, \\widehat{A} = 150^\\circ$. Tính số đo của $\\widehat{B}$ (đơn vị: độ).",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "400°",
             "raw_student_text": "400°",
             "student_answer": "400°",
@@ -3376,7 +3411,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "TL: C1 (không có T2)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -3393,7 +3428,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "TL: C1 (không có T2)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -3418,7 +3453,14 @@
       "score_delta": -0.5,
       "score": 4.75,
       "audit_reason": "Soi OMR gốc: P1 đọc sai C5=B (sai) và C8=B (đúng) -> tổng P1 vẫn 2,25đ (9/12); P2 đọc sai 4 ý 13a=S (sai), 13b=Đ (sai), 14b=Đ (đúng), 14d=S (đúng) -> tổng P2 vẫn 1,50đ (6/8). Phần III trên T1 ghi rõ 'C18: 400°' (nét số 4 giống hệt số 4 ở 7x^4y^6, cũ đọc nhầm thành 100°) nên trừ 0,50đ câu 18 (P3 còn 1,00đ). Tự luận bỏ trống (0,00đ) -> tổng 4,75đ (-0,50đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210328_013",
@@ -3432,19 +3474,19 @@
       "page_rotations": [
         90
       ],
-      "max_score": 10.0,
-      "total_score": 3.0,
-      "essay_score": 0.0,
-      "essay_max": 3.0,
+      "max_score": 10,
+      "total_score": 3,
+      "essay_score": 0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 1.0,
+        "p1_score": 1,
         "p2_score": 0.75,
         "p3_score": 1.25,
-        "total_score": 3.0,
-        "max_score": 7.0,
+        "total_score": 3,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -3495,22 +3537,22 @@
         },
         "p3_answers": {
           "15": "19",
-          "C15": "19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "",
-          "C17": "",
           "18": "100",
+          "C15": "19",
+          "C16": "7x^2y^3",
+          "C17": "",
           "C18": "100"
         },
         "p3_results": {
           "15": false,
-          "C15": false,
           "16": true,
-          "C16": true,
           "17": false,
-          "C17": false,
           "18": true,
+          "C15": false,
+          "C16": true,
+          "C17": false,
           "C18": true
         },
         "p3_details": [
@@ -3553,7 +3595,7 @@
             "question_no": "Câu 17",
             "prompt": "Để biểu thức $x^3 + 9x^2 + 27x + m$ là lập phương của một tổng thì $m$ nhận giá trị bằng bao nhiêu?",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "",
             "raw_student_text": "Giá trị m là: -19",
             "student_answer": "",
@@ -3832,7 +3874,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "Tự luận: Câu 2: a MN // BC vì MNBC là hình thang mà hình thang thì 2 cạnh bên luôn song song với nhau (không có T2)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -3849,7 +3891,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "Tự luận: Câu 2: a MN // BC vì MNBC là hình thang mà hình thang thì 2 cạnh bên luôn song song với nhau (không có T2)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -3870,11 +3912,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_013_omr.jpg",
       "original_score": 2.5,
-      "audited_score": 3.0,
+      "audited_score": 3,
       "score_delta": 0.5,
-      "score": 3.0,
+      "score": 3,
       "audit_reason": "OMR cũ bị lệch nặng: P1 thực tế tô C2=D (đúng), C4=D (sai), C6=D (đúng), C7=C (sai), C8=A (sai), C12=A (sai) -> đúng 4/12 (C1,C2,C6,C11) = 1,00đ (+0,25đ); P2 thực tế tô 14a=S (sai), 14b=Đ (đúng), 14c=S (đúng) -> đúng 3/8 (13a,14b,14c) = 0,75đ (+0,25đ). P3 (1,25đ: C15=19 [0,25], C16=7x^2y^3 [0,50], C17=-19 [0,00], C18=100° [0,50]) và Tự luận bị gạch bỏ toàn bộ (0,00đ) khớp ảnh gốc -> tổng 3,00đ (+0,50đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210624_018",
@@ -3889,19 +3938,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
-      "total_score": 9.0,
+      "max_score": 10,
+      "total_score": 9,
       "essay_score": 2.5,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 3.0,
+        "p1_score": 3,
         "p2_score": 1.75,
         "p3_score": 1.75,
         "total_score": 6.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -3952,22 +4001,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "3",
-          "C17": "3",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "3",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": false,
-          "C17": false,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": false,
           "C18": true
         },
         "p3_details": [
@@ -4367,12 +4416,19 @@
         "images/graded_exams/2026_2027/GK1/Toan8/8A10/018_Bai_018_T2_210624_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_018_omr.jpg",
-      "original_score": 9.0,
-      "audited_score": 9.0,
-      "score_delta": 0.0,
-      "score": 9.0,
+      "original_score": 9,
+      "audited_score": 9,
+      "score_delta": 0,
+      "score": 9,
       "audit_reason": "Soi OMR gốc: P1 khớp 12/12 (3,00đ); P2 phát hiện 2 ô đọc ngược là 13d=S (đáp án Đ -> sai) và 14d=S (đáp án S -> đúng), tổng P2 vẫn 7/8 = 1,75đ. P3 (1,75đ: C17=3 đạt 0,25đ), Bài 1 (1,25đ: 1c chưa rút gọn bước cuối) và Bài 2 (1,25đ: đủ hình+GT/KL 0,25đ, 2a 0,25đ, 2b chỉ c/m hình thang 0,25đ, 2c đúng 0,50đ) khớp ảnh gốc -> giữ tổng 9,00đ, cập nhật lại bài làm P2.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210130_009",
@@ -4387,19 +4443,19 @@
         90,
         90
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 9.75,
-      "essay_score": 3.0,
-      "essay_max": 3.0,
+      "essay_score": 3,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.75,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
+        "p2_score": 2,
+        "p3_score": 2,
         "total_score": 6.75,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -4450,22 +4506,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -4868,9 +4924,18 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_009_omr.jpg",
       "original_score": 9.75,
       "audited_score": 9.75,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "score": 9.75,
-      "audit_status": "pass_vision"
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:04:22.858Z"
+      },
+      "verified_at": "2026-11-21T03:04:22.858Z"
     },
     {
       "submission_id": "hs_20261115_211043_025",
@@ -4885,19 +4950,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
-      "total_score": 9.0,
+      "max_score": 10,
+      "total_score": 9,
       "essay_score": 2.75,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.75,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.5,
         "total_score": 6.25,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -4948,22 +5013,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "90",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "90"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": false,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": false
         },
         "p3_details": [
@@ -5023,7 +5088,7 @@
             "question_no": "Câu 18",
             "prompt": "Tứ giác $ABCD$ có $\\widehat{C} = 60^\\circ, \\widehat{D} = 50^\\circ, \\widehat{A} = 150^\\circ$. Tính số đo của $\\widehat{B}$ (đơn vị: độ).",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "\\widehat{B} = 95^\\circ",
             "raw_student_text": "\\widehat{B} = 95^\\circ",
             "student_answer": "\\widehat{B} = 95^\\circ",
@@ -5364,11 +5429,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_025_omr.jpg",
       "original_score": 9.25,
-      "audited_score": 9.0,
+      "audited_score": 9,
       "score_delta": -0.25,
-      "score": 9.0,
+      "score": 9,
       "audit_reason": "Soi OMR gốc: P1 tô C7=B (đáp án A -> sai, cũ đọc nhầm A) và C8=B (đáp án B -> đúng, cũ đọc nhầm D), tổng P1 vẫn 11/12 = 2,75đ; P2 đúng 8/8 (2,00đ). Phần III trên T1 câu 18 HS chỉ ghi đáp số sai 'góc B = 95°' không trình bày phép tính nên không đủ căn cứ cho 0,25đ -> sửa về 0,00đ (P3 còn 1,50đ). Bài 1 (1,50đ) và Bài 2 (1,25đ: chỉ vẽ hình không có GT/KL) khớp ảnh gốc -> tổng 9,00đ (-0,25đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210819_021",
@@ -5383,19 +5455,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 8.75,
-      "essay_score": 2.0,
-      "essay_max": 3.0,
+      "essay_score": 2,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.75,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
+        "p2_score": 2,
+        "p3_score": 2,
         "total_score": 6.75,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -5446,22 +5518,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -5867,7 +5939,14 @@
       "score_delta": -0.5,
       "score": 8.75,
       "audit_reason": "Điều chỉnh tổng từ 9,25 -> 8,75 (-0,50đ). Phần I: sửa lỗi đọc OMR C8=B (đúng) và C9=C (sai), điểm P1 giữ nguyên 2,75đ. Phần II (2,00đ), Phần III (2,00đ), Bài 1 (1,50đ) chuẩn. Bài 2 giảm từ 1,00 -> 0,50đ do thiếu nét vẽ MN + sai GT (-0,25đ) và câu 2b viết sai kiến thức 2 cặp cạnh song song (-0,25đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_205208_002",
@@ -5882,19 +5961,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 8.5,
-      "essay_score": 2.0,
-      "essay_max": 3.0,
+      "essay_score": 2,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.75,
         "p2_score": 1.75,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 6.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -5945,22 +6024,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -6282,7 +6361,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "raw_student_text": "T1: Bài 1: a) $x^2 - 6x = x(x - 6)$. b) $x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x^2 - 6x + 3^2) - y^2 = (x^2 - 2 \\cdot x \\cdot 3 + 3^2) - y^2 = (x - 3)^2 - y^2 = [(x - 3) + (-y)][(x - 3) - (-y)]$. c) $x^3 - 27 + (x - 3)(x + 9) = $. T2: Bài 2: GT: ΔABC cân tại A, M thuộc cạnh AB (M ≠ B), điểm N thuộc cạnh AC (N ≠ C). Sao cho AMN = ABC, B = 50°. KL: a) MN // BC; b) BMNC là hình...; c) B = 50° Số đo các góc của tứ giác BMNC. Chứng Minh: a) ta có: AMN = ABC (gt) => M = B (đồng vị và gt) do đó MN // BC (theo cặp góc đồng vị). b) tứ giác BMNC là hình thang cân vì: xét tứ giác BMN có: MN // BC (theo giả thuyết vừa chứng minh ở câu a đồng vị); MB = NC (do cạnh AB và cạnh AC là bằng nhau vì ΔABC là tam giác cân trong đó điểm M nằm thuộc cạnh AB nên và điểm N thuộc cạnh AC nên MB = NC) => do đó BMNC là hình thang cân (Định lí 1 cặp cạnh bằng nhau và song song). c) B = M = 50° vì AMN = ABC mà M thuộc cạnh AB nên B = M. theo định lí B + M + N + C = 360° (Hình thang cân) <=> B = 50°; C = 50°; M = 130°; N = 130°",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -6315,7 +6394,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "raw_student_text": "T1: Bài 1: a) $x^2 - 6x = x(x - 6)$. b) $x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x^2 - 6x + 3^2) - y^2 = (x^2 - 2 \\cdot x \\cdot 3 + 3^2) - y^2 = (x - 3)^2 - y^2 = [(x - 3) + (-y)][(x - 3) - (-y)]$. c) $x^3 - 27 + (x - 3)(x + 9) = $. T2: Bài 2: GT: ΔABC cân tại A, M thuộc cạnh AB (M ≠ B), điểm N thuộc cạnh AC (N ≠ C). Sao cho AMN = ABC, B = 50°. KL: a) MN // BC; b) BMNC là hình...; c) B = 50° Số đo các góc của tứ giác BMNC. Chứng Minh: a) ta có: AMN = ABC (gt) => M = B (đồng vị và gt) do đó MN // BC (theo cặp góc đồng vị). b) tứ giác BMNC là hình thang cân vì: xét tứ giác BMN có: MN // BC (theo giả thuyết vừa chứng minh ở câu a đồng vị); MB = NC (do cạnh AB và cạnh AC là bằng nhau vì ΔABC là tam giác cân trong đó điểm M nằm thuộc cạnh AB nên và điểm N thuộc cạnh AC nên MB = NC) => do đó BMNC là hình thang cân (Định lí 1 cặp cạnh bằng nhau và song song). c) B = M = 50° vì AMN = ABC mà M thuộc cạnh AB nên B = M. theo định lí B + M + N + C = 360° (Hình thang cân) <=> B = 50°; C = 50°; M = 130°; N = 130°",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -6366,7 +6445,14 @@
       "score_delta": 0.25,
       "score": 8.5,
       "audit_reason": "Điều chỉnh tổng từ 8,25 -> 8,50 (+0,25đ). Phần I: OMR cũ bị trượt tọa độ nên đọc sai 4 câu (C5=B, C8=B, C9=D, C11=B); thực tế HS đúng 11/12 câu = 2,75đ (+0,50đ). Phần II (1,75đ), Phần III (2,00đ), Bài 1 (1,00đ) chuẩn. Bài 2 giảm từ 1,25 -> 1,00đ (-0,25đ câu 2c do thiếu bước tính và ghi mâu thuẫn góc M = 50°; đồng thời sửa nhận xét câu 2b).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211623_037",
@@ -6381,10 +6467,10 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 6.75,
-      "essay_score": 1.0,
-      "essay_max": 3.0,
+      "essay_score": 1,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
@@ -6393,7 +6479,7 @@
         "p2_score": 1.5,
         "p3_score": 1.5,
         "total_score": 5.75,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -6444,22 +6530,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "10x^4y^6",
-          "C16": "10x^4y^6",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "10x^4y^6",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": false,
-          "C16": false,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": false,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -6485,7 +6571,7 @@
             "question_no": "Câu 16",
             "prompt": "Tìm tổng của hai đơn thức $2x^2y^3$ và $5x^2y^3$.",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "$10x^4y^6$",
             "raw_student_text": "10x^4 y^6",
             "student_answer": "10x^4y^6",
@@ -6781,7 +6867,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "Tự luận:\nCâu 2:\na) vì góc $\\widehat{M} = \\widehat{B}$ do đồng vị nên $MN // BC$\nb) hình tứ giác BMNC là hình thang cân vì tam giác ABC là tam giác cân chúng ta có tính chất tam giác cân có hai cạnh bên bằng nhau và hai góc đáy bằng nhau, hình thang cân cũng có hai cạnh bên bằng nhau và hai góc đáy bằng nhau $\\Rightarrow$ hình tứ giác BMNC là hình thang cân\nc) vì tứ giác BMNC là hình thang cân nên hai góc đáy bằng nhau nên $\\widehat{C} = 50^\\circ$. Vì góc $\\widehat{B} = 50^\\circ$ và đồng vị với $\\widehat{AMN}$ và $\\widehat{AMN}$ kề bù với $\\widehat{BMN}$ nên $180^\\circ - 50^\\circ = 130^\\circ \\Rightarrow \\widehat{BMN} = 130^\\circ$ vì là hình thang cân nên $\\widehat{CNM} = 130^\\circ$. $\\Rightarrow \\widehat{B} = 50^\\circ; \\widehat{C} = 50^\\circ; \\widehat{BMN} = 130^\\circ; \\widehat{CNM} = 130^\\circ$",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -6798,7 +6884,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "raw_student_text": "Tự luận:\nCâu 2:\na) vì góc $\\widehat{M} = \\widehat{B}$ do đồng vị nên $MN // BC$\nb) hình tứ giác BMNC là hình thang cân vì tam giác ABC là tam giác cân chúng ta có tính chất tam giác cân có hai cạnh bên bằng nhau và hai góc đáy bằng nhau, hình thang cân cũng có hai cạnh bên bằng nhau và hai góc đáy bằng nhau $\\Rightarrow$ hình tứ giác BMNC là hình thang cân\nc) vì tứ giác BMNC là hình thang cân nên hai góc đáy bằng nhau nên $\\widehat{C} = 50^\\circ$. Vì góc $\\widehat{B} = 50^\\circ$ và đồng vị với $\\widehat{AMN}$ và $\\widehat{AMN}$ kề bù với $\\widehat{BMN}$ nên $180^\\circ - 50^\\circ = 130^\\circ \\Rightarrow \\widehat{BMN} = 130^\\circ$ vì là hình thang cân nên $\\widehat{CNM} = 130^\\circ$. $\\Rightarrow \\widehat{B} = 50^\\circ; \\widehat{C} = 50^\\circ; \\widehat{BMN} = 130^\\circ; \\widehat{CNM} = 130^\\circ$",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -6845,9 +6931,18 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_037_omr.jpg",
       "original_score": 6.75,
       "audited_score": 6.75,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "score": 6.75,
-      "audit_status": "pass_vision"
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:04:42.779Z"
+      },
+      "verified_at": "2026-11-21T03:04:42.779Z"
     },
     {
       "submission_id": "hs_20261115_211736_040",
@@ -6861,19 +6956,19 @@
       "page_rotations": [
         90
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 5.5,
-      "essay_score": 0.0,
-      "essay_max": 3.0,
+      "essay_score": 0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.5,
-        "p2_score": 1.0,
-        "p3_score": 2.0,
+        "p2_score": 1,
+        "p3_score": 2,
         "total_score": 5.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -6924,22 +7019,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -7262,7 +7357,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "Tự luận\n(để trống không làm)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -7288,7 +7383,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "Tự luận: (chỉ ghi 'Tự luận', không có bài làm, không có T2)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -7310,10 +7405,17 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_040_omr.jpg",
       "original_score": 5.5,
       "audited_score": 5.5,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "score": 5.5,
       "audit_status": "verified",
-      "audit_reason": "Trích xuất lại vùng OMR từ ảnh Trang 1 gốc và warp phối cảnh chuẩn 960x860. Soi bút tích thật: Phần I đúng 10/12 câu (2,50đ; câu 3 tẩy ô A chọn ô B đúng, sai C4 tô A và C5 tô B). Phần II đúng 4/8 ý (1,00đ: đúng 13c, 13d, 14a, 14c; 13a, 13b có dấu tẩy trắng). Phần III đúng 4/4 câu (2,00đ: 15=-19, 16=7x^2y^3, 17=3^3=27, 18=100 độ). Tự luận bỏ trống (0,00đ). Tổng điểm đạt 5,50đ."
+      "audit_reason": "Trích xuất lại vùng OMR từ ảnh Trang 1 gốc và warp phối cảnh chuẩn 960x860. Soi bút tích thật: Phần I đúng 10/12 câu (2,50đ; câu 3 tẩy ô A chọn ô B đúng, sai C4 tô A và C5 tô B). Phần II đúng 4/8 ý (1,00đ: đúng 13c, 13d, 14a, 14c; 13a, 13b có dấu tẩy trắng). Phần III đúng 4/4 câu (2,00đ: 15=-19, 16=7x^2y^3, 17=3^3=27, 18=100 độ). Tự luận bỏ trống (0,00đ). Tổng điểm đạt 5,50đ.",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_205826_004",
@@ -7327,19 +7429,19 @@
       "page_rotations": [
         90
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 5.5,
-      "essay_score": 0.0,
-      "essay_max": 3.0,
+      "essay_score": 0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 1.75,
         "p2_score": 1.75,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 5.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -7390,22 +7492,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -7727,7 +7829,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "Phần Tự Luận: Câu 19: a) (không có T2)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -7744,7 +7846,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "Phần Tự Luận: Câu 19: a) (không có T2)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -7766,10 +7868,17 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_004_omr.jpg",
       "original_score": 5.5,
       "audited_score": 5.5,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "score": 5.5,
       "audit_reason": "Phiếu OMR bị nghiêng gây lệch lưới chấm cũ rất nặng: sửa 4 câu P1 (C4=D sai, C7=A đúng, C10=B sai, C11=B đúng -> 7/12 = 1,75đ) và 2 ý P2 (13c=S sai, 14d=S đúng -> 7/8 = 1,75đ). Phần III (2,00đ) và Tự luận (0,00đ, bỏ trống) chuẩn. Tổng điểm giữ nguyên 5,50đ do sai lệch OMR bù trừ lẫn nhau.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211107_026",
@@ -7784,19 +7893,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 8.5,
       "essay_score": 2.25,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.25,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
+        "p2_score": 2,
+        "p3_score": 2,
         "total_score": 6.25,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -7847,22 +7956,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -8267,7 +8376,14 @@
       "score_delta": -0.25,
       "score": 8.5,
       "audit_reason": "Điều chỉnh tổng từ 8,75 -> 8,50 (-0,25đ). Phần I: OMR cũ đọc nhầm 5 câu (thực tế C3=C sai, C4=D sai, C5=A đúng, C8=B đúng, C9=C sai -> 9/12 = 2,25đ, giảm 0,25đ). Phần II (2,00đ), Phần III (2,00đ), Bài 1 (1,50đ) và Bài 2 (0,75đ: Hình+GT/KL 0,25; 2a 0,25; 2b 0,25 chỉ nêu MN//BC; 2c 0,00 đóng ngoặc hủy và ghi tổng 180°) khớp chuẩn.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211535_035",
@@ -8282,19 +8398,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 9.25,
       "essay_score": 2.75,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 3.0,
+        "p1_score": 3,
         "p2_score": 1.5,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 6.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -8345,22 +8461,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -8762,9 +8878,18 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_035_omr.jpg",
       "original_score": 9.25,
       "audited_score": 9.25,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "score": 9.25,
-      "audit_status": "pass_vision"
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": false,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:44:43.479Z"
+      },
+      "verified_at": "2026-11-21T02:44:43.479Z"
     },
     {
       "submission_id": "hs_20261115_210711_019",
@@ -8779,19 +8904,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 8.25,
       "essay_score": 2.25,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.25,
-        "p2_score": 1.0,
+        "p2_score": 1,
         "p3_score": 1.25,
-        "total_score": 6.0,
-        "max_score": 7.0,
+        "total_score": 6,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -8842,22 +8967,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "",
-          "C16": "",
           "17": "3",
-          "C17": "3",
           "18": "100",
+          "C15": "-19",
+          "C16": "",
+          "C17": "3",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": false,
-          "C16": false,
           "17": false,
-          "C17": false,
           "18": true,
+          "C15": true,
+          "C16": false,
+          "C17": false,
           "C18": true
         },
         "p3_details": [
@@ -8883,7 +9008,7 @@
             "question_no": "Câu 16",
             "prompt": "Tìm tổng của hai đơn thức $2x^2y^3$ và $5x^2y^3$.",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "",
             "raw_student_text": "10x^4 y^6",
             "student_answer": "",
@@ -9213,7 +9338,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "raw_student_text": "T1: TỰ LUẬN. Câu 1: a) $x^2 - 6x = x(x - 6)$. b) $x^2 - 6x + 9 - y^2 = x^2 - 2 \\cdot 3x + 3^2 - y^2 = (x - 3)^2 - y^2 = [(x - 3) - y][(x - 3) + y]$. T2: c) $x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 3x^2) = (x - 3)(x^2 + 3x + 3^2) + (x - 3)(x + 5) = (x - 3)[(x^2 + 3x + 3^2) + (x + 5)]$. Câu 2: GT: Cho ΔABC cân tại A, M ∈ AB (M ≠ B), N ∈ AC (N ≠ C), AMN = ABC. KL: a) MN // BC; b) BMNC là hình gì, vì sao?; c) Tính số đo của hình BMNC. a) Xét ΔAMN và ΔABC, ta có: AMN = ABC (gt) Do 2 góc đó ở vị trí đồng vị => MN // BC. b) Tứ giác BMNC là hình thang cân Do hình thang cân có tính chất là 2 góc kề 1 cạnh đáy bằng nhau Nên tứ giác BMNC là hình thang cân. c) Ta có ΔABC là tam giác cân Nên B = C = 50°. Vậy C có số đo là 50°",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -9259,12 +9384,19 @@
         "images/graded_exams/2026_2027/GK1/Toan8/8A10/019_Bai_019_T2_210711_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_019_omr.jpg",
-      "original_score": 8.0,
+      "original_score": 8,
       "audited_score": 8.25,
       "score_delta": 0.25,
       "score": 8.25,
       "audit_reason": "Điều chỉnh tổng từ 8,00 -> 8,25 (+0,25đ). Phần I (3,00đ), Phần III (1,25đ: C16=10x^4y^6 0đ, C17=3 0,25đ), Bài 1 (1,25đ: 1c chép nhầm x+5 và chưa thu gọn) và Bài 2 (1,00đ) chuẩn điểm. Phần II: do vết tẩy chì mờ, OMR cũ đọc nhầm 3 ý (thực tế 13d=S sai, 14b=Đ đúng, 14d=S đúng -> 7/8 = 1,75đ, tăng +0,25đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_205915_005",
@@ -9279,19 +9411,19 @@
         90,
         90
       ],
-      "max_score": 10.0,
-      "total_score": 8.0,
-      "essay_score": 2.0,
-      "essay_max": 3.0,
+      "max_score": 10,
+      "total_score": 8,
+      "essay_score": 2,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.75,
         "p2_score": 1.25,
-        "p3_score": 2.0,
-        "total_score": 6.0,
-        "max_score": 7.0,
+        "p3_score": 2,
+        "total_score": 6,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -9342,22 +9474,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -9751,11 +9883,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_005_omr.jpg",
       "original_score": 7.5,
-      "audited_score": 8.0,
+      "audited_score": 8,
       "score_delta": 0.5,
-      "score": 8.0,
+      "score": 8,
       "audit_reason": "Điều chỉnh tổng từ 7,50 -> 8,00 (+0,50đ). Phần I: sửa OMR C8=A (sai) và C9=D (tô nét vòng chì đúng, +0,25đ -> 11/12 = 2,75đ). Phần II: sửa OMR 13d=Đ (đúng) và 14b=S (sai), điểm P2 giữ nguyên 1,25đ. Phần III (2,00đ) và Bài 1 làm lại trên T2 (1,50đ) chuẩn. Bài 2 tăng từ 0,25 -> 0,50đ vì phát hiện hình vẽ rõ ràng ở góc dưới Trang 1 (+0,25đ Hình+GT/KL).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210911_022",
@@ -9770,19 +9909,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 8.25,
-      "essay_score": 2.0,
-      "essay_max": 3.0,
+      "essay_score": 2,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.5,
         "p2_score": 1.75,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 6.25,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -9833,22 +9972,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -10170,7 +10309,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "raw_student_text": "Bài 1: phân tích đa thức\na) $x^2 - 6x = 3x(x - 2)$\nb) $x^2 - 6x + 9 - y^2 = (x^2 - 2x \\cdot 3 + 3^2) - y^2 = (x-3)^2 - y^2 = (x-3-y)(x-3+y)$\nc) $x^3 - 27 + (x-3)(x+9) = (x^3 - 3^3) + (x-3)(x+9) = (x-3)(x^2 + 3x + 9) + (x-3)(x+9) = (x-3)(x^2 + 4x + 18)$\nBài 2:\nGT: $\\Delta ABC$ cân tại A, $M \\in AB, N \\in AC, M \\neq B, N \\neq C, \\widehat{AMN} = \\widehat{ABC}$\nKL: $MN // BC$\na) Vì $\\widehat{AMN} = \\widehat{ABC}$ (gt), Mà $\\widehat{AMN}$ và $\\widehat{ABC}$ ở vị trí đồng vị $\\Rightarrow MN // BC$\nb) xét tứ giác BMNC có: $MN // BC$ (câu a) $\\Rightarrow$ Tứ giác BMNC là hình thang. Lại xét hình thang BMNC có: $\\widehat{ABC} = \\widehat{ACB}$ ($\\Delta ABC$ cân tại A) $\\Rightarrow$ Hình thang BMNC là hình thang cân.",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -10204,7 +10343,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "raw_student_text": "Bài 1: phân tích đa thức\na) $x^2 - 6x = 3x(x - 2)$\nb) $x^2 - 6x + 9 - y^2 = (x^2 - 2x \\cdot 3 + 3^2) - y^2 = (x-3)^2 - y^2 = (x-3-y)(x-3+y)$\nc) $x^3 - 27 + (x-3)(x+9) = (x^3 - 3^3) + (x-3)(x+9) = (x-3)(x^2 + 3x + 9) + (x-3)(x+9) = (x-3)(x^2 + 4x + 18)$\nBài 2:\nGT: $\\Delta ABC$ cân tại A, $M \\in AB, N \\in AC, M \\neq B, N \\neq C, \\widehat{AMN} = \\widehat{ABC}$\nKL: $MN // BC$\na) Vì $\\widehat{AMN} = \\widehat{ABC}$ (gt), Mà $\\widehat{AMN}$ và $\\widehat{ABC}$ ở vị trí đồng vị $\\Rightarrow MN // BC$\nb) xét tứ giác BMNC có: $MN // BC$ (câu a) $\\Rightarrow$ Tứ giác BMNC là hình thang. Lại xét hình thang BMNC có: $\\widehat{ABC} = \\widehat{ACB}$ ($\\Delta ABC$ cân tại A) $\\Rightarrow$ Hình thang BMNC là hình thang cân.",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -10251,10 +10390,17 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_022_omr.jpg",
       "original_score": 8.25,
       "audited_score": 8.25,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "score": 8.25,
       "audit_reason": "Sửa 2 lỗi đọc OMR Phần II (13c=S sai, 14d=S đúng -> 7/8 = 1,75đ, điểm không đổi do bù trừ) và sửa nhận xét câu 1a (HS làm sai 3x(x-2) chứ không bỏ trống). Phần I (2,50đ), Phần III (2,00đ; C18 ghi góc B = 100°), Bài 1 (1,00đ) và Bài 2 (1,00đ: Hình+GT/KL 0,25; 2a 0,25; 2b 0,50; 2c bỏ trống) chuẩn. Tổng điểm giữ nguyên 8,25đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_205941_006",
@@ -10269,19 +10415,19 @@
         90,
         90
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 5.5,
-      "essay_score": 0.0,
-      "essay_max": 3.0,
+      "essay_score": 0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 1.75,
         "p2_score": 1.75,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 5.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -10332,22 +10478,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -10669,7 +10815,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "T1: Phần Tự luận: Câu 19: a) $x^2 - 6x = x^2 - (3x)^2$. b) $x^2 - 6x + 9 - y^2 = 3x \\times x^2 - 3x$. c) $x^3 - 27 + (x - 3)(x + 9) = x^3$. T2: Câu 2: hình vẽ. b) tứ giác BMNC là hình thang cân vì",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -10686,7 +10832,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "T1: Phần Tự luận: Câu 19: a) $x^2 - 6x = x^2 - (3x)^2$. b) $x^2 - 6x + 9 - y^2 = 3x \\times x^2 - 3x$. c) $x^3 - 27 + (x - 3)(x + 9) = x^3$. T2: Câu 2: hình vẽ. b) tứ giác BMNC là hình thang cân vì",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -10717,10 +10863,17 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_006_omr.jpg",
       "original_score": 5.5,
       "audited_score": 5.5,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "score": 5.5,
       "audit_reason": "Sửa nhận diện OMR do lệch tọa độ: P1 (C4: B->D [-0,25], C7: B->A [+0,25], C10: C->B [-0,25], C11: A->B [+0,25] => P1 vẫn 1,75đ); P2 (13c: Đ->S [-0,25], 14d: Đ->S [+0,25] => P2 vẫn 1,75đ). P3 đúng 4/4 (2,0đ). Tự luận 0,0đ (Bài 1 sai cả 3 ý; Bài 2 có vẽ hình nhưng khung GT/KL để trống hoàn toàn, câu 2b viết dở không lập luận). Tổng điểm giữ nguyên 5,50đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211648_038",
@@ -10735,19 +10888,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 7.25,
       "essay_score": 1.75,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 1.75,
         "p2_score": 0.2,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 5.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -10798,22 +10951,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -11169,7 +11322,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "raw_student_text": "Tự luận:\nBài 2 gạch bỏ đoạn đầu.\nB. Tự luận:\nCâu 1: a) $x^2 - 6x = x(x + 6)$\nb) $x^2 - 6x + 9 - y^2 = (x-3)^2 - y^2 = (x-3-y)(x-3+y)$\nCâu 2:\nHình vẽ\na) Vì góc $\\widehat{M} = \\widehat{B}$ do đồng vị nên $MN // BC$\nb) hình tứ giác BMNC là hình thang cân, vì tam giác ABC là tam giác cân. Chúng ta có tính chất hình thang cân có hai cạnh bên bằng nhau và hai góc đáy bằng nhau và tổng các góc bằng $360^\\circ \\Rightarrow$ hình tứ giác BMNC là hình thang cân\nc) vì tứ giác BMNC là hình thang cân nên hai góc đáy bằng nhau nên $\\widehat{C} = 50^\\circ$ vì $\\widehat{B} = 50^\\circ$ và đồng vị với $\\widehat{AMN}$ và $\\widehat{AMN}$ kề bù với $\\widehat{BMN}$ nên $180^\\circ - 50^\\circ = 130^\\circ \\Rightarrow \\widehat{BMN} = 130^\\circ$ vì là hình thang cân nên $\\widehat{CNM} = 130^\\circ \\Rightarrow \\widehat{B} = 50^\\circ; \\widehat{C} = 50^\\circ; \\widehat{BMN} = 130^\\circ; \\widehat{CNM} = 130^\\circ$\nCâu 1: c) (để trống)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -11216,9 +11369,18 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_038_omr.jpg",
       "original_score": 7.25,
       "audited_score": 7.25,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "score": 7.25,
-      "audit_status": "pass_vision"
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": false,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:45:03.869Z"
+      },
+      "verified_at": "2026-11-21T02:45:03.869Z"
     },
     {
       "submission_id": "hs_20261115_210740_020",
@@ -11233,10 +11395,10 @@
         0,
         0
       ],
-      "max_score": 10.0,
-      "total_score": 9.0,
+      "max_score": 10,
+      "total_score": 9,
       "essay_score": 2.75,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
@@ -11245,7 +11407,7 @@
         "p2_score": 1.75,
         "p3_score": 1.75,
         "total_score": 6.25,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -11296,22 +11458,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "x^2y^3",
-          "C16": "x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": false,
-          "C16": false,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": false,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -11711,12 +11873,19 @@
         "images/graded_exams/2026_2027/GK1/Toan8/8A10/020_Bai_020_T2_210740_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_020_omr.jpg",
-      "original_score": 9.0,
-      "audited_score": 9.0,
-      "score_delta": 0.0,
-      "score": 9.0,
+      "original_score": 9,
+      "audited_score": 9,
+      "score_delta": 0,
+      "score": 9,
       "audit_reason": "Sửa nhận diện OMR: P1 câu C8 HS tô C (brief ghi D, đều sai chuẩn B => P1 giữ 2,75đ); P2 câu 13c tô S (brief ghi Đ, -0,25đ) và 14d tô S (brief ghi Đ, +0,25đ => P2 giữ 1,75đ). P3=1,75đ (C16 viết 10x^2y^3 được 0,25đ; C17=3^3 được 0,5đ). Tự luận 2,75đ (Bài 1: 1a=0,5, 1b=0,5, 1c=0,25 do viết thừa x-3 trong ngoặc chưa thu gọn; Bài 2 trọn 1,50đ). Tổng điểm giữ nguyên 9,00đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210420_015",
@@ -11731,19 +11900,19 @@
         90,
         90
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 4.5,
-      "essay_score": 0.0,
-      "essay_max": 3.0,
+      "essay_score": 0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 2.0,
+        "p1_score": 2,
         "p2_score": 1.25,
         "p3_score": 1.25,
         "total_score": 4.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -11794,22 +11963,22 @@
         },
         "p3_answers": {
           "15": "19",
-          "C15": "19",
           "16": "",
-          "C16": "",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "19",
+          "C16": "",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": false,
-          "C15": false,
           "16": false,
-          "C16": false,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": false,
+          "C16": false,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -11835,7 +12004,7 @@
             "question_no": "Câu 16",
             "prompt": "Tìm tổng của hai đơn thức $2x^2y^3$ và $5x^2y^3$.",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "",
             "raw_student_text": "",
             "student_answer": "",
@@ -12131,7 +12300,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "T1: B Tự luận: Câu 2: b) Hình thang cân ... Vì hình thang cân là tứ giác có 2 đường thẳng song song nhau. c) Hình thang là tứ giác có các góc đối bằng nhau nên: B = N = 50°; M = C; B + N = 100°. Mà 1 hình thang tổng số đo là 360° nên: B + N + M + C = 360°. T2: M + C = 360° - 100° : 2 = 130°. B = 50°; M = 130°; N = 50°; C = 130°",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -12148,7 +12317,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "T1: B Tự luận: Câu 2: b) Hình thang cân ... Vì hình thang cân là tứ giác có 2 đường thẳng song song nhau. c) Hình thang là tứ giác có các góc đối bằng nhau nên: B = N = 50°; M = C; B + N = 100°. Mà 1 hình thang tổng số đo là 360° nên: B + N + M + C = 360°. T2: M + C = 360° - 100° : 2 = 130°. B = 50°; M = 130°; N = 50°; C = 130°",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -12174,7 +12343,14 @@
       "score_delta": 0.25,
       "score": 4.5,
       "audit_reason": "Ảnh scan cũ nghiêng nặng khiến OMR lệch toàn bộ: P1 sửa 6 câu (C3->A, C4->C, C7->C, C8->B, C9->D, C11->B => đúng 8/12 = 2,00đ, không đổi điểm); P2 sửa 3 ý (13b->Đ [-0,25], 13d->Đ [+0,25], 14d->S [+0,25] => đúng 5/8 = 1,25đ, TĂNG +0,25đ). P3=1,25đ (C15=19 được 0,25đ, C16 trống, C17=3^3, C18=100°). Tự luận 0,0đ (bỏ Bài 1, Bài 2 sai bản chất kiến thức). Tổng điểm tăng từ 4,25 lên 4,50đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_191343_001",
@@ -12189,19 +12365,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 6.5,
-      "essay_score": 1.0,
-      "essay_max": 3.0,
+      "essay_score": 1,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 1.75,
         "p2_score": 1.75,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 5.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -12252,22 +12428,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -12589,7 +12765,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "T1: B. tự luận. Bài 1: Bài 2: b) tứ giác BMNC là hình thang vì MN // BC. T2: GT: ABC cân tại A, M thuộc cạnh AB, C, M ≠ B, Điểm N thuộc cạnh AC (N ≠ C). Sao cho AMN = ABC. KL: a) MN // BC; b) BMNC là hình...; c). a) xét ΔABC ta có AMN = ABC (gt) => MN // BC vì 2 góc ở vị trí đồng vị. b) xét ΔABC, có: MN // BC; B = C (ΔABC) => tứ giác BMNC là hình thang cân",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -12606,7 +12782,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "raw_student_text": "T1: B. tự luận. Bài 1: Bài 2: b) tứ giác BMNC là hình thang vì MN // BC. T2: GT: ABC cân tại A, M thuộc cạnh AB, C, M ≠ B, Điểm N thuộc cạnh AC (N ≠ C). Sao cho AMN = ABC. KL: a) MN // BC; b) BMNC là hình...; c). a) xét ΔABC ta có AMN = ABC (gt) => MN // BC vì 2 góc ở vị trí đồng vị. b) xét ΔABC, có: MN // BC; B = C (ΔABC) => tứ giác BMNC là hình thang cân",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -12656,7 +12832,14 @@
       "score_delta": -1.25,
       "score": 6.5,
       "audit_reason": "OMR cũ chấm sai nghiêm trọng nhiều câu tô sai thành đúng: P1 thực tế HS tô C3=A (chuẩn B), C5=C (chuẩn A), C9=A (chuẩn D), C11=C (chuẩn B) => chỉ đúng 7/12 = 1,75đ (giảm -1,00đ); P2 thực tế 14d tô Đ (chuẩn S) => đúng 7/8 = 1,75đ (giảm -0,25đ). P3 đúng 4/4 = 2,00đ. Tự luận 1,00đ (Bài 1 bỏ trống; Bài 2 đạt Hình+GT/KL 0,25, 2a 0,25, 2b 0,50, bỏ 2c). Tổng điểm điều chỉnh giảm từ 7,75 xuống 6,50đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210513_017",
@@ -12671,10 +12854,10 @@
         0,
         0
       ],
-      "max_score": 10.0,
-      "total_score": 8.0,
+      "max_score": 10,
+      "total_score": 8,
       "essay_score": 1.75,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
@@ -12683,7 +12866,7 @@
         "p2_score": 1.75,
         "p3_score": 1.75,
         "total_score": 6.25,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -12734,22 +12917,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "3",
-          "C17": "3",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "3",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": false,
-          "C17": false,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": false,
           "C18": true
         },
         "p3_details": [
@@ -13151,11 +13334,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_017_omr.jpg",
       "original_score": 8.25,
-      "audited_score": 8.0,
+      "audited_score": 8,
       "score_delta": -0.25,
-      "score": 8.0,
+      "score": 8,
       "audit_reason": "Sửa nhận diện OMR: P1 (C8: D->B [+0,25], C10: C->A [-0,25] => giữ 2,75đ); P2 (13d: Đ->S [-0,25], 14d: Đ->S [+0,25] => giữ 1,75đ). P3=1,75đ (C17=3 được 0,25đ). Tự luận: giảm 0,25đ ở Bài 1c (từ 0,25 về 0,0đ do sai hẳn hằng đẳng thức và phép cộng thành nhân); Bài 1a (0,5đ, nhắc không nhân ngược lại), 1b (0đ), Bài 2 (1,25đ: GT/KL+hình 0,25, 2a 0,25, 2b 0,50, 2c 0,25 vì quên chia 2 ở bước cuối). Tổng điểm giảm từ 8,25 xuống 8,00đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210941_023",
@@ -13170,19 +13360,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 7.75,
-      "essay_score": 2.0,
-      "essay_max": 3.0,
+      "essay_score": 2,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.5,
         "p2_score": 1.25,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 5.75,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -13233,22 +13423,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -13570,7 +13760,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "raw_student_text": "Bài 1:\na) $x^2 - 6x = 3x(x - 2)$\nb) $x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x-3)^2 - y^2 = (x-3-y)(x-3+y)$\nc) $x^3 - 3^3 + (x-3)(x+9) = x^3 - 3^3 + x^2 + 6x - 27 = x^3 - 3^3 + (x-3)(x+9) = (x-3)(x^2+3x+9) + (x-3)(x+9) = (x-3)(x^2+4x+18)$\nCâu 2:\nGT, KL\na) Vì $\\widehat{AMN} = \\widehat{ABC}$ (gt) $\\Rightarrow$ Mà $\\widehat{AMN}$ và $\\widehat{ABC}$ ở vị trí đồng vị $\\Rightarrow MN // BC$\nb) xét tứ giác BMNC là hình thang, lại xét hình thang BMNC có: $\\widehat{ABC} = \\widehat{ACB}$ ($\\Delta ABC$ cân tại A) $\\Rightarrow$ hình thang BMNC là hình thang cân",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -13603,7 +13793,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "raw_student_text": "Bài 1:\na) $x^2 - 6x = 3x(x - 2)$\nb) $x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x-3)^2 - y^2 = (x-3-y)(x-3+y)$\nc) $x^3 - 3^3 + (x-3)(x+9) = x^3 - 3^3 + x^2 + 6x - 27 = x^3 - 3^3 + (x-3)(x+9) = (x-3)(x^2+3x+9) + (x-3)(x+9) = (x-3)(x^2+4x+18)$\nCâu 2:\nGT, KL\na) Vì $\\widehat{AMN} = \\widehat{ABC}$ (gt) $\\Rightarrow$ Mà $\\widehat{AMN}$ và $\\widehat{ABC}$ ở vị trí đồng vị $\\Rightarrow MN // BC$\nb) xét tứ giác BMNC là hình thang, lại xét hình thang BMNC có: $\\widehat{ABC} = \\widehat{ACB}$ ($\\Delta ABC$ cân tại A) $\\Rightarrow$ hình thang BMNC là hình thang cân",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -13650,10 +13840,17 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_023_omr.jpg",
       "original_score": 7.75,
       "audited_score": 7.75,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "score": 7.75,
       "audit_reason": "P1 khớp 100% (10/12 = 2,50đ). Sửa nhận diện OMR P2: 13c tô S (brief ghi Đ, -0,25đ) và 13d tô Đ (brief ghi S, +0,25đ) => P2 giữ nguyên 1,25đ. P3 đúng 4/4 = 2,00đ. Tự luận 2,00đ (Bài 1: 1a làm sai 3x(x-2) [0đ], 1b=0,5đ, 1c=0,5đ; Bài 2: Hình+GT/KL=0,25đ, 2a=0,25đ, 2b=0,5đ, 2c bỏ trống). Tổng điểm giữ nguyên 7,75đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210226_011",
@@ -13668,19 +13865,19 @@
         90,
         90
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 8.75,
-      "essay_score": 3.0,
-      "essay_max": 3.0,
+      "essay_score": 3,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 2.0,
+        "p1_score": 2,
         "p2_score": 1.75,
-        "p3_score": 2.0,
+        "p3_score": 2,
         "total_score": 5.75,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -13731,22 +13928,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -14148,10 +14345,17 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_011_omr.jpg",
       "original_score": 8.75,
       "audited_score": 8.75,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "score": 8.75,
       "audit_reason": "Sửa nhận diện OMR do ảnh nghiêng: P1 (C7: B->A [+0,25], C10: C->A [-0,25] => giữ 2,00đ); P2 (13d: Đ->S [-0,25], 14d: Đ->S [+0,25] => giữ 1,75đ). P3 đúng 4/4 (2,00đ). Tự luận làm rất chuẩn mực và đầy đủ đạt trọn 3,00/3,00đ (Bài 1=1,5đ, Bài 2=1,5đ). Tổng điểm giữ nguyên 8,75đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210257_012",
@@ -14166,10 +14370,10 @@
         90,
         90
       ],
-      "max_score": 10.0,
-      "total_score": 5.0,
+      "max_score": 10,
+      "total_score": 5,
       "essay_score": 1.25,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
@@ -14178,7 +14382,7 @@
         "p2_score": 0.5,
         "p3_score": 1.5,
         "total_score": 3.75,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -14229,22 +14433,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "",
-          "C17": "",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": false,
-          "C17": false,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": false,
           "C18": true
         },
         "p3_details": [
@@ -14287,7 +14491,7 @@
             "question_no": "Câu 17",
             "prompt": "Để biểu thức $x^3 + 9x^2 + 27x + m$ là lập phương của một tổng thì $m$ nhận giá trị bằng bao nhiêu?",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "",
             "raw_student_text": "16",
             "student_answer": "",
@@ -14566,7 +14770,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "T1: Tự luận: Câu 1: a) $x^2 - 6x = x \\cdot x - (2 \\cdot 3x)$. b) $x^2 - 6x + 9 - y^2 = $. T2: Câu 2: GT: ΔABC cân tại A, MN // BC, B = 50°. KL: a) Xét ΔABC ta có: AMN = ABC (gt) => MN // BC (2 góc ở vị trí đồng vị). b) Xét tam giác ABC có: MN // BC (câu a); B = C (ΔABC cân tại A) => tứ giác BMNC là hình thang cân. c) Xét tứ giác BMNC có: B = C = 50°. Ta có: M + N = 360° - B - C = 360° - 50° - 50° = 260° => M = N = 130°. Vậy ta được số đo các góc tứ giác BMNC: B = C = 50°; M = N = 130°",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -14638,11 +14842,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_012_omr.jpg",
       "original_score": 5.25,
-      "audited_score": 5.0,
+      "audited_score": 5,
       "score_delta": -0.25,
-      "score": 5.0,
+      "score": 5,
       "audit_reason": "Sửa 7 câu OMR P1 bị lệch nặng (C3->C, C4->C, C7->A, C8->B, C9->B, C11->B, C12->B => đúng 7/12 = 1,75đ, không đổi điểm). P2 khớp 100% (2/8 = 0,50đ). P3=1,50đ (sai C17=16). Tự luận: giảm 0,25đ ở Bài 1a (về 0,0đ vì chưa đặt nhân tử chung); Bài 2 đạt 1,25đ (GT/KL lẫn lộn 0đ; 2a=0,25, 2b=0,50, 2c=0,50). Tổng điểm giảm từ 5,25 xuống 5,00đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211407_032",
@@ -14657,19 +14868,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
-      "total_score": 8.0,
+      "max_score": 10,
+      "total_score": 8,
       "essay_score": 1.5,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 3.0,
+        "p1_score": 3,
         "p2_score": 1.75,
         "p3_score": 1.75,
         "total_score": 6.5,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -14720,22 +14931,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "3",
-          "C17": "3",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "3",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": false,
-          "C17": false,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": false,
           "C18": true
         },
         "p3_details": [
@@ -15132,11 +15343,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_032_omr.jpg",
       "original_score": 7.75,
-      "audited_score": 8.0,
+      "audited_score": 8,
       "score_delta": 0.25,
-      "score": 8.0,
+      "score": 8,
       "audit_reason": "Khôi phục điểm oan ở P1: Câu C5 HS tô đậm đáp án A (chuẩn A) nhưng OMR cũ đọc sót thành null => P1 đạt trọn 12/12 = 3,00đ (TĂNG +0,25đ). P2 khớp 100% (7/8 = 1,75đ). P3=1,75đ (C17=3 được 0,25đ). Tự luận 1,50đ (Bài 1: 1a=0,25 do x(x-6x), 1b=0,50, 1c trống; Bài 2: Hình+GT/KL=0,25, 2a=0,25, 2b=0,25 mới chứng minh hình thang, 2c trống). Tổng điểm tăng từ 7,75 lên 8,00đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211311_030",
@@ -15151,10 +15369,10 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 5.25,
       "essay_score": 0.25,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
@@ -15162,8 +15380,8 @@
         "p1_score": 2.25,
         "p2_score": 1.25,
         "p3_score": 1.5,
-        "total_score": 5.0,
-        "max_score": 7.0,
+        "total_score": 5,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "B",
@@ -15214,22 +15432,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -15238,7 +15456,7 @@
             "question_no": "Câu 15",
             "prompt": "Đơn thức $-19x^3y^2$ có phần hệ số là bao nhiêu?",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "hệ phân số: -15",
             "raw_student_text": "hệ phân số: -15",
             "student_answer": "hệ phân số: -15",
@@ -15585,7 +15803,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "Phần tự luận:\nBài 1:\na) $x^2 - 6x = 3x(x - 2)$\nb) $x^2 + 6x + y - y^2 = x^2 - 2x \\cdot 3 + 3^2 - y^2 = (x-3)^2 - y^2 = (x-3-y)(x-3y)$\nc) $x^2 - 27 + (x-3)(x+9) = x^3 - 9 + (x-3)(x+9) = (x-3)(x+3+9) + (-3)(x+9) = (x-3)(x^2 + 4x + 18)$\n(Không làm bài 2)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -15608,10 +15826,17 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_030_omr.jpg",
       "original_score": 6.25,
       "audited_score": 5.25,
-      "score_delta": -1.0,
+      "score_delta": -1,
       "score": 5.25,
       "audit_reason": "Điều chỉnh giảm 1,00đ (6,25 -> 5,25): Phần I (2,25đ) & Phần II (1,25đ) khớp ảnh OMR; Phần III trừ 0,50đ ở Câu 15 (HS viết -15 thay vì -19); Tự luận trừ 0,25đ ở 1b (thiếu dấu '+' ở nhân tử thứ hai) và trừ 0,25đ ở 1c (sai hoàn toàn các bước biến đổi trung gian).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210049_008",
@@ -15626,19 +15851,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 9.75,
-      "essay_score": 3.0,
-      "essay_max": 3.0,
+      "essay_score": 3,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.75,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
+        "p2_score": 2,
+        "p3_score": 2,
         "total_score": 6.75,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -15689,22 +15914,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -16109,7 +16334,14 @@
       "score_delta": 0.25,
       "score": 9.75,
       "audit_reason": "Điều chỉnh tăng 0,25đ (9,50 -> 9,75): Sửa lỗi đọc OMR Phần I ở C4 (B->A, -0,25đ) và C8 (D->B, +0,25đ) giữ nguyên 2,75đ; sửa lỗi đọc OMR Phần II ở 14d (Đ->S, +0,25đ) đạt trọn 2,00đ; Phần III (2,00đ) và Tự luận (3,00đ) trình bày chuẩn mực, chính xác.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211135_027",
@@ -16124,10 +16356,10 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 7.75,
       "essay_score": 1.75,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
@@ -16135,8 +16367,8 @@
         "p1_score": 2.5,
         "p2_score": 1.75,
         "p3_score": 1.75,
-        "total_score": 6.0,
-        "max_score": 7.0,
+        "total_score": 6,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -16187,22 +16419,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^4y^6",
-          "C16": "7x^4y^6",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^4y^6",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": false,
-          "C16": false,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": false,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -16604,9 +16836,18 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_027_omr.jpg",
       "original_score": 7.75,
       "audited_score": 7.75,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "score": 7.75,
-      "audit_status": "pass_vision"
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": false,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:45:23.346Z"
+      },
+      "verified_at": "2026-11-21T02:45:23.346Z"
     },
     {
       "submission_id": "hs_20261115_211239_029",
@@ -16621,10 +16862,10 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 5.5,
       "essay_score": 0.25,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
@@ -16633,7 +16874,7 @@
         "p2_score": 1.25,
         "p3_score": 1.5,
         "total_score": 5.25,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -16684,22 +16925,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -16708,7 +16949,7 @@
             "question_no": "Câu 15",
             "prompt": "Đơn thức $-19x^3y^2$ có phần hệ số là bao nhiêu?",
             "max_score": 0.5,
-            "score": 0.0,
+            "score": 0,
             "student_text": "-15",
             "raw_student_text": "-15",
             "student_answer": "-15",
@@ -17055,7 +17296,7 @@
         },
         {
           "question_no": "Bài 2",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "Tự luận:\n$x^2 - 6x = 3x(x - 2)$\n$x^2 - 6x + 9 - y^2 = x^2 - 2x \\cdot 3 + 3^2 - y^2 = (3 - 2x - y) = (x-3)^2 - y^2 = (x-3-y)(x-3+y)$\nc) [HS đóng khung đoạn đầu ghi Sai: $x^3 - 27 + (x-3)(x+9) = ... = (x-3)(x^2+4x+18)$ Sai]\nLàm lại: $c) x^3 - 27 + (x-3)(x+9) = x^3 - 9 + (x-3)(x+9) = (x-3)(x+3+9) + (x-3)(x+9) = (x-3)(x^2 + 4x + 18)$\n(Không làm bài 2)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 2 - 1,5 điểm):**\n- **Hình vẽ**: Vẽ $\\Delta ABC$ tương đối cân tại $A$, cát tuyến $MN$ song song với $BC$ ($M \\in AB, N \\in AC$).\n- **Giả thiết (GT)**: $\\Delta ABC$ cân tại $A$; $M \\in AB\\ (M \neq B)$; $N \\in AC\\ (N \neq C)$; $\\widehat{AMN} = \\widehat{ABC}$.\n- **Kết luận (KL)**: \n  + a) $MN // BC$\n  + b) Tứ giác $BMNC$ là hình gì? Vì sao?\n  + c) Biết $\\widehat{B} = 50^\\circ$. Tính số đo các góc của tứ giác $BMNC$.\n\n**a) Chứng minh $MN // BC$ (0,25 điểm):**\nXét hai đường thẳng $MN$ và $BC$ cắt bởi cát tuyến $AB$:\nTa có: $\\widehat{AMN} = \\widehat{ABC}$ (theo giả thiết).\nMà hai góc này ở vị trí đồng vị.\nSuy ra $MN // BC$ (dấu hiệu nhận biết hai đường thẳng song song).\n\n**b) Tứ giác $BMNC$ là hình gì? Vì sao? (0,50 điểm):**\n- Vì $MN // BC$ (theo câu a) nên tứ giác $BMNC$ là hình thang (theo định nghĩa).\n- Lại có: $\\Delta ABC$ cân tại $A$ (giả thiết) nên hai góc ở đáy bằng nhau: $\\widehat{B} = \\widehat{C}$ (hay $\\widehat{ABC} = \\widehat{ACB}$).\n- Hình thang $BMNC$ có hai góc kề đáy bằng nhau ($\\widehat{B} = \\widehat{C}$) nên $BMNC$ là **hình thang cân** (theo dấu hiệu nhận biết).\n\n**c) Tính số đo các góc của tứ giác $BMNC$ (0,50 điểm):**\n- Do $BMNC$ là hình thang cân nên $\\widehat{C} = \\widehat{B} = 50^\\circ$.\n- Vì $MN // BC$ nên $\\widehat{BMN}$ và $\\widehat{B}$ là hai góc trong cùng phía bù nhau:\n$$\\widehat{BMN} + \\widehat{B} = 180^\\circ \\Rightarrow \\widehat{BMN} = 180^\\circ - 50^\\circ = 130^\\circ$$\n- Suy ra $\\widehat{CNM} = \\widehat{BMN} = 130^\\circ$ (hai góc kề đáy nhỏ của hình thang cân bằng nhau).\n- **Vậy số đo các góc của tứ giác $BMNC$ là**:\n$$\\widehat{B} = 50^\\circ; \\quad \\widehat{C} = 50^\\circ; \\quad \\widehat{BMN} = 130^\\circ; \\quad \\widehat{CNM} = 130^\\circ.$$",
@@ -17078,10 +17319,17 @@
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_029_omr.jpg",
       "original_score": 6.5,
       "audited_score": 5.5,
-      "score_delta": -1.0,
+      "score_delta": -1,
       "score": 5.5,
       "audit_reason": "Điều chỉnh giảm 1,00đ (6,50 -> 5,50): Phần I (2,50đ) & Phần II (1,25đ) khớp ảnh OMR; Phần III trừ 0,50đ ở Câu 15 (HS viết -15 thay vì -19); Tự luận trừ 0,25đ ở 1b (kết quả viết sai thành (x-3y)(x-3y)) và trừ 0,25đ ở 1c (các bước biến đổi không bị hủy đều sai bản chất).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211559_036",
@@ -17096,19 +17344,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 5.75,
       "essay_score": 0.5,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.25,
-        "p2_score": 1.0,
-        "p3_score": 2.0,
+        "p2_score": 1,
+        "p3_score": 2,
         "total_score": 5.25,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -17159,22 +17407,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -17468,7 +17716,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "Tự luận:\nCâu 2:\na) $\\widehat{M} = \\widehat{B}$ do $\\widehat{N} = \\widehat{C}$ nên $MN // BC$\nb) Tứ giác BMNC là hình thang cân, vì hai cạnh bên bằng nhau\nc) $\\widehat{B} = \\widehat{C}$ do $\\widehat{B} = 50^\\circ$ nên $\\widehat{C} = 50^\\circ$. $360^\\circ - \\widehat{B} - \\widehat{C} = \\widehat{M}$ và $\\widehat{N}$. $\\widehat{M} = \\widehat{N}$ nên $360^\\circ - 50^\\circ - 50^\\circ = 260^\\circ : 2 = 130^\\circ$\nVậy $\\widehat{B} = 50^\\circ; C = 50^\\circ; N = 130^\\circ; M = 130^\\circ$",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -17531,12 +17779,19 @@
         "images/graded_exams/2026_2027/GK1/Toan8/8A10/036_Bai_036_T2_211559_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_036_omr.jpg",
-      "original_score": 5.0,
+      "original_score": 5,
       "audited_score": 5.75,
       "score_delta": 0.75,
       "score": 5.75,
       "audit_reason": "Điều chỉnh tăng 0,75đ (5,00 -> 5,75): Khôi phục 7 ô tô chì bị máy OMR bỏ sót ở Phần I (C5=B, C7=A, C8=C, C9=D, C10=C, C11=B, C12=D), giúp Phần I tăng từ 1,00đ lên 2,25đ (+1,25đ); Phần II (1,00đ) và Phần III (2,00đ, C17=3^3=27) khớp gốc; Tự luận giảm 0,50đ (1,00 -> 0,50) do 2a không nêu góc đồng vị/lập luận sai và 2b sai dấu hiệu nhận biết hình thang cân, giữ 0,50đ ở 2c.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210444_016",
@@ -17551,19 +17806,19 @@
         90,
         90
       ],
-      "max_score": 10.0,
-      "total_score": 10.0,
-      "essay_score": 3.0,
-      "essay_max": 3.0,
+      "max_score": 10,
+      "total_score": 10,
+      "essay_score": 3,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
-        "total_score": 7.0,
-        "max_score": 7.0,
+        "p1_score": 3,
+        "p2_score": 2,
+        "p3_score": 2,
+        "total_score": 7,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -17614,22 +17869,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -18030,11 +18285,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_016_omr.jpg",
       "original_score": 9.75,
-      "audited_score": 10.0,
+      "audited_score": 10,
       "score_delta": 0.25,
-      "score": 10.0,
+      "score": 10,
       "audit_reason": "Điều chỉnh tăng 0,25đ (9,75 -> 10,00 điểm tuyệt đối): Khôi phục C8 (tô rõ B, máy đọc nhầm D) giúp Phần I đạt trọn 3,00đ; Phần II (2,00đ), Phần III (2,00đ) và Tự luận (3,00đ) làm chính xác, đầy đủ và trình bày rất tốt.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211204_028",
@@ -18049,10 +18311,10 @@
         0,
         0
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 8.5,
       "essay_score": 2.75,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
@@ -18061,7 +18323,7 @@
         "p2_score": 1.75,
         "p3_score": 1.5,
         "total_score": 5.75,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -18112,22 +18374,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^4y^6",
-          "C16": "7x^4y^6",
           "17": "3",
-          "C17": "3",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^4y^6",
+          "C17": "3",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": false,
-          "C16": false,
           "17": false,
-          "C17": false,
           "18": true,
+          "C15": true,
+          "C16": false,
+          "C17": false,
           "C18": true
         },
         "p3_details": [
@@ -18533,7 +18795,14 @@
       "score_delta": -0.25,
       "score": 8.5,
       "audit_reason": "Điều chỉnh giảm 0,25đ (8,75 -> 8,50): Phần I (2,50đ), Phần II (1,75đ), Phần III (1,50đ: C16=7x^4y^6 được 0,25đ, C17=3 được 0,25đ) và Bài 1 (1,50đ) khớp gốc; trừ 0,25đ ở Bài 2c do sai biểu thức tính góc MNC (360° - 260° - 130° = 130°), nhầm dấu '=' thay '+' và chưa điền xong kết luận.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_205804_003",
@@ -18548,19 +18817,19 @@
         90,
         90
       ],
-      "max_score": 10.0,
-      "total_score": 10.0,
-      "essay_score": 3.0,
-      "essay_max": 3.0,
+      "max_score": 10,
+      "total_score": 10,
+      "essay_score": 3,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
-        "total_score": 7.0,
-        "max_score": 7.0,
+        "p1_score": 3,
+        "p2_score": 2,
+        "p3_score": 2,
+        "total_score": 7,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -18611,22 +18880,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -19027,11 +19296,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_003_omr.jpg",
       "original_score": 9.5,
-      "audited_score": 10.0,
+      "audited_score": 10,
       "score_delta": 0.5,
-      "score": 10.0,
+      "score": 10,
       "audit_reason": "Điều chỉnh tăng 0,50đ (9,50 -> 10,00 điểm tuyệt đối): Khôi phục 2 lỗi đọc OMR Phần I rất rõ nét ở C8 (D->B, +0,25đ) và C9 (C->D, +0,25đ) đạt trọn 3,00đ; Phần II (2,00đ), Phần III (2,00đ, C17=m=3^3=27) và Tự luận (3,00đ) chính xác toàn diện.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_210352_014",
@@ -19046,19 +19322,19 @@
         90,
         90
       ],
-      "max_score": 10.0,
+      "max_score": 10,
       "total_score": 7.25,
       "essay_score": 1.25,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
         "p1_score": 2.25,
         "p2_score": 1.75,
-        "p3_score": 2.0,
-        "total_score": 6.0,
-        "max_score": 7.0,
+        "p3_score": 2,
+        "total_score": 6,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "D",
@@ -19109,22 +19385,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "27",
-          "C17": "27",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "27",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": true,
-          "C17": true,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": true,
           "C18": true
         },
         "p3_details": [
@@ -19446,7 +19722,7 @@
       "questions": [
         {
           "question_no": "Bài 1",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "raw_student_text": "T1: B: Tự Luận. T2: Bài 1: a) $x^2 - 6x = x \\cdot x - (2 \\cdot 3x)$. b) $x^2 - 6x + 9 - y^2 = (x + x) - 2 \\cdot 3x + 3 \\cdot 3 - y^2$. c) $x^3 - 27 + (x - 3)(x + 9) = x(x^2) - 3^3 + [x - (2 + 1)(x + (3 \\cdot 3))]$. Bài 2: GT: hình vẽ. KL: a) Xét ΔABC, ta có: AMN = ABC (gt) Do đó M = B (đồng vị) => MN // BC. b) Xét tam giác ABC, ta có: MN // BC như câu a; B = C (ΔABC cân tại A) => Tứ giác BMNC là hình thang cân. c) Xét tứ giác BMNC, có: B = C = 50° (ΔAB cân tại A). Ta có: M + N = 360° - B - C; M + N = 360° - 50° - 50°; M + N = 260° => M = N = 130°. Vậy ta được số đo các góc tứ giác BMNC: B = C = 50°; M = N = 180°",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
@@ -19522,7 +19798,14 @@
       "score_delta": -0.25,
       "score": 7.25,
       "audit_reason": "Điều chỉnh giảm 0,25đ (7,50 -> 7,25): Do phiếu bị lệch tọa độ OMR nghiêm trọng, soi ảnh gốc sửa Phần I ở C3(C), C4(C), C7(C), C8(B), C9(D) còn 2,25đ (-0,25đ) và khôi phục Phần II câu 14b(Đ) lên 1,75đ (+0,25đ); Phần III giữ 2,00đ; Tự luận trừ 0,25đ ở 1a (chưa đặt nhân tử chung x), Bài 2 giữ 1,25đ (nhắc HS viết rõ số 130° ở dòng kết luận tránh nhầm thành 180°).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_20261115_211011_024",
@@ -19537,19 +19820,19 @@
         0,
         0
       ],
-      "max_score": 10.0,
-      "total_score": 9.0,
+      "max_score": 10,
+      "total_score": 9,
       "essay_score": 2.75,
-      "essay_max": 3.0,
+      "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "y_norm": 280,
-        "p1_score": 1.0,
+        "p1_score": 1,
         "p2_score": 0.6,
         "p3_score": 1.75,
         "total_score": 6.25,
-        "max_score": 7.0,
+        "max_score": 7,
         "p1_answers": {
           "C1": "C",
           "C2": "C",
@@ -19600,22 +19883,22 @@
         },
         "p3_answers": {
           "15": "-19",
-          "C15": "-19",
           "16": "7x^2y^3",
-          "C16": "7x^2y^3",
           "17": "3",
-          "C17": "3",
           "18": "100",
+          "C15": "-19",
+          "C16": "7x^2y^3",
+          "C17": "3",
           "C18": "100"
         },
         "p3_results": {
           "15": true,
-          "C15": true,
           "16": true,
-          "C16": true,
           "17": false,
-          "C17": false,
           "18": true,
+          "C15": true,
+          "C16": true,
+          "C17": false,
           "C18": true
         },
         "p3_details": [
@@ -20016,12 +20299,20 @@
         "images/graded_exams/2026_2027/GK1/Toan8/8A10/024_Bai_024_T2_211011_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan8/8A10/hs_024_omr.jpg",
-      "original_score": 9.0,
-      "audited_score": 9.0,
-      "score_delta": 0.0,
-      "score": 9.0,
+      "original_score": 9,
+      "audited_score": 9,
+      "score_delta": 0,
+      "score": 9,
       "audit_reason": "Điều chỉnh chi tiết OMR nhưng giữ nguyên tổng điểm (9,00 -> 9,00): Sửa 3 câu máy đọc nhầm ở Phần I là C5 (B->A, +0,25đ), C7 (A->B, -0,25đ) và C8 (D->C, 0đ), tổng Phần I giữ 2,50đ; Phần II (2,00đ), Phần III (1,75đ: C17=3 được 0,25đ) và Tự luận (2,75đ: thiếu GT/KL 0đ; nhắc HS sửa lỗi diễn đạt nhầm '2 cạnh đáy' thành '2 góc kề một đáy' ở 2b và lỗi nối dấu '=' ở 2c).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     }
-  ]
+  ],
+  "last_teacher_audit_at": "2026-11-21T11:41:45.135877"
 }
