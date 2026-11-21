@@ -211,30 +211,34 @@
     /* VIEW 1: OMR DOTS OVERLAY VIEW */
     .omr-view-container {
       width: 100%;
-      height: 100%;
+      height: calc(100vh - 128px);
       display: flex;
       justify-content: center;
-      align-items: center;
-      overflow: auto;
-      padding: 12px;
+      align-items: stretch;
+      overflow: hidden;
+      padding: 10px 14px;
       gap: 16px;
     }
     .omr-interactive-wrapper {
       position: relative;
-      display: inline-block;
-      flex-shrink: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex: 1 1 auto;
+      height: 100%;
+      max-height: calc(100vh - 148px);
       line-height: 0;
       box-shadow: 0 10px 30px rgba(0,0,0,0.7);
       border-radius: 8px;
       overflow: hidden;
-      background: #000;
+      background: #0b0f19;
     }
     .omr-interactive-wrapper img {
       display: block;
-      max-height: 78vh;
-      max-width: 52vw;
+      height: 100%;
       width: auto;
-      height: auto;
+      max-width: 100%;
+      object-fit: contain;
       user-select: none;
       -webkit-user-drag: none;
     }
@@ -558,6 +562,57 @@
     }
 
     /* VIEW 3: ESSAY SPLIT-PANE VIEW (CỘT TRÁI ẢNH GHÉP T1+T2 • CỘT PHẢI BÚT TÍCH & ĐIỂM) */
+    .essay-live-scan-bar {
+      background: linear-gradient(90deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.95));
+      border: 1.5px solid #0284c7;
+      border-radius: 8px;
+      padding: 8px 14px;
+      margin: 8px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 16px rgba(2, 132, 199, 0.35);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(8px);
+    }
+    .live-scan-pulse {
+      display: inline-block;
+      animation: pulseAnim 1.2s infinite alternate;
+    }
+    @keyframes pulseAnim {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.25); }
+    }
+    .live-scan-active {
+      cursor: crosshair !important;
+    }
+    .essay-crop-thumb-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #0b0f19;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      padding: 6px 10px;
+      margin: 6px 0;
+    }
+    .essay-crop-thumb-img {
+      max-height: 48px;
+      max-width: 140px;
+      border-radius: 4px;
+      border: 1px solid #475569;
+      cursor: pointer;
+      background: #000;
+      object-fit: contain;
+      transition: transform 0.2s;
+    }
+    .essay-crop-thumb-img:hover {
+      transform: scale(1.05);
+      border-color: #38bdf8;
+    }
+
     .essay-view-container {
       width: 100%;
       height: 100%;
@@ -1004,10 +1059,33 @@
     .omr-tools-bar {
       position: absolute;
       top: 10px;
-      left: 10px;
+      right: 10px;
       z-index: 25;
       display: flex;
       gap: 8px;
+    }
+    .btn-omr-realign-trigger {
+      background: rgba(15, 23, 42, 0.85);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 5px 12px;
+      font-size: 11.5px;
+      font-weight: 700;
+      border-radius: 18px;
+      backdrop-filter: blur(4px);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    }
+    .btn-omr-realign-trigger:hover {
+      background: #0284c7;
+      color: #ffffff;
+      border-color: #38bdf8;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.4);
     }
     .btn-omr-realign-trigger {
       background: linear-gradient(135deg, #4f46e5, #7c3aed);
@@ -1110,26 +1188,32 @@
     }
     .crop-modal-body {
       flex: 1;
-      overflow: auto;
+      overflow: hidden;
       background: #090d16;
       display: flex;
       justify-content: center;
-      align-items: flex-start;
-      padding: 16px;
+      align-items: center;
+      padding: 12px;
       position: relative;
+      max-height: calc(90vh - 140px);
     }
     .crop-stage-wrapper {
       position: relative;
       display: inline-block;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
-      border: 1px solid #334155;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.6);
+      border: 1.5px solid #38bdf8;
+      border-radius: 4px;
+      overflow: hidden;
       user-select: none;
       -webkit-user-select: none;
+      max-height: calc(90vh - 160px);
     }
     .crop-stage-wrapper img {
       display: block;
+      max-height: calc(90vh - 160px);
+      width: auto;
       max-width: 100%;
-      height: auto;
+      object-fit: contain;
       pointer-events: none;
     }
     #cropSelectionCanvas {
@@ -1457,8 +1541,8 @@
     <div class="omr-view-container" id="omrViewContainer">
       <div class="omr-interactive-wrapper" id="omrWrapper">
         <div class="omr-tools-bar">
-          <button type="button" class="btn-omr-realign-trigger" onclick="openInteractiveOmrModal()" title="Quét chọn lại vùng OMR trên ảnh gốc Trang 1 để trải phẳng">
-            🎯 Quét chọn & Trải phẳng OMR
+          <button type="button" class="btn-omr-realign-trigger" onclick="openInteractiveOmrModal()" title="Nhấn để quét chọn lại vùng OMR trên ảnh gốc Trang 1 và trải phẳng tự động">
+            🎯 Quét chọn & Trải phẳng
           </button>
         </div>
         <img id="omrImg" src="" alt="Phiếu OMR">
@@ -1487,6 +1571,20 @@
             <span id="essayZoomVal" style="font-size:11px; color:#94a3b8; min-width:36px; text-align:center;">100%</span>
             <button class="essay-zoom-btn" onclick="changeEssayZoom(15)" title="Phóng to">+</button>
             <button class="essay-zoom-btn" onclick="resetEssayZoom()" title="Vừa khung">1:1</button>
+          </div>
+        </div>
+
+        <!-- THANH QUÉT VÙNG TRỰC TIẾP TRÊN KHUNG ẢNH TRÁI (KHÔNG CẦN POPUP) -->
+        <div id="essayLiveScanBar" class="essay-live-scan-bar" style="display:none;">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="live-scan-pulse">🎯</span>
+            <span style="font-weight:700; color:#38bdf8; font-size:13px;">Đang quét chọn vùng cho: <b id="liveScanTargetName" style="color:#facc15;">Bài 1</b></span>
+            <span style="color:#cbd5e1; font-size:11.5px;">(Thầy kéo chuột trực tiếp trên ảnh bài làm bên dưới để khoanh vùng)</span>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <span id="liveScanCoordsText" style="font-size:11px; font-family:monospace; color:#34d399;"></span>
+            <button type="button" class="btn btn-sm btn-success" id="btnConfirmLiveScan" onclick="confirmLiveEssayScan()" disabled>💾 Lưu vùng này</button>
+            <button type="button" class="btn btn-sm btn-dark" onclick="cancelLiveEssayScan()">❌ Hủy</button>
           </div>
         </div>
         <div class="essay-images-scroll" id="essayImagesScroll">
@@ -2509,13 +2607,10 @@
       const topBanner = document.createElement("div");
       topBanner.className = "omr-side-header-banner";
       topBanner.innerHTML = `
-        <div style="font-size:12px; font-weight:700; color:#38bdf8; display:flex; justify-content:space-between; align-items:center;">
+        <div style="font-size:12.5px; font-weight:700; color:#38bdf8; display:flex; justify-content:space-between; align-items:center; padding:2px 0;">
           <span>📋 ĐỐI SOÁT OMR THEO KHỐI</span>
-          <span style="color:#22c55e; background:#166534; padding:2px 8px; border-radius:10px; font-size:12px; font-weight:800;">${mcqScore.toFixed(2)}đ</span>
+          <span style="color:#22c55e; background:#166534; padding:2px 10px; border-radius:10px; font-size:12.5px; font-weight:800;">${mcqScore.toFixed(2)}đ</span>
         </div>
-        <button type="button" class="btn-side-realign" onclick="openInteractiveOmrModal()">
-          🎯 Căn lại vùng OMR (Quét chuột)
-        </button>
       `;
       container.appendChild(topBanner);
 
@@ -2830,9 +2925,13 @@
                 <div style="font-size:11px; color:#94a3b8;">AI đã bóc tách:</div>
                 <div class="hw-text-val katex-render">${escapeHtml(rawText || '(Trống)')}</div>
               </div>
-              <div style="text-align:right;">
+              <div style="text-align:right; display:flex; flex-direction:column; align-items:flex-end; gap:4px;">
                 <div class="hw-official-key">Đáp án chuẩn: <b>${escapeHtml(officialKey)}</b></div>
-                <button class="btn btn-dark" style="margin-top:4px; padding:3px 8px; font-size:11px;" onclick="toggleHwEdit('${qId}')">✏️ Báo sai / Sửa câu này</button>
+                <div style="display:flex; gap:4px; margin-top:2px; flex-wrap:wrap; justify-content:flex-end;">
+                  <button type="button" class="btn btn-dark" style="padding:2px 8px; font-size:10.5px; background:#0f172a; border-color:#38bdf8; color:#38bdf8;" onclick="openPedagogicTextEditModal('HW', ${idx}, '${qId}')" title="Soi ảnh gốc và chỉnh sửa chữ bóc tách">✏️ Sửa chữ / Bút tích</button>
+                  <button type="button" class="btn btn-dark" style="padding:2px 8px; font-size:10.5px; background:#166534; border-color:#22c55e; color:#bbf7d0;" onclick="openPedagogicTextEditModal('HW', ${idx}, '${qId}')" title="Chấm lại câu này kèm lời phê sư phạm">🤖 Chấm lại</button>
+                  <button type="button" class="btn btn-dark" style="padding:2px 6px; font-size:10.5px;" onclick="toggleHwEdit('${qId}')" title="Sửa điểm nhanh">⚡ Sửa điểm</button>
+                </div>
               </div>
             </div>
 
@@ -3164,29 +3263,38 @@
               <span class="essay-score-badge ${badgeCls}" id="essay_score_badge_${idx}">
                 ${score.toFixed(2)} / ${maxScore.toFixed(2)}đ
               </span>
-              <button type="button" class="btn-essay-action btn-crop" onclick="openEssayCropModal(${idx})" title="Dùng chuột quét chọn vùng làm bài trên Trang 1 hoặc Trang 2">
+              <button type="button" class="btn-essay-action btn-crop" onclick="startLiveEssayScan(${idx})" title="Kéo chuột quét chọn vùng làm bài trực tiếp trên ảnh bài làm bên trái">
                 🎯 Quét chọn
               </button>
-              <button type="button" class="btn-essay-action btn-extract" onclick="openEssayActionDialog(${idx}, 'extract')" title="Yêu cầu trích xuất lại bút tích theo vùng chọn">
+              <button type="button" class="btn-essay-action btn-extract" onclick="openPedagogicTextEditModal('ESSAY', ${idx})" title="Xem ảnh bút tích thật và trích xuất lại">
                 📝 Trích bút tích
               </button>
-              <button type="button" class="btn-essay-action btn-regrade" onclick="openEssayActionDialog(${idx}, 'regrade')" title="Yêu cầu chấm lại theo vùng chọn và mô tả">
+              <button type="button" class="btn-essay-action btn-regrade" onclick="openPedagogicTextEditModal('ESSAY', ${idx})" title="Hiệu chỉnh bút tích, lưu ý sư phạm và chấm lại">
                 🤖 Chấm lại
               </button>
-              <button type="button" class="btn btn-dark" style="padding:2px 8px; font-size:11px;" onclick="toggleEssayEdit(${idx})">✏️ Sửa điểm</button>
+              <button type="button" class="btn btn-dark" style="padding:2px 8px; font-size:11px;" onclick="openPedagogicTextEditModal('ESSAY', ${idx})">✏️ Sửa chữ / Điểm</button>
             </div>
           </div>
 
           ${boxesListHtml}
           ${hintHtml}
 
+          <!-- HIỂN THỊ THUMBNAIL VÙNG QUÉT (NẾU CÓ) -->
+          ${(q.crop_thumbnail || hasMainBox) ? `
+            <div class="essay-crop-thumb-wrap">
+              <span style="font-size:11px; color:#94a3b8; font-weight:700;">Vùng quét:</span>
+              ${q.crop_thumbnail ? `<img src="${q.crop_thumbnail}" class="essay-crop-thumb-img" title="Nhấn để phóng to ảnh vùng làm bài" onclick="openLightbox('${q.crop_thumbnail}', 'Ảnh bóc tách ${escapeHtml(qNo)}')">` : ''}
+              <span style="font-size:11px; color:#38bdf8; font-weight:600;">📍 Trang ${(q.crop_box && q.crop_box.page_index !== undefined ? q.crop_box.page_index : 0) + 1}</span>
+              <button type="button" class="btn btn-sm btn-dark" style="padding:1px 8px; font-size:10.5px; margin-left:auto;" onclick="startLiveEssayScan(${idx})">🔄 Quét lại</button>
+            </div>` : ''}
+
           ${rawText ? `
             <div class="essay-raw-box">
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
                 <span style="font-size:11px; color:#94a3b8; font-weight:700;">Bút tích bóc tách:</span>
-                <button type="button" class="btn btn-dark" style="padding:1px 6px; font-size:10.5px;" onclick="quickEditEssayRawText(${idx})">✏️ Sửa chữ</button>
+                <button type="button" class="btn btn-dark" style="padding:2px 8px; font-size:10.5px; background:#0284c7; border-color:#38bdf8;" onclick="openPedagogicTextEditModal('ESSAY', ${idx})">✏️ Sửa chữ trực quan</button>
               </div>
-              <div id="essay_raw_text_display_${idx}">${escapeHtml(rawText)}</div>
+              <div id="essay_raw_text_display_${idx}" style="font-family:Consolas, monospace; font-size:13px; line-height:1.4;">${escapeHtml(rawText)}</div>
             </div>` : ''}
 
           ${stepsHtml}
@@ -3580,6 +3688,447 @@
         triggerAutoSaveAudit(true);
       }
     });
+
+
+    /* =========================================================
+       TÍNH NĂNG 1: QUÉT VÙNG TỰ LUẬN TRỰC TIẾP TRÊN KHUNG ẢNH TRÁI (IN-PLACE LIVE SCAN)
+       Không mở popup - Kéo chuột trực tiếp trên Canvas P1 hoặc Canvas P2
+    ========================================================= */
+    let isLiveScanning = false;
+    let liveScanTarget = { qIdx: 0, subKey: null, qNo: "" };
+    let liveScanSelection = null; // { pageIndex, x, y, w, h, pxX, pxY, pxW, pxH, thumbnail }
+    let isDraggingLiveScan = false;
+    let liveScanStartPt = null;
+
+    function startLiveEssayScan(qIdx, subKey = null) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) {
+        showToast("⚠️ Vui lòng chọn học sinh trước!");
+        return;
+      }
+
+      if (currentMode !== "ESSAY") {
+        switchMode("ESSAY");
+      }
+
+      const qs = st.questions || [];
+      const q = qs[qIdx] || {};
+      const qNo = q.question_no || `Bài ${qIdx + 1}`;
+      const targetLabel = subKey ? `${qNo} (Ý ${subKey})` : qNo;
+
+      liveScanTarget = { qIdx, subKey, qNo: targetLabel };
+      liveScanSelection = null;
+      isDraggingLiveScan = false;
+      liveScanStartPt = null;
+
+      const bar = document.getElementById("essayLiveScanBar");
+      if (bar) {
+        bar.style.display = "flex";
+        document.getElementById("liveScanTargetName").textContent = targetLabel;
+        document.getElementById("liveScanCoordsText").textContent = "";
+        document.getElementById("btnConfirmLiveScan").disabled = true;
+      }
+
+      // Cuộn cột trái lên đầu để Thầy thấy rõ
+      const scrollWrap = document.getElementById("essayImagesScroll");
+      if (scrollWrap) scrollWrap.scrollTop = 0;
+
+      // Kích hoạt con trỏ crosshair trên các canvas
+      const cv1 = document.getElementById("essayCanvasP1");
+      const cv2 = document.getElementById("essayCanvasP2");
+      if (cv1) cv1.classList.add("live-scan-active");
+      if (cv2) cv2.classList.add("live-scan-active");
+
+      initLiveScanEvents(cv1, 0);
+      initLiveScanEvents(cv2, 1);
+
+      isLiveScanning = true;
+      showToast(`🎯 Đang quét vùng cho ${targetLabel}. Thầy hãy kéo chuột trên ảnh bên trái!`);
+    }
+
+    function initLiveScanEvents(canvas, pageIndex) {
+      if (!canvas || canvas.__liveScanAttached) return;
+      canvas.__liveScanAttached = true;
+
+      canvas.addEventListener("mousedown", (e) => {
+        if (!isLiveScanning) return;
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width;
+        const scaleY = canvas.height / rect.height;
+        const clientX = (e.clientX - rect.left) * scaleX;
+        const clientY = (e.clientY - rect.top) * scaleY;
+
+        liveScanStartPt = { x: clientX, y: clientY, pageIndex };
+        isDraggingLiveScan = true;
+      });
+
+      canvas.addEventListener("mousemove", (e) => {
+        if (!isLiveScanning || !isDraggingLiveScan || !liveScanStartPt || liveScanStartPt.pageIndex !== pageIndex) return;
+
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width;
+        const scaleY = canvas.height / rect.height;
+        const currentX = (e.clientX - rect.left) * scaleX;
+        const currentY = (e.clientY - rect.top) * scaleY;
+
+        const x1 = Math.min(liveScanStartPt.x, currentX);
+        const y1 = Math.min(liveScanStartPt.y, currentY);
+        const w = Math.abs(currentX - liveScanStartPt.x);
+        const h = Math.abs(currentY - liveScanStartPt.y);
+
+        // Vẽ lại canvas và phủ khung nét đứt dạ quang
+        redrawEssayCanvas(pageIndex, () => {
+          const ctx = canvas.getContext("2d");
+          ctx.save();
+          ctx.fillStyle = "rgba(250, 204, 21, 0.18)";
+          ctx.fillRect(x1, y1, w, h);
+          ctx.strokeStyle = "#facc15";
+          ctx.lineWidth = 3;
+          ctx.setLineDash([8, 5]);
+          ctx.strokeRect(x1, y1, w, h);
+          ctx.restore();
+        });
+
+        const coordsEl = document.getElementById("liveScanCoordsText");
+        if (coordsEl) {
+          coordsEl.textContent = `[Trang ${pageIndex + 1}] ${Math.round(w)} x ${Math.round(h)} px`;
+        }
+      });
+
+      canvas.addEventListener("mouseup", (e) => {
+        if (!isLiveScanning || !isDraggingLiveScan || !liveScanStartPt || liveScanStartPt.pageIndex !== pageIndex) return;
+        isDraggingLiveScan = false;
+
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width;
+        const scaleY = canvas.height / rect.height;
+        const currentX = (e.clientX - rect.left) * scaleX;
+        const currentY = (e.clientY - rect.top) * scaleY;
+
+        const x1 = Math.max(0, Math.min(liveScanStartPt.x, currentX));
+        const y1 = Math.max(0, Math.min(liveScanStartPt.y, currentY));
+        const w = Math.min(canvas.width - x1, Math.abs(currentX - liveScanStartPt.x));
+        const h = Math.min(canvas.height - y1, Math.abs(currentY - liveScanStartPt.y));
+
+        if (w < 20 || h < 20) {
+          redrawEssayCanvas(pageIndex);
+          return;
+        }
+
+        // Tạo thumbnail tức thời từ vùng đã chọn trên canvas
+        let thumbDataUrl = "";
+        try {
+          const thumbCv = document.createElement("canvas");
+          const tw = Math.min(w, 480);
+          const th = Math.round(tw * (h / w));
+          thumbCv.width = tw;
+          thumbCv.height = th;
+          const tctx = thumbCv.getContext("2d");
+          tctx.drawImage(canvas, x1, y1, w, h, 0, 0, tw, th);
+          thumbDataUrl = thumbCv.toDataURL("image/jpeg", 0.88);
+        } catch (err) {}
+
+        liveScanSelection = {
+          pageIndex,
+          x: x1 / canvas.width,
+          y: y1 / canvas.height,
+          w: w / canvas.width,
+          h: h / canvas.height,
+          pxX: x1,
+          pxY: y1,
+          pxW: w,
+          pxH: h,
+          thumbnail: thumbDataUrl
+        };
+
+        const btnConfirm = document.getElementById("btnConfirmLiveScan");
+        if (btnConfirm) btnConfirm.disabled = false;
+
+        const coordsEl = document.getElementById("liveScanCoordsText");
+        if (coordsEl) {
+          coordsEl.textContent = `✅ [Trang ${pageIndex + 1}] x:${Math.round(x1)}, y:${Math.round(y1)}, ${Math.round(w)}x${Math.round(h)}px`;
+        }
+      });
+    }
+
+    function redrawEssayCanvas(pageIndex, callback) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+      const pages = st.graded_pages || [];
+      const imgUrl = pages[pageIndex] || "";
+      const canvas = document.getElementById(pageIndex === 0 ? "essayCanvasP1" : "essayCanvasP2");
+      if (!canvas || !imgUrl) return;
+
+      const img = new Image();
+      img.onload = () => {
+        canvas.width = img.naturalWidth;
+        canvas.height = img.naturalHeight;
+        const ctx = canvas.getContext("2d");
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(img, 0, 0);
+        if (callback) callback();
+      };
+      img.src = imgUrl;
+    }
+
+    async function confirmLiveEssayScan() {
+      if (!liveScanSelection) return;
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+
+      const qs = st.questions || [];
+      const q = qs[liveScanTarget.qIdx];
+      if (!q) return;
+
+      const boxData = {
+        page_index: liveScanSelection.pageIndex,
+        x: Math.round(liveScanSelection.x * 10000) / 10000,
+        y: Math.round(liveScanSelection.y * 10000) / 10000,
+        w: Math.round(liveScanSelection.w * 10000) / 10000,
+        h: Math.round(liveScanSelection.h * 10000) / 10000
+      };
+
+      if (liveScanTarget.subKey) {
+        if (!q.sub_boxes) q.sub_boxes = {};
+        q.sub_boxes[liveScanTarget.subKey] = boxData;
+      } else {
+        q.crop_box = boxData;
+      }
+
+      if (liveScanSelection.thumbnail) {
+        q.crop_thumbnail = liveScanSelection.thumbnail;
+      }
+
+      // Lưu xuống server
+      if (serverOnline) {
+        try {
+          const payload = {
+            data_file: (currentExamConfig && currentExamConfig.data_file) || "",
+            submission_id: st.submission_id || "",
+            student_name: st.student_name || "",
+            question_idx: liveScanTarget.qIdx,
+            sub_key: liveScanTarget.subKey || "all",
+            crop_box: boxData,
+            teacher_hint: q.teacher_hint || ""
+          };
+          await fetch("/api/save_essay_box", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+        } catch (e) {
+          console.error("Save box error:", e);
+        }
+      }
+
+      showToast(`🎉 Đã khoanh vùng làm bài cho ${liveScanTarget.qNo}!`);
+      cancelLiveEssayScan();
+      renderEssayCards(st);
+    }
+
+    function cancelLiveEssayScan() {
+      isLiveScanning = false;
+      isDraggingLiveScan = false;
+      liveScanStartPt = null;
+      liveScanSelection = null;
+
+      const bar = document.getElementById("essayLiveScanBar");
+      if (bar) bar.style.display = "none";
+
+      const cv1 = document.getElementById("essayCanvasP1");
+      const cv2 = document.getElementById("essayCanvasP2");
+      if (cv1) {
+        cv1.classList.remove("live-scan-active");
+        redrawEssayCanvas(0);
+      }
+      if (cv2) {
+        cv2.classList.remove("live-scan-active");
+        redrawEssayCanvas(1);
+      }
+    }
+
+    /* =========================================================
+       TÍNH NĂNG 2: MODAL SƯ PHẠM HIỆU CHỈNH BÚT TÍCH BÓC TÁCH (THAY THẾ PROMPT)
+       Hỗ trợ cả Tab 2 (Trả Lời Ngắn) và Tab 3 (Tự Luận)
+    ========================================================= */
+    let currentPedagogicTarget = { tab: "ESSAY", qIdx: 0, qId: "" };
+
+    function openPedagogicTextEditModal(tab, qIdx, qId = "") {
+      const st = studentsList[currentStudentIndex];
+      if (!st) {
+        showToast("⚠️ Vui lòng chọn học sinh trước!");
+        return;
+      }
+
+      currentPedagogicTarget = { tab, qIdx, qId };
+
+      let qTitle = "";
+      let rawText = "";
+      let hintText = "";
+      let scoreVal = 0;
+      let maxScoreVal = 1.0;
+      let cropSrc = "";
+      let pageLabel = "Trang 1";
+
+      if (tab === "ESSAY") {
+        const qs = st.questions || [];
+        const q = qs[qIdx] || {};
+        qTitle = q.question_no || `Bài ${qIdx + 1}`;
+        rawText = q.raw_student_text || q.student_answer || "";
+        hintText = q.teacher_hint || q.teacher_note || "";
+        scoreVal = Number(q.score || 0);
+        maxScoreVal = Number(q.max_score || 1.5);
+
+        if (q.crop_thumbnail) {
+          cropSrc = q.crop_thumbnail;
+        } else if (q.crop_box) {
+          const pIdx = q.crop_box.page_index || 0;
+          pageLabel = `Trang ${pIdx + 1}`;
+          cropSrc = (st.graded_pages && st.graded_pages[pIdx]) || "";
+        } else {
+          cropSrc = (st.graded_pages && st.graded_pages[0]) || "";
+        }
+      } else if (tab === "HW") {
+        const p3 = (st.mcq && st.mcq.p3_details) || [];
+        const q = p3.find(it => it.question_id === qId || it.question_no === qId) || p3[qIdx] || {};
+        qTitle = q.question_no || qId;
+        rawText = q.raw_student_text || q.student_answer || "";
+        hintText = q.teacher_note || "";
+        scoreVal = Number(q.score || 0);
+        maxScoreVal = Number(q.max_score || 0.25);
+        pageLabel = "Trang 1 (Ô chữ thật)";
+
+        const hwCv = document.getElementById(`crop_canvas_${qId}`);
+        if (hwCv) {
+          cropSrc = hwCv.toDataURL("image/jpeg", 0.9);
+        } else {
+          cropSrc = (st.graded_pages && st.graded_pages[0]) || "";
+        }
+      }
+
+      document.getElementById("pedagogicModalTitle").textContent = `HIỆU CHỈNH BÚT TÍCH BÓC TÁCH: ${qTitle}`;
+      document.getElementById("pedagogicModalStudentInfo").textContent =
+        `Học sinh: ${st.student_name || "Chưa có tên"} • Lớp: ${st.student_class || ""} • Mã: ${st.submission_id || ""}`;
+
+      document.getElementById("pedagogicCropPageBadge").textContent = pageLabel;
+      const cropImg = document.getElementById("pedagogicCropImg");
+      if (cropImg) cropImg.src = cropSrc;
+
+      document.getElementById("pedagogicTextRaw").value = rawText;
+      document.getElementById("pedagogicTextHint").value = hintText;
+
+      const scInp = document.getElementById("pedagogicScoreInput");
+      if (scInp) {
+        scInp.value = scoreVal;
+        scInp.max = maxScoreVal;
+      }
+      document.getElementById("pedagogicMaxScoreText").textContent = `/ ${maxScoreVal.toFixed(2)}đ`;
+
+      const modal = document.getElementById("pedagogicTextEditModal");
+      if (modal) modal.style.display = "flex";
+    }
+
+    function closePedagogicTextEditModal() {
+      const modal = document.getElementById("pedagogicTextEditModal");
+      if (modal) modal.style.display = "none";
+    }
+
+    async function savePedagogicTextOnly() {
+      await executePedagogicSave(false);
+    }
+
+    async function saveAndRegradePedagogicQuestion() {
+      await executePedagogicSave(true);
+    }
+
+    async function executePedagogicSave(isRegrade = false) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+
+      const rawText = document.getElementById("pedagogicTextRaw").value.trim();
+      const hintText = document.getElementById("pedagogicTextHint").value.trim();
+      const scoreVal = parseFloat(document.getElementById("pedagogicScoreInput").value || "0");
+
+      const payload = {
+        data_file: (currentExamConfig && currentExamConfig.data_file) || "",
+        submission_id: st.submission_id || "",
+        student_name: st.student_name || "",
+        tab: currentPedagogicTarget.tab,
+        question_idx: currentPedagogicTarget.qIdx,
+        question_id: currentPedagogicTarget.qId,
+        raw_student_text: rawText,
+        teacher_hint: hintText,
+        teacher_note: hintText,
+        assigned_score: scoreVal
+      };
+
+      try {
+        const resp = await fetch("/api/regrade_question", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const res = await resp.json();
+
+        if (res.ok) {
+          if (res.student) {
+            Object.assign(st, res.student);
+          } else {
+            // Cập nhật thủ công nếu server trả về đơn giản
+            if (currentPedagogicTarget.tab === "ESSAY") {
+              const q = st.questions[currentPedagogicTarget.qIdx];
+              if (q) {
+                q.raw_student_text = rawText;
+                q.teacher_hint = hintText;
+                q.teacher_note = hintText;
+                q.score = scoreVal;
+              }
+              const esTot = (st.questions || []).reduce((s, it) => s + Number(it.score || 0), 0);
+              st.essay_score = Math.round(esTot * 100) / 100;
+              const mcqTot = Number((st.mcq && (st.mcq.total_score || st.mcq.score)) || 0);
+              st.total_score = Math.round((mcqTot + st.essay_score) * 100) / 100;
+              st.score = st.total_score;
+            } else if (currentPedagogicTarget.tab === "HW") {
+              const p3 = (st.mcq && st.mcq.p3_details) || [];
+              const q = p3.find(it => it.question_id === currentPedagogicTarget.qId || it.question_no === currentPedagogicTarget.qId) || p3[currentPedagogicTarget.qIdx];
+              if (q) {
+                q.raw_student_text = rawText;
+                q.student_answer = rawText;
+                q.teacher_note = hintText;
+                q.score = scoreVal;
+              }
+              const p3Tot = p3.reduce((s, it) => s + Number(it.score || 0), 0);
+              st.mcq.p3_score = Math.round(p3Tot * 100) / 100;
+              const mcqTot = Math.round((Number(st.mcq.p1_score || 0) + Number(st.mcq.p2_score || 0) + p3Tot) * 100) / 100;
+              st.mcq.total_score = mcqTot;
+              st.mcq.score = mcqTot;
+              st.total_score = Math.round((mcqTot + Number(st.essay_score || 0)) * 100) / 100;
+              st.score = st.total_score;
+            }
+          }
+
+          closePedagogicTextEditModal();
+          showToast(isRegrade ? "🤖 Đã lưu & cập nhật điểm thành công!" : "💾 Đã lưu bút tích thành công!");
+
+          // Cập nhật giao diện
+          document.getElementById("stTotalScore").textContent = `${(st.total_score || 0).toFixed(2)}đ`;
+          renderStudentDropdownItem(currentStudentIndex);
+          triggerAutoSaveAudit(false);
+
+          if (currentPedagogicTarget.tab === "ESSAY") {
+            renderEssayCards(st);
+            const pill = document.getElementById("essayTotalPill");
+            if (pill) pill.textContent = `${(st.essay_score || 0).toFixed(2)} / ${(st.essay_max || 3).toFixed(2)}đ`;
+          } else if (currentPedagogicTarget.tab === "HW") {
+            renderHandwritingMode(st);
+          }
+        } else {
+          showToast(`❌ Lỗi: ${res.error || 'Không thể lưu'}`);
+        }
+      } catch (err) {
+        showToast(`❌ Lỗi kết nối: ${err.message}`);
+      }
+    }
 
     /* =========================================================
        PHÍM TẮT & TIỆN ÍCH
@@ -4499,5 +5048,66 @@
       </div>
     </div>
   </div>
+  <!-- MODAL SƯ PHẠM: HIỆU CHỈNH BÚT TÍCH BÓC TÁCH & CHẤM LẠI (DÙNG CHUNG TAB 2 & TAB 3) -->
+  <div id="pedagogicTextEditModal" class="crop-modal-backdrop" style="display:none;" onclick="if(event.target===this)closePedagogicTextEditModal()">
+    <div class="crop-modal-window" style="max-width:960px; width:95%; max-height:92vh;">
+      <div class="crop-modal-header">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span style="font-size:22px;">✏️</span>
+          <div>
+            <div style="font-weight:800; font-size:15px; color:#f8fafc;" id="pedagogicModalTitle">HIỆU CHỈNH BÚT TÍCH BÓC TÁCH: Bài 1</div>
+            <div id="pedagogicModalStudentInfo" style="font-size:12px; color:#94a3b8;">Học sinh: ...</div>
+          </div>
+        </div>
+        <button class="crop-modal-close" onclick="closePedagogicTextEditModal()" title="Đóng (Esc)">✕</button>
+      </div>
+
+      <div class="crop-modal-body" style="display:flex; flex-direction:row; gap:16px; padding:16px; overflow:hidden; max-height:calc(92vh - 140px);">
+        <!-- Cột Trái: Ảnh Bút Tích Thật của HS (Ground Truth) -->
+        <div style="flex:1 1 50%; display:flex; flex-direction:column; background:#0f172a; border:1px solid #334155; border-radius:8px; overflow:hidden;">
+          <div style="padding:8px 12px; background:#1e293b; font-size:12px; font-weight:700; color:#38bdf8; display:flex; justify-content:space-between; align-items:center;">
+            <span>📷 BÚT TÍCH THỰC TẾ (GROUND TRUTH)</span>
+            <span id="pedagogicCropPageBadge" style="font-size:11px; color:#94a3b8;">Trang 1</span>
+          </div>
+          <div style="flex:1; overflow:auto; display:flex; justify-content:center; align-items:center; padding:10px; background:#000;">
+            <img id="pedagogicCropImg" src="" alt="Bút tích học sinh" style="max-width:100%; max-height:45vh; object-fit:contain; border-radius:4px; box-shadow:0 4px 12px rgba(0,0,0,0.5);">
+          </div>
+        </div>
+
+        <!-- Cột Phải: Nội Dung Bóc Tách & Lời Phê & Mức Điểm -->
+        <div style="flex:1 1 50%; display:flex; flex-direction:column; gap:12px; overflow-y:auto;">
+          <div>
+            <label style="font-size:12px; font-weight:700; color:#cbd5e1; display:flex; justify-content:space-between; margin-bottom:6px;">
+              <span>✍️ Bút tích văn bản / Công thức Toán học:</span>
+              <span style="font-size:11px; color:#94a3b8; font-weight:normal;">(Sửa trực tiếp các ký hiệu đọc nhầm)</span>
+            </label>
+            <textarea id="pedagogicTextRaw" rows="6" style="width:100%; background:#0f172a; color:#f8fafc; border:1.5px solid #475569; border-radius:8px; padding:10px 12px; font-size:14px; font-family:Consolas, monospace; line-height:1.5; resize:vertical;" placeholder="Nội dung bài làm của học sinh..."></textarea>
+          </div>
+
+          <div>
+            <label style="font-size:12px; font-weight:700; color:#cbd5e1; display:block; margin-bottom:6px;">
+              💡 Lưu ý sư phạm / Lời phê của Giáo viên (cho AI chấm lại):
+            </label>
+            <textarea id="pedagogicTextHint" rows="3" placeholder="Ví dụ: Học sinh làm đúng phương pháp, chỉ tính nhầm dấu ở bước cuối; hoặc câu b trình bày ở trang 2 nét mực hơi mờ..." style="width:100%; background:#0f172a; color:#f8fafc; border:1px solid #475569; border-radius:8px; padding:8px 12px; font-size:13px; line-height:1.4; resize:none;"></textarea>
+          </div>
+
+          <div style="display:flex; align-items:center; gap:12px; background:#1e293b; padding:10px 14px; border-radius:8px; border:1px solid #334155;">
+            <label style="font-size:12.5px; font-weight:700; color:#38bdf8;">🎯 Mức điểm:</label>
+            <input type="number" id="pedagogicScoreInput" min="0" max="10" step="0.125" style="width:90px; padding:4px 8px; background:#0f172a; color:#fff; border:1px solid #475569; border-radius:4px; font-size:14px; font-weight:700;">
+            <span id="pedagogicMaxScoreText" style="color:#94a3b8; font-size:12.5px;">/ 1.50đ</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="crop-modal-footer" style="display:flex; justify-content:space-between; align-items:center;">
+        <button type="button" class="btn btn-dark" onclick="closePedagogicTextEditModal()">❌ Hủy bỏ</button>
+        <div style="display:flex; gap:10px;">
+          <button type="button" class="btn btn-primary" onclick="savePedagogicTextOnly()">💾 Lưu Bút Tích</button>
+          <button type="button" class="btn btn-success" onclick="saveAndRegradePedagogicQuestion()">🤖 Lưu &amp; Chấm Lại Câu Này</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
 </body>
 </html>
