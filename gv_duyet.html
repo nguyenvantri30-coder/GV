@@ -140,7 +140,8 @@
     select:focus { border-color: #38bdf8; }
 
     #examSelect { max-width: 145px; text-overflow: ellipsis; }
-    #classSelect { max-width: 130px; text-overflow: ellipsis; }
+    #classSelect { max-width: 85px; width: 85px; text-overflow: ellipsis; }
+    #aiEngineSelect { max-width: 115px; width: 115px; text-overflow: ellipsis; }
     #filterSelect { max-width: 115px; }
     #studentSelect { max-width: 240px; text-overflow: ellipsis; }
 
@@ -221,20 +222,23 @@
     }
     .omr-interactive-wrapper {
       position: relative;
-      display: inline-block;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
       flex-shrink: 0;
       line-height: 0;
       box-shadow: 0 10px 30px rgba(0,0,0,0.7);
       border-radius: 8px;
       overflow: hidden;
-      background: #000;
+      background: transparent;
     }
     .omr-interactive-wrapper img {
       display: block;
-      max-height: calc(100vh - 148px);
-      max-width: 55vw;
+      max-height: calc(100vh - 140px);
+      max-width: 58vw;
       width: auto;
       height: auto;
+      object-fit: contain;
       user-select: none;
       -webkit-user-drag: none;
     }
@@ -1412,7 +1416,7 @@
     </div>
 
     <div class="header-right">
-      <span id="autoSaveIndicator" style="display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:600; padding:5px 12px; border-radius:14px; background:rgba(30,41,59,0.85); color:#38bdf8; border:1px solid rgba(56,189,248,0.25);" title="Trạng thái tự động ghi nhận đĩa cứng">☁️ Đã đồng bộ đĩa</span>
+      <span id="autoSaveIndicator" style="display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; font-size:13px; border-radius:50%; background:rgba(30,41,59,0.85); color:#38bdf8; border:1px solid rgba(56,189,248,0.25); cursor:help; flex-shrink:0;" title="Trạng thái lưu đĩa: Đã đồng bộ">☁️</span>
       <button class="btn btn-dark" onclick="showHelpModal()" title="Xem phím tắt">⌨️ Trợ giúp</button>
       <button class="btn btn-primary" onclick="saveVerifiedData()" title="Lưu toàn bộ tình trạng và tiến độ duyệt hiện tại xuống đĩa cứng">💾 Lưu</button>
       <button class="btn btn-success" id="btnAuditCurrentTab" onclick="markCurrentTabVerified()" title="Duyệt riêng phần đang mở và chuyển sang học sinh tiếp theo (Phím Space)">☑️ Duyệt Tab (Space)</button>
@@ -1438,11 +1442,11 @@
         <option value="SUSPICIOUS">⚠️ Bài nghi vấn</option>
       </select>
 
-      <span class="tool-label" style="color:#38bdf8; font-weight:700; margin-left:8px;">🤖 AI:</span>
-      <select id="aiEngineSelect" onchange="onAiEngineChange()" title="Lựa chọn AI chấm & trích xuất bút tích" style="background:#0f172a; color:#38bdf8; border:1px solid #38bdf8; font-weight:700; border-radius:6px; padding:3px 6px;">
-        <option value="antigravity" selected>1. Antigravity (Mặc định)</option>
-        <option value="gemini_web">2. Chat Web Gemini (Mở Web & Copy Prompt)</option>
-        <option value="gemini_api">3. Gemini API Trực Tiếp (Key Excel)</option>
+      <span class="tool-label" style="color:#38bdf8; font-weight:700; margin-left:6px;">🤖:</span>
+      <select id="aiEngineSelect" onchange="onAiEngineChange()" title="Lựa chọn AI chấm & trích xuất bút tích" style="background:#0f172a; color:#38bdf8; border:1px solid #38bdf8; font-weight:700; border-radius:6px; padding:2px 4px; max-width:115px; width:115px; font-size:11px; text-overflow:ellipsis;">
+        <option value="antigravity" selected>🤖 Antigravity</option>
+        <option value="gemini_web">🌐 Gemini Web</option>
+        <option value="gemini_api">⚡ Gemini API</option>
       </select>
     </div>
 
@@ -1545,7 +1549,7 @@
       <div class="omr-interactive-wrapper" id="omrWrapper">
         <div class="omr-tools-bar">
           <button type="button" class="btn-omr-realign-trigger" onclick="openInteractiveOmrModal()" title="Nhấn để quét chọn lại vùng OMR trên ảnh gốc Trang 1 và trải phẳng tự động">
-            🎯 Quét chọn & Trải phẳng
+            📐 Trải phẳng OMR
           </button>
         </div>
         <img id="omrImg" src="" alt="Phiếu OMR">
@@ -1717,8 +1721,24 @@
       }
     };
 
-    function getCurrentOmrConfig() {
-      const eid = (currentExamConfig && currentExamConfig.exam_id) || '2026_2027_GK1_Toan7';
+    function getCurrentOmrConfig(st = null) {
+      const student = st || (studentsList && studentsList[currentStudentIndex]);
+      if (student && student.mcq) {
+        const p2Ans = student.mcq.p2_answers || {};
+        if ('16a' in p2Ans || '15a' in p2Ans) {
+          return OMR_CONFIGS['2026_2027_GK1_Tin8'];
+        }
+        const p3 = student.mcq.p3_details || [];
+        if (p3.length === 4 || (student.student_class && String(student.student_class).includes('8'))) {
+          return OMR_CONFIGS['2026_2027_GK1_Toan8'];
+        }
+        if (p3.length === 8 || (student.student_class && String(student.student_class).includes('7'))) {
+          return OMR_CONFIGS['2026_2027_GK1_Toan7'];
+        }
+      }
+      const eid = (currentExamConfig && currentExamConfig.exam_id) || 
+                  (allExamData && allExamData.exam_info && allExamData.exam_info.exam_id) || 
+                  '2026_2027_GK1_Toan7';
       return OMR_CONFIGS[eid] || OMR_CONFIGS['2026_2027_GK1_Toan7'];
     }
 
@@ -2476,7 +2496,7 @@
        1. CHẾ ĐỘ OMR: VẼ CHẤM TRÒN ĐÈ LÊN Ô TÔ (ĐA MÔN ĐÃ TRẢI PHẲNG)
     ========================================================= */
     function renderOmrMode(st) {
-      const cfg = getCurrentOmrConfig();
+      const cfg = getCurrentOmrConfig(st);
       const sKey = getStudentKey(st);
       const omrUrl = omrFlatMap[sKey] || st.omr_crop_image || (st.mcq && st.mcq.omr_crop_image) || "";
       const img = document.getElementById("omrImg");
@@ -3606,7 +3626,8 @@
 
       const indicator = document.getElementById("autoSaveIndicator");
       if (indicator) {
-        indicator.innerHTML = `⏳ Đang ghi đĩa...`;
+        indicator.innerHTML = "⏳";
+        indicator.title = "Đang ghi đĩa cứng...";
         indicator.style.color = "#fbbf24";
         indicator.style.borderColor = "rgba(251,191,36,0.3)";
       }
@@ -3638,7 +3659,8 @@
             const now = new Date();
             const timeStr = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}:${String(now.getSeconds()).padStart(2, '0')}`;
             if (indicator) {
-              indicator.innerHTML = `☁️ Đã lưu đĩa (${timeStr})`;
+              indicator.innerHTML = "☁️";
+              indicator.title = `Đã lưu đĩa (${timeStr})`;
               indicator.style.color = "#34d399";
               indicator.style.borderColor = "rgba(52,211,153,0.3)";
             }
@@ -3646,7 +3668,8 @@
         } catch (err) {
           console.error("AutoSave Error:", err);
           if (indicator) {
-            indicator.innerHTML = `⚠️ Lỗi ghi đĩa`;
+            indicator.innerHTML = "⚠️";
+            indicator.title = "Lỗi ghi đĩa cứng";
             indicator.style.color = "#f87171";
             indicator.style.borderColor = "rgba(248,113,113,0.3)";
           }
@@ -4259,7 +4282,7 @@
         }
         window.open("https://gemini.google.com/", "_blank");
         showToast(`📋 Đã copy Prompt ${targetLabel} vào Clipboard & Mở tab Gemini Web!`);
-        openPedagogicTextEditModal("ESSAY", idx);
+        openGeminiWebBridgeModal(idx, sk);
         return;
       }
 
@@ -4307,6 +4330,7 @@
         }
         window.open("https://gemini.google.com/", "_blank");
         showToast(`📋 Đã copy yêu cầu chấm lại ${targetLabel} vào Clipboard & Mở tab Gemini Web!`);
+        openGeminiWebBridgeModal(idx, sk);
         return;
       }
 
@@ -5143,40 +5167,8 @@
     }
 
     // Sửa nhanh nội dung bút tích
-    async function quickEditEssayRawText(qIdx) {
-      const st = studentsList[currentStudentIndex];
-      const q = (st && st.questions && st.questions[qIdx]);
-      if (!q) return;
-
-      const currentText = q.raw_student_text || q.student_answer || "";
-      const newText = prompt(`Chỉnh sửa bút tích bóc tách của ${q.question_no || 'câu này'}:`, currentText);
-      if (newText === null || newText === currentText) return;
-
-      q.raw_student_text = newText;
-
-      try {
-        const resp = await fetch("/api/save_essay_raw_text", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            data_file: (currentExamConfig && currentExamConfig.data_file) || "",
-            submission_id: st.submission_id || "",
-            student_name: st.student_name || "",
-            question_idx: qIdx,
-            raw_student_text: newText,
-            teacher_note: q.teacher_note || ""
-          })
-        });
-        const res = await resp.json();
-        if (res.ok) {
-          showToast("💾 Đã lưu bút tích chỉnh sửa!");
-          renderEssayCards(st);
-        } else {
-          showToast(`❌ Lỗi: ${res.error || 'Không thể lưu'}`);
-        }
-      } catch (err) {
-        showToast(`❌ Lỗi kết nối: ${err.message}`);
-      }
+    function quickEditEssayRawText(qIdx) {
+      openPedagogicTextEditModal("ESSAY", qIdx);
     }
 
     // Hỗ trợ đóng modal tự luận bằng phím Esc
@@ -5188,7 +5180,110 @@
         if (m2 && m2.style.display !== "none") closeEssayActionDialog();
       }
     });
-  </script>
+  
+    let currentGeminiWebTarget = { qIdx: 0, subKey: null };
+
+    function openGeminiWebBridgeModal(qIdx, subKey) {
+      currentGeminiWebTarget = { qIdx, subKey };
+      const m = document.getElementById("geminiWebBridgeModal");
+      const ta = document.getElementById("geminiWebResponseInput");
+      if (ta) ta.value = "";
+      if (m) m.style.display = "flex";
+    }
+
+    function closeGeminiWebBridgeModal() {
+      const m = document.getElementById("geminiWebBridgeModal");
+      if (m) m.style.display = "none";
+    }
+
+    function updateStudentQuestionSubtext(q, subKey, newText) {
+      if (!subKey || subKey === "all") {
+        q.raw_student_text = newText;
+        return;
+      }
+      let cur = q.raw_student_text || "";
+      const prefix = `${subKey})`;
+      if (cur.includes(prefix)) {
+        let parts = cur.split(";");
+        let newParts = [];
+        let rep = false;
+        parts.forEach(p => {
+          if (p.includes(prefix)) {
+            newParts.push(` ${prefix} ${newText}`);
+            rep = true;
+          } else {
+            newParts.push(p);
+          }
+        });
+        if (!rep) newParts.push(` ${prefix} ${newText}`);
+        q.raw_student_text = newParts.join(";").trim();
+      } else {
+        q.raw_student_text = cur ? `${cur}; ${prefix} ${newText}` : `${prefix} ${newText}`;
+      }
+    }
+
+    async function applyGeminiWebJsonResponse() {
+      const raw = document.getElementById("geminiWebResponseInput").value.trim();
+      if (!raw) {
+        showToast("⚠️ Vui lòng dán phản hồi từ Gemini Web vào ô trước!");
+        return;
+      }
+      const match = raw.match(/\{[\s\S]*\}/);
+      if (!match) {
+        showToast("❌ Không tìm thấy khối JSON hợp lệ trong nội dung dán!");
+        return;
+      }
+      try {
+        const data = JSON.parse(match[0]);
+        const st = studentsList[currentStudentIndex];
+        if (!st) return;
+        const q = (st.questions || [])[currentGeminiWebTarget.qIdx];
+        if (!q) return;
+
+        if (data.score !== undefined) q.score = parseFloat(data.score);
+        if (data.steps && Array.isArray(data.steps)) q.steps = data.steps;
+        if (data.extracted_text) {
+          updateStudentQuestionSubtext(q, currentGeminiWebTarget.subKey, data.extracted_text);
+        }
+        if (data.teacher_note) q.teacher_note = data.teacher_note;
+
+        showToast("⏳ Đang lưu kết quả vào đĩa cứng...");
+        const resp = await fetch("/api/regrade_question", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            data_file: (currentExamConfig && currentExamConfig.data_file) || "",
+            submission_id: st.submission_id || "",
+            student_name: st.student_name || "",
+            tab: "ESSAY",
+            question_idx: currentGeminiWebTarget.qIdx,
+            sub_key: currentGeminiWebTarget.subKey,
+            assigned_score: q.score,
+            steps: q.steps,
+            raw_student_text: q.raw_student_text || "",
+            teacher_note: q.teacher_note || ""
+          })
+        });
+        const res = await resp.json();
+        if (res.ok) {
+          if (res.student) Object.assign(st, res.student);
+          renderEssayCards(st);
+          document.getElementById("stTotalScore").textContent = `${(st.total_score || 0).toFixed(2)}đ`;
+          const pill = document.getElementById("essayTotalPill");
+          if (pill) pill.textContent = `${(st.essay_score || 0).toFixed(2)} / ${(st.essay_max || 3).toFixed(2)}đ`;
+          renderStudentDropdownItem(currentStudentIndex);
+          triggerAutoSaveAudit(false);
+          closeGeminiWebBridgeModal();
+          showToast(`🎉 Đã bóc tách JSON thành công từ Gemini Web: đạt ${q.score}đ!`);
+        } else {
+          showToast(`❌ Lỗi lưu điểm: ${res.error || 'Server không phản hồi'}`);
+        }
+      } catch (err) {
+        showToast(`❌ Lỗi phân tích cú pháp JSON: ${err.message}`);
+      }
+    }
+
+</script>
   <!-- LIGHTBOX PREVIEW HEADER / TRANG 1 -->
   <div id="nameLightboxModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:3000; justify-content:center; align-items:center; flex-direction:column; padding:20px;" onclick="closeNameLightbox(event)">
     <div style="background:#1e293b; border:1px solid #334155; border-radius:8px; padding:8px 16px; margin-bottom:10px; display:flex; justify-content:space-between; align-items:center; width:100%; max-width:960px;" onclick="event.stopPropagation()">
@@ -5410,6 +5505,26 @@
           <button type="button" class="btn btn-primary" onclick="savePedagogicTextOnly()">💾 Lưu Bút Tích</button>
           <button type="button" class="btn btn-success" onclick="saveAndRegradePedagogicQuestion()">🤖 Lưu &amp; Chấm Lại Câu Này</button>
         </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MODAL KẾT NỐI CHAT WEB GEMINI -->
+  <div class="modal-overlay" id="geminiWebBridgeModal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.75); z-index:9999; justify-content:center; align-items:center;">
+    <div style="max-width:560px; width:90%; background:#0f172a; border:1px solid #38bdf8; border-radius:12px; padding:20px; box-shadow:0 10px 25px rgba(0,0,0,0.5);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <h3 style="margin:0; font-size:15px; color:#38bdf8; font-weight:700;">🌐 KẾT NỐI CHAT WEB GEMINI</h3>
+        <button type="button" class="btn btn-sm btn-dark" onclick="closeGeminiWebBridgeModal()" style="border:none; color:#cbd5e1; font-size:14px;">✕</button>
+      </div>
+      <div style="font-size:12px; color:#cbd5e1; margin-bottom:12px; line-height:1.5;">
+        ✅ <b>Đã sao chép Prompt sư phạm vào Clipboard & mở tab Gemini Web!</b><br>
+        👉 Thầy chỉ cần bấm <b>Ctrl + V</b> vào tab Gemini Web để gửi. Sau đó sao chép phản hồi <code>```json ... ```</code> của Gemini Web và dán vào ô dưới đây:
+      </div>
+      <textarea id="geminiWebResponseInput" rows="7" style="width:100%; background:#1e293b; color:#34d399; font-family:monospace; font-size:12px; border:1px solid #334155; border-radius:8px; padding:10px; outline:none; resize:vertical; box-sizing:border-box;" placeholder='Dán toàn bộ câu trả lời chứa khối ```json ... ``` từ Gemini Web vào đây...'></textarea>
+      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:14px;">
+        <button type="button" class="btn btn-sm btn-dark" onclick="closeGeminiWebBridgeModal()">Hủy</button>
+        <button type="button" class="btn btn-sm btn-success" onclick="applyGeminiWebJsonResponse()" style="background:#0284c7; border:none; font-weight:700; padding:6px 14px;">⚡ Bóc Tách JSON & Cập Nhật Điểm Ngay</button>
       </div>
     </div>
   </div>
