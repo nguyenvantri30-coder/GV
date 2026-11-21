@@ -187,13 +187,7 @@
       align-items: center;
     }
     .st-name {
-      font-weight: 700;
-      color: #38bdf8;
-      font-size: 12px;
-      max-width: 140px;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
+      display: none !important;
     }
     .st-score { font-weight: 900; color: #4ade80; font-size: 12px; white-space: nowrap; }
     .st-status { font-size: 10px; padding: 1px 5px; border-radius: 6px; font-weight: 700; white-space: nowrap; }
@@ -1058,55 +1052,35 @@
     /* CSS CHO TÍNH NĂNG CĂN CHỈNH & TRẢI PHẲNG OMR TRỰC QUAN */
     .omr-tools-bar {
       position: absolute;
-      top: 10px;
-      right: 10px;
+      bottom: 12px;
+      right: 12px;
       z-index: 25;
       display: flex;
       gap: 8px;
     }
     .btn-omr-realign-trigger {
-      background: rgba(15, 23, 42, 0.85);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(15, 23, 42, 0.88);
       color: #38bdf8;
-      border: 1px solid rgba(56, 189, 248, 0.4);
-      padding: 5px 12px;
-      font-size: 11.5px;
-      font-weight: 700;
-      border-radius: 18px;
-      backdrop-filter: blur(4px);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      font-size: 15px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(6px);
       transition: all 0.2s ease;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+      padding: 0;
     }
     .btn-omr-realign-trigger:hover {
       background: #0284c7;
       color: #ffffff;
       border-color: #38bdf8;
-      transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.4);
-    }
-    .btn-omr-realign-trigger {
-      background: linear-gradient(135deg, #4f46e5, #7c3aed);
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      padding: 6px 14px;
-      border-radius: 6px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.2s ease;
-      backdrop-filter: blur(4px);
-    }
-    .btn-omr-realign-trigger:hover {
-      background: linear-gradient(135deg, #4338ca, #6d28d9);
-      transform: translateY(-1px);
-      box-shadow: 0 6px 16px rgba(124, 58, 237, 0.4);
+      transform: scale(1.08);
+      box-shadow: 0 6px 16px rgba(2, 132, 199, 0.5);
     }
     .btn-side-realign {
       margin-top: 6px;
@@ -1457,7 +1431,7 @@
       <span class="st-counter" id="stCounter" title="Tiến độ bài">1 / 85</span>
 
       <div class="student-badge-info">
-        <span class="st-name" id="stName">Họ tên</span>
+        <span class="st-name" id="stName" style="display:none;">Họ tên</span>
         <span class="st-score" id="stTotalScore">0.00đ</span>
         <span class="st-status status-p" id="stStatusBadge">Chưa duyệt</span>
       </div>
@@ -1548,8 +1522,8 @@
     <div class="omr-view-container" id="omrViewContainer">
       <div class="omr-interactive-wrapper" id="omrWrapper">
         <div class="omr-tools-bar">
-          <button type="button" class="btn-omr-realign-trigger" onclick="openInteractiveOmrModal()" title="Nhấn để quét chọn lại vùng OMR trên ảnh gốc Trang 1 và trải phẳng tự động">
-            📐 Trải phẳng OMR
+          <button type="button" class="btn-omr-realign-trigger" onclick="openInteractiveOmrModal()" title="Quét chọn & Trải phẳng OMR">
+            📐
           </button>
         </div>
         <img id="omrImg" src="" alt="Phiếu OMR">
