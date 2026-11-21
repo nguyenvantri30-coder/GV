@@ -1574,17 +1574,29 @@
           </div>
         </div>
 
-        <!-- THANH QUÉT VÙNG TRỰC TIẾP TRÊN KHUNG ẢNH TRÁI (KHÔNG CẦN POPUP) -->
-        <div id="essayLiveScanBar" class="essay-live-scan-bar" style="display:none;">
-          <div style="display:flex; align-items:center; gap:8px;">
-            <span class="live-scan-pulse">🎯</span>
-            <span style="font-weight:700; color:#38bdf8; font-size:13px;">Đang quét chọn vùng cho: <b id="liveScanTargetName" style="color:#facc15;">Bài 1</b></span>
-            <span style="color:#cbd5e1; font-size:11.5px;">(Thầy kéo chuột trực tiếp trên ảnh bài làm bên dưới để khoanh vùng)</span>
+        <!-- THANH QUÉT VÙNG TRỰC TIẾP TRÊN KHUNG ẢNH TRÁI (HỖ TRỢ TỪNG Ý & NỐI 2 TRANG) -->
+        <div id="essayLiveScanBar" class="essay-live-scan-bar" style="display:none; flex-direction:column; gap:8px;">
+          <!-- HÀNG 1: TIÊU ĐỀ & CÁC NÚT THAO TÁC -->
+          <div style="display:flex; justify-content:space-between; align-items:center; width:100%; flex-wrap:wrap; gap:8px;">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <span class="live-scan-pulse">🎯</span>
+              <span style="font-weight:700; color:#38bdf8; font-size:13px;">Đang quét vùng cho: <b id="liveScanTargetName" style="color:#facc15;">Bài 1</b></span>
+              <span id="liveScanInstructionText" style="color:#cbd5e1; font-size:11.5px;">👉 Kéo chuột trên Trang 1 hoặc Trang 2 bên dưới để khoanh vùng</span>
+            </div>
+            <div style="display:flex; gap:8px; align-items:center;">
+              <span id="liveScanCoordsText" style="font-size:11px; font-family:monospace; color:#34d399;"></span>
+              <button type="button" class="btn btn-sm btn-dark" id="btnAddSecondPageScan" onclick="enableSecondPageScan()" style="display:none; border:1px solid #38bdf8; color:#38bdf8; font-size:11px; padding:3px 10px;" title="Nếu bài làm viết tiếp sang trang 2, nhấn vào đây để quét tiếp phần còn lại">➕ Nối thêm Trang 2 (viết tiếp)</button>
+              <button type="button" class="btn btn-sm btn-success" id="btnConfirmLiveScan" onclick="confirmLiveEssayScan()" disabled>💾 Lưu vùng này</button>
+              <button type="button" class="btn btn-sm btn-dark" onclick="cancelLiveEssayScan()">❌ Hủy</button>
+            </div>
           </div>
-          <div style="display:flex; gap:8px; align-items:center;">
-            <span id="liveScanCoordsText" style="font-size:11px; font-family:monospace; color:#34d399;"></span>
-            <button type="button" class="btn btn-sm btn-success" id="btnConfirmLiveScan" onclick="confirmLiveEssayScan()" disabled>💾 Lưu vùng này</button>
-            <button type="button" class="btn btn-sm btn-dark" onclick="cancelLiveEssayScan()">❌ Hủy</button>
+
+          <!-- HÀNG 2: BỘ CHỌN PHẠM VI (TỪNG Ý a, b, c... HOẶC CẢ BÀI) -->
+          <div style="display:flex; align-items:center; gap:8px; width:100%; border-top:1px dashed #334155; padding-top:6px; font-size:12px;">
+            <span style="color:#94a3b8; font-weight:700;">Phạm vi quét:</span>
+            <div id="liveScanScopeChips" style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+              <!-- Sẽ render tự động bằng JS -->
+            </div>
           </div>
         </div>
         <div class="essay-images-scroll" id="essayImagesScroll">
@@ -3234,11 +3246,13 @@
         if (hasAnyBox) {
           boxesListHtml = '<div style="margin: 6px 0; display:flex; flex-wrap:wrap; gap:4px; align-items:center;">';
           if (hasMainBox) {
-            boxesListHtml += `<span class="badge-sub-box">📍 Cả bài (T${(q.crop_box.page_index || 0) + 1})</span>`;
+            const pText = (q.crop_box && q.crop_box.is_multipage) ? "Trang 1 + 2" : `Trang ${(q.crop_box && q.crop_box.page_index !== undefined ? q.crop_box.page_index : 0) + 1}`;
+            boxesListHtml += `<span class="badge-sub-box" style="background:#0284c7; color:#fff;" onclick="startLiveEssayScan(${idx}, null)" title="Nhấn để quét lại cả bài">📍 Cả bài (${pText})</span>`;
           }
           subBoxKeys.forEach(k => {
             const sb = subBoxes[k];
-            boxesListHtml += `<span class="badge-sub-box">📍 Ý ${escapeHtml(k)} (T${(sb.page_index || 0) + 1})</span>`;
+            const pText = (sb && sb.is_multipage) ? "Trang 1 + 2" : `Trang ${(sb && sb.page_index !== undefined ? sb.page_index : 0) + 1}`;
+            boxesListHtml += `<span class="badge-sub-box" style="background:#1e293b; color:#38bdf8; border:1px solid #38bdf8;" onclick="startLiveEssayScan(${idx}, '${escapeHtml(k)}')" title="Nhấn để quét lại ý ${escapeHtml(k)}">📍 Ý ${escapeHtml(k)} (${pText})</span>`;
           });
           boxesListHtml += '</div>';
         }
@@ -3692,11 +3706,12 @@
 
     /* =========================================================
        TÍNH NĂNG 1: QUÉT VÙNG TỰ LUẬN TRỰC TIẾP TRÊN KHUNG ẢNH TRÁI (IN-PLACE LIVE SCAN)
-       Không mở popup - Kéo chuột trực tiếp trên Canvas P1 hoặc Canvas P2
+       HỖ TRỢ: TỪNG Ý a, b, c... VÀ NỐI BÀI LÀM TRÊN CẢ 2 TRANG
     ========================================================= */
     let isLiveScanning = false;
     let liveScanTarget = { qIdx: 0, subKey: null, qNo: "" };
     let liveScanSelection = null; // { pageIndex, x, y, w, h, pxX, pxY, pxW, pxH, thumbnail }
+    let liveScanMultiPages = []; // Nối 2 trang [ { pageIndex: 0, ... }, { pageIndex: 1, ... } ]
     let isDraggingLiveScan = false;
     let liveScanStartPt = null;
 
@@ -3718,6 +3733,7 @@
 
       liveScanTarget = { qIdx, subKey, qNo: targetLabel };
       liveScanSelection = null;
+      liveScanMultiPages = [];
       isDraggingLiveScan = false;
       liveScanStartPt = null;
 
@@ -3726,8 +3742,14 @@
         bar.style.display = "flex";
         document.getElementById("liveScanTargetName").textContent = targetLabel;
         document.getElementById("liveScanCoordsText").textContent = "";
+        document.getElementById("liveScanInstructionText").textContent = "👉 Kéo chuột trên Trang 1 hoặc Trang 2 bên dưới để khoanh vùng";
         document.getElementById("btnConfirmLiveScan").disabled = true;
+        document.getElementById("btnConfirmLiveScan").textContent = "💾 Lưu vùng này";
+        document.getElementById("btnAddSecondPageScan").style.display = "none";
       }
+
+      // Render danh sách chips phạm vi: Cả bài / Ý a / Ý b / Ý c...
+      renderLiveScanScopeChips(q, subKey);
 
       // Cuộn cột trái lên đầu để Thầy thấy rõ
       const scrollWrap = document.getElementById("essayImagesScroll");
@@ -3744,6 +3766,113 @@
 
       isLiveScanning = true;
       showToast(`🎯 Đang quét vùng cho ${targetLabel}. Thầy hãy kéo chuột trên ảnh bên trái!`);
+    }
+
+    function renderLiveScanScopeChips(q, currentSubKey) {
+      const container = document.getElementById("liveScanScopeChips");
+      if (!container) return;
+      container.innerHTML = "";
+
+      // Danh sách các ý: Toàn bài, a, b, c, d
+      const defaultScopes = [
+        { key: null, label: "Toàn bài" },
+        { key: "a", label: "Ý a" },
+        { key: "b", label: "Ý b" },
+        { key: "c", label: "Ý c" },
+        { key: "d", label: "Ý d" }
+      ];
+
+      // Thêm các subKey đã có trong q.sub_boxes
+      const existingSubKeys = Object.keys(q.sub_boxes || {});
+      existingSubKeys.forEach(k => {
+        if (!defaultScopes.find(s => s.key === k)) {
+          defaultScopes.push({ key: k, label: `Ý ${k}` });
+        }
+      });
+
+      defaultScopes.forEach(sc => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const isActive = (sc.key === currentSubKey);
+        btn.style.cssText = `
+          padding: 3px 10px;
+          font-size: 11.5px;
+          font-weight: 700;
+          border-radius: 14px;
+          cursor: pointer;
+          border: 1px solid ${isActive ? '#38bdf8' : '#475569'};
+          background: ${isActive ? '#0284c7' : '#1e293b'};
+          color: ${isActive ? '#ffffff' : '#cbd5e1'};
+          transition: all 0.15s;
+        `;
+        btn.textContent = sc.label;
+        btn.onclick = () => switchLiveScanScope(sc.key);
+        container.appendChild(btn);
+      });
+
+      // Nút thêm ý tùy ý (e, f...)
+      const btnAdd = document.createElement("button");
+      btnAdd.type = "button";
+      btnAdd.style.cssText = "padding: 3px 8px; font-size: 11px; border-radius: 14px; border: 1px dashed #64748b; background: transparent; color: #94a3b8; cursor: pointer;";
+      btnAdd.textContent = "+ Thêm ý";
+      btnAdd.onclick = () => {
+        const custom = prompt("Nhập tên ý cần quét (ví dụ: e, f, phần 2):");
+        if (custom) switchLiveScanScope(custom.trim().toLowerCase());
+      };
+      container.appendChild(btnAdd);
+    }
+
+    function switchLiveScanScope(subKey) {
+      const st = studentsList[currentStudentIndex];
+      const q = (st && st.questions && st.questions[liveScanTarget.qIdx]) || {};
+      const qNo = q.question_no || `Bài ${liveScanTarget.qIdx + 1}`;
+      const targetLabel = subKey ? `${qNo} (Ý ${subKey})` : qNo;
+
+      liveScanTarget.subKey = subKey;
+      liveScanTarget.qNo = targetLabel;
+      liveScanSelection = null;
+      liveScanMultiPages = [];
+
+      document.getElementById("liveScanTargetName").textContent = targetLabel;
+      document.getElementById("liveScanCoordsText").textContent = "";
+      document.getElementById("btnConfirmLiveScan").disabled = true;
+      document.getElementById("btnConfirmLiveScan").textContent = `💾 Lưu vùng ${subKey ? 'ý ' + subKey : 'cả bài'}`;
+      document.getElementById("btnAddSecondPageScan").style.display = "none";
+
+      renderLiveScanScopeChips(q, subKey);
+      redrawEssayCanvas(0);
+      redrawEssayCanvas(1);
+      showToast(`👉 Đang chọn quét riêng cho: ${targetLabel}`);
+    }
+
+    function enableSecondPageScan() {
+      if (!liveScanSelection) return;
+      // Lưu vùng Trang 1 đã chọn
+      liveScanMultiPages[0] = { ...liveScanSelection };
+
+      // Giữ nguyên viền xanh lá trên Canvas Trang 1 để đánh dấu
+      const cv1 = document.getElementById("essayCanvasP1");
+      if (cv1) {
+        const ctx = cv1.getContext("2d");
+        ctx.save();
+        ctx.fillStyle = "rgba(34, 197, 94, 0.22)";
+        ctx.fillRect(liveScanSelection.pxX, liveScanSelection.pxY, liveScanSelection.pxW, liveScanSelection.pxH);
+        ctx.strokeStyle = "#22c55e";
+        ctx.lineWidth = 3;
+        ctx.strokeRect(liveScanSelection.pxX, liveScanSelection.pxY, liveScanSelection.pxW, liveScanSelection.pxH);
+        ctx.restore();
+      }
+
+      liveScanSelection = null;
+      document.getElementById("btnAddSecondPageScan").style.display = "none";
+      document.getElementById("btnConfirmLiveScan").disabled = true;
+      document.getElementById("liveScanInstructionText").innerHTML =
+        `<b style="color:#22c55e;">✅ Đã ghi nhận Trang 1!</b> 👉 Thầy hãy cuộn xuống và kéo chuột trên <b>Trang 2</b> để khoanh phần viết tiếp...`;
+
+      // Tự động cuộn xuống Trang 2
+      const wrap2 = document.getElementById("essayCanvasP2Wrap");
+      if (wrap2) wrap2.scrollIntoView({ behavior: "smooth" });
+      showToast("👉 Đã chốt vùng Trang 1! Thầy hãy kéo chuột khoanh phần viết tiếp ở Trang 2");
     }
 
     function initLiveScanEvents(canvas, pageIndex) {
@@ -3844,9 +3973,29 @@
         const btnConfirm = document.getElementById("btnConfirmLiveScan");
         if (btnConfirm) btnConfirm.disabled = false;
 
+        // Nếu vừa quét ở Trang 1 và chưa nối trang 2 -> Hiển thị nút "➕ Nối thêm Trang 2"
+        const btnAddP2 = document.getElementById("btnAddSecondPageScan");
+        if (btnAddP2 && pageIndex === 0 && liveScanMultiPages.length === 0) {
+          btnAddP2.style.display = "inline-block";
+        }
+
+        // Nếu đang ở chế độ nối trang 2
+        if (pageIndex === 1 && liveScanMultiPages.length === 1) {
+          liveScanMultiPages[1] = {
+            pageIndex: 1,
+            x: x1 / canvas.width,
+            y: y1 / canvas.height,
+            w: w / canvas.width,
+            h: h / canvas.height,
+            thumbnail: thumbDataUrl
+          };
+          if (btnConfirm) btnConfirm.textContent = `💾 Lưu nối 2 trang (T1 + T2)`;
+        }
+
         const coordsEl = document.getElementById("liveScanCoordsText");
         if (coordsEl) {
-          coordsEl.textContent = `✅ [Trang ${pageIndex + 1}] x:${Math.round(x1)}, y:${Math.round(y1)}, ${Math.round(w)}x${Math.round(h)}px`;
+          const prefix = liveScanMultiPages.length === 2 ? "✅ Đã chọn 2 trang: " : "✅ ";
+          coordsEl.textContent = `${prefix}[Trang ${pageIndex + 1}] ${Math.round(w)}x${Math.round(h)}px`;
         }
       });
     }
@@ -3872,7 +4021,7 @@
     }
 
     async function confirmLiveEssayScan() {
-      if (!liveScanSelection) return;
+      if (!liveScanSelection && liveScanMultiPages.length === 0) return;
       const st = studentsList[currentStudentIndex];
       if (!st) return;
 
@@ -3880,23 +4029,48 @@
       const q = qs[liveScanTarget.qIdx];
       if (!q) return;
 
-      const boxData = {
-        page_index: liveScanSelection.pageIndex,
-        x: Math.round(liveScanSelection.x * 10000) / 10000,
-        y: Math.round(liveScanSelection.y * 10000) / 10000,
-        w: Math.round(liveScanSelection.w * 10000) / 10000,
-        h: Math.round(liveScanSelection.h * 10000) / 10000
-      };
+      let boxData = null;
+      let thumbToSave = "";
+
+      // Kiểm tra có phải là nối 2 trang không
+      if (liveScanMultiPages.length === 2) {
+        const p1 = liveScanMultiPages[0];
+        const p2 = liveScanMultiPages[1];
+        boxData = {
+          page_index: 0,
+          x: Math.round(p1.x * 10000) / 10000,
+          y: Math.round(p1.y * 10000) / 10000,
+          w: Math.round(p1.w * 10000) / 10000,
+          h: Math.round(p1.h * 10000) / 10000,
+          page2: {
+            page_index: 1,
+            x: Math.round(p2.x * 10000) / 10000,
+            y: Math.round(p2.y * 10000) / 10000,
+            w: Math.round(p2.w * 10000) / 10000,
+            h: Math.round(p2.h * 10000) / 10000
+          },
+          is_multipage: true
+        };
+        thumbToSave = p1.thumbnail || p2.thumbnail || "";
+      } else {
+        const sel = liveScanSelection || liveScanMultiPages[0];
+        boxData = {
+          page_index: sel.pageIndex,
+          x: Math.round(sel.x * 10000) / 10000,
+          y: Math.round(sel.y * 10000) / 10000,
+          w: Math.round(sel.w * 10000) / 10000,
+          h: Math.round(sel.h * 10000) / 10000
+        };
+        thumbToSave = sel.thumbnail || "";
+      }
 
       if (liveScanTarget.subKey) {
         if (!q.sub_boxes) q.sub_boxes = {};
+        boxData.thumbnail = thumbToSave;
         q.sub_boxes[liveScanTarget.subKey] = boxData;
       } else {
         q.crop_box = boxData;
-      }
-
-      if (liveScanSelection.thumbnail) {
-        q.crop_thumbnail = liveScanSelection.thumbnail;
+        if (thumbToSave) q.crop_thumbnail = thumbToSave;
       }
 
       // Lưu xuống server
