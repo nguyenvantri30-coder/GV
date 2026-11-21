@@ -3891,8 +3891,8 @@
         0
       ],
       "max_score": 10,
-      "total_score": 6.75,
-      "essay_score": 1.5,
+      "total_score": 6.5,
+      "essay_score": 1.25,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
@@ -4230,7 +4230,7 @@
       "questions": [
         {
           "question_no": "Câu 23",
-          "score": 1.5,
+          "score": 1.25,
           "max_score": 1.5,
           "is_skipped": false,
           "raw_student_text": "(a) $\\frac{1}{5} \\cdot \\left(\\frac{15}{21} + \\frac{6}{21}\\right) = \\frac{1}{5} \\cdot 1 = \\frac{1}{5}$; (b) $\\sqrt{9} + (-4)^2 = \\sqrt{9} + 16 = 3 + 16 = 19$; (c) $\\frac{4}{9} - \\left|-\\frac{4}{9}\\right| = \\frac{4+4}{9} = \\frac{8}{9}$",
@@ -4238,30 +4238,38 @@
           "model_solution": "a) Áp dụng tính chất phân phối $a \\cdot b + a \\cdot c = a \\cdot (b + c)$:\n$$\\frac{1}{5} \\cdot \\frac{15}{21} + \\frac{1}{5} \\cdot \\frac{6}{21} = \\frac{1}{5} \\cdot \\left(\\frac{15}{21} + \\frac{6}{21}\\right) = \\frac{1}{5} \\cdot \\frac{21}{21} = \\frac{1}{5} \\cdot 1 = \\frac{1}{5}$$\n\nb) Ta có: $\\sqrt{9} = 3$ và $(-4)^2 = 16$.\n$$\\sqrt{9} + (-4)^2 = 3 + 16 = 19$$\n\nc) Ta thực hiện phép tính trong ngoặc trước:\n$$\\frac{1}{2} + \\frac{1}{6} = \\frac{3}{6} + \\frac{1}{6} = \\frac{4}{6} = \\frac{2}{3}$$\nDo đó:\n$$\\left(\\frac{1}{2} + \\frac{1}{6}\\right)^2 - \\left|-\\frac{4}{9}\\right| = \\left(\\frac{2}{3}\\right)^2 - \\frac{4}{9} = \\frac{4}{9} - \\frac{4}{9} = 0$$",
           "steps": [
             {
-              "page_index": 0,
-              "label": "+0,50đ",
+              "label": "+0.50đ",
               "ok": true,
               "kind": "correct",
-              "student_text": "a) Đúng $\\frac{1}{5}$",
-              "note": "Làm đúng trọn vẹn (+0,50đ)."
+              "student_text": "Ý a: Tính hợp lý phân số",
+              "note": "23a đúng (+0,50đ - kết quả 1/5)"
             },
             {
-              "page_index": 0,
-              "label": "+0,50đ",
+              "label": "+0.50đ",
               "ok": true,
               "kind": "correct",
-              "student_text": "b) Đúng 19",
-              "note": "Làm đúng trọn vẹn (+0,50đ)."
+              "student_text": "Ý b: Khai căn và lũy thừa",
+              "note": "23b đúng 19 (+0,50đ)"
             },
             {
-              "page_index": 0,
-              "label": "+0,50đ",
+              "label": "+0.25đ",
               "ok": true,
-              "kind": "correct",
-              "student_text": "c) Đúng 0",
-              "note": "Làm đúng trọn vẹn (+0,50đ)."
+              "kind": "part",
+              "student_text": "Ý c: Lũy thừa và giá trị tuyệt đối",
+              "note": "23c đúng biến đổi trong ngoặc (+0,25đ)"
             }
-          ]
+          ],
+          "sub_boxes": {
+            "c": {
+              "page_index": 0,
+              "x": 0.0514,
+              "y": 0.8495,
+              "w": 0.5631,
+              "h": 0.0731,
+              "thumbnail": "data:image/jpeg;base64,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"
+            }
+          },
+          "teacher_note": "23a đúng (+0,50đ - kết quả 1/5). 23b đúng 19 (+0,50đ). 23c đúng biến đổi trong ngoặc (+0,25đ)."
         },
         {
           "question_no": "Câu 24",
@@ -4306,7 +4314,7 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A9/010_Bai_010_T1_134322_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_010_omr.jpg",
-      "score": 6.75,
+      "score": 6.5,
       "original_score": 6.75,
       "audited_score": 6.75,
       "score_delta": 0.0,
