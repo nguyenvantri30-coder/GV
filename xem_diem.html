@@ -1643,6 +1643,9 @@
         </div>
       </div>
 
+      <!-- HUY HIỆU KIỂM ĐỊNH SƯ PHẠM CỦA GIÁO VIÊN -->
+      <div id="resAuditBadgeBox" style="margin-bottom: 16px; display: none;"></div>
+
       <!-- TỔNG HỢP ĐIỂM THÀNH PHẦN -->
       <div class="stats-bar">
         <div class="stat-pill">
@@ -2556,6 +2559,52 @@
       // Nhận xét giáo viên
       const cmt = st.summary_comment || "Làm bài tốt, cần chú ý kiểm tra lại các câu sai.";
       document.getElementById("resCommentText").textContent = cmt;
+
+      // Cập nhật huy hiệu kiểm định sư phạm
+      const auditBox = document.getElementById("resAuditBadgeBox");
+      if (auditBox) {
+        const auditStatus = st.audit_status || (st.audit_tabs && st.audit_tabs.verified ? "verified" : "");
+        const tabs = st.audit_tabs || {};
+        if (auditStatus === "verified" || (tabs.name && tabs.omr && tabs.hw && tabs.essay)) {
+          auditBox.style.display = "block";
+          auditBox.innerHTML = `
+            <div style="background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%); border: 1.5px solid #86efac; border-radius: 12px; padding: 12px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; box-shadow: 0 2px 8px rgba(16,185,129,0.08); flex-wrap: wrap;">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <span style="font-size: 24px;">🛡️</span>
+                <div>
+                  <div style="font-weight: 700; color: #166534; font-size: 14.5px;">Bài thi đã được Giáo viên kiểm định & phê duyệt chính thức</div>
+                  <div style="font-size: 12px; color: #15803d; margin-top: 2px;">Điểm số và bài làm đã được đối soát từng nét bút tích, đảm bảo chuẩn xác tuyệt đối.</div>
+                </div>
+              </div>
+              <div style="display: flex; gap: 6px; font-size: 11.5px; font-weight: 600;">
+                <span style="background: #bbf7d0; color: #14532d; padding: 3px 8px; border-radius: 6px;">✓ Họ tên</span>
+                <span style="background: #bbf7d0; color: #14532d; padding: 3px 8px; border-radius: 6px;">✓ OMR</span>
+                <span style="background: #bbf7d0; color: #14532d; padding: 3px 8px; border-radius: 6px;">✓ Trả lời ngắn</span>
+                <span style="background: #bbf7d0; color: #14532d; padding: 3px 8px; border-radius: 6px;">✓ Tự luận</span>
+              </div>
+            </div>`;
+        } else if (auditStatus === "partial" || tabs.name || tabs.omr || tabs.hw || tabs.essay) {
+          const verifiedParts = [];
+          if (tabs.name) verifiedParts.push("Họ tên");
+          if (tabs.omr) verifiedParts.push("OMR");
+          if (tabs.hw) verifiedParts.push("Trả lời ngắn");
+          if (tabs.essay) verifiedParts.push("Tự luận");
+          auditBox.style.display = "block";
+          auditBox.innerHTML = `
+            <div style="background: #fffbeb; border: 1.5px solid #fde68a; border-radius: 12px; padding: 12px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; box-shadow: 0 2px 8px rgba(245,158,11,0.06); flex-wrap: wrap;">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <span style="font-size: 22px;">⏳</span>
+                <div>
+                  <div style="font-weight: 700; color: #92400e; font-size: 14px;">Bài thi đang trong tiến trình đối soát sư phạm của Giáo viên</div>
+                  <div style="font-size: 12px; color: #b45309; margin-top: 2px;">Đã hoàn thành kiểm tra: <b>${verifiedParts.join(" • ")}</b></div>
+                </div>
+              </div>
+              <span style="font-size: 11.5px; font-weight: 600; background: #fef3c7; color: #92400e; padding: 4px 10px; border-radius: 8px;">Đang cập nhật</span>
+            </div>`;
+        } else {
+          auditBox.style.display = "none";
+        }
+      }
 
       // Render lưới trắc nghiệm (Phần I & II)
       renderOmrGrid(mcq, st);

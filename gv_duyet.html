@@ -1332,8 +1332,9 @@
     </div>
 
     <div class="header-right">
+      <span id="autoSaveIndicator" style="display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:600; padding:5px 12px; border-radius:14px; background:rgba(30,41,59,0.85); color:#38bdf8; border:1px solid rgba(56,189,248,0.25);" title="Trạng thái tự động ghi nhận đĩa cứng">☁️ Đã đồng bộ đĩa</span>
       <button class="btn btn-dark" onclick="showHelpModal()" title="Xem phím tắt">⌨️ Trợ giúp</button>
-      <button class="btn btn-primary" onclick="saveVerifiedData()">💾 Lưu</button>
+      <button class="btn btn-primary" onclick="saveVerifiedData()" title="Lưu toàn bộ tình trạng và tiến độ duyệt hiện tại xuống đĩa cứng">💾 Lưu</button>
       <button class="btn btn-success" id="btnAuditCurrentTab" onclick="markCurrentTabVerified()" title="Duyệt riêng phần đang mở và chuyển sang học sinh tiếp theo (Phím Space)">☑️ Duyệt Tab (Space)</button>
       <button class="btn btn-outline-success" id="btnAuditAll" onclick="markCurrentStudentAllVerified()" title="Duyệt trọn vẹn cả bài (tất cả các phần) cho học sinh này (Phím Shift + Space)">🌟 Duyệt Cả Bài</button>
     </div>
@@ -3367,6 +3368,7 @@
       studentAuditStatus[sKey] = rec;
 
       saveLocalAuditCache();
+      triggerAutoSaveAudit(false);
       showToast(`✅ Đã duyệt ${tabLabel}: ${st.student_name}!`);
 
       renderStudentDropdownItem(currentStudentIndex);
@@ -3404,7 +3406,8 @@
       studentAuditStatus[sKey] = rec;
 
       saveLocalAuditCache();
-      showToast(`🌟 Đã duyệt toàn bài (cả 3 phần): ${st.student_name}!`);
+      triggerAutoSaveAudit(false);
+      showToast(`🌟 Đã duyệt toàn bài (tất cả các phần): ${st.student_name}!`);
 
       renderStudentDropdownItem(currentStudentIndex);
       updateAuditUI();
@@ -3446,15 +3449,86 @@
       }
     }
 
+    let autoSaveTimeout = null;
+    let isAutoSaving = false;
+
+    async function triggerAutoSaveAudit(immediate = false) {
+      if (!currentExamConfig || !allExamData || !serverOnline) return;
+
+      const indicator = document.getElementById("autoSaveIndicator");
+      if (indicator) {
+        indicator.innerHTML = `⏳ Đang ghi đĩa...`;
+        indicator.style.color = "#fbbf24";
+        indicator.style.borderColor = "rgba(251,191,36,0.3)";
+      }
+
+      const doSave = async () => {
+        if (isAutoSaving) return;
+        isAutoSaving = true;
+        try {
+          // Đồng bộ audit_tabs và audit_status vào allExamData.students
+          (allExamData.students || []).forEach(s => {
+            const r = getStudentAuditRecord(s);
+            s.audit_tabs = { ...r };
+            s.audit_status = isStudentFullyVerified(s) ? "verified" : (r.name || r.omr || r.hw || r.essay ? "partial" : "pending");
+            if (r.last_updated) s.verified_at = r.last_updated;
+          });
+
+          const payload = {
+            data_file: currentExamConfig.data_file,
+            students: allExamData.students,
+            audit_log: teacherAuditLog
+          };
+          const res = await fetch("/api/save_verified_data", {
+            method: "POST",
+            headers: { "Content-Type": "application/json; charset=utf-8" },
+            body: JSON.stringify(payload)
+          });
+          const ret = await res.json();
+          if (ret.ok) {
+            const now = new Date();
+            const timeStr = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}:${String(now.getSeconds()).padStart(2, '0')}`;
+            if (indicator) {
+              indicator.innerHTML = `☁️ Đã lưu đĩa (${timeStr})`;
+              indicator.style.color = "#34d399";
+              indicator.style.borderColor = "rgba(52,211,153,0.3)";
+            }
+          }
+        } catch (err) {
+          console.error("AutoSave Error:", err);
+          if (indicator) {
+            indicator.innerHTML = `⚠️ Lỗi ghi đĩa`;
+            indicator.style.color = "#f87171";
+            indicator.style.borderColor = "rgba(248,113,113,0.3)";
+          }
+        } finally {
+          isAutoSaving = false;
+        }
+      };
+
+      if (autoSaveTimeout) clearTimeout(autoSaveTimeout);
+      if (immediate) {
+        await doSave();
+      } else {
+        autoSaveTimeout = setTimeout(doSave, 350);
+      }
+    }
+
     async function saveVerifiedData() {
       if (!currentExamConfig || !allExamData) return;
-      showToast("💾 Đang lưu dữ liệu chuẩn...");
+      showToast("💾 Đang ghi nhận toàn bộ tiến độ xuống đĩa cứng...");
 
-      // Gắn thông tin audit_tabs và audit_status vào từng học sinh trước khi lưu
+      let fullCount = 0, partialCount = 0, pendingCount = 0;
       (allExamData.students || []).forEach(s => {
         const r = getStudentAuditRecord(s);
-        s.audit_tabs = r;
-        s.audit_status = isStudentFullyVerified(s) ? "verified" : (r.name || r.omr || r.hw || r.essay ? "partial" : "pending");
+        s.audit_tabs = { ...r };
+        const isFull = isStudentFullyVerified(s);
+        s.audit_status = isFull ? "verified" : (r.name || r.omr || r.hw || r.essay ? "partial" : "pending");
+        if (r.last_updated) s.verified_at = r.last_updated;
+
+        if (isFull) fullCount++;
+        else if (r.name || r.omr || r.hw || r.essay) partialCount++;
+        else pendingCount++;
       });
 
       if (serverOnline) {
@@ -3471,11 +3545,21 @@
           });
           const ret = await res.json();
           if (ret.ok) {
-            showToast("🎉 " + ret.message);
             saveLocalAuditCache();
+            const now = new Date();
+            const timeStr = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}:${String(now.getSeconds()).padStart(2, '0')}`;
+            const indicator = document.getElementById("autoSaveIndicator");
+            if (indicator) {
+              indicator.innerHTML = `☁️ Đã lưu đĩa (${timeStr})`;
+              indicator.style.color = "#34d399";
+              indicator.style.borderColor = "rgba(52,211,153,0.3)";
+            }
+            showToast(`💾 ĐÃ LƯU ĐĨA THÀNH CÔNG! (${fullCount} hoàn tất, ${partialCount} đang duyệt, ${pendingCount} chưa duyệt). Hôm sau mở ra Thầy duyệt tiếp được ngay!`);
             return;
           }
-        } catch (e) {}
+        } catch (e) {
+          console.error("Save error:", e);
+        }
       }
 
       // Fallback tải file JSON
@@ -3489,6 +3573,13 @@
       a.remove();
       showToast("📥 Đã tải file JSON đã duyệt về máy!");
     }
+
+    window.addEventListener("beforeunload", () => {
+      if (autoSaveTimeout) {
+        clearTimeout(autoSaveTimeout);
+        triggerAutoSaveAudit(true);
+      }
+    });
 
     /* =========================================================
        PHÍM TẮT & TIỆN ÍCH
