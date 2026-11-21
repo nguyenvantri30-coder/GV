@@ -271,8 +271,8 @@
             "max_score": 0.25,
             "score": 0.25,
             "student_text": "đô hữu tỉ cl ở -a",
-            "raw_student_text": "đô hữu tỉ cl ở -a",
-            "student_answer": "đô hữu tỉ cl ở -a",
+            "raw_student_text": "số hữu tỉ a là -a",
+            "student_answer": "số hữu tỉ a là -a",
             "official_key": "-a",
             "is_correct": true,
             "ok": true,
@@ -319,8 +319,8 @@
             "max_score": 0.25,
             "score": 0.25,
             "student_text": "2 (03)",
-            "raw_student_text": "2 (03)",
-            "student_answer": "2 (03)",
+            "raw_student_text": "= (03)",
+            "student_answer": "= (03)",
             "official_key": "03 (hoặc 3)",
             "is_correct": true,
             "ok": true,
@@ -333,7 +333,7 @@
             "question_no": "Câu 19",
             "prompt": "Làm tròn số $5,476...$ đến chữ số thập phân thứ hai.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "= 5.483",
             "raw_student_text": "= 5.483",
             "student_answer": "= 5.483",
@@ -349,7 +349,7 @@
             "question_no": "Câu 20",
             "prompt": "Tính căn bậc hai số học của $9$ (tính $\\sqrt{9}$).",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "-3",
             "raw_student_text": "-3",
             "student_answer": "-3",
@@ -367,8 +367,8 @@
             "max_score": 0.25,
             "score": 0,
             "student_text": "= 1,5",
-            "raw_student_text": "= 1,5",
-            "student_answer": "= 1,5",
+            "raw_student_text": "= 15",
+            "student_answer": "= 15",
             "official_key": "6 cm (hoặc 6)",
             "is_correct": false,
             "ok": false,
@@ -407,19 +407,35 @@
             {
               "label": "+0,50đ",
               "ok": true,
-              "note": "a) Đúng 1/5 (+0,50đ)."
+              "kind": "correct",
+              "student_text": "a) Nhóm và rút gọn ra 1/7 + 2/35 = 1/5",
+              "note": "23a đúng (+0,50đ)"
             },
             {
               "label": "+0,25đ",
               "ok": true,
-              "note": "b) Khai căn đúng √9=3; nhầm (-4)^2=-16 ra -13 (+0,25đ)."
+              "kind": "correct",
+              "student_text": "b) Khai căn đúng √9 = 3; nhầm (-4)^2 = -16 dẫn đến kết quả -13",
+              "note": "23b đúng khai căn (+0,25đ), sai lũy thừa"
             },
             {
               "label": "0,00đ",
               "ok": false,
-              "note": "c) Chưa làm hoàn thiện câu c."
+              "kind": "missing",
+              "student_text": "c) Chưa làm hoàn thiện",
+              "note": "23c bỏ trống (0,00đ)"
             }
-          ]
+          ],
+          "crop_box": {
+            "page_index": 0,
+            "x": 0.0402,
+            "y": 0.6757,
+            "w": 0.288,
+            "h": 0.2505
+          },
+          "raw_student_text": "a) \\frac{1}{5} \\cdot \\frac{15}{21} + \\frac{1}{5} \\cdot \\frac{6}{21} = \\left(\\frac{1}{5} \\cdot \\frac{15}{21}\\right) + \\left(\\frac{1}{5} \\cdot \\frac{6}{21}\\right) = \\frac{1}{7} + \\frac{2}{35} = \\frac{1}{5}; b) \\sqrt{9} + (-4)^2 = 3 + (-16) = -13; c) (1/2 + 1/6)^2 - ... (Chưa làm)",
+          "teacher_note": "23a tính đúng (+0,50đ). 23b khai căn đúng √9=3 (+0,25đ), sai (-4)^2 ra -13. 23c bỏ trống.",
+          "teacher_hint": "Thầy đã quét vùng 23a. AI đối soát cả 3 ý: 23a đúng 1/5 (+0,50đ), 23b đúng khai căn (+0,25đ), 23c chưa làm -> 0,75đ."
         },
         {
           "question_no": "Câu 24",
@@ -457,12 +473,20 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_001_omr.jpg",
       "score": 6.0,
-      "audit_status": "adjusted_vision",
-      "verified_at": "2026-11-17T16:58:27.172Z",
+      "audit_status": "verified",
+      "verified_at": "2026-11-21T03:56:50.155Z",
       "original_score": 6.5,
-      "audited_score": 6.0,
+      "audited_score": 6,
       "score_delta": -0.5,
-      "audit_reason": "OMR (P1: 2,50đ; P2: 1,50đ) và Tự luận (C23: 0,75đ [a: 0,50; b: 0,25 ra -13; c: 0,00 chép nhầm |-9/4| và sai lũy thừa/GTTĐ]; C24: 0,00đ [130°]; C25: 0,00đ) chuẩn xác. Điều chỉnh Phần III trừ 0,50đ ở C19 (= 5.483) và C20 (-3): 6,50đ -> 6,00đ."
+      "audit_reason": "OMR (P1: 2,50đ; P2: 1,50đ) và Tự luận (C23: 0,75đ [a: 0,50; b: 0,25 ra -13; c: 0,00 chép nhầm |-9/4| và sai lũy thừa/GTTĐ]; C24: 0,00đ [130°]; C25: 0,00đ) chuẩn xác. Điều chỉnh Phần III trừ 0,50đ ở C19 (= 5.483) và C20 (-3): 6,50đ -> 6,00đ.",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true,
+        "last_updated": "2026-11-21T03:56:50.155Z"
+      }
     },
     {
       "submission_id": "hs_002",
@@ -478,16 +502,16 @@
         0
       ],
       "max_score": 10,
-      "total_score": 10.0,
-      "essay_score": 3.0,
+      "total_score": 10,
+      "essay_score": 3,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
-        "total_score": 7.0,
+        "p1_score": 3,
+        "p2_score": 2,
+        "p3_score": 2,
+        "total_score": 7,
         "max_score": 7,
         "bubbles": [
           {
@@ -872,12 +896,21 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A9/002_Bai_002_T2_133838_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_002_omr.jpg",
-      "score": 10.0,
-      "audit_status": "adjusted_vision",
+      "score": 10,
+      "audit_status": "verified",
       "original_score": 9.75,
-      "audited_score": 10.0,
+      "audited_score": 10,
       "score_delta": 0.25,
-      "audit_reason": "Bài làm xuất sắc tuyệt đối! OMR (P1: 3,00đ; P2: 2,00đ) và Tự luận (C23: 1,50đ; C24: 1,00đ; C25: 0,50đ chứng minh 2A = 1 - 1/3^2026 => A = 1/2 - (1/3^2026)/2 < 1/2 chặt chẽ) đều đúng 100%. Trả lại 0,25đ ở C15 ('-a'): 9,75đ -> 10,00đ."
+      "audit_reason": "Bài làm xuất sắc tuyệt đối! OMR (P1: 3,00đ; P2: 2,00đ) và Tự luận (C23: 1,50đ; C24: 1,00đ; C25: 0,50đ chứng minh 2A = 1 - 1/3^2026 => A = 1/2 - (1/3^2026)/2 < 1/2 chặt chẽ) đều đúng 100%. Trả lại 0,25đ ở C15 ('-a'): 9,75đ -> 10,00đ.",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true,
+        "last_updated": "2026-11-21T03:56:51.907Z"
+      },
+      "verified_at": "2026-11-21T03:56:51.907Z"
     },
     {
       "submission_id": "hs_003",
@@ -899,8 +932,8 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
+        "p1_score": 3,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.75,
         "max_score": 7,
@@ -1292,7 +1325,14 @@
       "audited_score": 9.25,
       "score_delta": 0.5,
       "audit_reason": "OMR (P1: 3,00đ; P2: 2,00đ) và Tự luận (C23: 1,50đ; C24: 1,00đ; C25: 0,00đ bỏ trống) chuẩn xác. Trả lại 0,50đ Phần III bị chấm oan ở C15 ('-a') và C22 ('2'): 8,75đ -> 9,25đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_004",
@@ -1627,7 +1667,7 @@
             "question_no": "Câu 22",
             "prompt": "Giá trị tuyệt đối của số (-2) là bằng bao nhiêu?",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "-2",
             "raw_student_text": "-2",
             "student_answer": "-2",
@@ -1707,7 +1747,14 @@
       "audited_score": 7.25,
       "score_delta": -0.25,
       "audit_reason": "OMR (P1: 2,50đ; P2: 1,75đ) và Tự luận (C23: 1,50đ làm tắt câu c '4/9 - 4/9 = 0' đúng bản chất; C24: 0,00đ ghi 90°; C25: 0,00đ) chuẩn xác. Điều chỉnh trừ 0,25đ ở C22 ('-2'): 7,50đ -> 7,25đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_005",
@@ -1724,7 +1771,7 @@
       ],
       "max_score": 10,
       "total_score": 3.75,
-      "essay_score": 1.0,
+      "essay_score": 1,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
@@ -2124,7 +2171,14 @@
       "audited_score": 3.75,
       "score_delta": -0.5,
       "audit_reason": "OMR (P1: 0,50đ; P2: 1,50đ) và Phần III (0,75đ) khớp ảnh gốc. Điều chỉnh Tự luận giảm 0,50đ do thiên kiến đáp số ở bản cũ: C23c sai hoàn toàn (0,25đ -> 0,00đ) và C24a chỉ ghi trơ '100°' không lập luận/phép tính (0,50đ -> 0,25đ). Tổng: 4,25đ -> 3,75đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_006",
@@ -2149,7 +2203,7 @@
         "p1_score": 0.5,
         "p2_score": 1.75,
         "p3_score": 0.75,
-        "total_score": 3.0,
+        "total_score": 3,
         "max_score": 7,
         "bubbles": [
           {
@@ -2541,7 +2595,14 @@
       "audited_score": 3.75,
       "score_delta": -0.75,
       "audit_reason": "OMR (P1: 0,50đ; P2: 1,75đ) và Phần III (0,75đ) khớp ảnh gốc. Điều chỉnh Tự luận giảm 0,75đ do bản cũ chấm quá lỏng và ảo giác: C23b ra 13 vẫn cho 0,50đ (sửa 0,25đ), C23c sai hoàn toàn vẫn cho 0,25đ (sửa 0,00đ), C24a chỉ ghi 'Số góc đo được là: 100°' không lập luận (sửa 0,25đ). Tổng: 4,50đ -> 3,75đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_007",
@@ -2984,11 +3045,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_007_omr.jpg",
       "score": 3.5,
-      "original_score": 4.0,
+      "original_score": 4,
       "audited_score": 3.5,
       "score_delta": -0.5,
       "audit_reason": "OMR (P1: 0,50đ; P2: 1,50đ) và Phần III (0,75đ) chuẩn xác. Phát hiện ảo giác đáp số nghiêm trọng ở bản cũ phần Tự luận: C23b HS viết '= 13' bị đọc nhầm thành 19 (0,50đ -> 0,25đ) và C24a HS chỉ viết 'số góc đo đc là 100°' không lập luận (0,50đ -> 0,25đ). Tổng: 4,00đ -> 3,50đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_008",
@@ -3010,7 +3078,7 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 1.0,
+        "p1_score": 1,
         "p2_score": 1.25,
         "p3_score": 1.5,
         "total_score": 3.75,
@@ -3422,8 +3490,17 @@
       "score": 5.25,
       "original_score": 5.25,
       "audited_score": 5.25,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:57:24.080Z"
+      },
+      "verified_at": "2026-11-21T02:57:24.080Z"
     },
     {
       "submission_id": "hs_009",
@@ -3445,8 +3522,8 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 2.0,
-        "p2_score": 2.0,
+        "p1_score": 2,
+        "p2_score": 2,
         "p3_score": 1.5,
         "total_score": 5.5,
         "max_score": 7,
@@ -3866,8 +3943,17 @@
       "score": 5.75,
       "original_score": 5.75,
       "audited_score": 5.75,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:57:27.742Z"
+      },
+      "verified_at": "2026-11-21T02:57:27.742Z"
     },
     {
       "submission_id": "hs_010",
@@ -4122,7 +4208,7 @@
             "question_no": "Câu 17",
             "prompt": "Tìm $x$ biết $x + 7,25 = 15,75$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "-8,5",
             "raw_student_text": "-8,5",
             "student_answer": "-8,5",
@@ -4301,9 +4387,16 @@
       "score": 6.75,
       "original_score": 6.75,
       "audited_score": 6.75,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "audit_reason": "OMR (P1: 2,50đ; P2: 1,50đ) và Tự luận (C23: 1,50đ đúng cả a, b, c làm tắt '4/9 - 4/9 = 0'; C24, C25 bỏ trống: 0,00đ) chuẩn xác. Điều chỉnh 2 lỗi Phần III triệt tiêu nhau: trả lại +0,25đ C15 ('là -a') và trừ -0,25đ C17 ('-8,5'). Tổng điểm giữ nguyên 6,75đ nhưng đã sửa chi tiết câu đúng/sai.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_011",
@@ -4319,16 +4412,16 @@
         0
       ],
       "max_score": 10,
-      "total_score": 6.0,
-      "essay_score": 1.0,
+      "total_score": 6,
+      "essay_score": 1,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
+        "p1_score": 3,
         "p2_score": 1.25,
         "p3_score": 0.75,
-        "total_score": 5.0,
+        "total_score": 5,
         "max_score": 7,
         "bubbles": [
           {
@@ -4743,11 +4836,20 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A9/011_Bai_011_T2_134406_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_011_omr.jpg",
-      "score": 6.0,
-      "original_score": 6.0,
-      "audited_score": 6.0,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score": 6,
+      "original_score": 6,
+      "audited_score": 6,
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:57:31.740Z"
+      },
+      "verified_at": "2026-11-21T02:57:31.740Z"
     },
     {
       "submission_id": "hs_012",
@@ -4763,14 +4865,14 @@
         0
       ],
       "max_score": 10,
-      "total_score": 9.0,
+      "total_score": 9,
       "essay_score": 2.25,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
+        "p1_score": 3,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.75,
         "max_score": 7,
@@ -5187,12 +5289,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A9/012_Bai_012_T1_134429_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_012_omr.jpg",
-      "score": 9.0,
+      "score": 9,
       "original_score": 8.75,
-      "audited_score": 9.0,
+      "audited_score": 9,
       "score_delta": 0.25,
       "audit_reason": "OMR P1 (3,0đ), P2 (2,0đ) và P3 (1,75đ, sai C19: 5,49) chuẩn xác. Điều chỉnh tăng +0,25đ Câu 23c do HS đã tính đúng (1/2+1/6)^2 = 4/9 trước khi nhầm dấu trị tuyệt đối ra 8/9. Tổng điểm: 8,75 -> 9,00.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_013",
@@ -5633,11 +5742,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_013_omr.jpg",
       "score": 7.25,
-      "original_score": 7.0,
+      "original_score": 7,
       "audited_score": 7.25,
       "score_delta": 0.25,
       "audit_reason": "OMR P1 (2,5đ), P2 (1,75đ) chuẩn xác. P3 sửa C15 'là âm A' (+0,25đ do OCR cũ đọc nhầm 'là âm t'). Tự luận giữ nguyên 1,5đ (Câu 23a,b đúng 1,0đ; Câu 24a đúng 100° đạt 0,5đ, 24b nhầm góc yAC và ABC nên 0đ). Tổng điểm: 7,00 -> 7,25.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_014",
@@ -5654,13 +5770,13 @@
       ],
       "max_score": 10,
       "total_score": 7.75,
-      "essay_score": 2.0,
+      "essay_score": 2,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 2.0,
-        "p2_score": 2.0,
+        "p1_score": 2,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 5.75,
         "max_score": 7,
@@ -6080,8 +6196,17 @@
       "score": 7.75,
       "original_score": 7.75,
       "audited_score": 7.75,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:57:40.754Z"
+      },
+      "verified_at": "2026-11-21T02:57:40.754Z"
     },
     {
       "submission_id": "hs_015",
@@ -6105,8 +6230,8 @@
         "page_index": 0,
         "p1_score": 1.25,
         "p2_score": 1.75,
-        "p3_score": 1.0,
-        "total_score": 4.0,
+        "p3_score": 1,
+        "total_score": 4,
         "max_score": 7,
         "bubbles": [
           {
@@ -6368,7 +6493,7 @@
             "question_no": "Câu 19",
             "prompt": "Làm tròn số $5,476...$ đến chữ số thập phân thứ hai.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "5,482",
             "raw_student_text": "5,482",
             "student_answer": "5,482",
@@ -6460,7 +6585,7 @@
         {
           "question_no": "Câu 24",
           "max_score": 1,
-          "score": 0.0,
+          "score": 0,
           "steps": [
             {
               "label": "0,00đ",
@@ -6494,11 +6619,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_015_omr.jpg",
       "score": 4.25,
-      "original_score": 5.0,
+      "original_score": 5,
       "audited_score": 4.25,
       "score_delta": -0.75,
       "audit_reason": "OMR P1 (1,25đ) và P2 (1,75đ) chuẩn. P3 bù trừ hai lỗi: sửa C17 '8,5' (+0,25đ) và trừ C19 '5,482' (-0,25đ) -> P3 giữ 1,0đ. Tự luận điều chỉnh mạnh theo ảnh gốc: Câu 23 từ 0,5đ -> 0,25đ (23a=0, 23b=0 do viết √3+(-16)=-19, 23c=+0,25đ đúng 4/9); Câu 24 từ 0,5đ -> 0,0đ (T2 viết vô nghĩa). Tổng điểm: 5,00 -> 4,25.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_016",
@@ -6877,7 +7009,7 @@
         {
           "question_no": "Câu 24",
           "max_score": 1,
-          "score": 0.0,
+          "score": 0,
           "steps": [
             {
               "label": "0,00đ",
@@ -6915,7 +7047,14 @@
       "audited_score": 6.75,
       "score_delta": -0.5,
       "audit_reason": "OMR P1 (2,25đ), P2 (1,75đ) và P3 (1,5đ) chuẩn xác. Tự luận điều chỉnh trừ 0,5đ: Câu 23c thực tế ra 8,9 (không phải 0) nên giảm 0,5 -> 0,25đ; Câu 24b không nêu tên góc và không kết luận Ax//BC nên giảm 0,25 -> 0,0đ. Tổng điểm: 7,25 -> 6,75.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_017",
@@ -6938,7 +7077,7 @@
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.75,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.5,
         "total_score": 6.25,
         "max_score": 7,
@@ -7358,8 +7497,17 @@
       "score": 7.75,
       "original_score": 7.75,
       "audited_score": 7.75,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:58:32.438Z"
+      },
+      "verified_at": "2026-11-21T02:58:32.438Z"
     },
     {
       "submission_id": "hs_018",
@@ -7803,9 +7951,16 @@
       "score": 6.5,
       "original_score": 6.5,
       "audited_score": 6.5,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "audit_reason": "OMR P1 (2,5đ) và P2 (1,75đ) chuẩn. Điều chỉnh bù trừ hai thành phần: P3 tăng +0,25đ C17 do HS viết đúng '8,5' (OCR nhầm 8,9); Tự luận giảm -0,25đ Câu 23c do HS viết lộn ngược '(3/2)^2' rồi chép sang '4/9 + 4/9 = 9,8' sai hoàn toàn logic. Tổng điểm không đổi: 6,50 -> 6,50 (ADJUSTED thành phần).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_019",
@@ -7828,9 +7983,9 @@
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.5,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.5,
-        "total_score": 6.0,
+        "total_score": 6,
         "max_score": 7,
         "bubbles": [
           {
@@ -8250,7 +8405,14 @@
       "audited_score": 6.75,
       "score_delta": 0.25,
       "audit_reason": "OMR P1 (2,5đ), P2 (2,0đ) chuẩn. P3 sửa C22 '(-2) = 2' từ 0đ -> +0,25đ để công bằng với hs_018 (viết giống hệt nhau). Tự luận giữ nguyên 0,75đ (Câu 23a +0,5đ, 23b +0,25đ, 23c 0đ do viết lộn ngược (3/2)^2 ra 98; Câu 24 T2 ghi 80° và thiếu lập luận nên 0đ; Câu 25 T2 bỏ trống). Tổng điểm: 6,50 -> 6,75.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_020",
@@ -8272,7 +8434,7 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 2.0,
+        "p1_score": 2,
         "p2_score": 1.75,
         "p3_score": 0.75,
         "total_score": 4.5,
@@ -8489,7 +8651,7 @@
             "question_no": "Câu 16",
             "prompt": "Tính giá trị của lũy thừa $5^0$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "=1",
             "raw_student_text": "=1",
             "student_answer": "=1",
@@ -8691,11 +8853,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_020_omr.jpg",
       "score": 5.75,
-      "original_score": 6.0,
+      "original_score": 6,
       "audited_score": 5.75,
       "score_delta": -0.25,
       "audit_reason": "OMR P1 (2,0đ) và P2 (1,75đ) chuẩn. P3 điều chỉnh trừ -0,25đ C16 do ảnh gốc HS viết '-1' (không phải '=1'). Tự luận giữ nguyên 1,25đ (Câu 23a,b đúng 1,0đ; 23c chép nhầm 1/6 thành 1/2 viết (1/2+1/2)^2=4/9 rồi 4/9-4/9=0 nên giữ +0,25đ; Câu 24 sai hoàn toàn 0đ; Câu 25 bỏ trống). Tổng điểm: 6,00 -> 5,75.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_021",
@@ -9140,7 +9309,14 @@
       "audited_score": 6.75,
       "score_delta": 0.25,
       "audit_reason": "OMR P1 (2,75đ) và P2 (1,25đ) chuẩn. P3 sửa C15 'là số -a' (+0,25đ do OCR cũ đọc nhầm). Tự luận giữ nguyên 1,5đ (Câu 23 trọn 1,5đ; Câu 24a ghi 70, 24b sai lập luận nên 0đ; Câu 25 biến đổi sai và kết luận A lớn hơn 1/2 nên 0đ). Tổng điểm: 6,50 -> 6,75.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_022",
@@ -9156,15 +9332,15 @@
         0
       ],
       "max_score": 10,
-      "total_score": 9.0,
+      "total_score": 9,
       "essay_score": 2.5,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.5,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
+        "p2_score": 2,
+        "p3_score": 2,
         "total_score": 6.5,
         "max_score": 7,
         "bubbles": [
@@ -9557,7 +9733,7 @@
         },
         {
           "question_no": "Câu 25",
-          "score": 0.0,
+          "score": 0,
           "max_score": 0.5,
           "is_skipped": false,
           "raw_student_text": "Cho $A = \\frac{1}{3} + \\frac{1}{3^2} + \\frac{1}{3^3} + \\dots + \\frac{1}{3^{2025}} + \\frac{1}{3^{2026}}$\n$3A = 1 + \\frac{1}{3^1} + \\frac{1}{3^2} + \\dots + \\frac{1}{3^{2025}} + \\frac{1}{3^{2026}}$\n$3 - A = 1 - \\frac{1}{3^{2024}} + \\frac{1}{3^{2025}}$\n$2A =$\n$2 - A =$\n$A =$",
@@ -9581,12 +9757,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A9/022_Bai_022_T2_135004_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_022_omr.jpg",
-      "score": 9.0,
-      "original_score": 9.0,
-      "audited_score": 9.0,
-      "score_delta": 0.0,
+      "score": 9,
+      "original_score": 9,
+      "audited_score": 9,
+      "score_delta": 0,
       "audit_reason": "OMR P1 (2,5đ, bỏ trống C4, sai C12) và P2 (2,0đ) chuẩn. Điều chỉnh bù trừ hai thành phần: P3 tăng +0,25đ C18 do HS viết rõ '3' (OCR nhầm '2') -> P3 đạt 2,0đ; Tự luận giảm -0,25đ Câu 25 (0,25 -> 0,0đ) do nhân 3A sai đuôi, trừ sai '3-A' và bỏ trống 2A, không đủ điều kiện cấp điểm bước hay điểm ý tưởng. Tổng điểm không đổi: 9,00 -> 9,00 (ADJUSTED thành phần).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_023",
@@ -9603,14 +9786,14 @@
       ],
       "max_score": 10,
       "total_score": 2.25,
-      "essay_score": 0.0,
+      "essay_score": 0,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 1.25,
-        "p2_score": 1.0,
-        "p3_score": 0.0,
+        "p2_score": 1,
+        "p3_score": 0,
         "total_score": 2.25,
         "max_score": 7,
         "bubbles": [
@@ -10029,8 +10212,17 @@
       "score": 2.25,
       "original_score": 2.25,
       "audited_score": 2.25,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:58:54.899Z"
+      },
+      "verified_at": "2026-11-21T02:58:54.899Z"
     },
     {
       "submission_id": "hs_024",
@@ -10437,8 +10629,17 @@
       "score": 7.25,
       "original_score": 7.25,
       "audited_score": 7.25,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:58:56.540Z"
+      },
+      "verified_at": "2026-11-21T02:58:56.540Z"
     },
     {
       "submission_id": "hs_025",
@@ -10461,9 +10662,9 @@
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.5,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.5,
-        "total_score": 6.0,
+        "total_score": 6,
         "max_score": 7,
         "bubbles": [
           {
@@ -10871,11 +11072,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_025_omr.jpg",
       "score": 7.25,
-      "original_score": 7.0,
+      "original_score": 7,
       "audited_score": 7.25,
       "score_delta": 0.25,
       "audit_reason": "Điều chỉnh +0,25đ ở C18 (ảnh gốc ghi rõ '(03)', trước đọc nhầm 'C,O3'). P1 2,5đ, P2 2,0đ, P3 1,5đ (sai C19=5,47 và C22=-2), Tự luận 1,25đ (C23a thiếu thừa số 1/5 ở hạng tử 2 ra 3/7 -> 0,25đ; C23b=19 tắt đúng -> 0,5đ; C23c phần không gạch =0 -> 0,5đ; C24-C25 gạch bỏ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_026",
@@ -10892,13 +11100,13 @@
       ],
       "max_score": 10,
       "total_score": 7.5,
-      "essay_score": 2.0,
+      "essay_score": 2,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 2.0,
-        "p2_score": 2.0,
+        "p1_score": 2,
+        "p2_score": 2,
         "p3_score": 1.5,
         "total_score": 5.5,
         "max_score": 7,
@@ -11286,11 +11494,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_026_omr.jpg",
       "score": 7.5,
-      "original_score": 7.0,
+      "original_score": 7,
       "audited_score": 7.5,
       "score_delta": 0.5,
       "audit_reason": "Điều chỉnh +0,50đ ở Phần III: C18 ghi rõ '(03)' (+0,25đ) và C21 ghi rõ '6' (+0,25đ). P1 2,0đ, P2 2,0đ, P3 1,5đ (sai C19=5,47 và C22=-2), Tự luận 2,0đ (C23 đúng cả 3 ý 1,5đ; C24a phần sửa đúng 100° -> 0,5đ; C24b lập luận mơ hồ không tính góc phân giác; C25 bỏ trống).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_027",
@@ -11577,7 +11792,7 @@
             "question_no": "Câu 19",
             "prompt": "Làm tròn số $5,476...$ đến chữ số thập phân thứ hai.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "5,47 (đã gạch 5,483)",
             "raw_student_text": "5,47 (đã gạch 5,483)",
             "student_answer": "5,47 (đã gạch 5,483)",
@@ -11733,9 +11948,16 @@
       "score": 7.5,
       "original_score": 7.5,
       "audited_score": 7.5,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "audit_reason": "Điều chỉnh bù trừ 2 lỗi Phần III (tổng giữ nguyên 7,5đ): C16 tăng 0->0,25đ vì ghi rõ '= 1'; C19 giảm 0,25->0đ vì đã gạch 5,483 và ghi đáp án cuối 5,47. P1 2,5đ, P2 1,75đ, P3 1,5đ, Tự luận 1,75đ (C23 trọn 1,5đ; C24 bản viết lại cuối trang tính 180-80=80° và 24b nhầm góc ABC -> 0đ; C25 có ý tưởng nhân 3A dịch số mũ và trừ A -> 0,25đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_028",
@@ -11751,7 +11973,7 @@
         0
       ],
       "max_score": 10,
-      "total_score": 8.0,
+      "total_score": 8,
       "essay_score": 2.5,
       "essay_max": 3,
       "mcq": {
@@ -11990,7 +12212,7 @@
             "question_no": "Câu 17",
             "prompt": "Tìm $x$ biết $x + 7,25 = 15,75$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "-8,5",
             "raw_student_text": "-8,5",
             "student_answer": "-8,5",
@@ -12175,12 +12397,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A9/028_Bai_028_T2_152707_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_028_omr.jpg",
-      "score": 8.0,
+      "score": 8,
       "original_score": 8.25,
-      "audited_score": 8.0,
+      "audited_score": 8,
       "score_delta": -0.25,
       "audit_reason": "Điều chỉnh -0,25đ ở C17 vì ảnh gốc ghi rõ '-8,5' (sai dấu âm, đáp án chuẩn là 8,5). P1 2,5đ (C11 tẩy B tô đậm D), P2 1,75đ, P3 1,25đ (sai C17=-8,5, C19=5,47, C22=-2), Tự luận 2,5đ (C23 đúng trọn 1,5đ; C24a=100° và C24b tính xAC=50° so le trong bằng ACB nên Ax//BC trọn 1,0đ; C25 bỏ trống).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_029",
@@ -12197,13 +12426,13 @@
       ],
       "max_score": 10,
       "total_score": 7.5,
-      "essay_score": 2.0,
+      "essay_score": 2,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 2.0,
-        "p2_score": 2.0,
+        "p1_score": 2,
+        "p2_score": 2,
         "p3_score": 1.5,
         "total_score": 5.5,
         "max_score": 7,
@@ -12625,7 +12854,14 @@
       "audited_score": 7.5,
       "score_delta": 0.25,
       "audit_reason": "Điều chỉnh +0,25đ ở C18 (ảnh gốc ghi '(0,3)', trước OCR lỗi thành 'C,O,2,??'). P1 2,0đ, P2 2,0đ, P3 1,5đ (sai C19=5,47 và C22=-2), Tự luận 2,0đ (C23 đúng trọn 1,5đ; C24a tính đúng 180°-80°=100° -> 0,5đ; C24b và C25 bỏ trống).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_030",
@@ -12641,15 +12877,15 @@
         0
       ],
       "max_score": 10,
-      "total_score": 5.0,
+      "total_score": 5,
       "essay_score": 1.25,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 2.0,
+        "p1_score": 2,
         "p2_score": 0.75,
-        "p3_score": 1.0,
+        "p3_score": 1,
         "total_score": 3.75,
         "max_score": 7,
         "bubbles": [
@@ -13065,12 +13301,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A9/030_Bai_030_T2_152802_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_030_omr.jpg",
-      "score": 5.0,
+      "score": 5,
       "original_score": 4.75,
-      "audited_score": 5.0,
+      "audited_score": 5,
       "score_delta": 0.25,
       "audit_reason": "Điều chỉnh +0,25đ ở C16 (ảnh gốc ghi rõ 'bằng [gạch bỏ] 1'). P1 2,0đ, P2 0,75đ, P3 1,0đ (đúng C16, C17, C18, C22; C15 ghi '-9' nét sổ thẳng giống số 9 ở C21, C19=5,483, C20=-3, C21=9cm đều sai), Tự luận 1,25đ (C23a=1/5, C23b=19, C23c đúng 4/9 nhưng sai phá trị tuyệt đối ra 8/9 -> 0,25đ; C24 và C25 sai).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_031",
@@ -13092,7 +13335,7 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 2.0,
+        "p1_score": 2,
         "p2_score": 1.25,
         "p3_score": 1.25,
         "total_score": 4.5,
@@ -13516,7 +13759,14 @@
       "audited_score": 5.75,
       "score_delta": 0.5,
       "audit_reason": "Điều chỉnh +0,50đ: P3 C17 ghi 17/2 (=8,5) tăng 0->0,25đ; Tự luận C23c phá đúng |-4/9|=4/9 và trừ dây chuyền đúng -7/16 tăng 0->0,25đ (C23 từ 0,5->0,75đ). P1 2,0đ, P2 1,25đ, P3 1,25đ, Tự luận 1,25đ (C23 0,75đ; C24a=100° -> 0,5đ; C24b giải thích chữ Z -> 0đ; C25 trống).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_032",
@@ -13541,7 +13791,7 @@
         "p1_score": 1.75,
         "p2_score": 1.75,
         "p3_score": 1.5,
-        "total_score": 5.0,
+        "total_score": 5,
         "max_score": 7,
         "bubbles": [
           {
@@ -13957,11 +14207,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_032_omr.jpg",
       "score": 6.25,
-      "original_score": 6.0,
+      "original_score": 6,
       "audited_score": 6.25,
       "score_delta": 0.25,
       "audit_reason": "Điều chỉnh +0,25đ ở C16 (ảnh gốc ghi rõ '= 1', trước đọc nhầm '-1'). P1 1,75đ, P2 1,75đ, P3 1,5đ (đúng C15, C16, C17, C18, C20, C22; sai C19=5,483 và C21=9cm), Tự luận 1,25đ (C23a=1/5, C23b=19, C23c đúng 4/9 nhưng sai phá trị tuyệt đối ra 8/9 -> 0,25đ; C24a=80° và C24b sai; C25 trống).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_033",
@@ -13978,13 +14235,13 @@
       ],
       "max_score": 10,
       "total_score": 3.25,
-      "essay_score": 0.0,
+      "essay_score": 0,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 1.75,
-        "p2_score": 1.0,
+        "p2_score": 1,
         "p3_score": 0.5,
         "total_score": 3.25,
         "max_score": 7,
@@ -14184,7 +14441,7 @@
             "question_no": "Câu 15",
             "prompt": "Số đối của số hữu tỉ a là gì?",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "(Trống)",
             "raw_student_text": "(Trống)",
             "student_answer": "(Trống)",
@@ -14200,7 +14457,7 @@
             "question_no": "Câu 16",
             "prompt": "Tính giá trị của lũy thừa $5^0$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "(Trống)",
             "raw_student_text": "(Trống)",
             "student_answer": "(Trống)",
@@ -14248,7 +14505,7 @@
             "question_no": "Câu 19",
             "prompt": "Làm tròn số $5,476...$ đến chữ số thập phân thứ hai.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "(Trống)",
             "raw_student_text": "(Trống)",
             "student_answer": "(Trống)",
@@ -14264,7 +14521,7 @@
             "question_no": "Câu 20",
             "prompt": "Tính căn bậc hai số học của $9$ (tính $\\sqrt{9}$).",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "(Trống)",
             "raw_student_text": "(Trống)",
             "student_answer": "(Trống)",
@@ -14280,7 +14537,7 @@
             "question_no": "Câu 21",
             "prompt": "Một hình vuông có diện tích 36 cm$^2$. Độ dài cạnh của hình vuông là bao nhiêu ? (cm)",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "độ dài của cạnh hình vuông bằng 36 cm²",
             "raw_student_text": "độ dài của cạnh hình vuông bằng 36 cm²",
             "student_answer": "độ dài của cạnh hình vuông bằng 36 cm²",
@@ -14381,7 +14638,14 @@
       "audited_score": 3.25,
       "score_delta": -1.25,
       "audit_reason": "Phát hiện lỗi ảo giác nặng ở Phần III (giảm -1,25đ): ảnh gốc T1 bỏ trống hoàn toàn C15, C16, C17, C19, C20 và ghi sai C21='36 cm²'; học sinh chỉ làm đúng C18='03' và C22='bằng 2' (P3 thực tế 0,5đ thay vì 1,75đ). P1 1,75đ (7/12, bỏ trống C5), P2 1,0đ (4/8), Tự luận 0,0đ (bỏ trống C23, C24a ghi góc yAC bằng 75°/95°).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_034",
@@ -14404,7 +14668,7 @@
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.5,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.25,
         "max_score": 7,
@@ -14824,11 +15088,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_034_omr.jpg",
       "score": 7.75,
-      "original_score": 8.0,
+      "original_score": 8,
       "audited_score": 7.75,
       "score_delta": -0.25,
       "audit_reason": "OMR P1 (2,5đ) và P2 (2,0đ) chuẩn xác. P3 cộng +0,25đ Câu 15 (ghi 'số (-a)', bị đọc nhầm) -> 1,75đ. Tự luận trừ 0,25đ Câu 23c (sai |-4/9| và 4/9 - (-4/9) = 0) và trừ 0,25đ Câu 24a (chỉ ghi đáp số 100°, thiếu lập luận và phép tính) -> 1,50đ. Tổng: 8,00đ -> 7,75đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_035",
@@ -14850,8 +15121,8 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
+        "p1_score": 3,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.75,
         "max_score": 7,
@@ -15244,7 +15515,14 @@
       "audited_score": 8.5,
       "score_delta": -0.25,
       "audit_reason": "OMR P1 (3,0đ), P2 (2,0đ), P3 (1,75đ; C19 ghi 5,483 sai) và Câu 23 (1,5đ) chuẩn xác. Câu 24a trừ 0,25đ do gọi sai tên hai góc kề bù (yAB và xAy) và thiếu phép tính 180° - 80° -> 0,25đ. Tổng: 8,75đ -> 8,50đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_036",
@@ -15266,7 +15544,7 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
+        "p1_score": 3,
         "p2_score": 1.75,
         "p3_score": 1.75,
         "total_score": 6.5,
@@ -15688,9 +15966,16 @@
       "score": 7.25,
       "original_score": 7.25,
       "audited_score": 7.25,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "audit_reason": "OMR P1 (3,0đ) và P2 (1,75đ) chuẩn xác. P3 cộng +0,25đ Câu 19 (ghi rõ 5,48) -> 1,75đ. Tự luận trừ 0,25đ Câu 23a (các bước tính sai hoàn toàn dù dòng cuối viết = 1/5) -> 0,75đ. Tổng giữ nguyên 7,25đ nhưng đã hiệu chỉnh điểm thành phần.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_037",
@@ -15712,8 +15997,8 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 1.0,
-        "p2_score": 1.0,
+        "p1_score": 1,
+        "p2_score": 1,
         "p3_score": 0.25,
         "total_score": 2.25,
         "max_score": 7,
@@ -15929,7 +16214,7 @@
             "question_no": "Câu 16",
             "prompt": "Tính giá trị của lũy thừa $5^0$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "có quy ước là bằng 5",
             "raw_student_text": "có quy ước là bằng 5",
             "student_answer": "có quy ước là bằng 5",
@@ -16009,7 +16294,7 @@
             "question_no": "Câu 21",
             "prompt": "Một hình vuông có diện tích 36 cm$^2$. Độ dài cạnh của hình vuông là bao nhiêu ? (cm)",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "Độ dài cạnh của hình vuông là 36 cm",
             "raw_student_text": "Độ dài cạnh của hình vuông là 36 cm",
             "student_answer": "Độ dài cạnh của hình vuông là 36 cm",
@@ -16025,7 +16310,7 @@
             "question_no": "Câu 22",
             "prompt": "Giá trị tuyệt đối của số (-2) là bằng bao nhiêu?",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "giá trị tuyệt đối của (-2) bằng -2",
             "raw_student_text": "giá trị tuyệt đối của (-2) bằng -2",
             "student_answer": "giá trị tuyệt đối của (-2) bằng -2",
@@ -16136,7 +16421,14 @@
       "audited_score": 2.5,
       "score_delta": -0.75,
       "audit_reason": "OMR P1 (1,0đ) và P2 (1,0đ) chuẩn xác. P3 sửa 4 câu: trừ C16 (ghi 5), cộng C17 (ghi x=8,50), trừ C21 (ghi 36 cm), trừ C22 (ghi -2) -> 0,25đ. Tự luận trừ 0,25đ Câu 23a do dòng cuối tính 1 . 1/5 = 1 -> 0,25đ. Tổng: 3,25đ -> 2,50đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_038",
@@ -16159,7 +16451,7 @@
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.5,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.25,
         "max_score": 7,
@@ -16375,7 +16667,7 @@
             "question_no": "Câu 16",
             "prompt": "Tính giá trị của lũy thừa $5^0$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "(Trống)",
             "raw_student_text": "(Trống)",
             "student_answer": "(Trống)",
@@ -16577,11 +16869,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_038_omr.jpg",
       "score": 8.75,
-      "original_score": 9.0,
+      "original_score": 9,
       "audited_score": 8.75,
       "score_delta": -0.25,
       "audit_reason": "OMR P1 (2,5đ), P2 (2,0đ) và Tự luận (2,5đ: Câu 23 trọn 1,5đ, Câu 24 trọn 1,0đ) chuẩn xác. P3 trừ 0,25đ Câu 16 do học sinh bỏ trống hoàn toàn -> 1,75đ. Tổng: 9,00đ -> 8,75đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_039",
@@ -16603,10 +16902,10 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 2.0,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
-        "total_score": 6.0,
+        "p1_score": 2,
+        "p2_score": 2,
+        "p3_score": 2,
+        "total_score": 6,
         "max_score": 7,
         "bubbles": [
           {
@@ -17024,11 +17323,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_039_omr.jpg",
       "score": 7.5,
-      "original_score": 8.0,
+      "original_score": 8,
       "audited_score": 7.5,
       "score_delta": -0.5,
       "audit_reason": "OMR P1 (2,0đ), P2 (2,0đ) và P3 (2,0đ) chuẩn xác. Tự luận trừ 0,25đ Câu 23c (viết 4/9 - (-4/9) = 0) và trừ 0,25đ Câu 24a (chỉ ghi đáp số 100°, thiếu lập luận và phép tính) -> 1,50đ. Tổng: 8,00đ -> 7,50đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_040",
@@ -17051,8 +17357,8 @@
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.25,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
+        "p2_score": 2,
+        "p3_score": 2,
         "total_score": 6.25,
         "max_score": 7,
         "bubbles": [
@@ -17473,7 +17779,14 @@
       "audited_score": 8.5,
       "score_delta": 0.25,
       "audit_reason": "OMR P1 (2,25đ), P2 (2,0đ) và Tự luận (2,25đ: Câu 23 1,5đ; Câu 24 0,75đ do 24b nhầm tên góc ACB thành BAC và thiếu bước chia đôi 100°:2) chuẩn xác. P3 cộng +0,25đ Câu 22 (ghi rõ |-2| = 2) -> 2,00đ. Tổng: 8,25đ -> 8,50đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_041",
@@ -17490,7 +17803,7 @@
       ],
       "max_score": 10,
       "total_score": 5.75,
-      "essay_score": 1.0,
+      "essay_score": 1,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
@@ -17828,7 +18141,7 @@
       "questions": [
         {
           "question_no": "Câu 23",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "is_skipped": false,
           "raw_student_text": "câu 23: a) $\\frac{1}{5} \\cdot \\frac{15}{21} + \\frac{1}{5} \\cdot \\frac{6}{21} = \\frac{1}{5} \\cdot \\frac{15}{21} = \\frac{1}{7} + \\frac{1}{5} \\cdot \\frac{6}{21} = \\frac{1}{8} \\cdot \\frac{6}{21} = \\frac{2}{35} + \\frac{1}{7} = \\frac{15}{9}$; b) $\\sqrt{9} + (-4)^2 = 19$; c) $(\\frac{1}{2}+\\frac{1}{6}) - |-\\frac{4}{9}| = (\\frac{2}{2})^2 - \\frac{4}{9} = \\frac{10}{9}$",
@@ -17915,11 +18228,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_041_omr.jpg",
       "score": 5.75,
-      "original_score": 6.0,
+      "original_score": 6,
       "audited_score": 5.75,
       "score_delta": -0.25,
       "audit_reason": "OMR P1 (1,5đ), P2 (1,75đ) và P3 (1,5đ) chuẩn xác. Tự luận trừ 0,25đ Câu 23c (chép nhầm giá trị tuyệt đối thành (-4/9) và sai dấu khi đổi thành 4/9 - 4/9 = 0) -> 1,00đ. Tổng: 6,00đ -> 5,75đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_042",
@@ -17944,7 +18264,7 @@
         "p1_score": 2.75,
         "p2_score": 1.75,
         "p3_score": 0.5,
-        "total_score": 5.0,
+        "total_score": 5,
         "max_score": 7,
         "bubbles": [
           {
@@ -18190,7 +18510,7 @@
             "question_no": "Câu 18",
             "prompt": "Viết chu kì của số thập phân vô hạn tuần hoàn $-12,(03)$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "12,030303",
             "raw_student_text": "12,030303",
             "student_answer": "12,030303",
@@ -18362,9 +18682,16 @@
       "score": 5.5,
       "original_score": 5.5,
       "audited_score": 5.5,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "audit_reason": "OMR P1 (2,75đ) và P2 (1,75đ) chuẩn xác. P3 sửa 3 câu: trừ C18 (ghi 12,030303), cộng C19 (ghi rõ 5,48), cộng C22 (ghi (2)) -> 0,50đ. Tự luận trừ 0,25đ Câu 23b (viết √9 + -16 = √-7, hoàn toàn không khai căn ra 3) -> 0,50đ. Tổng giữ nguyên 5,50đ nhưng đã hiệu chỉnh điểm thành phần.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_043",
@@ -18380,16 +18707,16 @@
         0
       ],
       "max_score": 10,
-      "total_score": 4.0,
-      "essay_score": 1.0,
+      "total_score": 4,
+      "essay_score": 1,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 1.25,
-        "p2_score": 1.0,
+        "p2_score": 1,
         "p3_score": 0.75,
-        "total_score": 3.0,
+        "total_score": 3,
         "max_score": 7,
         "bubbles": [
           {
@@ -18651,7 +18978,7 @@
             "question_no": "Câu 19",
             "prompt": "Làm tròn số $5,476...$ đến chữ số thập phân thứ hai.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "5,4827543 = 0,005",
             "raw_student_text": "5,4827543 = 0,005",
             "student_answer": "5,4827543 = 0,005",
@@ -18804,12 +19131,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A9/043_Bai_043_T2_153343_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_043_omr.jpg",
-      "score": 4.0,
+      "score": 4,
       "original_score": 4.25,
-      "audited_score": 4.0,
+      "audited_score": 4,
       "score_delta": -0.25,
       "audit_reason": "OMR P1 (1,25đ), P2 (1,0đ) và Tự luận (1,0đ: Câu 23b 0,5đ + Câu 23c 0,5đ) chuẩn xác. P3 trừ 0,25đ Câu 19 do ghi '5,4827543 = 0,005' chưa làm tròn ra 5,48 -> 0,75đ. Tổng: 4,25đ -> 4,00đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_042",
@@ -19184,7 +19518,7 @@
         },
         {
           "question_no": "Câu 24",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1,
           "is_skipped": false,
           "raw_student_text": "câu 24: a) là 100°; b) do đó ax // bc",
@@ -19228,11 +19562,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_042_omr.jpg",
       "score": 5.5,
-      "original_score": 6.0,
+      "original_score": 6,
       "audited_score": 5.5,
       "score_delta": -0.5,
       "audit_reason": "Giảm 0,50đ (6,0 -> 5,5): C23c HS tính sai ra 8/9 (số 0 là mực đỏ GV sửa, -0,25đ) và C24a chỉ ghi đáp số 100° không lập luận/phép tính (-0,25đ). P1 (1,25), P2 (1,75), P3 (1,25) chuẩn.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_023",
@@ -19248,15 +19589,15 @@
         0
       ],
       "max_score": 10,
-      "total_score": 8.0,
+      "total_score": 8,
       "essay_score": 1.25,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.75,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
+        "p2_score": 2,
+        "p3_score": 2,
         "total_score": 6.75,
         "max_score": 7,
         "bubbles": [
@@ -19648,11 +19989,20 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/023_Bai_023_T2_154536_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_023_omr.jpg",
-      "score": 8.0,
-      "original_score": 8.0,
-      "audited_score": 8.0,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score": 8,
+      "original_score": 8,
+      "audited_score": 8,
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:59:32.159Z"
+      },
+      "verified_at": "2026-11-21T02:59:32.159Z"
     },
     {
       "submission_id": "hs_032",
@@ -19674,10 +20024,10 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
+        "p1_score": 3,
         "p2_score": 1.75,
         "p3_score": 1.25,
-        "total_score": 6.0,
+        "total_score": 6,
         "max_score": 7,
         "bubbles": [
           {
@@ -19955,7 +20305,7 @@
             "question_no": "Câu 20",
             "prompt": "Tính căn bậc hai số học của $9$ (tính $\\sqrt{9}$).",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "3",
             "raw_student_text": "3",
             "student_answer": "3",
@@ -20007,7 +20357,7 @@
       "questions": [
         {
           "question_no": "Câu 23",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "is_skipped": false,
           "raw_student_text": "Câu 23: a) $\\frac{1}{5} \\cdot \\frac{15}{21} + \\frac{1}{5} \\cdot \\frac{6}{21} = \\frac{1}{5} \\cdot (\\frac{15}{21} + \\frac{6}{21}) = \\frac{1}{5} \\cdot 1 = \\frac{1}{5}$; b) $\\sqrt{9} + (-4)^2 = \\sqrt{3^2} + (-4)^2 = 3 + (-4)^2 = -7$; c) $(\\frac{1}{2}+\\frac{1}{6})^2 - |-\\frac{4}{9}| = \\frac{4}{9} - |-\\frac{4}{9}| = \\frac{4}{9} - \\frac{4}{9} = 0$",
@@ -20071,11 +20421,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_032_omr.jpg",
       "score": 7.25,
-      "original_score": 8.0,
+      "original_score": 8,
       "audited_score": 7.25,
       "score_delta": -0.75,
       "audit_reason": "Giảm 0,75đ (8,0 -> 7,25, khớp GV chấm tay 7,25): P3 C20 HS viết √3 (số 3 là mực đỏ GV sửa, -0,25đ); C23b sai bản chất cả căn và lũy thừa (-0,25đ); C24a không có phép tính/lập luận và C24b thiếu so le trong (-0,25đ).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_028",
@@ -20100,7 +20457,7 @@
         "p1_score": 2.75,
         "p2_score": 1.5,
         "p3_score": 1.75,
-        "total_score": 6.0,
+        "total_score": 6,
         "max_score": 7,
         "bubbles": [
           {
@@ -20410,7 +20767,7 @@
             "question_no": "Câu 22",
             "prompt": "Giá trị tuyệt đối của số (-2) là bằng bao nhiêu?",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "2",
             "raw_student_text": "2",
             "student_answer": "2",
@@ -20495,9 +20852,16 @@
       "score": 7.25,
       "original_score": 7.25,
       "audited_score": 7.25,
-      "score_delta": 0.0,
+      "score_delta": 0,
       "audit_reason": "Điều chỉnh nội bộ giữ nguyên tổng 7,25đ: P3 C22 giảm 0,25đ (HS viết sai, số 2 là mực đỏ GV sửa -> P3=1,75đ), bù lại C23b tăng 0,25đ vì tính đúng (-4)^2 = 16 (-> C23=1,25đ). P1 (2,75), P2 (1,5) chuẩn.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_034",
@@ -20520,9 +20884,9 @@
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.5,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.5,
-        "total_score": 6.0,
+        "total_score": 6,
         "max_score": 7,
         "bubbles": [
           {
@@ -20916,8 +21280,17 @@
       "score": 7.5,
       "original_score": 7.5,
       "audited_score": 7.5,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:59:35.499Z"
+      },
+      "verified_at": "2026-11-21T02:59:35.499Z"
     },
     {
       "submission_id": "hs_010",
@@ -20933,14 +21306,14 @@
         0
       ],
       "max_score": 10,
-      "total_score": 8.0,
+      "total_score": 8,
       "essay_score": 1.25,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
+        "p1_score": 3,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.75,
         "max_score": 7,
@@ -21333,11 +21706,20 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/010_Bai_010_T2_154026_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_010_omr.jpg",
-      "score": 8.0,
-      "original_score": 8.0,
-      "audited_score": 8.0,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score": 8,
+      "original_score": 8,
+      "audited_score": 8,
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T02:59:37.161Z"
+      },
+      "verified_at": "2026-11-21T02:59:37.161Z"
     },
     {
       "submission_id": "hs_024",
@@ -21354,7 +21736,7 @@
       ],
       "max_score": 10,
       "total_score": 4.75,
-      "essay_score": 0.0,
+      "essay_score": 0,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
@@ -21692,7 +22074,7 @@
       "questions": [
         {
           "question_no": "Câu 23",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "is_skipped": false,
           "raw_student_text": "a) $\\frac{1}{5} \\cdot \\frac{15}{21} \\cdot \\frac{1}{5} \\cdot \\frac{6}{21} = \\frac{1}{5} \\cdot \\frac{15}{21} \\cdot \\frac{6}{21} = \\frac{1}{5} \\cdot \\frac{5}{7} \\cdot \\frac{7}{7} = \\frac{1}{5} \\cdot \\frac{7}{7} = \\frac{7}{35}$; b) $\\sqrt{9} + (-4)^2 = \\sqrt{9} + 4^2 = \\sqrt{9} + 8$; c) $(\\frac{1}{2}+\\frac{1}{6})^2 - |-\\frac{4}{9}| = (\\frac{2}{8})^2 - |-\\frac{4}{9}| = (\\frac{4}{16}) - |-\\frac{4}{9}| = \\frac{4}{16} - \\frac{4}{9} = \\frac{4}{16} : \\frac{4}{9} = \\frac{1}{7}$",
@@ -21712,7 +22094,7 @@
         },
         {
           "question_no": "Câu 24",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1,
           "is_skipped": false,
           "raw_student_text": "Câu 24: a) Số đo góc yAC là 50°; b) Vì Ax và BC đều có số đo là 50° nên góc Ax và BC song song với nhau",
@@ -21760,7 +22142,14 @@
       "audited_score": 4.75,
       "score_delta": -0.5,
       "audit_reason": "Giảm 0,50đ (5,25 -> 4,75): C23b HS tính 4^2=8 và không khai căn √9 (-0,25đ); C24b lập luận sai hoàn toàn bản chất hình học (-0,25đ). P1 (1,75), P2 (1,5), P3 (1,5) chuẩn.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_018",
@@ -21782,8 +22171,8 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
+        "p1_score": 3,
+        "p2_score": 2,
         "p3_score": 1.5,
         "total_score": 6.5,
         "max_score": 7,
@@ -21999,7 +22388,7 @@
             "question_no": "Câu 16",
             "prompt": "Tính giá trị của lũy thừa $5^0$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "bằng 1",
             "raw_student_text": "bằng 1",
             "student_answer": "bằng 1",
@@ -22181,7 +22570,14 @@
       "audited_score": 7.25,
       "score_delta": -0.25,
       "audit_reason": "Giảm 0,25đ (7,5 -> 7,25): P3 C16 HS viết 'bằng -1' sai dấu (-0,25đ). P1 (3,0), P2 (2,0), các câu còn lại của P3 (C17 viết '= 8,9' sai, các câu khác đúng -> P3=1,5) và Tự luận (C23=0,75; C24, C25 bỏ trống) chuẩn.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_006",
@@ -22198,14 +22594,14 @@
       ],
       "max_score": 10,
       "total_score": 8.75,
-      "essay_score": 2.0,
+      "essay_score": 2,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.75,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
+        "p2_score": 2,
+        "p3_score": 2,
         "total_score": 6.75,
         "max_score": 7,
         "bubbles": [
@@ -22599,11 +22995,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_006_omr.jpg",
       "score": 8.75,
-      "original_score": 9.0,
+      "original_score": 9,
       "audited_score": 8.75,
       "score_delta": -0.25,
       "audit_reason": "Giảm 0,25đ (9,0 -> 8,75): C24b thiếu hoàn toàn bước tia phân giác Ax và lập luận vòng tròn ('xAC=50° vì so le trong bằng nhau') nên chỉ đạt 0,25/0,5đ. P1 (2,75), P2 (2,0), P3 (2,0), C23 (1,25), C25 (0đ) chuẩn.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_039",
@@ -22977,7 +23380,7 @@
         },
         {
           "question_no": "Câu 24",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1,
           "is_skipped": false,
           "raw_student_text": "Câu 24: a) là = 100°; b) vì ax // BC",
@@ -23025,7 +23428,14 @@
       "audited_score": 5.5,
       "score_delta": -0.25,
       "audit_reason": "Giảm 0,25đ (5,75 -> 5,5): C24a chỉ ghi đáp số 100° không phép tính/lập luận (-0,25đ). P1 (1,25), P2 (1,75), P3 (1,25 - C15 viết '= -a' đúng), C23 (1,25 - 23c nhầm dấu ra 8/9 được 0,25) chuẩn.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_022",
@@ -23049,7 +23459,7 @@
         "page_index": 0,
         "p1_score": 2.75,
         "p2_score": 1.75,
-        "p3_score": 1.0,
+        "p3_score": 1,
         "total_score": 5.5,
         "max_score": 7,
         "bubbles": [
@@ -23444,8 +23854,17 @@
       "score": 6.25,
       "original_score": 6.25,
       "audited_score": 6.25,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:00:03.152Z"
+      },
+      "verified_at": "2026-11-21T03:00:03.152Z"
     },
     {
       "submission_id": "hs_014",
@@ -23467,8 +23886,8 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
+        "p1_score": 3,
+        "p2_score": 2,
         "p3_score": 1.25,
         "total_score": 6.25,
         "max_score": 7,
@@ -23716,7 +24135,7 @@
             "question_no": "Câu 18",
             "prompt": "Viết chu kì của số thập phân vô hạn tuần hoàn $-12,(03)$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "0,3",
             "raw_student_text": "0,3",
             "student_answer": "0,3",
@@ -23819,7 +24238,7 @@
         },
         {
           "question_no": "Câu 24",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1,
           "is_skipped": false,
           "raw_student_text": "[T2] (a) Số đo $\\widehat{yAC} = 100^\\circ$; (b) Ta có $\\widehat{xAC}$ đồng vị với $\\widehat{ABC} \\Rightarrow Ax \\parallel BC$ (dấu hiệu nhận biết hai đường song song)",
@@ -23867,7 +24286,14 @@
       "audited_score": 7.75,
       "score_delta": -0.75,
       "audit_reason": "OMR P1 (3,0đ) và P2 (2,0đ) chuẩn xác. Trừ 0,25đ P3 câu 18 (ghi 0,3 không phải chu kì 03) và trừ 0,50đ câu 24a (chỉ ghi đáp số trần 100° không giải thích/phép tính). Tổng mới: 7,75đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_029",
@@ -23891,7 +24317,7 @@
         "page_index": 0,
         "p1_score": 2.25,
         "p2_score": 1.5,
-        "p3_score": 1.0,
+        "p3_score": 1,
         "total_score": 4.75,
         "max_score": 7,
         "bubbles": [
@@ -24138,7 +24564,7 @@
             "question_no": "Câu 18",
             "prompt": "Viết chu kì của số thập phân vô hạn tuần hoàn $-12,(03)$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "0,3",
             "raw_student_text": "0,3",
             "student_answer": "0,3",
@@ -24242,7 +24668,7 @@
         },
         {
           "question_no": "Câu 24",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1,
           "is_skipped": false,
           "raw_student_text": "C24: a) yAC = 100°; b)",
@@ -24286,11 +24712,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_029_omr.jpg",
       "score": 5.25,
-      "original_score": 6.0,
+      "original_score": 6,
       "audited_score": 5.25,
       "score_delta": -0.75,
       "audit_reason": "OMR P1 (2,25đ) và P2 (1,50đ) chuẩn xác. Điều chỉnh trừ 0,25đ C18 (đọc nhầm mực đỏ 03 của GV, HS ghi 0,3), trừ 0,25đ C23c và 0,25đ C24a (đáp số trần không bước giải). Tổng mới: 5,25đ (khớp điểm GV chấm 5,25).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_041",
@@ -24306,7 +24739,7 @@
         0
       ],
       "max_score": 10,
-      "total_score": 5.0,
+      "total_score": 5,
       "essay_score": 0.75,
       "essay_max": 3,
       "mcq": {
@@ -24665,7 +25098,7 @@
         },
         {
           "question_no": "Câu 24",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1,
           "is_skipped": false,
           "raw_student_text": "câu 24: a) 100; b) Ax // BC",
@@ -24708,12 +25141,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/041_Bai_041_T2_155253_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_041_omr.jpg",
-      "score": 5.0,
+      "score": 5,
       "original_score": 5.75,
-      "audited_score": 5.0,
+      "audited_score": 5,
       "score_delta": -0.75,
       "audit_reason": "OMR P1 (2,50đ), P2 (1,25đ), P3 (0,50đ) đúng. Điều chỉnh C23 giảm 0,50đ (23a bước trung gian sai 1/8·6/21 chỉ đạt 0,25đ; 23c chép thiếu mũ 2 và tính sai 10/9, bản cũ đọc nhầm mũ 2 mực đỏ của GV) và C24 giảm 0,25đ (chỉ ghi số 100). Tổng mới: 5,00đ (khớp điểm GV chấm 5).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_035",
@@ -24729,14 +25169,14 @@
         0
       ],
       "max_score": 10,
-      "total_score": 8.0,
+      "total_score": 8,
       "essay_score": 1.75,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.5,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.25,
         "max_score": 7,
@@ -25130,12 +25570,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/035_Bai_035_T2_155028_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_035_omr.jpg",
-      "score": 8.0,
+      "score": 8,
       "original_score": 8.25,
-      "audited_score": 8.0,
+      "audited_score": 8,
       "score_delta": -0.25,
       "audit_reason": "OMR P1 (2,50đ), P2 (2,00đ), P3 (1,75đ) và Câu 24 (1,00đ, đủ kề bù 100°, phân giác 50°, so le trong => Ax // BC) chuẩn xác. Trừ 0,25đ C23a do sai phép toán ngay bước đầu. Tổng mới: 8,00đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_019",
@@ -25151,14 +25598,14 @@
         0
       ],
       "max_score": 10,
-      "total_score": 9.0,
+      "total_score": 9,
       "essay_score": 2.25,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
+        "p1_score": 3,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.75,
         "max_score": 7,
@@ -25551,11 +25998,20 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/019_Bai_019_T2_154357_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_019_omr.jpg",
-      "score": 9.0,
-      "original_score": 9.0,
-      "audited_score": 9.0,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score": 9,
+      "original_score": 9,
+      "audited_score": 9,
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:00:26.029Z"
+      },
+      "verified_at": "2026-11-21T03:00:26.029Z"
     },
     {
       "submission_id": "hs_040",
@@ -25571,14 +26027,14 @@
         0
       ],
       "max_score": 10,
-      "total_score": 9.0,
+      "total_score": 9,
       "essay_score": 2.25,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
+        "p1_score": 3,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.75,
         "max_score": 7,
@@ -25972,12 +26428,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/040_Bai_040_T2_155228_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_040_omr.jpg",
-      "score": 9.0,
+      "score": 9,
       "original_score": 9.25,
-      "audited_score": 9.0,
+      "audited_score": 9,
       "score_delta": -0.25,
       "audit_reason": "OMR P1 (3,00đ), P2 (2,00đ), P3 (1,75đ), C23 (1,50đ) chuẩn xác. Trừ 0,25đ C24b vì bản cũ đọc nhầm phần bổ sung bằng mực đỏ của GV là bài làm HS. Tổng mới: 9,00đ (khớp điểm GV chấm 9).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_013",
@@ -25999,8 +26462,8 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
+        "p1_score": 3,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.75,
         "max_score": 7,
@@ -26396,8 +26859,17 @@
       "score": 8.25,
       "original_score": 8.25,
       "audited_score": 8.25,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:00:30.077Z"
+      },
+      "verified_at": "2026-11-21T03:00:30.077Z"
     },
     {
       "submission_id": "hs_033",
@@ -26668,7 +27140,7 @@
             "question_no": "Câu 18",
             "prompt": "Viết chu kì của số thập phân vô hạn tuần hoàn $-12,(03)$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "0,8",
             "raw_student_text": "0,8",
             "student_answer": "0,8",
@@ -26772,7 +27244,7 @@
         },
         {
           "question_no": "Câu 24",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1,
           "is_skipped": false,
           "raw_student_text": "Câu 24: a) 100°; b) Vì có hai góc so le trong bằng nhau",
@@ -26820,7 +27292,14 @@
       "audited_score": 5.75,
       "score_delta": -0.75,
       "audit_reason": "OMR P1 (2,25đ) và P2 (1,75đ) đúng. P3 bù trừ 2 lỗi (C18 giảm 0,25đ do đọc nhầm mực đỏ 03, C22 tăng 0,25đ cho '+2' đúng bản chất -> giữ 1,25đ). Tự luận giảm 0,75đ (C23c -0,25đ do mực đỏ GV; C24 -0,50đ không có lập luận/sai). Tổng mới: 5,75đ (khớp điểm GV chấm 5,75).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_003",
@@ -26837,7 +27316,7 @@
       ],
       "max_score": 10,
       "total_score": 3.75,
-      "essay_score": 0.0,
+      "essay_score": 0,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
@@ -27043,7 +27522,7 @@
             "question_no": "Câu 15",
             "prompt": "Số đối của số hữu tỉ a là gì?",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "-0",
             "raw_student_text": "-0",
             "student_answer": "-0",
@@ -27175,7 +27654,7 @@
       "questions": [
         {
           "question_no": "Câu 23",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1.5,
           "is_skipped": false,
           "raw_student_text": "(a) $\\frac{1}{5} \\cdot \\frac{15}{21} + \\frac{1}{5} \\cdot \\frac{6}{21} = \\frac{1}{5} \\cdot \\frac{1}{6} = \\frac{1}{5} = \\frac{15}{21} \\cdot \\frac{6}{21} = \\frac{10}{21} + \\frac{1}{5} = \\frac{71}{105}$; (b) $\\sqrt{9} + (-4)^2 = 4 \\times 2 = 8$; $\\sqrt{9} + (-8) = -5$; (c) $\\left(\\frac{1}{2} + \\frac{1}{6}\\right)^2 - \\left|-\\frac{4}{9}\\right| = \\left(\\frac{2}{3}\\right)^2 - \\frac{4}{9} = \\frac{2}{3} \\cdot 2 = \\frac{4}{3}$",
@@ -27242,7 +27721,14 @@
       "audited_score": 3.75,
       "score_delta": -0.5,
       "audit_reason": "OMR P1 (1,50đ) và P2 (1,50đ) đúng. Phát hiện 2 lỗi đọc nhầm mực đỏ GV của bản chấm cũ: C15 (-0 sửa thành -a, -0,25đ) và C23c (cụm (2/3)^2 là mực đỏ GV, -0,25đ). Tổng mới: 3,75đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_015",
@@ -27265,9 +27751,9 @@
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.75,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.25,
-        "total_score": 6.0,
+        "total_score": 6,
         "max_score": 7,
         "bubbles": [
           {
@@ -27664,7 +28150,14 @@
       "audited_score": 8.25,
       "score_delta": -0.25,
       "audit_reason": "OMR P1 (2,75đ), P2 (2,00đ), P3 (1,25đ), C23 (1,50đ, có làm lại câu c ở T2 đúng 0) chuẩn xác. Trừ 0,25đ C24b vì xác định nhầm góc yAx (thay vì CAx) so le trong với góc BCA. Tổng mới: 8,25đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_020",
@@ -27689,7 +28182,7 @@
         "p1_score": 2.75,
         "p2_score": 1.5,
         "p3_score": 1.75,
-        "total_score": 6.0,
+        "total_score": 6,
         "max_score": 7,
         "bubbles": [
           {
@@ -28083,8 +28576,17 @@
       "score": 8.5,
       "original_score": 8.5,
       "audited_score": 8.5,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:00:38.055Z"
+      },
+      "verified_at": "2026-11-21T03:00:38.055Z"
     },
     {
       "submission_id": "hs_008",
@@ -28101,13 +28603,13 @@
       ],
       "max_score": 10,
       "total_score": 8.75,
-      "essay_score": 2.0,
+      "essay_score": 2,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
+        "p1_score": 3,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.75,
         "max_score": 7,
@@ -28355,7 +28857,7 @@
             "question_no": "Câu 18",
             "prompt": "Viết chu kì của số thập phân vô hạn tuần hoàn $-12,(03)$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "0,3",
             "raw_student_text": "0,3",
             "student_answer": "0,3",
@@ -28501,11 +29003,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_008_omr.jpg",
       "score": 8.75,
-      "original_score": 9.0,
+      "original_score": 9,
       "audited_score": 8.75,
       "score_delta": -0.25,
       "audit_reason": "Điều chỉnh -0,25đ ở Phần III Câu 18: HS viết '0,3' (số thập phân) thay vì chu kì '03' (hoặc '3') nên chấm 0đ (P3: 2,0 -> 1,75đ). Các phần khác khớp hoàn toàn: P1=3,0đ (12/12), P2=2,0đ (8/8), TL=2,0đ (C23=1,5đ, C24a=0,5đ, C24b và C25 bỏ trống).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_016",
@@ -28923,11 +29432,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_016_omr.jpg",
       "score": 7.75,
-      "original_score": 8.0,
+      "original_score": 8,
       "audited_score": 7.75,
       "score_delta": -0.25,
       "audit_reason": "Điều chỉnh -0,25đ ở Câu 25: HS chỉ đúng đến bước 2A = 1 - 1/3^2026 (+0,25đ), bước chia 2 sai thành A = 1/(2.3^2026) và kết luận sai (C25: 0,5 -> 0,25đ). Các phần khác khớp: P1=2,5đ (sai C1:D, C11:C), P2=1,5đ (sai 13a:Đ, 14a:S), P3=1,5đ (C18 thực tế viết rõ '03' không có dấu phẩy; sai C19 '5,45', C21 '9'), C23=1,5đ, C24=0,5đ (24a đúng 100°, 24b nhầm đồng vị).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_017",
@@ -29301,7 +29817,7 @@
         },
         {
           "question_no": "Câu 24",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1,
           "is_skipped": false,
           "raw_student_text": "a) $50^\\circ + 50^\\circ = 100^\\circ$ Yac\nb) tại hai đường thẳng song song",
@@ -29345,11 +29861,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_017_omr.jpg",
       "score": 3.75,
-      "original_score": 4.0,
+      "original_score": 4,
       "audited_score": 3.75,
       "score_delta": -0.25,
       "audit_reason": "Điều chỉnh -0,25đ ở Câu 24a: HS viết '50° + 50° = 100° Yac' sai phương pháp và không có căn cứ giả thiết (C24: 0,25 -> 0,0đ). Các phần khác giữ nguyên: P1=1,75đ (7/12), P2=1,25đ (5/8), P3=0,5đ (đúng C17 '8,50', C22 '2'), C23=0,25đ (có bước đặt 1/5 làm thừa số chung và cộng trong ngoặc ra 21/21=1 trước khi tính sai), C25=0đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_030",
@@ -29365,14 +29888,14 @@
         0
       ],
       "max_score": 10,
-      "total_score": 7.0,
+      "total_score": 7,
       "essay_score": 0.5,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.75,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.5,
         "max_score": 7,
@@ -29764,11 +30287,20 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/030_Bai_030_T1_154823_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_030_omr.jpg",
-      "score": 7.0,
-      "original_score": 7.0,
-      "audited_score": 7.0,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score": 7,
+      "original_score": 7,
+      "audited_score": 7,
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:01:05.330Z"
+      },
+      "verified_at": "2026-11-21T03:01:05.330Z"
     },
     {
       "submission_id": "hs_009",
@@ -29784,14 +30316,14 @@
         0
       ],
       "max_score": 10,
-      "total_score": 8.0,
+      "total_score": 8,
       "essay_score": 1.5,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.75,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.75,
         "total_score": 6.5,
         "max_score": 7,
@@ -30184,11 +30716,20 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/009_Bai_009_T2_154003_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_009_omr.jpg",
-      "score": 8.0,
-      "original_score": 8.0,
-      "audited_score": 8.0,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score": 8,
+      "original_score": 8,
+      "audited_score": 8,
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:01:09.485Z"
+      },
+      "verified_at": "2026-11-21T03:01:09.485Z"
     },
     {
       "submission_id": "hs_012",
@@ -30210,7 +30751,7 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 2.0,
+        "p1_score": 2,
         "p2_score": 1.25,
         "p3_score": 1.25,
         "total_score": 4.5,
@@ -30607,8 +31148,17 @@
       "score": 5.75,
       "original_score": 5.75,
       "audited_score": 5.75,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:01:15.033Z"
+      },
+      "verified_at": "2026-11-21T03:01:15.033Z"
     },
     {
       "submission_id": "hs_036",
@@ -30847,7 +31397,7 @@
             "question_no": "Câu 16",
             "prompt": "Tính giá trị của lũy thừa $5^0$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "(trống / bút xóa)",
             "raw_student_text": "(trống / bút xóa)",
             "student_answer": "(trống / bút xóa)",
@@ -30879,7 +31429,7 @@
             "question_no": "Câu 18",
             "prompt": "Viết chu kì của số thập phân vô hạn tuần hoàn $-12,(03)$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "-12,0303...",
             "raw_student_text": "-12,0303...",
             "student_answer": "-12,0303...",
@@ -31026,11 +31576,18 @@
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_036_omr.jpg",
       "score": 6.25,
-      "original_score": 7.0,
+      "original_score": 7,
       "audited_score": 6.25,
       "score_delta": -0.75,
       "audit_reason": "Điều chỉnh -0,75đ (7,0 -> 6,25đ, khớp chính xác điểm đỏ 6,25 của GV) do lần chấm cũ đọc nhầm chữ bút đỏ sửa bài của GV ở C16 (HS xóa trắng -> 0đ), C18 (HS viết '-12,0303...' -> 0đ) và C23c (HS viết '= 4/9 - (-4/9)' sai dấu -> 0,25đ). Các phần khác khớp: P1=2,5đ, P2=1,5đ, P3 còn 0,75đ (C15, C17, C22), C23a=0,5đ, C23b=0,5đ, C24=0,25đ (24a sai 50°, 24b nêu so le trong thiếu tính 50°).",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_025",
@@ -31047,7 +31604,7 @@
       ],
       "max_score": 10,
       "total_score": 5.5,
-      "essay_score": 0.0,
+      "essay_score": 0,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
@@ -31448,8 +32005,17 @@
       "score": 5.5,
       "original_score": 5.5,
       "audited_score": 5.5,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:01:18.925Z"
+      },
+      "verified_at": "2026-11-21T03:01:18.925Z"
     },
     {
       "submission_id": "hs_031",
@@ -31465,7 +32031,7 @@
         0
       ],
       "max_score": 10,
-      "total_score": 6.0,
+      "total_score": 6,
       "essay_score": 0.25,
       "essay_max": 3,
       "mcq": {
@@ -31720,7 +32286,7 @@
             "question_no": "Câu 18",
             "prompt": "Viết chu kì của số thập phân vô hạn tuần hoàn $-12,(03)$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "0,3",
             "raw_student_text": "0,3",
             "student_answer": "0,3",
@@ -31865,12 +32431,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/031_Bai_031_T1_154842_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_031_omr.jpg",
-      "score": 6.0,
+      "score": 6,
       "original_score": 6.5,
-      "audited_score": 6.0,
+      "audited_score": 6,
       "score_delta": -0.5,
       "audit_reason": "Điều chỉnh -0,50đ (6,5 -> 6,0đ): trừ 0,25đ C18 do HS viết '0,3' (chữ '(03)' màu đỏ là GV sửa) và trừ 0,25đ C23b do chỉ ghi thẳng kết quả '= 19' không có bước giải lại chép sai mũ '(-4^2)'. Các phần khác khớp: P1=2,5đ (10/12, sai C11:B, C12:C), P2=1,5đ (6/8, sai 13c:S, 14c:Đ), P3=1,75đ (7/8, C15 '-A' giữ nhất quán 0,25đ), C23a và C23c sai, C24-25 bỏ trống.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_027",
@@ -31894,7 +32467,7 @@
         "page_index": 0,
         "p1_score": 1.5,
         "p2_score": 1.75,
-        "p3_score": 1.0,
+        "p3_score": 1,
         "total_score": 4.25,
         "max_score": 7,
         "bubbles": [
@@ -32288,8 +32861,17 @@
       "score": 4.75,
       "original_score": 4.75,
       "audited_score": 4.75,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:01:31.779Z"
+      },
+      "verified_at": "2026-11-21T03:01:31.779Z"
     },
     {
       "submission_id": "hs_005",
@@ -32314,7 +32896,7 @@
         "p1_score": 1.25,
         "p2_score": 0.5,
         "p3_score": 0.25,
-        "total_score": 2.0,
+        "total_score": 2,
         "max_score": 7,
         "bubbles": [
           {
@@ -32707,8 +33289,17 @@
       "score": 2.25,
       "original_score": 2.25,
       "audited_score": 2.25,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:02:03.304Z"
+      },
+      "verified_at": "2026-11-21T03:02:03.304Z"
     },
     {
       "submission_id": "hs_021",
@@ -32724,7 +33315,7 @@
         0
       ],
       "max_score": 10,
-      "total_score": 6.0,
+      "total_score": 6,
       "essay_score": 0.75,
       "essay_max": 3,
       "mcq": {
@@ -33027,7 +33618,7 @@
             "question_no": "Câu 21",
             "prompt": "Một hình vuông có diện tích 36 cm$^2$. Độ dài cạnh của hình vuông là bao nhiêu ? (cm)",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "là 36 x 36 = 1296 cm",
             "raw_student_text": "là 36 x 36 = 1296 cm",
             "student_answer": "là 36 x 36 = 1296 cm",
@@ -33124,12 +33715,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/021_Bai_021_T2_154449_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_021_omr.jpg",
-      "score": 6.0,
+      "score": 6,
       "original_score": 6.25,
-      "audited_score": 6.0,
+      "audited_score": 6,
       "score_delta": -0.25,
       "audit_reason": "Điều chỉnh -0,25đ tại Phần III C21 (HS ghi '36 x 36 = 1296 cm', sai hoàn toàn nhưng máy cũ chấm 0,25đ). OMR Phần I (2,50đ) và Phần II (1,50đ) chuẩn. Tự luận giữ nguyên 0,75đ (23a có bước rút gọn 1/7+2/35=1/5 dù chép nhầm dòng đầu 25/21 và máy cũ đọc nhầm dấu '=' thành '-1/5'; 23b chỉ ghi '= 19' không có bước trung gian; 23c, 24, 25 sai). Tổng mới: 6,00đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_037",
@@ -33145,7 +33743,7 @@
         0
       ],
       "max_score": 10,
-      "total_score": 6.0,
+      "total_score": 6,
       "essay_score": 0.25,
       "essay_max": 3,
       "mcq": {
@@ -33464,7 +34062,7 @@
             "question_no": "Câu 22",
             "prompt": "Giá trị tuyệt đối của số (-2) là bằng bao nhiêu?",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "20",
             "raw_student_text": "20",
             "student_answer": "20",
@@ -33545,12 +34143,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/037_Bai_037_T2_155116_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_037_omr.jpg",
-      "score": 6.0,
+      "score": 6,
       "original_score": 6.25,
-      "audited_score": 6.0,
+      "audited_score": 6,
       "score_delta": -0.25,
       "audit_reason": "Điều chỉnh -0,25đ tại Phần III C22 (HS viết '20' bằng bút xanh bị gạch bỏ, còn số '2' mực đỏ là GV ghi đáp án sửa bài; máy cũ đọc nhầm). Phần I (2,75đ), Phần II (1,50đ) và các câu Phần III khác (1,50đ) chuẩn. Tự luận giữ nguyên 0,25đ (23b khai căn đúng √9=3 nhưng nhầm dấu (-4)^2=-16; 23a, 23c, 24, 25 sai). Tổng mới: 6,00đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_004",
@@ -33575,7 +34180,7 @@
         "p1_score": 1.25,
         "p2_score": 1.5,
         "p3_score": 0.25,
-        "total_score": 3.0,
+        "total_score": 3,
         "max_score": 7,
         "bubbles": [
           {
@@ -33968,8 +34573,17 @@
       "score": 4.25,
       "original_score": 4.25,
       "audited_score": 4.25,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:02:09.510Z"
+      },
+      "verified_at": "2026-11-21T03:02:09.510Z"
     },
     {
       "submission_id": "hs_038",
@@ -33985,16 +34599,16 @@
         0
       ],
       "max_score": 10,
-      "total_score": 7.0,
-      "essay_score": 1.0,
+      "total_score": 7,
+      "essay_score": 1,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
         "p1_score": 2.5,
-        "p2_score": 2.0,
+        "p2_score": 2,
         "p3_score": 1.5,
-        "total_score": 6.0,
+        "total_score": 6,
         "max_score": 7,
         "bubbles": [
           {
@@ -34240,7 +34854,7 @@
             "question_no": "Câu 18",
             "prompt": "Viết chu kì của số thập phân vô hạn tuần hoàn $-12,(03)$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "0,3",
             "raw_student_text": "0,3",
             "student_answer": "0,3",
@@ -34324,7 +34938,7 @@
       "questions": [
         {
           "question_no": "Câu 23",
-          "score": 1.0,
+          "score": 1,
           "max_score": 1.5,
           "is_skipped": false,
           "raw_student_text": "C23: a) $\\frac{1}{5} \\cdot \\frac{15}{21} + \\frac{1}{5} \\cdot \\frac{6}{21} = (\\frac{15}{21} + \\frac{6}{21}) \\cdot \\frac{1}{5} = 1 \\cdot \\frac{1}{5} = \\frac{1}{5}$; b) $\\sqrt{9} + (-4)^2 = \\sqrt{9} + (-16) = \\sqrt{9} + 16 = 19$; c) $(\\frac{1}{2}+\\frac{1}{6})^2 - |-\\frac{4}{9}| = (\\frac{2}{3})^2 - |-\\frac{4}{9}| = \\frac{4}{9} - \\frac{4}{9} = \\frac{10}{9} - \\frac{5}{9}$",
@@ -34344,7 +34958,7 @@
         },
         {
           "question_no": "Câu 24",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1,
           "is_skipped": false,
           "raw_student_text": "C24: a) Tính số góc của yAC là: 180 - (80 + 50) = 50°; b) vì xAC = 50 và BCA = 50 nên Ax // BC",
@@ -34387,12 +35001,19 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/038_Bai_038_T2_155138_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_038_omr.jpg",
-      "score": 7.0,
+      "score": 7,
       "original_score": 7.75,
-      "audited_score": 7.0,
+      "audited_score": 7,
       "score_delta": -0.75,
       "audit_reason": "Điều chỉnh -0,75đ: C18 viết '0,3' sai chu kì '03'/'3' (-0,25đ); Câu 23c quên bình phương + sai dấu + rút gọn sai ra 10/9=5/9, máy cũ đọc nhầm mực đỏ GV chữa (-0,25đ); Câu 24b không chứng minh xAC=50° và thiếu nêu góc so le trong (-0,25đ). Phần I (2,50đ), Phần II (2,00đ) chuẩn. Tổng mới: 7,00đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_007",
@@ -34408,16 +35029,16 @@
         0
       ],
       "max_score": 10,
-      "total_score": 9.0,
-      "essay_score": 2.0,
+      "total_score": 9,
+      "essay_score": 2,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 3.0,
-        "p2_score": 2.0,
-        "p3_score": 2.0,
-        "total_score": 7.0,
+        "p1_score": 3,
+        "p2_score": 2,
+        "p3_score": 2,
+        "total_score": 7,
         "max_score": 7,
         "bubbles": [
           {
@@ -34808,11 +35429,20 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/007_Bai_007_T2_153914_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_007_omr.jpg",
-      "score": 9.0,
-      "original_score": 9.0,
-      "audited_score": 9.0,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score": 9,
+      "original_score": 9,
+      "audited_score": 9,
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:02:15.219Z"
+      },
+      "verified_at": "2026-11-21T03:02:15.219Z"
     },
     {
       "submission_id": "hs_002",
@@ -34828,7 +35458,7 @@
         0
       ],
       "max_score": 10,
-      "total_score": 7.0,
+      "total_score": 7,
       "essay_score": 1.25,
       "essay_max": 3,
       "mcq": {
@@ -35228,11 +35858,20 @@
         "images/graded_exams/2026_2027/GK1/Toan7/7A10/002_Bai_002_T2_153657_DaCham.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_002_omr.jpg",
-      "score": 7.0,
-      "original_score": 7.0,
-      "audited_score": 7.0,
-      "score_delta": 0.0,
-      "audit_status": "pass_vision"
+      "score": 7,
+      "original_score": 7,
+      "audited_score": 7,
+      "score_delta": 0,
+      "audit_status": "partial",
+      "audit_tabs": {
+        "omr": true,
+        "hw": false,
+        "essay": false,
+        "verified": false,
+        "name": true,
+        "last_updated": "2026-11-21T03:02:17.283Z"
+      },
+      "verified_at": "2026-11-21T03:02:17.283Z"
     },
     {
       "submission_id": "hs_011",
@@ -35254,10 +35893,10 @@
       "mcq": {
         "has_mcq_on_page": true,
         "page_index": 0,
-        "p1_score": 2.0,
+        "p1_score": 2,
         "p2_score": 1.75,
         "p3_score": 1.25,
-        "total_score": 5.0,
+        "total_score": 5,
         "max_score": 7,
         "bubbles": [
           {
@@ -35487,7 +36126,7 @@
             "question_no": "Câu 17",
             "prompt": "Tìm $x$ biết $x + 7,25 = 15,75$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "18,5",
             "raw_student_text": "18,5",
             "student_answer": "18,5",
@@ -35652,7 +36291,14 @@
       "audited_score": 5.25,
       "score_delta": -0.25,
       "audit_reason": "Điều chỉnh -0,25đ tại Phần III C17 (HS viết '18,5' sai so với đáp án '8,5', máy cũ chấm nhầm do trùng chuỗi con). Phần I (2,00đ), Phần II (1,75đ), các câu Phần III khác (1,25đ, chấp nhận C18='3' theo barem) và Tự luận (0,25đ cho 23a ghi kết quả 1/5) chuẩn. Tổng mới: 5,25đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_001",
@@ -36026,7 +36672,7 @@
         },
         {
           "question_no": "Câu 24",
-          "score": 0.0,
+          "score": 0,
           "max_score": 1,
           "is_skipped": false,
           "raw_student_text": "[T2] (a) Vì yAx và bAx là 2 góc kề bù, tổng số đo của 2 góc kề bù là $180^\\circ$. Mà Ax là tia phân giác của góc yAC. Để tính yAC ta còn tính góc xAC... ta lấy $180^\\circ - 80^\\circ = 100^\\circ$. Vậy góc yAC = $200^\\circ$ (hoặc $100^\\circ$). (b) $Ax \\parallel BC$ vì nó được cắt bởi cùng 1 đường thẳng yb và tạo ra 1 cặp góc đồng vị = nhau.",
@@ -36074,7 +36720,14 @@
       "audited_score": 7.25,
       "score_delta": -0.5,
       "audit_reason": "Điều chỉnh -0,50đ tại Tự luận Câu 24 (HS tự gạch chéo chữ X đoạn ra 100° và kết luận sai 'Vậy yAC = 200°' giống bài idx 81, nhưng máy cũ chấm nhầm 0,50đ; 24b lập luận thiếu căn cứ = 0,00đ). Phần I (2,50đ), Phần II (1,75đ), Phần III (1,50đ) và Câu 23 (1,50đ) chuẩn. Tổng mới: 7,25đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     },
     {
       "submission_id": "hs_026",
@@ -36091,7 +36744,7 @@
       ],
       "max_score": 10,
       "total_score": 2.25,
-      "essay_score": 0.0,
+      "essay_score": 0,
       "essay_max": 3,
       "mcq": {
         "has_mcq_on_page": true,
@@ -36345,7 +36998,7 @@
             "question_no": "Câu 18",
             "prompt": "Viết chu kì của số thập phân vô hạn tuần hoàn $-12,(03)$.",
             "max_score": 0.25,
-            "score": 0.0,
+            "score": 0,
             "student_text": "12,03",
             "raw_student_text": "12,03",
             "student_answer": "12,03",
@@ -36495,8 +37148,15 @@
       "audited_score": 2.25,
       "score_delta": -0.25,
       "audit_reason": "Điều chỉnh -0,25đ tại Phần III C18 (HS viết '12,03' thay vì chu kì '03', máy cũ chấm nhầm 0,25đ). Phần I (0,50đ: đúng C4,C10), Phần II (1,25đ: đúng 13a,13c,14a,14b,14d), Phần III còn lại đúng C15 (-a) và C22 (2) = 0,50đ, Tự luận sai toàn bộ (0,00đ). Tổng mới: 2,25đ.",
-      "audit_status": "adjusted_vision"
+      "audit_status": "verified",
+      "audit_tabs": {
+        "omr": true,
+        "hw": true,
+        "essay": true,
+        "verified": true,
+        "name": true
+      }
     }
   ],
-  "last_teacher_audit_at": "2026-11-17T23:58:58.590905"
+  "last_teacher_audit_at": "2026-11-21T11:44:58.455381"
 }

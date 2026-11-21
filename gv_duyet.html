@@ -3266,10 +3266,10 @@
               <button type="button" class="btn-essay-action btn-crop" onclick="startLiveEssayScan(${idx})" title="Kéo chuột quét chọn vùng làm bài trực tiếp trên ảnh bài làm bên trái">
                 🎯 Quét chọn
               </button>
-              <button type="button" class="btn-essay-action btn-extract" onclick="openPedagogicTextEditModal('ESSAY', ${idx})" title="Xem ảnh bút tích thật và trích xuất lại">
+              <button type="button" class="btn-essay-action btn-extract" onclick="extractEssayOcr(${idx})" title="Bóc tách tự động chữ viết tay từ vùng đã chọn">
                 📝 Trích bút tích
               </button>
-              <button type="button" class="btn-essay-action btn-regrade" onclick="openPedagogicTextEditModal('ESSAY', ${idx})" title="Hiệu chỉnh bút tích, lưu ý sư phạm và chấm lại">
+              <button type="button" class="btn-essay-action btn-regrade" onclick="regradeEssayQuestionDirectly(${idx})" title="Chấm lại tự động câu này theo bareme và bút tích">
                 🤖 Chấm lại
               </button>
               <button type="button" class="btn btn-dark" style="padding:2px 8px; font-size:11px;" onclick="openPedagogicTextEditModal('ESSAY', ${idx})">✏️ Sửa chữ / Điểm</button>
@@ -4039,6 +4039,79 @@
 
     async function saveAndRegradePedagogicQuestion() {
       await executePedagogicSave(true);
+    }
+
+
+    async function extractEssayOcr(idx) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+      const q = (st.questions || [])[idx];
+      const qNo = q ? (q.question_no || `Bài ${idx + 1}`) : `Bài ${idx + 1}`;
+
+      showToast(`⏳ Đang bóc tách chữ từ vùng bài làm ${qNo}...`);
+      try {
+        const resp = await fetch("/api/extract_handwriting", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            data_file: (currentExamConfig && currentExamConfig.data_file) || "",
+            submission_id: st.submission_id || "",
+            student_name: st.student_name || "",
+            question_idx: idx
+          })
+        });
+        const res = await resp.json();
+        if (res.ok) {
+          if (q) q.raw_student_text = res.extracted_text;
+          renderEssayCards(st);
+          showToast(`🎉 Đã trích xuất bút tích thành công!`);
+          openPedagogicTextEditModal("ESSAY", idx);
+        } else {
+          showToast(`❌ Lỗi: ${res.error || 'Không thể bóc tách'}`);
+        }
+      } catch (err) {
+        showToast(`❌ Lỗi kết nối: ${err.message}`);
+      }
+    }
+
+    async function regradeEssayQuestionDirectly(idx) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+      const q = (st.questions || [])[idx];
+      const qNo = q ? (q.question_no || `Bài ${idx + 1}`) : `Bài ${idx + 1}`;
+
+      showToast(`🤖 AI đang phân tích từng bước và chấm lại ${qNo}...`);
+      try {
+        const resp = await fetch("/api/regrade_question", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            data_file: (currentExamConfig && currentExamConfig.data_file) || "",
+            submission_id: st.submission_id || "",
+            student_name: st.student_name || "",
+            tab: "ESSAY",
+            question_idx: idx,
+            raw_student_text: (q && q.raw_student_text) || "",
+            teacher_hint: (q && q.teacher_hint) || ""
+          })
+        });
+        const res = await resp.json();
+        if (res.ok) {
+          if (res.student) Object.assign(st, res.student);
+          renderEssayCards(st);
+          document.getElementById("stTotalScore").textContent = `${(st.total_score || 0).toFixed(2)}đ`;
+          const pill = document.getElementById("essayTotalPill");
+          if (pill) pill.textContent = `${(st.essay_score || 0).toFixed(2)} / ${(st.essay_max || 3).toFixed(2)}đ`;
+          renderStudentDropdownItem(currentStudentIndex);
+          triggerAutoSaveAudit(false);
+          const scoreStr = (st.questions && st.questions[idx] && st.questions[idx].score !== undefined) ? Number(st.questions[idx].score).toFixed(2) : "mới";
+          showToast(`🎉 AI đã chấm lại xong: ${qNo} đạt ${scoreStr}đ!`);
+        } else {
+          showToast(`❌ Lỗi: ${res.error || 'Không thể chấm lại'}`);
+        }
+      } catch (err) {
+        showToast(`❌ Lỗi kết nối: ${err.message}`);
+      }
     }
 
     async function executePedagogicSave(isRegrade = false) {
