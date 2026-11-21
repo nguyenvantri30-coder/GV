@@ -214,31 +214,27 @@
       height: calc(100vh - 128px);
       display: flex;
       justify-content: center;
-      align-items: stretch;
-      overflow: hidden;
+      align-items: center;
+      overflow: auto;
       padding: 10px 14px;
       gap: 16px;
     }
     .omr-interactive-wrapper {
       position: relative;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      flex: 1 1 auto;
-      height: 100%;
-      max-height: calc(100vh - 148px);
+      display: inline-block;
+      flex-shrink: 0;
       line-height: 0;
       box-shadow: 0 10px 30px rgba(0,0,0,0.7);
       border-radius: 8px;
       overflow: hidden;
-      background: #0b0f19;
+      background: #000;
     }
     .omr-interactive-wrapper img {
       display: block;
-      height: 100%;
+      max-height: calc(100vh - 148px);
+      max-width: 55vw;
       width: auto;
-      max-width: 100%;
-      object-fit: contain;
+      height: auto;
       user-select: none;
       -webkit-user-drag: none;
     }
