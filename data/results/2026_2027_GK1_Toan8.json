@@ -7173,18 +7173,6 @@
           {
             "has_bubble": true,
             "chosen": "Đ",
-            "x": 602,
-            "y": 711,
-            "mark_x": 616,
-            "mark_y": 699,
-            "ok": true,
-            "correct_x": null,
-            "correct_y": null,
-            "q": "14a"
-          },
-          {
-            "has_bubble": true,
-            "chosen": "Đ",
             "x": 416,
             "y": 747,
             "mark_x": 430,
@@ -7193,18 +7181,6 @@
             "correct_x": 454,
             "correct_y": 747,
             "q": "13b"
-          },
-          {
-            "has_bubble": true,
-            "chosen": "S",
-            "x": 638,
-            "y": 747,
-            "mark_x": 652,
-            "mark_y": 735,
-            "ok": false,
-            "correct_x": 602,
-            "correct_y": 747,
-            "q": "14b"
           },
           {
             "has_bubble": true,
@@ -7220,18 +7196,6 @@
           },
           {
             "has_bubble": true,
-            "chosen": "S",
-            "x": 638,
-            "y": 783,
-            "mark_x": 652,
-            "mark_y": 771,
-            "ok": true,
-            "correct_x": null,
-            "correct_y": null,
-            "q": "14c"
-          },
-          {
-            "has_bubble": true,
             "chosen": "Đ",
             "x": 416,
             "y": 819,
@@ -7241,6 +7205,42 @@
             "correct_x": null,
             "correct_y": null,
             "q": "13d"
+          },
+          {
+            "has_bubble": true,
+            "chosen": "Đ",
+            "x": 602,
+            "y": 711,
+            "mark_x": 616,
+            "mark_y": 699,
+            "ok": true,
+            "correct_x": null,
+            "correct_y": null,
+            "q": "14a"
+          },
+          {
+            "has_bubble": true,
+            "chosen": "S",
+            "x": 638,
+            "y": 747,
+            "mark_x": 652,
+            "mark_y": 735,
+            "ok": false,
+            "correct_x": 602,
+            "correct_y": 747,
+            "q": "14b"
+          },
+          {
+            "has_bubble": true,
+            "chosen": "S",
+            "x": 638,
+            "y": 783,
+            "mark_x": 652,
+            "mark_y": 771,
+            "ok": true,
+            "correct_x": null,
+            "correct_y": null,
+            "q": "14c"
           },
           {
             "has_bubble": true,
@@ -7303,7 +7303,7 @@
       "audited_score": 5.5,
       "score_delta": 0.0,
       "score": 5.5,
-      "audit_status": "pass_vision",
+      "audit_status": "verified",
       "audit_reason": "Trích xuất lại vùng OMR từ ảnh Trang 1 gốc và warp phối cảnh chuẩn 960x860. Soi bút tích thật: Phần I đúng 10/12 câu (2,50đ; câu 3 tẩy ô A chọn ô B đúng, sai C4 tô A và C5 tô B). Phần II đúng 4/8 ý (1,00đ: đúng 13c, 13d, 14a, 14c; 13a, 13b có dấu tẩy trắng). Phần III đúng 4/4 câu (2,00đ: 15=-19, 16=7x^2y^3, 17=3^3=27, 18=100 độ). Tự luận bỏ trống (0,00đ). Tổng điểm đạt 5,50đ."
     },
     {

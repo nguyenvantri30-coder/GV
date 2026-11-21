@@ -1000,6 +1000,202 @@
       transition: width 0.15s ease-out;
       user-select: none;
     }
+    /* CSS CHO TÍNH NĂNG CĂN CHỈNH & TRẢI PHẲNG OMR TRỰC QUAN */
+    .omr-tools-bar {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 25;
+      display: flex;
+      gap: 8px;
+    }
+    .btn-omr-realign-trigger {
+      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      backdrop-filter: blur(4px);
+    }
+    .btn-omr-realign-trigger:hover {
+      background: linear-gradient(135deg, #4338ca, #6d28d9);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(124, 58, 237, 0.4);
+    }
+    .btn-side-realign {
+      margin-top: 6px;
+      width: 100%;
+      background: rgba(99, 102, 241, 0.15);
+      color: #a5b4fc;
+      border: 1px dashed #6366f1;
+      padding: 5px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .btn-side-realign:hover {
+      background: rgba(99, 102, 241, 0.3);
+      color: #ffffff;
+      border-color: #818cf8;
+    }
+
+    /* Modal Backdrop */
+    .crop-modal-backdrop {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(8px);
+      z-index: 9999;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+    }
+    .crop-modal-window {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      width: 95vw;
+      max-width: 1300px;
+      height: 92vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+      overflow: hidden;
+    }
+    .crop-modal-header {
+      background: #1e293b;
+      padding: 12px 20px;
+      border-bottom: 1px solid #334155;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .crop-modal-close {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      font-size: 20px;
+      cursor: pointer;
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+    .crop-modal-close:hover {
+      background: #334155;
+      color: #fff;
+    }
+    .crop-modal-tip {
+      background: #1e1b4b;
+      border-bottom: 1px solid #3730a3;
+      color: #c7d2fe;
+      padding: 8px 20px;
+      font-size: 13px;
+    }
+    .crop-modal-body {
+      flex: 1;
+      overflow: auto;
+      background: #090d16;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 16px;
+      position: relative;
+    }
+    .crop-stage-wrapper {
+      position: relative;
+      display: inline-block;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      border: 1px solid #334155;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .crop-stage-wrapper img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      pointer-events: none;
+    }
+    #cropSelectionCanvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      cursor: crosshair;
+    }
+    .crop-modal-footer {
+      background: #1e293b;
+      border-top: 1px solid #334155;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .btn-crop-cancel {
+      background: #334155;
+      color: #e2e8f0;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .btn-crop-cancel:hover {
+      background: #475569;
+    }
+    .btn-crop-reset {
+      background: #1e293b;
+      color: #38bdf8;
+      border: 1px solid #0284c7;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .btn-crop-reset:hover {
+      background: #0369a1;
+      color: #fff;
+    }
+    .btn-crop-submit {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #ffffff;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+      transition: all 0.2s ease;
+    }
+    .btn-crop-submit:hover:not(:disabled) {
+      background: linear-gradient(135deg, #059669, #047857);
+      transform: translateY(-1px);
+    }
+    .btn-crop-submit:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
   </style>
 </head>
 <body>
@@ -1149,6 +1345,11 @@
     <!-- 1. CHẾ ĐỘ OMR: CHẤM TRÒN ĐÈ TRỰC TIẾP LÊN Ô TÔ -->
     <div class="omr-view-container" id="omrViewContainer">
       <div class="omr-interactive-wrapper" id="omrWrapper">
+        <div class="omr-tools-bar">
+          <button type="button" class="btn-omr-realign-trigger" onclick="openInteractiveOmrModal()" title="Quét chọn lại vùng OMR trên ảnh gốc Trang 1 để trải phẳng">
+            🎯 Quét chọn & Trải phẳng OMR
+          </button>
+        </div>
         <img id="omrImg" src="" alt="Phiếu OMR">
         <svg class="omr-overlay-svg" id="omrSvg" viewBox="0 0 817 888" preserveAspectRatio="none">
           <!-- Các chấm tròn và vùng click sẽ render bằng JavaScript -->
@@ -2201,6 +2402,9 @@
           <span>📋 ĐỐI SOÁT OMR THEO KHỐI</span>
           <span style="color:#22c55e; background:#166534; padding:2px 8px; border-radius:10px; font-size:12px; font-weight:800;">${mcqScore.toFixed(2)}đ</span>
         </div>
+        <button type="button" class="btn-side-realign" onclick="openInteractiveOmrModal()">
+          🎯 Căn lại vùng OMR (Quét chuột)
+        </button>
       `;
       container.appendChild(topBanner);
 
@@ -3207,6 +3411,206 @@
         });
       }
     }
+    /* =========================================================
+       TÍNH NĂNG QUÉT CHỌN & TRẢI PHẲNG VÙNG OMR TRỰC QUAN
+       ========================================================= */
+    let cropSelection = null; // { x, y, w, h } theo pixel gốc của ảnh Trang 1
+    let isCropDragging = false;
+    let cropStartX = 0, cropStartY = 0;
+
+    function openInteractiveOmrModal() {
+      const st = studentsList[currentStudentIndex];
+      if (!st) {
+        showToast("⚠️ Vui lòng chọn học sinh trước!");
+        return;
+      }
+      const t1Path = (st.graded_pages && st.graded_pages[0]) || "";
+      if (!t1Path) {
+        showToast("⚠️ Không tìm thấy ảnh scan Trang 1 của học sinh này!");
+        return;
+      }
+
+      document.getElementById("cropModalStudentInfo").textContent =
+        `Học sinh: ${st.student_name || "Chưa có tên"} • Lớp: ${st.student_class || ""} • Mã bài: ${st.submission_id || ""}`;
+
+      const modal = document.getElementById("interactiveOmrModal");
+      const img = document.getElementById("cropSourceImg");
+      const canvas = document.getElementById("cropSelectionCanvas");
+      const submitBtn = document.getElementById("btnExecuteRealign");
+      const infoText = document.getElementById("cropCoordsInfo");
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "🚀 Trải phẳng & Nhận diện lại";
+      infoText.textContent = "👉 Dùng chuột nhấn giữ và kéo để vẽ hình chữ nhật bao quanh vùng OMR...";
+      cropSelection = null;
+
+      modal.style.display = "flex";
+
+      img.onload = () => {
+        canvas.width = img.naturalWidth;
+        canvas.height = img.naturalHeight;
+        initCropCanvasEvents();
+        drawCropCanvas();
+      };
+      img.src = t1Path + "?v=" + Date.now();
+    }
+
+    function closeInteractiveOmrModal() {
+      document.getElementById("interactiveOmrModal").style.display = "none";
+      cropSelection = null;
+    }
+
+    function resetCropSelection() {
+      cropSelection = null;
+      document.getElementById("btnExecuteRealign").disabled = true;
+      document.getElementById("cropCoordsInfo").textContent = "👉 Dùng chuột nhấn giữ và kéo để vẽ hình chữ nhật...";
+      drawCropCanvas();
+    }
+
+    function initCropCanvasEvents() {
+      const canvas = document.getElementById("cropSelectionCanvas");
+
+      canvas.onmousedown = (e) => {
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width;
+        const scaleY = canvas.height / rect.height;
+
+        isCropDragging = true;
+        cropStartX = (e.clientX - rect.left) * scaleX;
+        cropStartY = (e.clientY - rect.top) * scaleY;
+        cropSelection = { x: Math.round(cropStartX), y: Math.round(cropStartY), w: 0, h: 0 };
+        drawCropCanvas();
+      };
+
+      canvas.onmousemove = (e) => {
+        if (!isCropDragging) return;
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width;
+        const scaleY = canvas.height / rect.height;
+
+        const currX = (e.clientX - rect.left) * scaleX;
+        const currY = (e.clientY - rect.top) * scaleY;
+
+        const bx = Math.min(cropStartX, currX);
+        const by = Math.min(cropStartY, currY);
+        const bw = Math.abs(currX - cropStartX);
+        const bh = Math.abs(currY - cropStartY);
+
+        cropSelection = { x: Math.round(bx), y: Math.round(by), w: Math.round(bw), h: Math.round(bh) };
+        document.getElementById("cropCoordsInfo").textContent =
+          `📐 Vùng chọn: x=${cropSelection.x}, y=${cropSelection.y}, rộng=${cropSelection.w}px, cao=${cropSelection.h}px`;
+        drawCropCanvas();
+      };
+
+      const endDrag = () => {
+        if (!isCropDragging) return;
+        isCropDragging = false;
+        const submitBtn = document.getElementById("btnExecuteRealign");
+        if (cropSelection && cropSelection.w > 60 && cropSelection.h > 60) {
+          submitBtn.disabled = false;
+          drawCropCanvas();
+        } else {
+          cropSelection = null;
+          submitBtn.disabled = true;
+          drawCropCanvas();
+        }
+      };
+
+      canvas.onmouseup = endDrag;
+      canvas.onmouseleave = endDrag;
+    }
+
+    function drawCropCanvas() {
+      const canvas = document.getElementById("cropSelectionCanvas");
+      const ctx = canvas.getContext("2d");
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      if (cropSelection && cropSelection.w > 0 && cropSelection.h > 0) {
+        // 1. Lớp phủ tối mờ toàn cảnh
+        ctx.fillStyle = "rgba(0, 0, 0, 0.45)";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        // 2. Vùng được chọn giữ trong suốt để nhìn thấy ảnh OMR
+        ctx.clearRect(cropSelection.x, cropSelection.y, cropSelection.w, cropSelection.h);
+
+        // 3. Khung viền xanh rực rỡ
+        ctx.strokeStyle = "#10b981";
+        ctx.lineWidth = 4;
+        ctx.strokeRect(cropSelection.x, cropSelection.y, cropSelection.w, cropSelection.h);
+
+        // 4. Nhãn thông số kích thước pixel
+        ctx.fillStyle = "#10b981";
+        ctx.fillRect(cropSelection.x, Math.max(0, cropSelection.y - 24), 160, 24);
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "bold 13px sans-serif";
+        ctx.fillText(`OMR: ${cropSelection.w} x ${cropSelection.h} px`, cropSelection.x + 6, Math.max(16, cropSelection.y - 7));
+      }
+    }
+
+    async function executeRealignOmr() {
+      if (!cropSelection || cropSelection.w < 60 || cropSelection.h < 60) {
+        showToast("⚠️ Vui lòng kéo chuột chọn vùng OMR hợp lệ!");
+        return;
+      }
+
+      const st = studentsList[currentStudentIndex];
+      const submitBtn = document.getElementById("btnExecuteRealign");
+      submitBtn.disabled = true;
+      submitBtn.textContent = "⏳ Đang trải phẳng & nhận diện lại...";
+
+      const payload = {
+        exam_id: (currentExamConfig && currentExamConfig.exam_id) || "2026_2027_GK1_Toan8",
+        data_file: (currentExamConfig && currentExamConfig.data_file) || "",
+        submission_id: st.submission_id || "",
+        student_class: st.student_class || "",
+        student_name: st.student_name || "",
+        page_image_path: (st.graded_pages && st.graded_pages[0]) || "",
+        crop_box: cropSelection
+      };
+
+      try {
+        const resp = await fetch("/api/realign_omr", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const res = await resp.json();
+
+        if (res.ok) {
+          showToast(`🎉 ${res.message}`);
+
+          const sKey = getStudentKey(st);
+          if (res.new_flat_url) {
+            omrFlatMap[sKey] = res.new_flat_url;
+          }
+
+          if (res.student) {
+            Object.assign(st, res.student);
+          }
+
+          recalculateAndSave(st);
+          renderOmrMode(st);
+
+          closeInteractiveOmrModal();
+        } else {
+          showToast(`❌ Lỗi: ${res.error || 'Không thể trải phẳng OMR'}`);
+          submitBtn.disabled = false;
+          submitBtn.textContent = "🚀 Trải phẳng & Nhận diện lại";
+        }
+      } catch (err) {
+        showToast(`❌ Lỗi kết nối server: ${err.message}`);
+        submitBtn.disabled = false;
+        submitBtn.textContent = "🚀 Trải phẳng & Nhận diện lại";
+      }
+    }
+
+    // Đóng modal khi bấm phím Esc
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        const m = document.getElementById("interactiveOmrModal");
+        if (m && m.style.display !== "none") closeInteractiveOmrModal();
+      }
+    });
   </script>
   <!-- LIGHTBOX PREVIEW HEADER / TRANG 1 -->
   <div id="nameLightboxModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:3000; justify-content:center; align-items:center; flex-direction:column; padding:20px;" onclick="closeNameLightbox(event)">
@@ -3216,6 +3620,46 @@
     </div>
     <div style="max-width:960px; max-height:85vh; overflow:auto; border-radius:8px; box-shadow:0 10px 40px rgba(0,0,0,0.8);" onclick="event.stopPropagation()">
       <img id="nameLightboxImg" src="" style="width:100%; height:auto; display:block;" alt="Phóng to bài thi">
+    </div>
+  </div>
+
+  <!-- MODAL QUÉT CHUỘT CĂN CHỈNH VÙNG OMR TRỰC QUAN -->
+  <div id="interactiveOmrModal" class="crop-modal-backdrop" style="display:none;" onclick="if(event.target===this)closeInteractiveOmrModal()">
+    <div class="crop-modal-window">
+      <div class="crop-modal-header">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span style="font-size:22px;">📐</span>
+          <div>
+            <div style="font-weight:800; font-size:16px; color:#f8fafc; letter-spacing:0.5px;">CĂN CHỈNH & TRẢI PHẲNG VÙNG OMR TRỰC QUAN</div>
+            <div id="cropModalStudentInfo" style="font-size:12px; color:#94a3b8;">Học sinh: Đang tải...</div>
+          </div>
+        </div>
+        <button class="crop-modal-close" onclick="closeInteractiveOmrModal()" title="Đóng (Esc)">✕</button>
+      </div>
+
+      <div class="crop-modal-tip">
+        💡 <strong>Hướng dẫn:</strong> Nhấn giữ chuột trái và kéo vẽ hình chữ nhật bao quanh toàn bộ khu vực phiếu OMR trên ảnh Trang 1 bên dưới, sau đó bấm <strong>"🚀 Trải phẳng & Nhận diện lại"</strong>.
+      </div>
+
+      <div class="crop-modal-body" id="cropCanvasContainer">
+        <div class="crop-stage-wrapper" id="cropStageWrapper">
+          <img id="cropSourceImg" src="" alt="Trang 1 Gốc" crossOrigin="anonymous">
+          <canvas id="cropSelectionCanvas"></canvas>
+        </div>
+      </div>
+
+      <div class="crop-modal-footer">
+        <div id="cropCoordsInfo" style="font-size:13px; color:#cbd5e1; font-family:monospace;">
+          👉 Dùng chuột nhấn giữ và kéo để vẽ hình chữ nhật bao quanh vùng OMR...
+        </div>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <button type="button" class="btn-crop-cancel" onclick="closeInteractiveOmrModal()">❌ Hủy bỏ</button>
+          <button type="button" class="btn-crop-reset" onclick="resetCropSelection()">🔄 Chọn lại</button>
+          <button type="button" id="btnExecuteRealign" class="btn-crop-submit" onclick="executeRealignOmr()" disabled>
+            🚀 Trải phẳng & Nhận diện lại
+          </button>
+        </div>
+      </div>
     </div>
   </div>
 </body>
