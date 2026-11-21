@@ -7264,7 +7264,7 @@
           "question_no": "Bài 1",
           "score": 0.0,
           "max_score": 1.5,
-          "raw_student_text": "Tự luận: (chỉ ghi 'Tự luận', không có bài làm, không có T2)",
+          "raw_student_text": "Tự luận\n(để trống không làm)",
           "model_solution": "**Bài giải mẫu sư phạm (Bài 1 - 1,5 điểm):**\na) Phân tích $x^2 - 6x$:\n$$x^2 - 6x = x \\cdot x - x \\cdot 6 = x(x - 6)$$\n\nb) Phân tích $x^2 - 6x + 9 - y^2$:\nNhóm ba hạng tử đầu áp dụng hằng đẳng thức bình phương của một hiệu:\n$$x^2 - 6x + 9 - y^2 = (x^2 - 6x + 9) - y^2 = (x - 3)^2 - y^2$$\nÁp dụng hằng đẳng thức hiệu hai bình phương $A^2 - B^2 = (A - B)(A + B)$:\n$$= (x - 3 - y)(x - 3 + y)$$\n\nc) Phân tích $x^3 - 27 + (x - 3)(x + 9)$:\nÁp dụng hằng đẳng thức $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$ với $x^3 - 27 = x^3 - 3^3$:\n$$x^3 - 27 + (x - 3)(x + 9) = (x - 3)(x^2 + 3x + 9) + (x - 3)(x + 9)$$\nĐặt nhân tử chung $(x - 3)$:\n$$= (x - 3)[(x^2 + 3x + 9) + (x + 9)] = (x - 3)(x^2 + 4x + 18)$$",
           "steps": [
             {
@@ -7275,7 +7275,16 @@
               "note": "Chưa làm Bài 1.",
               "y_norm": 850
             }
-          ]
+          ],
+          "crop_box": {
+            "page_index": 0,
+            "x": 100,
+            "y": 1400,
+            "w": 1800,
+            "h": 500
+          },
+          "teacher_hint": "Học sinh ghi Tự luận nhưng bỏ trống không làm.",
+          "teacher_note": "Học sinh ghi tiêu đề Tự luận nhưng để trống."
         },
         {
           "question_no": "Bài 2",
