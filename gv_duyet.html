@@ -3432,15 +3432,16 @@
 
       let sx, sw, sy, sh;
       if (bbox) {
-        sx = Math.max(0, Math.round(bbox.x1 * imgW));
-        const ex = Math.min(imgW, Math.round(bbox.x2 * imgW));
+        const scaleX = (imgW > 1800) ? 1.0 : (2185.0 / imgW);
+        sx = Math.max(0, Math.round(bbox.x1 * scaleX * imgW));
+        const ex = Math.min(imgW, Math.round(bbox.x2 * scaleX * imgW));
         sw = Math.max(10, ex - sx);
         sy = Math.max(0, Math.round(bbox.y1 * imgH));
         const ey = Math.min(imgH, Math.round(bbox.y2 * imgH));
         sh = Math.max(10, ey - sy);
       } else {
         const rx1 = (x1Ratio !== undefined) ? x1Ratio : 0.010;
-        const rx2 = (x2Ratio !== undefined) ? x2Ratio : 0.320;
+        const rx2 = (x2Ratio !== undefined) ? ((imgW <= 1800 && x2Ratio > 0.70) ? 0.98 : x2Ratio) : ((imgW <= 1800) ? 0.420 : 0.320);
         sx = Math.round(rx1 * imgW);
         sw = Math.round((rx2 - rx1) * imgW);
         sy = Math.round(y1Ratio * imgH);
@@ -3585,8 +3586,8 @@
       }
       const yStart = Math.round(yStartRatio * ih);
 
-      // Cắt từ mép trái đến vạch đỏ phân cách sidebar (x = 1656px trên khổ 2185px, ~0.758)
-      const cutW = Math.round(0.758 * iw);
+      // Cắt từ mép trái đến vạch đỏ phân cách sidebar (nếu ảnh cũ có sidebar > 1800px thì cắt 0.758, nếu ảnh sạch thì lấy trọn iw)
+      const cutW = (iw > 1800) ? Math.round(0.758 * iw) : iw;
       const cutH = Math.max(50, ih - yStart);
 
       canvas.width = cutW;
@@ -3602,8 +3603,8 @@
       const iw = loadedPage2Img.naturalWidth;
       const ih = loadedPage2Img.naturalHeight;
 
-      // Trang 2: Cắt trọn vẹn toàn bộ phần bài làm bên trái (đến trước vạch đỏ sidebar)
-      const cutW = Math.round(0.758 * iw);
+      // Trang 2: Cắt trọn vẹn toàn bộ phần bài làm bên trái (đến trước vạch đỏ sidebar nếu có)
+      const cutW = (iw > 1800) ? Math.round(0.758 * iw) : iw;
       const cutH = ih;
 
       canvas.width = cutW;

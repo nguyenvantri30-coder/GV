@@ -396,7 +396,7 @@
         ],
         "p3_max": 2,
         "score": 4.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_029_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_029_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.50đ, Tự luận: 2.00đ. Tổng: 6.50đ.",
       "questions": [
@@ -489,10 +489,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/029_Bai_029_T1_152737_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/029_Bai_029_T2_152737_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/029_Bai_029_T1_152737.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/029_Bai_029_T2_152737.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_029_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_029_flat.jpg",
       "score": 7.25,
       "original_score": 7.25,
       "audited_score": 7.25,
@@ -507,7 +507,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:33:07.078Z"
       },
-      "verified_at": "2026-11-21T12:33:07.078Z"
+      "verified_at": "2026-11-21T12:33:07.078Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/029_Bai_029_T1_152737.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/029_Bai_029_T2_152737.jpg"
+      ]
     },
     {
       "submission_id": "hs_004",
@@ -857,7 +861,7 @@
         ],
         "p3_max": 2,
         "score": 5.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_004_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_004_flat.jpg"
       },
       "summary_comment": "Điểm TN: 2.75đ, Tự luận: 1.50đ. Tổng: 4.25đ.",
       "questions": [
@@ -920,10 +924,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/004_Bai_004_T1_134025_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/004_Bai_004_T2_134025_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/004_Bai_004_T1_134025.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/004_Bai_004_T2_134025.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_004_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_004_flat.jpg",
       "score": 7.25,
       "original_score": 7.5,
       "audited_score": 7.25,
@@ -938,7 +942,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:11:52.910Z"
       },
-      "verified_at": "2026-11-22T03:11:52.910Z"
+      "verified_at": "2026-11-22T03:11:52.910Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/004_Bai_004_T1_134025.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/004_Bai_004_T2_134025.jpg"
+      ]
     },
     {
       "submission_id": "hs_018",
@@ -1291,7 +1299,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_018_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_018_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.50đ, Tự luận: 1.00đ. Tổng: 7.50đ.",
       "questions": [
@@ -1385,10 +1393,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/018_Bai_018_T1_134804_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/018_Bai_018_T2_134804_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/018_Bai_018_T1_134804.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/018_Bai_018_T2_134804.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_018_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_018_flat.jpg",
       "score": 6.5,
       "original_score": 6.5,
       "audited_score": 6.5,
@@ -1403,7 +1411,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:09:45.746Z"
       },
-      "verified_at": "2026-11-21T12:09:45.746Z"
+      "verified_at": "2026-11-21T12:09:45.746Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/018_Bai_018_T1_134804.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/018_Bai_018_T2_134804.jpg"
+      ]
     },
     {
       "submission_id": "hs_036",
@@ -1752,7 +1764,7 @@
         ],
         "p3_max": 2,
         "score": 5.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_036_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_036_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.75đ, Tự luận: 1.00đ. Tổng: 5.75đ.",
       "questions": [
@@ -1846,10 +1858,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/036_Bai_036_T1_153028_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/036_Bai_036_T2_153028_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/036_Bai_036_T1_153028.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/036_Bai_036_T2_153028.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_036_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_036_flat.jpg",
       "score": 7.25,
       "original_score": 7.25,
       "audited_score": 7.25,
@@ -1864,7 +1876,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:28:56.816Z"
       },
-      "verified_at": "2026-11-22T03:28:56.816Z"
+      "verified_at": "2026-11-22T03:28:56.816Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/036_Bai_036_T1_153028.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/036_Bai_036_T2_153028.jpg"
+      ]
     },
     {
       "submission_id": "hs_011",
@@ -2214,7 +2230,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_011_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_011_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.00đ, Tự luận: 1.00đ. Tổng: 6.00đ.",
       "questions": [
@@ -2327,10 +2343,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/011_Bai_011_T1_134406_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/011_Bai_011_T2_134406_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/011_Bai_011_T1_134406.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/011_Bai_011_T2_134406.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_011_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_011_flat.jpg",
       "score": 6,
       "original_score": 6,
       "audited_score": 6,
@@ -2344,7 +2360,11 @@
         "name": true,
         "last_updated": "2026-11-21T11:57:01.501Z"
       },
-      "verified_at": "2026-11-21T11:57:01.501Z"
+      "verified_at": "2026-11-21T11:57:01.501Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/011_Bai_011_T1_134406.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/011_Bai_011_T2_134406.jpg"
+      ]
     },
     {
       "submission_id": "hs_007",
@@ -2693,7 +2713,7 @@
         ],
         "p3_max": 2,
         "score": 2.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_007_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_007_flat.jpg"
       },
       "summary_comment": "Điểm TN: 7.00đ, Tự luận: 1.25đ. Tổng: 8.25đ.",
       "questions": [
@@ -2823,10 +2843,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/007_Bai_007_T1_134209_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/007_Bai_007_T2_134209_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/007_Bai_007_T1_134209.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/007_Bai_007_T2_134209.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_007_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_007_flat.jpg",
       "score": 3.5,
       "original_score": 4,
       "audited_score": 3.5,
@@ -2841,7 +2861,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:12:31.561Z"
       },
-      "verified_at": "2026-11-22T03:12:31.561Z"
+      "verified_at": "2026-11-22T03:12:31.561Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/007_Bai_007_T1_134209.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/007_Bai_007_T2_134209.jpg"
+      ]
     },
     {
       "submission_id": "hs_023",
@@ -3193,7 +3217,7 @@
         ],
         "p3_max": 2,
         "score": 2.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_023_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_023_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.75đ, Tự luận: 0.00đ. Tổng: 6.75đ.",
       "questions": [
@@ -3286,10 +3310,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/023_Bai_023_T1_135637_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/023_Bai_023_T2_135637_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/023_Bai_023_T1_135637.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/023_Bai_023_T2_135637.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_023_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_023_flat.jpg",
       "score": 2.25,
       "original_score": 2.25,
       "audited_score": 2.25,
@@ -3303,7 +3327,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:21:26.391Z"
       },
-      "verified_at": "2026-11-21T12:21:26.391Z"
+      "verified_at": "2026-11-21T12:21:26.391Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/023_Bai_023_T1_135637.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/023_Bai_023_T2_135637.jpg"
+      ]
     },
     {
       "submission_id": "hs_042",
@@ -3653,7 +3681,7 @@
         ],
         "p3_max": 2,
         "score": 5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_042_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_042_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.50đ, Tự luận: 0.75đ. Tổng: 5.25đ.",
       "questions": [
@@ -3747,9 +3775,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/042_Bai_042_T1_153309_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/042_Bai_042_T1_153309.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_042_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_042_flat.jpg",
       "score": 5.5,
       "original_score": 5.5,
       "audited_score": 5.5,
@@ -3764,7 +3792,10 @@
         "name": true,
         "last_updated": "2026-11-22T03:39:57.525Z"
       },
-      "verified_at": "2026-11-22T03:39:57.525Z"
+      "verified_at": "2026-11-22T03:39:57.525Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/042_Bai_042_T1_153309.jpg"
+      ]
     },
     {
       "submission_id": "hs_038",
@@ -4113,7 +4144,7 @@
         ],
         "p3_max": 2,
         "score": 6,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_038_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_038_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.50đ, Tự luận: 2.50đ. Tổng: 9.00đ.",
       "questions": [
@@ -4206,10 +4237,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/038_Bai_038_T1_153121_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/038_Bai_038_T2_153121_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/038_Bai_038_T1_153121.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/038_Bai_038_T2_153121.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_038_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_038_flat.jpg",
       "score": 8.75,
       "original_score": 9,
       "audited_score": 8.75,
@@ -4224,7 +4255,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:33:58.961Z"
       },
-      "verified_at": "2026-11-22T03:33:58.961Z"
+      "verified_at": "2026-11-22T03:33:58.961Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/038_Bai_038_T1_153121.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/038_Bai_038_T2_153121.jpg"
+      ]
     },
     {
       "submission_id": "hs_037",
@@ -4577,7 +4612,7 @@
         ],
         "p3_max": 2,
         "score": 3,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_037_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_037_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.75đ, Tự luận: 0.50đ. Tổng: 6.25đ.",
       "questions": [
@@ -4671,10 +4706,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/037_Bai_037_T1_153059_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/037_Bai_037_T2_153059_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/037_Bai_037_T1_153059.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/037_Bai_037_T2_153059.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_037_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_037_flat.jpg",
       "score": 3,
       "original_score": 3.25,
       "audited_score": 3,
@@ -4689,7 +4724,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:31:48.078Z"
       },
-      "verified_at": "2026-11-22T03:31:48.078Z"
+      "verified_at": "2026-11-22T03:31:48.078Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/037_Bai_037_T1_153059.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/037_Bai_037_T2_153059.jpg"
+      ]
     },
     {
       "submission_id": "hs_019",
@@ -5040,7 +5079,7 @@
         ],
         "p3_max": 2,
         "score": 6,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_019_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_019_flat.jpg"
       },
       "summary_comment": "Điểm TN: 7.00đ, Tự luận: 0.75đ. Tổng: 7.75đ.",
       "questions": [
@@ -5133,10 +5172,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/019_Bai_019_T1_134832_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/019_Bai_019_T2_134832_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/019_Bai_019_T1_134832.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/019_Bai_019_T2_134832.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_019_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_019_flat.jpg",
       "score": 6.75,
       "original_score": 6.5,
       "audited_score": 6.75,
@@ -5151,7 +5190,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:10:24.127Z"
       },
-      "verified_at": "2026-11-21T12:10:24.127Z"
+      "verified_at": "2026-11-21T12:10:24.127Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/019_Bai_019_T1_134832.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/019_Bai_019_T2_134832.jpg"
+      ]
     },
     {
       "submission_id": "hs_028",
@@ -5502,7 +5545,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_028_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_028_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.75đ, Tự luận: 2.50đ. Tổng: 8.25đ.",
       "questions": [
@@ -5595,10 +5638,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/028_Bai_028_T1_152707_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/028_Bai_028_T2_152707_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/028_Bai_028_T1_152707.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/028_Bai_028_T2_152707.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_028_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_028_flat.jpg",
       "score": 8,
       "original_score": 8.25,
       "audited_score": 8,
@@ -5613,7 +5656,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:32:20.675Z"
       },
-      "verified_at": "2026-11-21T12:32:20.675Z"
+      "verified_at": "2026-11-21T12:32:20.675Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/028_Bai_028_T1_152707.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/028_Bai_028_T2_152707.jpg"
+      ]
     },
     {
       "submission_id": "hs_015",
@@ -5966,7 +6013,7 @@
         ],
         "p3_max": 2,
         "score": 3.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_015_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_015_flat.jpg"
       },
       "summary_comment": "Điểm chính thức: TN 4.00/7.00đ, Tự luận 0.25/3.00đ. Tổng điểm đạt 4.25 điểm.",
       "questions": [
@@ -6050,10 +6097,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/015_Bai_015_T1_134624_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/015_Bai_015_T2_134624_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/015_Bai_015_T1_134624.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/015_Bai_015_T2_134624.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_015_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_015_flat.jpg",
       "score": 4.5,
       "original_score": 5,
       "audited_score": 4.5,
@@ -6068,7 +6115,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:03:53.071Z"
       },
-      "verified_at": "2026-11-21T12:03:53.071Z"
+      "verified_at": "2026-11-21T12:03:53.071Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/015_Bai_015_T1_134624.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/015_Bai_015_T2_134624.jpg"
+      ]
     },
     {
       "submission_id": "hs_016",
@@ -6417,7 +6468,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_016_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_016_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.00đ, Tự luận: 1.50đ. Tổng: 6.50đ.",
       "questions": [
@@ -6517,10 +6568,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/016_Bai_016_T1_134653_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/016_Bai_016_T2_134653_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/016_Bai_016_T1_134653.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/016_Bai_016_T2_134653.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_016_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_016_flat.jpg",
       "score": 6.5,
       "original_score": 7.25,
       "audited_score": 6.5,
@@ -6535,7 +6586,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:07:32.697Z"
       },
-      "verified_at": "2026-11-21T12:07:32.697Z"
+      "verified_at": "2026-11-21T12:07:32.697Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/016_Bai_016_T1_134653.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/016_Bai_016_T2_134653.jpg"
+      ]
     },
     {
       "submission_id": "hs_005",
@@ -6884,7 +6939,7 @@
         ],
         "p3_max": 2,
         "score": 2.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_005_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_005_flat.jpg"
       },
       "summary_comment": "Điểm TN: 1.75đ, Tự luận: 1.50đ. Tổng: 3.25đ.",
       "questions": [
@@ -6968,10 +7023,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/005_Bai_005_T1_134055_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/005_Bai_005_T2_134055_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/005_Bai_005_T1_134055.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/005_Bai_005_T2_134055.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_005_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_005_flat.jpg",
       "score": 3,
       "original_score": 4.25,
       "audited_score": 3,
@@ -6986,7 +7041,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:12:10.659Z"
       },
-      "verified_at": "2026-11-22T03:12:10.659Z"
+      "verified_at": "2026-11-22T03:12:10.659Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/005_Bai_005_T1_134055.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/005_Bai_005_T2_134055.jpg"
+      ]
     },
     {
       "submission_id": "hs_033",
@@ -7336,7 +7395,7 @@
         ],
         "p3_max": 2,
         "score": 3,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_033_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_033_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.25đ, Tự luận: 0.00đ. Tổng: 5.25đ.",
       "questions": [
@@ -7402,9 +7461,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/033_Bai_033_T1_152906_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/033_Bai_033_T1_152906.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_033_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_033_flat.jpg",
       "score": 3.25,
       "original_score": 4.5,
       "audited_score": 3.25,
@@ -7419,7 +7478,10 @@
         "name": true,
         "last_updated": "2026-11-22T03:23:15.961Z"
       },
-      "verified_at": "2026-11-22T03:23:15.961Z"
+      "verified_at": "2026-11-22T03:23:15.961Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/033_Bai_033_T1_152906.jpg"
+      ]
     },
     {
       "submission_id": "hs_012",
@@ -7769,7 +7831,7 @@
         ],
         "p3_max": 2,
         "score": 6.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_012_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_012_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.00đ, Tự luận: 2.00đ. Tổng: 6.00đ.",
       "questions": [
@@ -7882,9 +7944,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/012_Bai_012_T1_134429_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/012_Bai_012_T1_134429.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_012_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_012_flat.jpg",
       "score": 8.5,
       "original_score": 8.75,
       "audited_score": 8.5,
@@ -7899,7 +7961,10 @@
         "name": true,
         "last_updated": "2026-11-21T11:59:36.323Z"
       },
-      "verified_at": "2026-11-21T11:59:36.323Z"
+      "verified_at": "2026-11-21T11:59:36.323Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/012_Bai_012_T1_134429.jpg"
+      ]
     },
     {
       "submission_id": "hs_031",
@@ -8249,7 +8314,7 @@
         ],
         "p3_max": 2,
         "score": 4.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_031_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_031_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.50đ, Tự luận: 1.00đ. Tổng: 6.50đ.",
       "questions": [
@@ -8343,10 +8408,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/031_Bai_031_T1_152825_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/031_Bai_031_T2_152825_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/031_Bai_031_T1_152825.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/031_Bai_031_T2_152825.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_031_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_031_flat.jpg",
       "score": 5.5,
       "original_score": 5.25,
       "audited_score": 5.5,
@@ -8361,7 +8426,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:22:01.723Z"
       },
-      "verified_at": "2026-11-22T03:22:01.723Z"
+      "verified_at": "2026-11-22T03:22:01.723Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/031_Bai_031_T1_152825.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/031_Bai_031_T2_152825.jpg"
+      ]
     },
     {
       "submission_id": "hs_003",
@@ -8712,7 +8781,7 @@
         ],
         "p3_max": 2,
         "score": 6,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_003_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_003_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.00đ, Tự luận: 2.50đ. Tổng: 6.50đ.",
       "questions": [
@@ -8791,10 +8860,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/003_Bai_003_T1_133950_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/003_Bai_003_T2_133950_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/003_Bai_003_T1_133950.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/003_Bai_003_T2_133950.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_003_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_003_flat.jpg",
       "score": 9,
       "original_score": 8.75,
       "audited_score": 9,
@@ -8809,7 +8878,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:17:56.546Z"
       },
-      "verified_at": "2026-11-22T03:17:56.546Z"
+      "verified_at": "2026-11-22T03:17:56.546Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/003_Bai_003_T1_133950.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/003_Bai_003_T2_133950.jpg"
+      ]
     },
     {
       "submission_id": "hs_041",
@@ -9159,7 +9232,7 @@
         ],
         "p3_max": 2,
         "score": 4.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_041_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_041_flat.jpg"
       },
       "summary_comment": "Điểm TN: 3.75đ, Tự luận: 1.25đ. Tổng: 5.00đ.",
       "questions": [
@@ -9253,10 +9326,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/041_Bai_041_T1_153253_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/041_Bai_041_T2_153253_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/041_Bai_041_T1_153253.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/041_Bai_041_T2_153253.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_041_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_041_flat.jpg",
       "score": 5.75,
       "original_score": 6,
       "audited_score": 5.75,
@@ -9271,7 +9344,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:39:15.234Z"
       },
-      "verified_at": "2026-11-22T03:39:15.234Z"
+      "verified_at": "2026-11-22T03:39:15.234Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/041_Bai_041_T1_153253.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/041_Bai_041_T2_153253.jpg"
+      ]
     },
     {
       "submission_id": "hs_014",
@@ -9620,7 +9697,7 @@
         ],
         "p3_max": 2,
         "score": 5.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_014_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_014_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.50đ, Tự luận: 2.00đ. Tổng: 8.50đ.",
       "questions": [
@@ -9713,10 +9790,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/014_Bai_014_T1_134534_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/014_Bai_014_T2_134534_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/014_Bai_014_T1_134534.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/014_Bai_014_T2_134534.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_014_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_014_flat.jpg",
       "score": 7.75,
       "original_score": 7.75,
       "audited_score": 7.75,
@@ -9730,7 +9807,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:02:10.986Z"
       },
-      "verified_at": "2026-11-21T12:02:10.986Z"
+      "verified_at": "2026-11-21T12:02:10.986Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/014_Bai_014_T1_134534.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/014_Bai_014_T2_134534.jpg"
+      ]
     },
     {
       "submission_id": "hs_013",
@@ -10082,7 +10163,7 @@
         ],
         "p3_max": 2,
         "score": 5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_013_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_013_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.75đ, Tự luận: 1.50đ. Tổng: 8.25đ.",
       "questions": [
@@ -10175,10 +10256,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/013_Bai_013_T1_134458_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/013_Bai_013_T2_134458_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/013_Bai_013_T1_134458.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/013_Bai_013_T2_134458.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_013_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_013_flat.jpg",
       "score": 7,
       "original_score": 7,
       "audited_score": 7,
@@ -10193,7 +10274,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:01:10.963Z"
       },
-      "verified_at": "2026-11-21T12:01:10.963Z"
+      "verified_at": "2026-11-21T12:01:10.963Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/013_Bai_013_T1_134458.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/013_Bai_013_T2_134458.jpg"
+      ]
     },
     {
       "submission_id": "hs_002",
@@ -10542,7 +10627,7 @@
         ],
         "p3_max": 2,
         "score": 6.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_002_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_002_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.75đ, Tự luận: 3.00đ. Tổng: 8.75đ.",
       "questions": [
@@ -10605,10 +10690,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/002_Bai_002_T1_133838_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/002_Bai_002_T2_133838_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/002_Bai_002_T1_133838.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/002_Bai_002_T2_133838.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_002_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_002_flat.jpg",
       "score": 10,
       "audit_status": "verified",
       "original_score": 9.75,
@@ -10623,7 +10708,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:16:32.062Z"
       },
-      "verified_at": "2026-11-22T03:16:32.062Z"
+      "verified_at": "2026-11-22T03:16:32.062Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/002_Bai_002_T1_133838.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/002_Bai_002_T2_133838.jpg"
+      ]
     },
     {
       "submission_id": "hs_026",
@@ -10972,7 +11061,7 @@
         ],
         "p3_max": 2,
         "score": 5.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_026_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_026_flat.jpg"
       },
       "summary_comment": "Điểm TN: 2.25đ, Tự luận: 2.00đ. Tổng: 4.25đ.",
       "questions": [
@@ -11058,10 +11147,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/026_Bai_026_T1_152606_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/026_Bai_026_T2_152606_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/026_Bai_026_T1_152606.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/026_Bai_026_T2_152606.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_026_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_026_flat.jpg",
       "score": 7.5,
       "original_score": 7,
       "audited_score": 7.5,
@@ -11076,7 +11165,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:27:23.570Z"
       },
-      "verified_at": "2026-11-21T12:27:23.570Z"
+      "verified_at": "2026-11-21T12:27:23.570Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/026_Bai_026_T1_152606.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/026_Bai_026_T2_152606.jpg"
+      ]
     },
     {
       "submission_id": "hs_017",
@@ -11427,7 +11520,7 @@
         ],
         "p3_max": 2,
         "score": 6.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_017_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_017_flat.jpg"
       },
       "summary_comment": "Điểm TN: 3.25đ, Tự luận: 1.50đ. Tổng: 4.75đ.",
       "questions": [
@@ -11520,10 +11613,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/017_Bai_017_T1_134724_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/017_Bai_017_T2_134724_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/017_Bai_017_T1_134724.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/017_Bai_017_T2_134724.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_017_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_017_flat.jpg",
       "score": 7.75,
       "original_score": 7.75,
       "audited_score": 7.75,
@@ -11537,7 +11630,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:08:52.265Z"
       },
-      "verified_at": "2026-11-21T12:08:52.265Z"
+      "verified_at": "2026-11-21T12:08:52.265Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/017_Bai_017_T1_134724.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/017_Bai_017_T2_134724.jpg"
+      ]
     },
     {
       "submission_id": "hs_032",
@@ -11886,7 +11983,7 @@
         ],
         "p3_max": 2,
         "score": 4.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_032_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_032_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.00đ, Tự luận: 1.25đ. Tổng: 7.25đ.",
       "questions": [
@@ -11979,10 +12076,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/032_Bai_032_T1_152851_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/032_Bai_032_T2_152851_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/032_Bai_032_T1_152851.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/032_Bai_032_T2_152851.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_032_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_032_flat.jpg",
       "score": 6.25,
       "original_score": 6,
       "audited_score": 6.25,
@@ -11997,7 +12094,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:23:02.924Z"
       },
-      "verified_at": "2026-11-22T03:23:02.924Z"
+      "verified_at": "2026-11-22T03:23:02.924Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/032_Bai_032_T1_152851.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/032_Bai_032_T2_152851.jpg"
+      ]
     },
     {
       "submission_id": "hs_030",
@@ -12350,7 +12451,7 @@
         ],
         "p3_max": 2,
         "score": 3.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_030_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_030_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.25đ, Tự luận: 1.25đ. Tổng: 7.50đ.",
       "questions": [
@@ -12443,10 +12544,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/030_Bai_030_T1_152802_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/030_Bai_030_T2_152802_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/030_Bai_030_T1_152802.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/030_Bai_030_T2_152802.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_030_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_030_flat.jpg",
       "score": 5.25,
       "original_score": 4.75,
       "audited_score": 5.25,
@@ -12461,7 +12562,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:19:57.138Z"
       },
-      "verified_at": "2026-11-22T03:19:57.138Z"
+      "verified_at": "2026-11-22T03:19:57.138Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/030_Bai_030_T1_152802.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/030_Bai_030_T2_152802.jpg"
+      ]
     },
     {
       "submission_id": "hs_020",
@@ -12811,7 +12916,7 @@
         ],
         "p3_max": 2,
         "score": 4.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_020_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_020_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.25đ, Tự luận: 1.25đ. Tổng: 6.50đ.",
       "questions": [
@@ -12926,10 +13031,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/020_Bai_020_T1_134857_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/020_Bai_020_T2_134857_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/020_Bai_020_T1_134857.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/020_Bai_020_T2_134857.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_020_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_020_flat.jpg",
       "score": 5.75,
       "original_score": 6,
       "audited_score": 5.75,
@@ -12944,7 +13049,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:16:30.194Z"
       },
-      "verified_at": "2026-11-21T12:16:30.194Z"
+      "verified_at": "2026-11-21T12:16:30.194Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/020_Bai_020_T1_134857.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/020_Bai_020_T2_134857.jpg"
+      ]
     },
     {
       "submission_id": "hs_021",
@@ -13295,7 +13404,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_021_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_021_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.75đ, Tự luận: 1.50đ. Tổng: 6.25đ.",
       "questions": [
@@ -13388,10 +13497,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/021_Bai_021_T1_134931_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/021_Bai_021_T2_134931_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/021_Bai_021_T1_134931.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/021_Bai_021_T2_134931.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_021_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_021_flat.jpg",
       "score": 6.75,
       "original_score": 6.5,
       "audited_score": 6.75,
@@ -13406,7 +13515,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:17:38.097Z"
       },
-      "verified_at": "2026-11-21T12:17:38.097Z"
+      "verified_at": "2026-11-21T12:17:38.097Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/021_Bai_021_T1_134931.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/021_Bai_021_T2_134931.jpg"
+      ]
     },
     {
       "submission_id": "hs_001",
@@ -13755,7 +13868,7 @@
         ],
         "p3_max": 2,
         "score": 5.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_001_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_001_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.75đ, Tự luận: 0.75đ. Tổng: 6.50đ.",
       "questions": [
@@ -13836,10 +13949,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/001_Bai_001_T1_133426_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/001_Bai_001_T2_133426_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/001_Bai_001_T1_133426.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/001_Bai_001_T2_133426.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_001_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_001_flat.jpg",
       "score": 6,
       "audit_status": "verified",
       "verified_at": "2026-11-22T03:15:05.130Z",
@@ -13854,7 +13967,11 @@
         "verified": true,
         "name": true,
         "last_updated": "2026-11-22T03:15:05.130Z"
-      }
+      },
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/001_Bai_001_T1_133426.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/001_Bai_001_T2_133426.jpg"
+      ]
     },
     {
       "submission_id": "hs_027",
@@ -14203,7 +14320,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_027_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_027_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.25đ, Tự luận: 1.75đ. Tổng: 6.00đ.",
       "questions": [
@@ -14298,10 +14415,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/027_Bai_027_T1_152641_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/027_Bai_027_T2_152641_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/027_Bai_027_T1_152641.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/027_Bai_027_T2_152641.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_027_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_027_flat.jpg",
       "score": 7.75,
       "original_score": 7.5,
       "audited_score": 7.75,
@@ -14316,7 +14433,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:30:29.344Z"
       },
-      "verified_at": "2026-11-21T12:30:29.344Z"
+      "verified_at": "2026-11-21T12:30:29.344Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/027_Bai_027_T1_152641.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/027_Bai_027_T2_152641.jpg"
+      ]
     },
     {
       "submission_id": "hs_024",
@@ -14665,7 +14786,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_024_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_024_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.50đ, Tự luận: 1.50đ. Tổng: 6.00đ.",
       "questions": [
@@ -14722,9 +14843,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/024_Bai_024_T1_152447_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/024_Bai_024_T1_152447.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_024_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_024_flat.jpg",
       "score": 7.25,
       "original_score": 7.25,
       "audited_score": 7.25,
@@ -14738,7 +14859,10 @@
         "name": true,
         "last_updated": "2026-11-21T12:21:57.801Z"
       },
-      "verified_at": "2026-11-21T12:21:57.801Z"
+      "verified_at": "2026-11-21T12:21:57.801Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/024_Bai_024_T1_152447.jpg"
+      ]
     },
     {
       "submission_id": "hs_034",
@@ -15091,7 +15215,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_034_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_034_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.25đ, Tự luận: 2.00đ. Tổng: 8.25đ.",
       "questions": [
@@ -15186,10 +15310,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/034_Bai_034_T1_152939_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/034_Bai_034_T2_152939_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/034_Bai_034_T1_152939.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/034_Bai_034_T2_152939.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_034_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_034_flat.jpg",
       "score": 7.75,
       "original_score": 8,
       "audited_score": 7.75,
@@ -15204,7 +15328,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:24:51.441Z"
       },
-      "verified_at": "2026-11-22T03:24:51.441Z"
+      "verified_at": "2026-11-22T03:24:51.441Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/034_Bai_034_T1_152939.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/034_Bai_034_T2_152939.jpg"
+      ]
     },
     {
       "submission_id": "hs_022",
@@ -15554,7 +15682,7 @@
         ],
         "p3_max": 2,
         "score": 5.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_022_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_022_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.75đ, Tự luận: 2.75đ. Tổng: 8.50đ.",
       "questions": [
@@ -15650,10 +15778,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/022_Bai_022_T1_135004_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/022_Bai_022_T2_135004_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/022_Bai_022_T1_135004.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/022_Bai_022_T2_135004.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_022_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_022_flat.jpg",
       "score": 8.75,
       "original_score": 9,
       "audited_score": 8.75,
@@ -15668,7 +15796,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:20:13.565Z"
       },
-      "verified_at": "2026-11-21T12:20:13.565Z"
+      "verified_at": "2026-11-21T12:20:13.565Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/022_Bai_022_T1_135004.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/022_Bai_022_T2_135004.jpg"
+      ]
     },
     {
       "submission_id": "hs_010",
@@ -16017,7 +16149,7 @@
         ],
         "p3_max": 2,
         "score": 5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_010_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_010_flat.jpg"
       },
       "summary_comment": "Điểm TN: 7.00đ, Tự luận: 1.50đ. Tổng: 8.50đ.",
       "questions": [
@@ -16109,9 +16241,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/010_Bai_010_T1_134322_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/010_Bai_010_T1_134322.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_010_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_010_flat.jpg",
       "score": 6.5,
       "original_score": 6.75,
       "audited_score": 6.5,
@@ -16126,7 +16258,10 @@
         "name": true,
         "last_updated": "2026-11-21T11:55:38.681Z"
       },
-      "verified_at": "2026-11-21T11:55:38.681Z"
+      "verified_at": "2026-11-21T11:55:38.681Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/010_Bai_010_T1_134322.jpg"
+      ]
     },
     {
       "submission_id": "hs_006",
@@ -16476,7 +16611,7 @@
         ],
         "p3_max": 2,
         "score": 3,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_006_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_006_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.75đ, Tự luận: 1.25đ. Tổng: 8.00đ.",
       "questions": [
@@ -16575,10 +16710,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/006_Bai_006_T1_134134_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/006_Bai_006_T2_134134_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/006_Bai_006_T1_134134.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/006_Bai_006_T2_134134.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_006_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_006_flat.jpg",
       "score": 3.25,
       "original_score": 4.5,
       "audited_score": 3.25,
@@ -16593,7 +16728,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:12:17.829Z"
       },
-      "verified_at": "2026-11-22T03:12:17.829Z"
+      "verified_at": "2026-11-22T03:12:17.829Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/006_Bai_006_T1_134134.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/006_Bai_006_T2_134134.jpg"
+      ]
     },
     {
       "submission_id": "hs_009",
@@ -16943,7 +17082,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_009_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_009_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.75đ, Tự luận: 0.25đ. Tổng: 7.00đ.",
       "questions": [
@@ -17036,10 +17175,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/009_Bai_009_T1_134300_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/009_Bai_009_T2_134300_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/009_Bai_009_T1_134300.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/009_Bai_009_T2_134300.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_009_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_009_flat.jpg",
       "score": 5.75,
       "original_score": 5.75,
       "audited_score": 5.75,
@@ -17053,7 +17192,11 @@
         "name": true,
         "last_updated": "2026-11-21T11:54:21.384Z"
       },
-      "verified_at": "2026-11-21T11:54:21.384Z"
+      "verified_at": "2026-11-21T11:54:21.384Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/009_Bai_009_T1_134300.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/009_Bai_009_T2_134300.jpg"
+      ]
     },
     {
       "submission_id": "hs_008",
@@ -17404,7 +17547,7 @@
         ],
         "p3_max": 2,
         "score": 3.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_008_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_008_flat.jpg"
       },
       "summary_comment": "Điểm TN: 7.00đ, Tự luận: 1.50đ. Tổng: 8.50đ.",
       "questions": [
@@ -17488,9 +17631,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/008_Bai_008_T1_134229_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/008_Bai_008_T1_134229.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_008_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_008_flat.jpg",
       "score": 5.25,
       "original_score": 5.25,
       "audited_score": 5.25,
@@ -17504,7 +17647,10 @@
         "name": true,
         "last_updated": "2026-11-22T03:12:36.769Z"
       },
-      "verified_at": "2026-11-22T03:12:36.769Z"
+      "verified_at": "2026-11-22T03:12:36.769Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/008_Bai_008_T1_134229.jpg"
+      ]
     },
     {
       "submission_id": "hs_025",
@@ -17855,7 +18001,7 @@
         ],
         "p3_max": 2,
         "score": 5.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_025_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_025_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.25đ, Tự luận: 1.25đ. Tổng: 6.50đ.",
       "questions": [
@@ -17941,10 +18087,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/025_Bai_025_T1_152523_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/025_Bai_025_T2_152523_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/025_Bai_025_T1_152523.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/025_Bai_025_T2_152523.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_025_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_025_flat.jpg",
       "score": 7.25,
       "original_score": 7,
       "audited_score": 7.25,
@@ -17959,7 +18105,11 @@
         "name": true,
         "last_updated": "2026-11-21T12:23:21.822Z"
       },
-      "verified_at": "2026-11-21T12:23:21.822Z"
+      "verified_at": "2026-11-21T12:23:21.822Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/025_Bai_025_T1_152523.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/025_Bai_025_T2_152523.jpg"
+      ]
     },
     {
       "submission_id": "hs_043",
@@ -18310,7 +18460,7 @@
         ],
         "p3_max": 2,
         "score": 3,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_043_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_043_flat.jpg"
       },
       "summary_comment": "Điểm TN: 3.50đ, Tự luận: 1.00đ. Tổng: 4.50đ.",
       "questions": [
@@ -18403,10 +18553,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/043_Bai_043_T1_153343_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/043_Bai_043_T2_153343_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/043_Bai_043_T1_153343.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/043_Bai_043_T2_153343.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_043_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_043_flat.jpg",
       "score": 4,
       "original_score": 4.25,
       "audited_score": 4,
@@ -18421,7 +18571,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:41:37.539Z"
       },
-      "verified_at": "2026-11-22T03:41:37.539Z"
+      "verified_at": "2026-11-22T03:41:37.539Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/043_Bai_043_T1_153343.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/043_Bai_043_T2_153343.jpg"
+      ]
     },
     {
       "submission_id": "hs_040",
@@ -18773,7 +18927,7 @@
         ],
         "p3_max": 2,
         "score": 5.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_040_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_040_flat.jpg"
       },
       "summary_comment": "Điểm TN: 7.00đ, Tự luận: 2.25đ. Tổng: 9.25đ.",
       "questions": [
@@ -18866,10 +19020,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/040_Bai_040_T1_153224_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/040_Bai_040_T2_153224_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/040_Bai_040_T1_153224.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/040_Bai_040_T2_153224.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_040_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_040_flat.jpg",
       "score": 8.5,
       "original_score": 8.25,
       "audited_score": 8.5,
@@ -18884,7 +19038,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:38:35.048Z"
       },
-      "verified_at": "2026-11-22T03:38:35.048Z"
+      "verified_at": "2026-11-22T03:38:35.048Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/040_Bai_040_T1_153224.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/040_Bai_040_T2_153224.jpg"
+      ]
     },
     {
       "submission_id": "hs_039",
@@ -19233,7 +19391,7 @@
         ],
         "p3_max": 2,
         "score": 5.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_039_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_039_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.25đ, Tự luận: 2.00đ. Tổng: 6.25đ.",
       "questions": [
@@ -19328,10 +19486,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/039_Bai_039_T1_153144_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/039_Bai_039_T2_153144_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/039_Bai_039_T1_153144.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/039_Bai_039_T2_153144.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_039_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_039_flat.jpg",
       "score": 7.5,
       "original_score": 8,
       "audited_score": 7.5,
@@ -19346,7 +19504,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:37:23.855Z"
       },
-      "verified_at": "2026-11-22T03:37:23.855Z"
+      "verified_at": "2026-11-22T03:37:23.855Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/039_Bai_039_T1_153144.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/039_Bai_039_T2_153144.jpg"
+      ]
     },
     {
       "submission_id": "hs_035",
@@ -19695,7 +19857,7 @@
         ],
         "p3_max": 2,
         "score": 6.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_035_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_035_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.00đ, Tự luận: 2.00đ. Tổng: 8.00đ.",
       "questions": [
@@ -19759,10 +19921,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/035_Bai_035_T1_153006_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A9/035_Bai_035_T2_153006_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/035_Bai_035_T1_153006.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/035_Bai_035_T2_153006.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A9/hs_035_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A9/hs_035_flat.jpg",
       "score": 8.5,
       "original_score": 8.75,
       "audited_score": 8.5,
@@ -19777,7 +19939,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:25:40.110Z"
       },
-      "verified_at": "2026-11-22T03:25:40.110Z"
+      "verified_at": "2026-11-22T03:25:40.110Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/035_Bai_035_T1_153006.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A9/035_Bai_035_T2_153006.jpg"
+      ]
     },
     {
       "submission_id": "hs_042",
@@ -20126,7 +20292,7 @@
         ],
         "p3_max": 2,
         "score": 4.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_042_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_042_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.50đ, Tự luận: 1.75đ. Tổng: 6.25đ.",
       "questions": [
@@ -20194,10 +20360,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/042_Bai_042_T1_155318_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/042_Bai_042_T2_155318_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/042_Bai_042_T1_155318.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/042_Bai_042_T2_155318.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_042_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_042_flat.jpg",
       "score": 5.5,
       "original_score": 5.5,
       "audited_score": 5.5,
@@ -20212,7 +20378,11 @@
         "verified": true,
         "last_updated": "2026-11-22T07:35:36.029Z"
       },
-      "verified_at": "2026-11-22T07:35:36.029Z"
+      "verified_at": "2026-11-22T07:35:36.029Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/042_Bai_042_T1_155318.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/042_Bai_042_T2_155318.jpg"
+      ]
     },
     {
       "submission_id": "hs_023",
@@ -20561,7 +20731,7 @@
         ],
         "p3_max": 2,
         "score": 6.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_023_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_023_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.75đ, Tự luận: 1.25đ. Tổng: 8.00đ.",
       "questions": [
@@ -20649,10 +20819,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/023_Bai_023_T1_154536_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/023_Bai_023_T2_154536_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/023_Bai_023_T1_154536.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/023_Bai_023_T2_154536.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_023_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_023_flat.jpg",
       "score": 8,
       "original_score": 8,
       "audited_score": 8,
@@ -20666,7 +20836,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:45:56.199Z"
       },
-      "verified_at": "2026-11-22T03:45:56.199Z"
+      "verified_at": "2026-11-22T03:45:56.199Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/023_Bai_023_T1_154536.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/023_Bai_023_T2_154536.jpg"
+      ]
     },
     {
       "submission_id": "hs_032",
@@ -21015,7 +21189,7 @@
         ],
         "p3_max": 2,
         "score": 5.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_032_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_032_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.00đ, Tự luận: 1.75đ. Tổng: 7.75đ.",
       "questions": [
@@ -21097,10 +21271,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/032_Bai_032_T1_154905_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/032_Bai_032_T2_154905_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/032_Bai_032_T1_154905.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/032_Bai_032_T2_154905.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_032_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_032_flat.jpg",
       "score": 7.5,
       "original_score": 8,
       "audited_score": 7.5,
@@ -21115,7 +21289,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:48:53.541Z"
       },
-      "verified_at": "2026-11-22T03:48:53.541Z"
+      "verified_at": "2026-11-22T03:48:53.541Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/032_Bai_032_T1_154905.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/032_Bai_032_T2_154905.jpg"
+      ]
     },
     {
       "submission_id": "hs_028",
@@ -21464,7 +21642,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_028_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_028_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.75đ, Tự luận: 1.00đ. Tổng: 6.75đ.",
       "questions": [
@@ -21546,10 +21724,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/028_Bai_028_T1_154724_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/028_Bai_028_T2_154724_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/028_Bai_028_T1_154724.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/028_Bai_028_T2_154724.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_028_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_028_flat.jpg",
       "score": 7.25,
       "original_score": 7.25,
       "audited_score": 7.25,
@@ -21564,7 +21742,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:51:59.497Z"
       },
-      "verified_at": "2026-11-22T03:51:59.497Z"
+      "verified_at": "2026-11-22T03:51:59.497Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/028_Bai_028_T1_154724.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/028_Bai_028_T2_154724.jpg"
+      ]
     },
     {
       "submission_id": "hs_034",
@@ -21913,7 +22095,7 @@
         ],
         "p3_max": 2,
         "score": 6,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_034_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_034_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.25đ, Tự luận: 1.50đ. Tổng: 7.75đ.",
       "questions": [
@@ -21979,10 +22161,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/034_Bai_034_T1_154956_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/034_Bai_034_T2_154956_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/034_Bai_034_T1_154956.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/034_Bai_034_T2_154956.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_034_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_034_flat.jpg",
       "score": 7.5,
       "original_score": 7.5,
       "audited_score": 7.5,
@@ -21996,7 +22178,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:52:23.723Z"
       },
-      "verified_at": "2026-11-22T03:52:23.723Z"
+      "verified_at": "2026-11-22T03:52:23.723Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/034_Bai_034_T1_154956.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/034_Bai_034_T2_154956.jpg"
+      ]
     },
     {
       "submission_id": "hs_010",
@@ -22345,7 +22531,7 @@
         ],
         "p3_max": 2,
         "score": 6.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_010_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_010_flat.jpg"
       },
       "summary_comment": "Điểm TN: 7.00đ, Tự luận: 1.25đ. Tổng: 8.25đ.",
       "questions": [
@@ -22411,10 +22597,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/010_Bai_010_T1_154026_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/010_Bai_010_T2_154026_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/010_Bai_010_T1_154026.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/010_Bai_010_T2_154026.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_010_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_010_flat.jpg",
       "score": 8,
       "original_score": 8,
       "audited_score": 8,
@@ -22428,7 +22614,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:53:03.240Z"
       },
-      "verified_at": "2026-11-22T03:53:03.240Z"
+      "verified_at": "2026-11-22T03:53:03.240Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/010_Bai_010_T1_154026.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/010_Bai_010_T2_154026.jpg"
+      ]
     },
     {
       "submission_id": "hs_024",
@@ -22777,7 +22967,7 @@
         ],
         "p3_max": 2,
         "score": 4.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_024_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_024_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.50đ, Tự luận: 0.50đ. Tổng: 5.00đ.",
       "questions": [
@@ -22845,10 +23035,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/024_Bai_024_T1_154607_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/024_Bai_024_T2_154607_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/024_Bai_024_T1_154607.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/024_Bai_024_T2_154607.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_024_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_024_flat.jpg",
       "score": 5,
       "original_score": 5.25,
       "audited_score": 5,
@@ -22863,7 +23053,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:54:30.785Z"
       },
-      "verified_at": "2026-11-22T03:54:30.785Z"
+      "verified_at": "2026-11-22T03:54:30.785Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/024_Bai_024_T1_154607.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/024_Bai_024_T2_154607.jpg"
+      ]
     },
     {
       "submission_id": "hs_018",
@@ -23214,7 +23408,7 @@
         ],
         "p3_max": 2,
         "score": 5.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_018_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_018_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.50đ, Tự luận: 0.75đ. Tổng: 7.25đ.",
       "questions": [
@@ -23280,10 +23474,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/018_Bai_018_T1_154334_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/018_Bai_018_T2_154334_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/018_Bai_018_T1_154334.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/018_Bai_018_T2_154334.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_018_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_018_flat.jpg",
       "score": 7.5,
       "original_score": 7.25,
       "audited_score": 7.25,
@@ -23298,7 +23492,11 @@
         "verified": true,
         "last_updated": "2026-11-22T07:37:39.229Z"
       },
-      "verified_at": "2026-11-22T07:37:39.229Z"
+      "verified_at": "2026-11-22T07:37:39.229Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/018_Bai_018_T1_154334.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/018_Bai_018_T2_154334.jpg"
+      ]
     },
     {
       "submission_id": "hs_006",
@@ -23647,7 +23845,7 @@
         ],
         "p3_max": 2,
         "score": 6.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_006_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_006_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.75đ, Tự luận: 2.25đ. Tổng: 9.00đ.",
       "questions": [
@@ -23721,10 +23919,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/006_Bai_006_T1_153842_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/006_Bai_006_T2_153842_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/006_Bai_006_T1_153842.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/006_Bai_006_T2_153842.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_006_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_006_flat.jpg",
       "score": 8.75,
       "original_score": 8.75,
       "audited_score": 8.75,
@@ -23739,7 +23937,11 @@
         "verified": true,
         "last_updated": "2026-11-22T07:49:14.376Z"
       },
-      "verified_at": "2026-11-22T07:49:14.376Z"
+      "verified_at": "2026-11-22T07:49:14.376Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/006_Bai_006_T1_153842.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/006_Bai_006_T2_153842.jpg"
+      ]
     },
     {
       "submission_id": "hs_039",
@@ -24088,7 +24290,7 @@
         ],
         "p3_max": 2,
         "score": 4,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_039_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_039_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.25đ, Tự luận: 1.50đ. Tổng: 5.75đ.",
       "questions": [
@@ -24155,10 +24357,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/039_Bai_039_T1_155205_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/039_Bai_039_T2_155205_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/039_Bai_039_T1_155205.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/039_Bai_039_T2_155205.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_039_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_039_flat.jpg",
       "score": 5.75,
       "original_score": 5.75,
       "audited_score": 5.75,
@@ -24173,7 +24375,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:55:21.214Z"
       },
-      "verified_at": "2026-11-22T03:55:21.214Z"
+      "verified_at": "2026-11-22T03:55:21.214Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/039_Bai_039_T1_155205.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/039_Bai_039_T2_155205.jpg"
+      ]
     },
     {
       "submission_id": "hs_022",
@@ -24522,7 +24728,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_022_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_022_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.75đ, Tự luận: 0.75đ. Tổng: 6.50đ.",
       "questions": [
@@ -24588,10 +24794,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/022_Bai_022_T1_154513_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/022_Bai_022_T2_154513_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/022_Bai_022_T1_154513.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/022_Bai_022_T2_154513.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_022_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_022_flat.jpg",
       "score": 6.25,
       "original_score": 6.25,
       "audited_score": 6.25,
@@ -24605,7 +24811,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:56:48.678Z"
       },
-      "verified_at": "2026-11-22T03:56:48.678Z"
+      "verified_at": "2026-11-22T03:56:48.678Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/022_Bai_022_T1_154513.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/022_Bai_022_T2_154513.jpg"
+      ]
     },
     {
       "submission_id": "hs_014",
@@ -24954,7 +25164,7 @@
         ],
         "p3_max": 2,
         "score": 6,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_014_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_014_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.50đ, Tự luận: 2.00đ. Tổng: 8.50đ.",
       "questions": [
@@ -25028,10 +25238,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/014_Bai_014_T1_154153_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/014_Bai_014_T2_154153_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/014_Bai_014_T1_154153.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/014_Bai_014_T2_154153.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_014_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_014_flat.jpg",
       "score": 8,
       "original_score": 8.5,
       "audited_score": 8,
@@ -25046,7 +25256,11 @@
         "name": true,
         "last_updated": "2026-11-22T03:57:45.848Z"
       },
-      "verified_at": "2026-11-22T03:57:45.848Z"
+      "verified_at": "2026-11-22T03:57:45.848Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/014_Bai_014_T1_154153.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/014_Bai_014_T2_154153.jpg"
+      ]
     },
     {
       "submission_id": "hs_029",
@@ -25396,7 +25610,7 @@
         ],
         "p3_max": 2,
         "score": 4.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_029_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_029_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.50đ, Tự luận: 1.00đ. Tổng: 5.50đ.",
       "questions": [
@@ -25464,10 +25678,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/029_Bai_029_T1_154802_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/029_Bai_029_T2_154802_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/029_Bai_029_T1_154802.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/029_Bai_029_T2_154802.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_029_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_029_flat.jpg",
       "score": 5.25,
       "original_score": 5.25,
       "audited_score": 5.25,
@@ -25482,7 +25696,11 @@
         "verified": true,
         "last_updated": "2026-11-22T07:40:12.462Z"
       },
-      "verified_at": "2026-11-22T07:40:12.462Z"
+      "verified_at": "2026-11-22T07:40:12.462Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/029_Bai_029_T1_154802.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/029_Bai_029_T2_154802.jpg"
+      ]
     },
     {
       "submission_id": "hs_041",
@@ -25831,7 +26049,7 @@
         ],
         "p3_max": 2,
         "score": 4,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_041_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_041_flat.jpg"
       },
       "summary_comment": "Điểm TN: 3.75đ, Tự luận: 1.50đ. Tổng: 5.25đ.",
       "questions": [
@@ -25899,10 +26117,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/041_Bai_041_T1_155253_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/041_Bai_041_T2_155253_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/041_Bai_041_T1_155253.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/041_Bai_041_T2_155253.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_041_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_041_flat.jpg",
       "score": 5,
       "original_score": 5,
       "audited_score": 5,
@@ -25917,7 +26135,11 @@
         "verified": true,
         "last_updated": "2026-11-22T07:43:32.707Z"
       },
-      "verified_at": "2026-11-22T07:43:32.707Z"
+      "verified_at": "2026-11-22T07:43:32.707Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/041_Bai_041_T1_155253.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/041_Bai_041_T2_155253.jpg"
+      ]
     },
     {
       "submission_id": "hs_035",
@@ -26266,7 +26488,7 @@
         ],
         "p3_max": 2,
         "score": 6,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_035_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_035_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.00đ, Tự luận: 2.00đ. Tổng: 8.00đ.",
       "questions": [
@@ -26351,10 +26573,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/035_Bai_035_T1_155028_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/035_Bai_035_T2_155028_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/035_Bai_035_T1_155028.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/035_Bai_035_T2_155028.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_035_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_035_flat.jpg",
       "score": 8,
       "original_score": 8.25,
       "audited_score": 8,
@@ -26369,7 +26591,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:00:59.254Z"
       },
-      "verified_at": "2026-11-22T04:00:59.254Z"
+      "verified_at": "2026-11-22T04:00:59.254Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/035_Bai_035_T1_155028.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/035_Bai_035_T2_155028.jpg"
+      ]
     },
     {
       "submission_id": "hs_019",
@@ -26718,7 +26944,7 @@
         ],
         "p3_max": 2,
         "score": 6.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_019_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_019_flat.jpg"
       },
       "summary_comment": "Điểm TN: 7.00đ, Tự luận: 2.25đ. Tổng: 9.25đ.",
       "questions": [
@@ -26791,10 +27017,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/019_Bai_019_T1_154357_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/019_Bai_019_T2_154357_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/019_Bai_019_T1_154357.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/019_Bai_019_T2_154357.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_019_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_019_flat.jpg",
       "score": 9,
       "original_score": 9,
       "audited_score": 9,
@@ -26808,7 +27034,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:03:27.867Z"
       },
-      "verified_at": "2026-11-22T04:03:27.867Z"
+      "verified_at": "2026-11-22T04:03:27.867Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/019_Bai_019_T1_154357.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/019_Bai_019_T2_154357.jpg"
+      ]
     },
     {
       "submission_id": "hs_040",
@@ -27157,7 +27387,7 @@
         ],
         "p3_max": 2,
         "score": 6.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_040_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_040_flat.jpg"
       },
       "summary_comment": "Điểm TN: 7.00đ, Tự luận: 2.50đ. Tổng: 9.50đ.",
       "questions": [
@@ -27230,10 +27460,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/040_Bai_040_T1_155228_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/040_Bai_040_T2_155228_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/040_Bai_040_T1_155228.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/040_Bai_040_T2_155228.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_040_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_040_flat.jpg",
       "score": 9,
       "original_score": 9.25,
       "audited_score": 9,
@@ -27248,7 +27478,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:05:11.391Z"
       },
-      "verified_at": "2026-11-22T04:05:11.391Z"
+      "verified_at": "2026-11-22T04:05:11.391Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/040_Bai_040_T1_155228.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/040_Bai_040_T2_155228.jpg"
+      ]
     },
     {
       "submission_id": "hs_013",
@@ -27597,7 +27831,7 @@
         ],
         "p3_max": 2,
         "score": 6.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_013_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_013_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.75đ, Tự luận: 1.50đ. Tổng: 8.25đ.",
       "questions": [
@@ -27670,10 +27904,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/013_Bai_013_T1_154127_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/013_Bai_013_T2_154127_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/013_Bai_013_T1_154127.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/013_Bai_013_T2_154127.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_013_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_013_flat.jpg",
       "score": 8.75,
       "original_score": 8.25,
       "audited_score": 8.75,
@@ -27687,7 +27921,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:08:29.096Z"
       },
-      "verified_at": "2026-11-22T04:08:29.096Z"
+      "verified_at": "2026-11-22T04:08:29.096Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/013_Bai_013_T1_154127.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/013_Bai_013_T2_154127.jpg"
+      ]
     },
     {
       "submission_id": "hs_033",
@@ -28040,7 +28278,7 @@
         ],
         "p3_max": 2,
         "score": 5.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_033_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_033_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.25đ, Tự luận: 1.25đ. Tổng: 6.50đ.",
       "questions": [
@@ -28108,10 +28346,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/033_Bai_033_T1_154931_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/033_Bai_033_T2_154931_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/033_Bai_033_T1_154931.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/033_Bai_033_T2_154931.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_033_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_033_flat.jpg",
       "score": 5.5,
       "original_score": 5.75,
       "audited_score": 5.75,
@@ -28126,7 +28364,11 @@
         "verified": true,
         "last_updated": "2026-11-22T07:52:08.829Z"
       },
-      "verified_at": "2026-11-22T07:52:08.829Z"
+      "verified_at": "2026-11-22T07:52:08.829Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/033_Bai_033_T1_154931.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/033_Bai_033_T2_154931.jpg"
+      ]
     },
     {
       "submission_id": "hs_003",
@@ -28477,7 +28719,7 @@
         ],
         "p3_max": 2,
         "score": 4,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_003_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_003_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.00đ, Tự luận: 0.25đ. Tổng: 4.25đ.",
       "questions": [
@@ -28544,10 +28786,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/003_Bai_003_T1_153733_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/003_Bai_003_T2_153733_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/003_Bai_003_T1_153733.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/003_Bai_003_T2_153733.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_003_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_003_flat.jpg",
       "score": 3.75,
       "original_score": 3.75,
       "audited_score": 3.75,
@@ -28562,7 +28804,11 @@
         "verified": true,
         "last_updated": "2026-11-22T07:54:34.844Z"
       },
-      "verified_at": "2026-11-22T07:54:34.844Z"
+      "verified_at": "2026-11-22T07:54:34.844Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/003_Bai_003_T1_153733.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/003_Bai_003_T2_153733.jpg"
+      ]
     },
     {
       "submission_id": "hs_015",
@@ -28912,7 +29158,7 @@
         ],
         "p3_max": 2,
         "score": 5.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_015_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_015_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.00đ, Tự luận: 2.50đ. Tổng: 8.50đ.",
       "questions": [
@@ -28979,10 +29225,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/015_Bai_015_T1_154223_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/015_Bai_015_T2_154223_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/015_Bai_015_T1_154223.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/015_Bai_015_T2_154223.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_015_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_015_flat.jpg",
       "score": 8.5,
       "original_score": 8.25,
       "audited_score": 8.25,
@@ -28997,7 +29243,11 @@
         "verified": true,
         "last_updated": "2026-11-22T07:59:39.501Z"
       },
-      "verified_at": "2026-11-22T07:59:39.501Z"
+      "verified_at": "2026-11-22T07:59:39.501Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/015_Bai_015_T1_154223.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/015_Bai_015_T2_154223.jpg"
+      ]
     },
     {
       "submission_id": "hs_020",
@@ -29346,7 +29596,7 @@
         ],
         "p3_max": 2,
         "score": 5.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_020_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_020_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.25đ, Tự luận: 2.50đ. Tổng: 7.75đ.",
       "questions": [
@@ -29412,10 +29662,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/020_Bai_020_T1_154422_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/020_Bai_020_T2_154422_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/020_Bai_020_T1_154422.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/020_Bai_020_T2_154422.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_020_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_020_flat.jpg",
       "score": 8.5,
       "original_score": 8.5,
       "audited_score": 8.5,
@@ -29430,7 +29680,11 @@
         "last_updated": "2026-11-22T08:01:10.163Z"
       },
       "verified_at": "2026-11-22T08:01:10.163Z",
-      "audit_reason": "Chưa duyệt qua gv_duyet (sẵn sàng chờ Thầy duyệt)"
+      "audit_reason": "Chưa duyệt qua gv_duyet (sẵn sàng chờ Thầy duyệt)",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/020_Bai_020_T1_154422.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/020_Bai_020_T2_154422.jpg"
+      ]
     },
     {
       "submission_id": "hs_008",
@@ -29779,7 +30033,7 @@
         ],
         "p3_max": 2,
         "score": 6.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_008_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_008_flat.jpg"
       },
       "summary_comment": "Điểm TN: 7.00đ, Tự luận: 2.00đ. Tổng: 9.00đ.",
       "questions": [
@@ -29845,10 +30099,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/008_Bai_008_T1_153937_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/008_Bai_008_T2_153937_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/008_Bai_008_T1_153937.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/008_Bai_008_T2_153937.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_008_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_008_flat.jpg",
       "score": 8.75,
       "original_score": 9,
       "audited_score": 8.75,
@@ -29863,7 +30117,11 @@
         "name": true,
         "last_updated": "2026-11-22T08:02:00.376Z"
       },
-      "verified_at": "2026-11-22T08:02:00.376Z"
+      "verified_at": "2026-11-22T08:02:00.376Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/008_Bai_008_T1_153937.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/008_Bai_008_T2_153937.jpg"
+      ]
     },
     {
       "submission_id": "hs_016",
@@ -30212,7 +30470,7 @@
         ],
         "p3_max": 2,
         "score": 5.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_016_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_016_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.00đ, Tự luận: 2.50đ. Tổng: 7.50đ.",
       "questions": [
@@ -30279,10 +30537,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/016_Bai_016_T1_154252_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/016_Bai_016_T2_154252_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/016_Bai_016_T1_154252.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/016_Bai_016_T2_154252.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_016_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_016_flat.jpg",
       "score": 7.75,
       "original_score": 7.75,
       "audited_score": 7.75,
@@ -30297,7 +30555,11 @@
         "verified": true,
         "last_updated": "2026-11-22T08:05:15.311Z"
       },
-      "verified_at": "2026-11-22T08:05:15.311Z"
+      "verified_at": "2026-11-22T08:05:15.311Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/016_Bai_016_T1_154252.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/016_Bai_016_T2_154252.jpg"
+      ]
     },
     {
       "submission_id": "hs_017",
@@ -30646,7 +30908,7 @@
         ],
         "p3_max": 2,
         "score": 3.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_017_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_017_flat.jpg"
       },
       "summary_comment": "Điểm TN: 3.25đ, Tự luận: 0.50đ. Tổng: 3.75đ.",
       "questions": [
@@ -30713,10 +30975,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/017_Bai_017_T1_154314_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/017_Bai_017_T2_154314_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/017_Bai_017_T1_154314.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/017_Bai_017_T2_154314.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_017_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_017_flat.jpg",
       "score": 3.75,
       "original_score": 4,
       "audited_score": 3.75,
@@ -30731,7 +30993,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:09:38.820Z"
       },
-      "verified_at": "2026-11-22T04:09:38.820Z"
+      "verified_at": "2026-11-22T04:09:38.820Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/017_Bai_017_T1_154314.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/017_Bai_017_T2_154314.jpg"
+      ]
     },
     {
       "submission_id": "hs_030",
@@ -31080,7 +31346,7 @@
         ],
         "p3_max": 2,
         "score": 6,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_030_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_030_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.25đ, Tự luận: 0.50đ. Tổng: 6.75đ.",
       "questions": [
@@ -31146,9 +31412,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/030_Bai_030_T1_154823_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/030_Bai_030_T1_154823.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_030_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_030_flat.jpg",
       "score": 6.5,
       "original_score": 7,
       "audited_score": 6.5,
@@ -31162,7 +31428,10 @@
         "name": true,
         "last_updated": "2026-11-22T04:10:36.183Z"
       },
-      "verified_at": "2026-11-22T04:10:36.183Z"
+      "verified_at": "2026-11-22T04:10:36.183Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/030_Bai_030_T1_154823.jpg"
+      ]
     },
     {
       "submission_id": "hs_009",
@@ -31511,7 +31780,7 @@
         ],
         "p3_max": 2,
         "score": 6.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_009_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_009_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.75đ, Tự luận: 1.50đ. Tổng: 8.25đ.",
       "questions": [
@@ -31577,10 +31846,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/009_Bai_009_T1_154003_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/009_Bai_009_T2_154003_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/009_Bai_009_T1_154003.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/009_Bai_009_T2_154003.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_009_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_009_flat.jpg",
       "score": 8,
       "original_score": 8,
       "audited_score": 8,
@@ -31594,7 +31863,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:11:06.029Z"
       },
-      "verified_at": "2026-11-22T04:11:06.029Z"
+      "verified_at": "2026-11-22T04:11:06.029Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/009_Bai_009_T1_154003.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/009_Bai_009_T2_154003.jpg"
+      ]
     },
     {
       "submission_id": "hs_012",
@@ -31944,7 +32217,7 @@
         ],
         "p3_max": 2,
         "score": 4.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_012_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_012_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.00đ, Tự luận: 1.25đ. Tổng: 5.25đ.",
       "questions": [
@@ -32025,10 +32298,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/012_Bai_012_T1_154104_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/012_Bai_012_T2_154104_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/012_Bai_012_T1_154104.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/012_Bai_012_T2_154104.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_012_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_012_flat.jpg",
       "score": 6,
       "original_score": 5.75,
       "audited_score": 6,
@@ -32042,7 +32315,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:13:34.802Z"
       },
-      "verified_at": "2026-11-22T04:13:34.802Z"
+      "verified_at": "2026-11-22T04:13:34.802Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/012_Bai_012_T1_154104.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/012_Bai_012_T2_154104.jpg"
+      ]
     },
     {
       "submission_id": "hs_036",
@@ -32391,7 +32668,7 @@
         ],
         "p3_max": 2,
         "score": 5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_036_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_036_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.75đ, Tự luận: 1.75đ. Tổng: 6.50đ.",
       "questions": [
@@ -32458,10 +32735,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/036_Bai_036_T1_155050_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/036_Bai_036_T2_155050_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/036_Bai_036_T1_155050.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/036_Bai_036_T2_155050.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_036_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_036_flat.jpg",
       "score": 6.25,
       "original_score": 7,
       "audited_score": 6.25,
@@ -32476,7 +32753,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:14:32.420Z"
       },
-      "verified_at": "2026-11-22T04:14:32.420Z"
+      "verified_at": "2026-11-22T04:14:32.420Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/036_Bai_036_T1_155050.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/036_Bai_036_T2_155050.jpg"
+      ]
     },
     {
       "submission_id": "hs_025",
@@ -32825,7 +33106,7 @@
         ],
         "p3_max": 2,
         "score": 5.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_025_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_025_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.25đ, Tự luận: 0.00đ. Tổng: 5.25đ.",
       "questions": [
@@ -32891,9 +33172,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/025_Bai_025_T1_154619_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/025_Bai_025_T1_154619.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_025_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_025_flat.jpg",
       "score": 5.5,
       "original_score": 5.5,
       "audited_score": 5.5,
@@ -32907,7 +33188,10 @@
         "name": true,
         "last_updated": "2026-11-22T04:15:09.456Z"
       },
-      "verified_at": "2026-11-22T04:15:09.456Z"
+      "verified_at": "2026-11-22T04:15:09.456Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/025_Bai_025_T1_154619.jpg"
+      ]
     },
     {
       "submission_id": "hs_031",
@@ -33256,7 +33540,7 @@
         ],
         "p3_max": 2,
         "score": 5.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_031_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_031_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.50đ, Tự luận: 0.50đ. Tổng: 6.00đ.",
       "questions": [
@@ -33323,9 +33607,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/031_Bai_031_T1_154842_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/031_Bai_031_T1_154842.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_031_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_031_flat.jpg",
       "score": 6,
       "original_score": 6.5,
       "audited_score": 6,
@@ -33340,7 +33624,10 @@
         "name": true,
         "last_updated": "2026-11-22T04:15:35.890Z"
       },
-      "verified_at": "2026-11-22T04:15:35.890Z"
+      "verified_at": "2026-11-22T04:15:35.890Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/031_Bai_031_T1_154842.jpg"
+      ]
     },
     {
       "submission_id": "hs_027",
@@ -33689,7 +33976,7 @@
         ],
         "p3_max": 2,
         "score": 4,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_027_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_027_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.25đ, Tự luận: 0.50đ. Tổng: 4.75đ.",
       "questions": [
@@ -33755,9 +34042,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/027_Bai_027_T1_154702_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/027_Bai_027_T1_154702.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_027_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_027_flat.jpg",
       "score": 4.75,
       "original_score": 4.75,
       "audited_score": 4.75,
@@ -33771,7 +34058,10 @@
         "name": true,
         "last_updated": "2026-11-22T04:16:21.299Z"
       },
-      "verified_at": "2026-11-22T04:16:21.299Z"
+      "verified_at": "2026-11-22T04:16:21.299Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/027_Bai_027_T1_154702.jpg"
+      ]
     },
     {
       "submission_id": "hs_005",
@@ -34120,7 +34410,7 @@
         ],
         "p3_max": 2,
         "score": 2,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_005_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_005_flat.jpg"
       },
       "summary_comment": "Điểm TN: 1.75đ, Tự luận: 0.25đ. Tổng: 2.00đ.",
       "questions": [
@@ -34186,9 +34476,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/005_Bai_005_T1_153815_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/005_Bai_005_T1_153815.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_005_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_005_flat.jpg",
       "score": 2.25,
       "original_score": 2.25,
       "audited_score": 2.25,
@@ -34202,7 +34492,10 @@
         "name": true,
         "last_updated": "2026-11-22T04:17:14.890Z"
       },
-      "verified_at": "2026-11-22T04:17:14.890Z"
+      "verified_at": "2026-11-22T04:17:14.890Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/005_Bai_005_T1_153815.jpg"
+      ]
     },
     {
       "submission_id": "hs_021",
@@ -34551,7 +34844,7 @@
         ],
         "p3_max": 2,
         "score": 5.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_021_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_021_flat.jpg"
       },
       "summary_comment": "Điểm TN: 4.75đ, Tự luận: 0.75đ. Tổng: 5.50đ.",
       "questions": [
@@ -34617,10 +34910,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/021_Bai_021_T1_154449_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/021_Bai_021_T2_154449_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/021_Bai_021_T1_154449.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/021_Bai_021_T2_154449.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_021_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_021_flat.jpg",
       "score": 6,
       "original_score": 6.25,
       "audited_score": 6,
@@ -34635,7 +34928,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:17:33.604Z"
       },
-      "verified_at": "2026-11-22T04:17:33.604Z"
+      "verified_at": "2026-11-22T04:17:33.604Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/021_Bai_021_T1_154449.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/021_Bai_021_T2_154449.jpg"
+      ]
     },
     {
       "submission_id": "hs_037",
@@ -34984,7 +35281,7 @@
         ],
         "p3_max": 2,
         "score": 5.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_037_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_037_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.75đ, Tự luận: 0.25đ. Tổng: 6.00đ.",
       "questions": [
@@ -35050,10 +35347,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/037_Bai_037_T1_155116_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/037_Bai_037_T2_155116_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/037_Bai_037_T1_155116.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/037_Bai_037_T2_155116.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_037_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_037_flat.jpg",
       "score": 6,
       "original_score": 6.25,
       "audited_score": 6,
@@ -35068,7 +35365,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:18:02.510Z"
       },
-      "verified_at": "2026-11-22T04:18:02.510Z"
+      "verified_at": "2026-11-22T04:18:02.510Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/037_Bai_037_T1_155116.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/037_Bai_037_T2_155116.jpg"
+      ]
     },
     {
       "submission_id": "hs_004",
@@ -35417,7 +35718,7 @@
         ],
         "p3_max": 2,
         "score": 3,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_004_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_004_flat.jpg"
       },
       "summary_comment": "Điểm TN: 2.75đ, Tự luận: 1.25đ. Tổng: 4.00đ.",
       "questions": [
@@ -35483,9 +35784,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/004_Bai_004_T1_153758_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/004_Bai_004_T1_153758.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_004_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_004_flat.jpg",
       "score": 4.5,
       "original_score": 4.25,
       "audited_score": 4.5,
@@ -35499,7 +35800,10 @@
         "name": true,
         "last_updated": "2026-11-22T04:18:55.012Z"
       },
-      "verified_at": "2026-11-22T04:18:55.012Z"
+      "verified_at": "2026-11-22T04:18:55.012Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/004_Bai_004_T1_153758.jpg"
+      ]
     },
     {
       "submission_id": "hs_038",
@@ -35848,7 +36152,7 @@
         ],
         "p3_max": 2,
         "score": 5.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_038_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_038_flat.jpg"
       },
       "summary_comment": "Điểm TN: 6.50đ, Tự luận: 1.50đ. Tổng: 8.00đ.",
       "questions": [
@@ -35916,10 +36220,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/038_Bai_038_T1_155138_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/038_Bai_038_T2_155138_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/038_Bai_038_T1_155138.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/038_Bai_038_T2_155138.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_038_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_038_flat.jpg",
       "score": 7.25,
       "original_score": 7.75,
       "audited_score": 7.25,
@@ -35934,7 +36238,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:19:44.587Z"
       },
-      "verified_at": "2026-11-22T04:19:44.587Z"
+      "verified_at": "2026-11-22T04:19:44.587Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/038_Bai_038_T1_155138.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/038_Bai_038_T2_155138.jpg"
+      ]
     },
     {
       "submission_id": "hs_007",
@@ -36283,7 +36591,7 @@
         ],
         "p3_max": 2,
         "score": 6.5,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_007_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_007_flat.jpg"
       },
       "summary_comment": "Điểm TN: 7.00đ, Tự luận: 2.00đ. Tổng: 9.00đ.",
       "questions": [
@@ -36349,10 +36657,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/007_Bai_007_T1_153914_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/007_Bai_007_T2_153914_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/007_Bai_007_T1_153914.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/007_Bai_007_T2_153914.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_007_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_007_flat.jpg",
       "score": 9,
       "original_score": 9,
       "audited_score": 9,
@@ -36366,7 +36674,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:21:44.197Z"
       },
-      "verified_at": "2026-11-22T04:21:44.197Z"
+      "verified_at": "2026-11-22T04:21:44.197Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/007_Bai_007_T1_153914.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/007_Bai_007_T2_153914.jpg"
+      ]
     },
     {
       "submission_id": "hs_002",
@@ -36716,7 +37028,7 @@
         ],
         "p3_max": 2,
         "score": 5.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_002_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_002_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.75đ, Tự luận: 1.25đ. Tổng: 7.00đ.",
       "questions": [
@@ -36782,10 +37094,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/002_Bai_002_T1_153657_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/002_Bai_002_T2_153657_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/002_Bai_002_T1_153657.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/002_Bai_002_T2_153657.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_002_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_002_flat.jpg",
       "score": 6.25,
       "original_score": 7,
       "audited_score": 6.25,
@@ -36799,7 +37111,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:29:43.456Z"
       },
-      "verified_at": "2026-11-22T04:29:43.456Z"
+      "verified_at": "2026-11-22T04:29:43.456Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/002_Bai_002_T1_153657.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/002_Bai_002_T2_153657.jpg"
+      ]
     },
     {
       "submission_id": "hs_011",
@@ -37148,7 +37464,7 @@
         ],
         "p3_max": 2,
         "score": 4.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_011_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_011_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.00đ, Tự luận: 0.25đ. Tổng: 5.25đ.",
       "questions": [
@@ -37214,9 +37530,9 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/011_Bai_011_T1_154039_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/011_Bai_011_T1_154039.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_011_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_011_flat.jpg",
       "score": 5.25,
       "original_score": 5.5,
       "audited_score": 5.25,
@@ -37231,7 +37547,10 @@
         "name": true,
         "last_updated": "2026-11-22T04:29:47.803Z"
       },
-      "verified_at": "2026-11-22T04:29:47.803Z"
+      "verified_at": "2026-11-22T04:29:47.803Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/011_Bai_011_T1_154039.jpg"
+      ]
     },
     {
       "submission_id": "hs_001",
@@ -37580,7 +37899,7 @@
         ],
         "p3_max": 2,
         "score": 5.75,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_001_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_001_flat.jpg"
       },
       "summary_comment": "Điểm TN: 5.75đ, Tự luận: 2.00đ. Tổng: 7.75đ.",
       "questions": [
@@ -37647,10 +37966,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/001_Bai_001_T1_153632_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/001_Bai_001_T2_153632_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/001_Bai_001_T1_153632.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/001_Bai_001_T2_153632.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_001_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_001_flat.jpg",
       "score": 7.5,
       "original_score": 7.75,
       "audited_score": 7.5,
@@ -37665,7 +37984,11 @@
         "name": true,
         "last_updated": "2026-11-22T04:30:42.045Z"
       },
-      "verified_at": "2026-11-22T04:30:42.045Z"
+      "verified_at": "2026-11-22T04:30:42.045Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/001_Bai_001_T1_153632.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/001_Bai_001_T2_153632.jpg"
+      ]
     },
     {
       "submission_id": "hs_026",
@@ -38014,7 +38337,7 @@
         ],
         "p3_max": 2,
         "score": 2.25,
-        "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_026_omr.jpg"
+        "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_026_flat.jpg"
       },
       "summary_comment": "Điểm TN: 2.25đ, Tự luận: 0.00đ. Tổng: 2.25đ.",
       "questions": [
@@ -38080,10 +38403,10 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/026_Bai_026_T1_154641_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Toan7/7A10/026_Bai_026_T2_154641_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/026_Bai_026_T1_154641.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/026_Bai_026_T2_154641.jpg"
       ],
-      "omr_crop_image": "images/omr_crops/2026_2027/GK1/Toan7/7A10/hs_026_omr.jpg",
+      "omr_crop_image": "images/omr_flat/2026_2027/GK1/Toan7/7A10/hs_026_flat.jpg",
       "score": 2.25,
       "original_score": 2.5,
       "audited_score": 2.25,
@@ -38098,7 +38421,11 @@
         "name": true,
         "last_updated": "2026-11-21T10:14:39.398Z"
       },
-      "verified_at": "2026-11-21T10:14:39.398Z"
+      "verified_at": "2026-11-21T10:14:39.398Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/026_Bai_026_T1_154641.jpg",
+        "images/graded_exams/2026_2027/GK1/Toan7/7A10/026_Bai_026_T2_154641.jpg"
+      ]
     }
   ],
   "last_teacher_audit_at": "2026-11-22T15:05:15.897783",

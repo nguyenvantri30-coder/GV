@@ -569,7 +569,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/001_Bai_001_T1_085756_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/001_Bai_001_T1_085756.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_085756_001_omr.jpg",
       "audit_tabs": {
@@ -585,7 +585,10 @@
       "score": 7.0,
       "audited_score": 7.0,
       "score_delta": 0.0,
-      "original_score": 7.0
+      "original_score": 7.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/001_Bai_001_T1_085756.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_091539_002",
@@ -1156,8 +1159,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/002_Bai_002_T1_091539_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/002_Bai_002_T2_091539_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/002_Bai_002_T1_091539.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/002_Bai_002_T2_091539.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_091539_002_omr.jpg",
       "audit_tabs": {
@@ -1173,7 +1176,11 @@
       "score": 8.75,
       "audited_score": 8.75,
       "score_delta": 0.0,
-      "original_score": 8.75
+      "original_score": 8.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/002_Bai_002_T1_091539.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/002_Bai_002_T2_091539.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_095522_003",
@@ -1594,7 +1601,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/003_Bai_003_T1_095522_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/003_Bai_003_T1_095522.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_095522_003_omr.jpg",
       "score": 6.5,
@@ -1610,7 +1617,10 @@
       "verified_at": "2026-11-21T07:35:38.613Z",
       "audited_score": 6.5,
       "score_delta": 0.0,
-      "original_score": 6.5
+      "original_score": 6.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/003_Bai_003_T1_095522.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_095714_004",
@@ -2079,8 +2089,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/004_Bai_004_T1_095714_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/004_Bai_004_T2_095714_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/004_Bai_004_T1_095714.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/004_Bai_004_T2_095714.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_095714_004_omr.jpg",
       "score": 8.25,
@@ -2096,7 +2106,11 @@
       "verified_at": "2026-11-21T07:35:57.973Z",
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/004_Bai_004_T1_095714.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/004_Bai_004_T2_095714.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_095756_005",
@@ -2621,8 +2635,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/005_Bai_005_T1_095756_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/005_Bai_005_T2_095756_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/005_Bai_005_T1_095756.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/005_Bai_005_T2_095756.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_095756_005_omr.jpg",
       "audit_tabs": {
@@ -2638,7 +2652,11 @@
       "score": 7.0,
       "audited_score": 7.0,
       "score_delta": 0.0,
-      "original_score": 7.0
+      "original_score": 7.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/005_Bai_005_T1_095756.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/005_Bai_005_T2_095756.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_095848_006",
@@ -3163,8 +3181,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/006_Bai_006_T1_095848_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/006_Bai_006_T2_095848_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/006_Bai_006_T1_095848.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/006_Bai_006_T2_095848.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_095848_006_omr.jpg",
       "audit_tabs": {
@@ -3180,7 +3198,11 @@
       "score": 8.25,
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/006_Bai_006_T1_095848.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/006_Bai_006_T2_095848.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_095920_007",
@@ -3703,7 +3725,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/007_Bai_007_T1_095920_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/007_Bai_007_T1_095920.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_095920_007_omr.jpg",
       "audit_tabs": {
@@ -3719,7 +3741,10 @@
       "score": 8.5,
       "audited_score": 8.5,
       "score_delta": 0.0,
-      "original_score": 8.5
+      "original_score": 8.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/007_Bai_007_T1_095920.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_100013_008",
@@ -4278,8 +4303,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/008_Bai_008_T1_100013_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/008_Bai_008_T2_100013_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/008_Bai_008_T1_100013.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/008_Bai_008_T2_100013.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_100013_008_omr.jpg",
       "audit_tabs": {
@@ -4295,7 +4320,11 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": 0.0,
-      "original_score": 9.75
+      "original_score": 9.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/008_Bai_008_T1_100013.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/008_Bai_008_T2_100013.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_100126_009",
@@ -4864,8 +4893,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/009_Bai_009_T1_100126_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/009_Bai_009_T2_100126_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/009_Bai_009_T1_100126.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/009_Bai_009_T2_100126.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_100126_009_omr.jpg",
       "audit_tabs": {
@@ -4881,7 +4910,11 @@
       "score": 9.5,
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/009_Bai_009_T1_100126.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/009_Bai_009_T2_100126.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_100228_010",
@@ -5404,8 +5437,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/010_Bai_010_T1_100228_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/010_Bai_010_T2_100228_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/010_Bai_010_T1_100228.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/010_Bai_010_T2_100228.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_100228_010_omr.jpg",
       "audit_tabs": {
@@ -5421,7 +5454,11 @@
       "score": 8.75,
       "audited_score": 8.75,
       "score_delta": 0.0,
-      "original_score": 8.75
+      "original_score": 8.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/010_Bai_010_T1_100228.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/010_Bai_010_T2_100228.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_100343_011",
@@ -5990,8 +6027,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/011_Bai_011_T1_100343_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/011_Bai_011_T2_100343_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/011_Bai_011_T1_100343.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/011_Bai_011_T2_100343.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_100343_011_omr.jpg",
       "audit_tabs": {
@@ -6007,7 +6044,11 @@
       "score": 9.25,
       "audited_score": 9.25,
       "score_delta": 0.0,
-      "original_score": 9.25
+      "original_score": 9.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/011_Bai_011_T1_100343.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/011_Bai_011_T2_100343.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_102543_012",
@@ -6576,7 +6617,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/012_Bai_012_T1_102543_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/012_Bai_012_T1_102543.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_102543_012_omr.jpg",
       "audit_tabs": {
@@ -6592,7 +6633,10 @@
       "score": 8.5,
       "audited_score": 8.5,
       "score_delta": 0.0,
-      "original_score": 8.5
+      "original_score": 8.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/012_Bai_012_T1_102543.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_102628_013",
@@ -7161,8 +7205,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/013_Bai_013_T1_102628_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/013_Bai_013_T2_102628_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/013_Bai_013_T1_102628.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/013_Bai_013_T2_102628.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_102628_013_omr.jpg",
       "audit_tabs": {
@@ -7178,7 +7222,11 @@
       "score": 9.5,
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/013_Bai_013_T1_102628.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/013_Bai_013_T2_102628.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_102643_014",
@@ -7600,7 +7648,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/014_Bai_014_T1_102643_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/014_Bai_014_T1_102643.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_102643_014_omr.jpg",
       "score": 6.25,
@@ -7616,7 +7664,10 @@
       "verified_at": "2026-11-21T07:37:31.513Z",
       "audited_score": 6.25,
       "score_delta": 0.0,
-      "original_score": 6.25
+      "original_score": 6.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/014_Bai_014_T1_102643.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_102704_015",
@@ -8038,7 +8089,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/015_Bai_015_T1_102704_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/015_Bai_015_T1_102704.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_102704_015_omr.jpg",
       "score": 7.0,
@@ -8054,7 +8105,10 @@
       "verified_at": "2026-11-21T07:37:52.916Z",
       "audited_score": 7.0,
       "score_delta": 0.0,
-      "original_score": 7.0
+      "original_score": 7.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/015_Bai_015_T1_102704.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_102730_016",
@@ -8568,8 +8622,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/016_Bai_016_T1_102730_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/016_Bai_016_T2_102730_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/016_Bai_016_T1_102730.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/016_Bai_016_T2_102730.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_102730_016_omr.jpg",
       "score": 9.5,
@@ -8585,7 +8639,11 @@
       "verified_at": "2026-11-21T07:38:29.094Z",
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/016_Bai_016_T1_102730.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/016_Bai_016_T2_102730.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_102746_017",
@@ -9100,7 +9158,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/017_Bai_017_T1_102746_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/017_Bai_017_T1_102746.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_102746_017_omr.jpg",
       "score": 9.0,
@@ -9116,7 +9174,10 @@
       "verified_at": "2026-11-21T07:38:33.259Z",
       "audited_score": 9.0,
       "score_delta": 0.0,
-      "original_score": 9.0
+      "original_score": 9.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/017_Bai_017_T1_102746.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_102804_018",
@@ -9537,7 +9598,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/018_Bai_018_T1_102804_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/018_Bai_018_T1_102804.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_102804_018_omr.jpg",
       "score": 7.75,
@@ -9553,7 +9614,10 @@
       "verified_at": "2026-11-21T07:38:38.277Z",
       "audited_score": 7.75,
       "score_delta": 0.0,
-      "original_score": 7.75
+      "original_score": 7.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/018_Bai_018_T1_102804.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_102835_019",
@@ -10068,8 +10132,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/019_Bai_019_T1_102835_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/019_Bai_019_T2_102835_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/019_Bai_019_T1_102835.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/019_Bai_019_T2_102835.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_102835_019_omr.jpg",
       "score": 8.25,
@@ -10085,7 +10149,11 @@
       "verified_at": "2026-11-21T07:39:20.808Z",
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/019_Bai_019_T1_102835.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/019_Bai_019_T2_102835.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_102855_020",
@@ -10561,7 +10629,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/020_Bai_020_T1_102855_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/020_Bai_020_T1_102855.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_102855_020_omr.jpg",
       "audit_tabs": {
@@ -10577,7 +10645,10 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/020_Bai_020_T1_102855.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_102915_021",
@@ -10998,7 +11069,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/021_Bai_021_T1_102915_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/021_Bai_021_T1_102915.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_102915_021_omr.jpg",
       "score": 6.75,
@@ -11014,7 +11085,10 @@
       "verified_at": "2026-11-21T07:40:11.351Z",
       "audited_score": 6.75,
       "score_delta": 0.0,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/021_Bai_021_T1_102915.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103044_022",
@@ -11564,8 +11638,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/022_Bai_022_T1_103044_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/022_Bai_022_T2_103044_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/022_Bai_022_T1_103044.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/022_Bai_022_T2_103044.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103044_022_omr.jpg",
       "audit_tabs": {
@@ -11581,7 +11655,11 @@
       "score": 6.75,
       "audited_score": 6.75,
       "score_delta": 0.0,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/022_Bai_022_T1_103044.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/022_Bai_022_T2_103044.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103125_023",
@@ -12131,8 +12209,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/023_Bai_023_T1_103125_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/023_Bai_023_T2_103125_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/023_Bai_023_T1_103125.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/023_Bai_023_T2_103125.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103125_023_omr.jpg",
       "audit_tabs": {
@@ -12148,7 +12226,11 @@
       "score": 8.75,
       "audited_score": 8.75,
       "score_delta": 0.0,
-      "original_score": 8.75
+      "original_score": 8.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/023_Bai_023_T1_103125.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/023_Bai_023_T2_103125.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103157_024",
@@ -12707,8 +12789,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/024_Bai_024_T1_103157_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/024_Bai_024_T2_103157_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/024_Bai_024_T1_103157.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/024_Bai_024_T2_103157.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103157_024_omr.jpg",
       "audit_tabs": {
@@ -12724,7 +12806,11 @@
       "score": 8.5,
       "audited_score": 8.5,
       "score_delta": 0.0,
-      "original_score": 8.5
+      "original_score": 8.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/024_Bai_024_T1_103157.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/024_Bai_024_T2_103157.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103226_025",
@@ -13295,8 +13381,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/025_Bai_025_T1_103226_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/025_Bai_025_T2_103226_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/025_Bai_025_T1_103226.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/025_Bai_025_T2_103226.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103226_025_omr.jpg",
       "audit_tabs": {
@@ -13312,7 +13398,11 @@
       "score": 8.25,
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/025_Bai_025_T1_103226.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/025_Bai_025_T2_103226.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103257_026",
@@ -13835,8 +13925,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/026_Bai_026_T1_103257_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/026_Bai_026_T2_103257_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/026_Bai_026_T1_103257.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/026_Bai_026_T2_103257.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103257_026_omr.jpg",
       "audit_tabs": {
@@ -13852,7 +13942,11 @@
       "score": 7.75,
       "audited_score": 7.75,
       "score_delta": 0.0,
-      "original_score": 7.75
+      "original_score": 7.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/026_Bai_026_T1_103257.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/026_Bai_026_T2_103257.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103350_027",
@@ -14378,8 +14472,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/027_Bai_027_T1_103350_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/027_Bai_027_T2_103350_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/027_Bai_027_T1_103350.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/027_Bai_027_T2_103350.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103350_027_omr.jpg",
       "audit_tabs": {
@@ -14395,7 +14489,11 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/027_Bai_027_T1_103350.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/027_Bai_027_T2_103350.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103427_028",
@@ -14964,8 +15062,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/028_Bai_028_T1_103427_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/028_Bai_028_T2_103427_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/028_Bai_028_T1_103427.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/028_Bai_028_T2_103427.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103427_028_omr.jpg",
       "audit_tabs": {
@@ -14981,7 +15079,11 @@
       "score": 9.5,
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/028_Bai_028_T1_103427.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/028_Bai_028_T2_103427.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103445_029",
@@ -15503,7 +15605,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/029_Bai_029_T1_103445_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/029_Bai_029_T1_103445.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103445_029_omr.jpg",
       "audit_tabs": {
@@ -15519,7 +15621,10 @@
       "score": 8.0,
       "audited_score": 8.0,
       "score_delta": 0.0,
-      "original_score": 8.0
+      "original_score": 8.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/029_Bai_029_T1_103445.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103501_030",
@@ -15940,7 +16045,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/030_Bai_030_T1_103501_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/030_Bai_030_T1_103501.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103501_030_omr.jpg",
       "score": 5.75,
@@ -15956,7 +16061,10 @@
       "verified_at": "2026-11-21T07:42:36.024Z",
       "audited_score": 5.75,
       "score_delta": 0.0,
-      "original_score": 5.75
+      "original_score": 5.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/030_Bai_030_T1_103501.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103514_031",
@@ -16331,7 +16439,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/031_Bai_031_T1_103514_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/031_Bai_031_T1_103514.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103514_031_omr.jpg",
       "score": 7.0,
@@ -16347,7 +16455,10 @@
       "verified_at": "2026-11-21T07:42:48.426Z",
       "audited_score": 7.0,
       "score_delta": 0.0,
-      "original_score": 7.0
+      "original_score": 7.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/031_Bai_031_T1_103514.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103531_032",
@@ -16768,7 +16879,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/032_Bai_032_T1_103531_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/032_Bai_032_T1_103531.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103531_032_omr.jpg",
       "score": 6.5,
@@ -16784,7 +16895,10 @@
       "verified_at": "2026-11-21T07:43:06.479Z",
       "audited_score": 6.5,
       "score_delta": 0.0,
-      "original_score": 6.5
+      "original_score": 6.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/032_Bai_032_T1_103531.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103544_033",
@@ -17159,7 +17273,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/033_Bai_033_T1_103544_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/033_Bai_033_T1_103544.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103544_033_omr.jpg",
       "score": 6.5,
@@ -17175,7 +17289,10 @@
       "verified_at": "2026-11-21T07:43:24.017Z",
       "audited_score": 6.5,
       "score_delta": 0.0,
-      "original_score": 6.5
+      "original_score": 6.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/033_Bai_033_T1_103544.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103556_034",
@@ -17596,7 +17713,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/034_Bai_034_T1_103556_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/034_Bai_034_T1_103556.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103556_034_omr.jpg",
       "score": 7.25,
@@ -17612,7 +17729,10 @@
       "verified_at": "2026-11-21T07:43:41.832Z",
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/034_Bai_034_T1_103556.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103632_035",
@@ -18181,8 +18301,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/035_Bai_035_T1_103632_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/035_Bai_035_T2_103632_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/035_Bai_035_T1_103632.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/035_Bai_035_T2_103632.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103632_035_omr.jpg",
       "audit_tabs": {
@@ -18198,7 +18318,11 @@
       "score": 9.25,
       "audited_score": 9.25,
       "score_delta": 0.0,
-      "original_score": 9.25
+      "original_score": 9.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/035_Bai_035_T1_103632.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/035_Bai_035_T2_103632.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103646_036",
@@ -18720,7 +18844,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/036_Bai_036_T1_103646_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/036_Bai_036_T1_103646.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103646_036_omr.jpg",
       "audit_tabs": {
@@ -18736,7 +18860,10 @@
       "score": 6.75,
       "audited_score": 6.75,
       "score_delta": 0.0,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/036_Bai_036_T1_103646.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103658_037",
@@ -19212,7 +19339,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/037_Bai_037_T1_103658_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/037_Bai_037_T1_103658.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103658_037_omr.jpg",
       "audit_tabs": {
@@ -19228,7 +19355,10 @@
       "score": 6.75,
       "audited_score": 6.75,
       "score_delta": 0.0,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/037_Bai_037_T1_103658.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103712_038",
@@ -19750,7 +19880,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/038_Bai_038_T1_103712_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/038_Bai_038_T1_103712.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103712_038_omr.jpg",
       "audit_tabs": {
@@ -19766,7 +19896,10 @@
       "score": 7.5,
       "audited_score": 7.5,
       "score_delta": 0.0,
-      "original_score": 7.5
+      "original_score": 7.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/038_Bai_038_T1_103712.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103724_039",
@@ -20243,7 +20376,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/039_Bai_039_T1_103724_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/039_Bai_039_T1_103724.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103724_039_omr.jpg",
       "audit_tabs": {
@@ -20259,7 +20392,10 @@
       "score": 6.5,
       "audited_score": 6.5,
       "score_delta": 0.0,
-      "original_score": 6.5
+      "original_score": 6.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/039_Bai_039_T1_103724.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103742_040",
@@ -20735,7 +20871,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/040_Bai_040_T1_103742_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/040_Bai_040_T1_103742.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103742_040_omr.jpg",
       "audit_tabs": {
@@ -20751,7 +20887,10 @@
       "score": 6.75,
       "audited_score": 6.75,
       "score_delta": 0.0,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/040_Bai_040_T1_103742.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103753_041",
@@ -21172,7 +21311,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/041_Bai_041_T1_103753_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/041_Bai_041_T1_103753.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103753_041_omr.jpg",
       "score": 6.5,
@@ -21188,7 +21327,10 @@
       "verified_at": "2026-11-21T07:44:28.442Z",
       "audited_score": 6.5,
       "score_delta": 0.0,
-      "original_score": 6.5
+      "original_score": 6.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/041_Bai_041_T1_103753.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103813_042",
@@ -21692,8 +21834,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/042_Bai_042_T1_103813_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/042_Bai_042_T2_103813_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/042_Bai_042_T1_103813.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/042_Bai_042_T2_103813.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103813_042_omr.jpg",
       "score": 9.5,
@@ -21709,7 +21851,11 @@
       "verified_at": "2026-11-21T07:44:42.557Z",
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/042_Bai_042_T1_103813.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/042_Bai_042_T2_103813.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103823_043",
@@ -22084,7 +22230,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/043_Bai_043_T1_103823_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/043_Bai_043_T1_103823.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103823_043_omr.jpg",
       "score": 7.0,
@@ -22100,7 +22246,10 @@
       "verified_at": "2026-11-21T07:44:59.100Z",
       "audited_score": 7.0,
       "score_delta": 0.0,
-      "original_score": 7.0
+      "original_score": 7.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/043_Bai_043_T1_103823.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261113_103836_044",
@@ -22576,7 +22725,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A7/044_Bai_044_T1_103836_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/044_Bai_044_T1_103836.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A7/hs_20261113_103836_044_omr.jpg",
       "audit_tabs": {
@@ -22592,7 +22741,10 @@
       "score": 8.0,
       "audited_score": 8.0,
       "score_delta": 0.0,
-      "original_score": 8.0
+      "original_score": 8.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A7/044_Bai_044_T1_103836.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_01",
@@ -23095,8 +23247,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/014_Bai_014_T1_075659_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/014_Bai_014_T2_075659_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/014_Bai_014_T1_075659.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/014_Bai_014_T2_075659.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_01_omr.jpg",
       "audit_tabs": {
@@ -23112,7 +23264,11 @@
       "score": 7.75,
       "audited_score": 7.75,
       "score_delta": 0.0,
-      "original_score": 7.75
+      "original_score": 7.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/014_Bai_014_T1_075659.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/014_Bai_014_T2_075659.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_02",
@@ -23614,7 +23770,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/029_Bai_029_T1_080616_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/029_Bai_029_T1_080616.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_02_omr.jpg",
       "audit_tabs": {
@@ -23630,7 +23786,10 @@
       "score": 8.75,
       "audited_score": 8.75,
       "score_delta": 0.0,
-      "original_score": 8.75
+      "original_score": 8.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/029_Bai_029_T1_080616.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_03",
@@ -24133,8 +24292,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/022_Bai_022_T1_080238_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/022_Bai_022_T2_080238_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/022_Bai_022_T1_080238.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/022_Bai_022_T2_080238.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_03_omr.jpg",
       "audit_tabs": {
@@ -24150,7 +24309,11 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": 0.0,
-      "original_score": 9.75
+      "original_score": 9.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/022_Bai_022_T1_080238.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/022_Bai_022_T2_080238.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_04",
@@ -24676,8 +24839,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/033_Bai_033_T1_080826_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/033_Bai_033_T2_080826_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/033_Bai_033_T1_080826.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/033_Bai_033_T2_080826.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_04_omr.jpg",
       "audit_tabs": {
@@ -24693,7 +24856,11 @@
       "score": 9.0,
       "audited_score": 9.0,
       "score_delta": 0.0,
-      "original_score": 9.0
+      "original_score": 9.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/033_Bai_033_T1_080826.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/033_Bai_033_T2_080826.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_05",
@@ -25182,7 +25349,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/039_Bai_039_T1_081609_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/039_Bai_039_T1_081609.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_05_omr.jpg",
       "audit_tabs": {
@@ -25198,7 +25365,10 @@
       "score": 6.5,
       "audited_score": 6.5,
       "score_delta": 0.0,
-      "original_score": 6.5
+      "original_score": 6.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/039_Bai_039_T1_081609.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_06",
@@ -25733,8 +25903,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/016_Bai_016_T1_075809_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/016_Bai_016_T2_075809_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/016_Bai_016_T1_075809.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/016_Bai_016_T2_075809.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_06_omr.jpg",
       "audit_tabs": {
@@ -25750,7 +25920,11 @@
       "score": 8.25,
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/016_Bai_016_T1_075809.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/016_Bai_016_T2_075809.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_07",
@@ -26175,7 +26349,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/037_Bai_037_T1_081519_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/037_Bai_037_T1_081519.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_07_omr.jpg",
       "score": 6.5,
@@ -26192,7 +26366,10 @@
       "audit_reason": "Khắc phục lỗi số học: Điểm tự luận thực tế là 1.00đ (C1: 0.75đ, C2: 0.00đ, C3: 0.25đ), tổng bài điều chỉnh từ 6.75đ về 6.50đ.",
       "audited_score": 6.5,
       "score_delta": -0.25,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/037_Bai_037_T1_081519.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_08",
@@ -26650,7 +26827,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/038_Bai_038_T1_081547_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/038_Bai_038_T1_081547.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_08_omr.jpg",
       "audit_tabs": {
@@ -26666,7 +26843,10 @@
       "score": 6.25,
       "audited_score": 6.25,
       "score_delta": 0.0,
-      "original_score": 6.25
+      "original_score": 6.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/038_Bai_038_T1_081547.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_09",
@@ -27168,7 +27348,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/015_Bai_015_T1_075732_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/015_Bai_015_T1_075732.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_09_omr.jpg",
       "audit_tabs": {
@@ -27184,7 +27364,10 @@
       "score": 7.75,
       "audited_score": 7.75,
       "score_delta": 0.0,
-      "original_score": 7.75
+      "original_score": 7.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/015_Bai_015_T1_075732.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_10",
@@ -27701,8 +27884,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/017_Bai_017_T1_075845_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/017_Bai_017_T2_075845_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/017_Bai_017_T1_075845.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/017_Bai_017_T2_075845.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_10_omr.jpg",
       "audit_tabs": {
@@ -27718,7 +27901,11 @@
       "score": 9.0,
       "audited_score": 9.0,
       "score_delta": 0.0,
-      "original_score": 9.0
+      "original_score": 9.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/017_Bai_017_T1_075845.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/017_Bai_017_T2_075845.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_11",
@@ -28166,8 +28353,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/031_Bai_031_T1_080709_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/031_Bai_031_T2_080709_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/031_Bai_031_T1_080709.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/031_Bai_031_T2_080709.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_11_omr.jpg",
       "score": 9.5,
@@ -28183,7 +28370,11 @@
       "verified_at": "2026-11-21T07:46:34.893Z",
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/031_Bai_031_T1_080709.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/031_Bai_031_T2_080709.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_12",
@@ -28695,8 +28886,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/034_Bai_034_T1_080902_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/034_Bai_034_T2_080902_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/034_Bai_034_T1_080902.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/034_Bai_034_T2_080902.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_12_omr.jpg",
       "audit_tabs": {
@@ -28712,7 +28903,11 @@
       "score": 9.0,
       "audited_score": 9.0,
       "score_delta": 0.0,
-      "original_score": 9.0
+      "original_score": 9.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/034_Bai_034_T1_080902.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/034_Bai_034_T2_080902.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_13",
@@ -29206,8 +29401,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/021_Bai_021_T1_080145_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/021_Bai_021_T2_080145_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/021_Bai_021_T1_080145.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/021_Bai_021_T2_080145.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_13_omr.jpg",
       "audit_tabs": {
@@ -29223,7 +29418,11 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/021_Bai_021_T1_080145.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/021_Bai_021_T2_080145.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_14",
@@ -29626,7 +29825,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/026_Bai_026_T1_080508_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/026_Bai_026_T1_080508.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_14_omr.jpg",
       "score": 7.0,
@@ -29642,7 +29841,10 @@
       "verified_at": "2026-11-21T07:47:23.172Z",
       "audited_score": 7.0,
       "score_delta": 0.0,
-      "original_score": 7.0
+      "original_score": 7.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/026_Bai_026_T1_080508.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_15",
@@ -30067,7 +30269,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/013_Bai_013_T1_075609_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/013_Bai_013_T1_075609.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_15_omr.jpg",
       "score": 6.75,
@@ -30083,7 +30285,10 @@
       "verified_at": "2026-11-21T07:47:45.723Z",
       "audited_score": 6.75,
       "score_delta": 0.0,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/013_Bai_013_T1_075609.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_16",
@@ -30586,8 +30791,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/008_Bai_008_T1_075300_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/008_Bai_008_T2_075300_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/008_Bai_008_T1_075300.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/008_Bai_008_T2_075300.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_16_omr.jpg",
       "audit_tabs": {
@@ -30603,7 +30808,11 @@
       "score": 10.0,
       "audited_score": 10.0,
       "score_delta": 0.0,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/008_Bai_008_T1_075300.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/008_Bai_008_T2_075300.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_17",
@@ -31106,8 +31315,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/027_Bai_027_T1_080539_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/027_Bai_027_T2_080539_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/027_Bai_027_T1_080539.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/027_Bai_027_T2_080539.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_17_omr.jpg",
       "audit_tabs": {
@@ -31123,7 +31332,11 @@
       "score": 5.25,
       "audited_score": 5.25,
       "score_delta": 0.0,
-      "original_score": 5.25
+      "original_score": 5.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/027_Bai_027_T1_080539.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/027_Bai_027_T2_080539.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_18",
@@ -31626,8 +31839,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/011_Bai_011_T1_075505_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/011_Bai_011_T2_075505_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/011_Bai_011_T1_075505.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/011_Bai_011_T2_075505.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_18_omr.jpg",
       "audit_tabs": {
@@ -31643,7 +31856,11 @@
       "score": 9.5,
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/011_Bai_011_T1_075505.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/011_Bai_011_T2_075505.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_19",
@@ -32068,7 +32285,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/002_Bai_002_T2_074854_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/002_Bai_002_T2_074854.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_19_omr.jpg",
       "score": 7.5,
@@ -32084,7 +32301,10 @@
       "verified_at": "2026-11-21T07:48:16.133Z",
       "audited_score": 7.5,
       "score_delta": 0.0,
-      "original_score": 7.5
+      "original_score": 7.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/002_Bai_002_T2_074854.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_20",
@@ -32565,8 +32785,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/005_Bai_005_T1_075111_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/005_Bai_005_T2_075111_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/005_Bai_005_T1_075111.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/005_Bai_005_T2_075111.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_20_omr.jpg",
       "audit_tabs": {
@@ -32582,7 +32802,11 @@
       "score": 7.5,
       "audited_score": 7.5,
       "score_delta": 0.0,
-      "original_score": 7.5
+      "original_score": 7.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/005_Bai_005_T1_075111.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/005_Bai_005_T2_075111.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_21",
@@ -33099,8 +33323,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/023_Bai_023_T1_080340_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/023_Bai_023_T2_080340_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/023_Bai_023_T1_080340.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/023_Bai_023_T2_080340.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_21_omr.jpg",
       "audit_tabs": {
@@ -33116,7 +33340,11 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/023_Bai_023_T1_080340.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/023_Bai_023_T2_080340.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_22",
@@ -33574,7 +33802,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/024_Bai_024_T1_080405_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/024_Bai_024_T1_080405.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_22_omr.jpg",
       "audit_tabs": {
@@ -33590,7 +33818,10 @@
       "score": 6.5,
       "audited_score": 6.5,
       "score_delta": 0.0,
-      "original_score": 6.5
+      "original_score": 6.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/024_Bai_024_T1_080405.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_23",
@@ -34102,8 +34333,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/019_Bai_019_T1_080005_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/019_Bai_019_T2_080005_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/019_Bai_019_T1_080005.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/019_Bai_019_T2_080005.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_23_omr.jpg",
       "audit_tabs": {
@@ -34119,7 +34350,11 @@
       "score": 9.5,
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/019_Bai_019_T1_080005.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/019_Bai_019_T2_080005.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_24",
@@ -34623,8 +34858,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/003_Bai_003_T1_074943_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/003_Bai_003_T2_074943_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/003_Bai_003_T1_074943.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/003_Bai_003_T2_074943.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_24_omr.jpg",
       "audit_tabs": {
@@ -34640,7 +34875,11 @@
       "score": 8.75,
       "audited_score": 8.75,
       "score_delta": 0.0,
-      "original_score": 8.75
+      "original_score": 8.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/003_Bai_003_T1_074943.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/003_Bai_003_T2_074943.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_25",
@@ -35144,8 +35383,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/012_Bai_012_T1_075547_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/012_Bai_012_T2_075547_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/012_Bai_012_T1_075547.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/012_Bai_012_T2_075547.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_25_omr.jpg",
       "audit_tabs": {
@@ -35161,7 +35400,11 @@
       "score": 7.0,
       "audited_score": 7.0,
       "score_delta": 0.0,
-      "original_score": 7.0
+      "original_score": 7.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/012_Bai_012_T1_075547.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/012_Bai_012_T2_075547.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_26",
@@ -35673,8 +35916,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/007_Bai_007_T1_075219_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/007_Bai_007_T2_075219_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/007_Bai_007_T1_075219.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/007_Bai_007_T2_075219.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_26_omr.jpg",
       "audit_tabs": {
@@ -35690,7 +35933,11 @@
       "score": 9.0,
       "audited_score": 9.0,
       "score_delta": 0.0,
-      "original_score": 9.0
+      "original_score": 9.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/007_Bai_007_T1_075219.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/007_Bai_007_T2_075219.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_27",
@@ -36170,7 +36417,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/018_Bai_018_T1_075938_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/018_Bai_018_T1_075938.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_27_omr.jpg",
       "audit_tabs": {
@@ -36186,7 +36433,10 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/018_Bai_018_T1_075938.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_28",
@@ -36657,8 +36907,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/006_Bai_006_T1_075145_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/006_Bai_006_T2_075145_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/006_Bai_006_T1_075145.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/006_Bai_006_T2_075145.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_28_omr.jpg",
       "score": 9.5,
@@ -36674,7 +36924,11 @@
       "verified_at": "2026-11-21T07:49:16.395Z",
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/006_Bai_006_T1_075145.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/006_Bai_006_T2_075145.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_29",
@@ -37202,8 +37456,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/009_Bai_009_T1_075348_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/009_Bai_009_T2_075348_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/009_Bai_009_T1_075348.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/009_Bai_009_T2_075348.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_29_omr.jpg",
       "audit_tabs": {
@@ -37220,7 +37474,11 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": -0.25,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/009_Bai_009_T1_075348.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/009_Bai_009_T2_075348.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_30",
@@ -37692,8 +37950,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/040_Bai_040_T1_081656_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/040_Bai_040_T2_081656_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/040_Bai_040_T1_081656.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/040_Bai_040_T2_081656.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_30_omr.jpg",
       "audit_tabs": {
@@ -37709,7 +37967,11 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/040_Bai_040_T1_081656.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/040_Bai_040_T2_081656.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_31",
@@ -38112,7 +38374,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/028_Bai_028_T1_080557_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/028_Bai_028_T1_080557.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_31_omr.jpg",
       "score": 7.0,
@@ -38128,7 +38390,10 @@
       "verified_at": "2026-11-21T07:49:38.468Z",
       "audited_score": 7.0,
       "score_delta": 0.0,
-      "original_score": 7.0
+      "original_score": 7.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/028_Bai_028_T1_080557.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_32",
@@ -38645,8 +38910,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/020_Bai_020_T1_080102_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/020_Bai_020_T2_080102_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/020_Bai_020_T1_080102.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/020_Bai_020_T2_080102.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_32_omr.jpg",
       "audit_tabs": {
@@ -38662,7 +38927,11 @@
       "score": 6.75,
       "audited_score": 6.75,
       "score_delta": 0.0,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/020_Bai_020_T1_080102.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/020_Bai_020_T2_080102.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_33",
@@ -39188,8 +39457,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/004_Bai_004_T1_075029_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/004_Bai_004_T2_075029_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/004_Bai_004_T1_075029.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/004_Bai_004_T2_075029.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_33_omr.jpg",
       "audit_tabs": {
@@ -39205,7 +39474,11 @@
       "score": 9.0,
       "audited_score": 9.0,
       "score_delta": 0.0,
-      "original_score": 9.0
+      "original_score": 9.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/004_Bai_004_T1_075029.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/004_Bai_004_T2_075029.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_34",
@@ -39731,8 +40004,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/035_Bai_035_T1_081334_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/035_Bai_035_T2_081334_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/035_Bai_035_T1_081334.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/035_Bai_035_T2_081334.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_34_omr.jpg",
       "audit_tabs": {
@@ -39748,7 +40021,11 @@
       "score": 9.0,
       "audited_score": 9.0,
       "score_delta": 0.0,
-      "original_score": 9.0
+      "original_score": 9.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/035_Bai_035_T1_081334.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/035_Bai_035_T2_081334.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_35",
@@ -40164,7 +40441,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/030_Bai_030_T1_080636_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/030_Bai_030_T1_080636.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_35_omr.jpg",
       "score": 7.25,
@@ -40180,7 +40457,10 @@
       "verified_at": "2026-11-21T07:50:13.284Z",
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/030_Bai_030_T1_080636.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_36",
@@ -40660,8 +40940,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/036_Bai_036_T1_081424_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/036_Bai_036_T2_081424_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/036_Bai_036_T1_081424.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/036_Bai_036_T2_081424.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_36_omr.jpg",
       "score": 6.5,
@@ -40677,7 +40957,11 @@
       "verified_at": "2026-11-21T07:50:52.678Z",
       "audited_score": 6.5,
       "score_delta": 0.0,
-      "original_score": 6.5
+      "original_score": 6.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/036_Bai_036_T1_081424.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/036_Bai_036_T2_081424.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_37",
@@ -41157,7 +41441,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/001_Bai_001_T1_074801_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/001_Bai_001_T1_074801.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_37_omr.jpg",
       "audit_tabs": {
@@ -41173,7 +41457,10 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/001_Bai_001_T1_074801.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_38",
@@ -41598,7 +41885,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/002_Bai_002_T1_074854_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/002_Bai_002_T1_074854.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_38_omr.jpg",
       "score": 6.75,
@@ -41614,7 +41901,10 @@
       "verified_at": "2026-11-21T07:51:07.732Z",
       "audited_score": 6.75,
       "score_delta": 0.0,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/002_Bai_002_T1_074854.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_39",
@@ -42131,8 +42421,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/010_Bai_010_T1_075431_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/010_Bai_010_T2_075431_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/010_Bai_010_T1_075431.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/010_Bai_010_T2_075431.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_39_omr.jpg",
       "audit_tabs": {
@@ -42148,7 +42438,11 @@
       "score": 8.75,
       "audited_score": 8.75,
       "score_delta": 0.0,
-      "original_score": 8.75
+      "original_score": 8.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/010_Bai_010_T1_075431.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/010_Bai_010_T2_075431.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_40",
@@ -42683,8 +42977,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/032_Bai_032_T1_080748_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/032_Bai_032_T2_080748_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/032_Bai_032_T1_080748.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/032_Bai_032_T2_080748.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_40_omr.jpg",
       "audit_tabs": {
@@ -42700,7 +42994,11 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": 0.0,
-      "original_score": 9.75
+      "original_score": 9.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/032_Bai_032_T1_080748.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/032_Bai_032_T2_080748.jpg"
+      ]
     },
     {
       "submission_id": "hs_8a8_41",
@@ -43217,8 +43515,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/025_Bai_025_T1_080444_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A8/025_Bai_025_T2_080444_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/025_Bai_025_T1_080444.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/025_Bai_025_T2_080444.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A8/hs_8a8_41_omr.jpg",
       "audit_tabs": {
@@ -43234,7 +43532,11 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/025_Bai_025_T1_080444.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A8/025_Bai_025_T2_080444.jpg"
+      ]
     },
     {
       "submission_id": "sub_001",
@@ -43710,7 +44012,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/004_Bai_004_T1_210541_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/004_Bai_004_T1_210541.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_001_omr.jpg",
       "audit_tabs": {
@@ -43726,7 +44028,10 @@
       "score": 8.0,
       "audited_score": 8.0,
       "score_delta": 0.0,
-      "original_score": 8.0
+      "original_score": 8.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/004_Bai_004_T1_210541.jpg"
+      ]
     },
     {
       "submission_id": "sub_002",
@@ -44224,7 +44529,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/019_Bai_019_T1_211422_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/019_Bai_019_T1_211422.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_002_omr.jpg",
       "audit_tabs": {
@@ -44240,7 +44545,10 @@
       "score": 7.0,
       "audited_score": 7.0,
       "score_delta": 0.0,
-      "original_score": 7.0
+      "original_score": 7.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/019_Bai_019_T1_211422.jpg"
+      ]
     },
     {
       "submission_id": "sub_003",
@@ -44763,8 +45071,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/022_Bai_022_T1_211548_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/022_Bai_022_T2_211548_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/022_Bai_022_T1_211548.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/022_Bai_022_T2_211548.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_003_omr.jpg",
       "audit_tabs": {
@@ -44780,7 +45088,11 @@
       "score": 8.75,
       "audited_score": 8.75,
       "score_delta": 0.0,
-      "original_score": 8.75
+      "original_score": 8.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/022_Bai_022_T1_211548.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/022_Bai_022_T2_211548.jpg"
+      ]
     },
     {
       "submission_id": "sub_004",
@@ -45257,8 +45569,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T1_211125_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T2_211125_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T1_211125.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T2_211125.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_004_omr.jpg",
       "audit_tabs": {
@@ -45274,7 +45586,11 @@
       "score": 8.25,
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T1_211125.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T2_211125.jpg"
+      ]
     },
     {
       "submission_id": "sub_005",
@@ -45653,7 +45969,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/007_Bai_007_T1_205825_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/007_Bai_007_T1_205825.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_005_omr.jpg",
       "score": 6.0,
@@ -45669,7 +45985,10 @@
       "verified_at": "2026-11-21T07:56:31.946Z",
       "audited_score": 6.0,
       "score_delta": 0.0,
-      "original_score": 6.0
+      "original_score": 6.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/007_Bai_007_T1_205825.jpg"
+      ]
     },
     {
       "submission_id": "sub_006",
@@ -46171,7 +46490,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T2_205806_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T2_205806.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_006_omr.jpg",
       "audit_tabs": {
@@ -46187,7 +46506,10 @@
       "score": 9.25,
       "audited_score": 9.25,
       "score_delta": 0.0,
-      "original_score": 9.25
+      "original_score": 9.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T2_205806.jpg"
+      ]
     },
     {
       "submission_id": "sub_007",
@@ -46675,7 +46997,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/018_Bai_018_T1_211354_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/018_Bai_018_T1_211354.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_007_omr.jpg",
       "audit_tabs": {
@@ -46691,7 +47013,10 @@
       "score": 8.5,
       "audited_score": 8.5,
       "score_delta": 0.0,
-      "original_score": 8.5
+      "original_score": 8.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/018_Bai_018_T1_211354.jpg"
+      ]
     },
     {
       "submission_id": "sub_008",
@@ -47100,7 +47425,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/012_Bai_012_T1_210944_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/012_Bai_012_T1_210944.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_008_omr.jpg",
       "score": 7.5,
@@ -47116,7 +47441,10 @@
       "verified_at": "2026-11-21T07:56:59.118Z",
       "audited_score": 7.5,
       "score_delta": 0.0,
-      "original_score": 7.5
+      "original_score": 7.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/012_Bai_012_T1_210944.jpg"
+      ]
     },
     {
       "submission_id": "sub_009",
@@ -47529,7 +47857,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/008_Bai_008_T1_210753_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/008_Bai_008_T1_210753.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_009_omr.jpg",
       "score": 7.5,
@@ -47545,7 +47873,10 @@
       "verified_at": "2026-11-21T07:57:11.925Z",
       "audited_score": 7.5,
       "score_delta": 0.0,
-      "original_score": 7.5
+      "original_score": 7.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/008_Bai_008_T1_210753.jpg"
+      ]
     },
     {
       "submission_id": "sub_010",
@@ -47975,7 +48306,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/001_Bai_001_T1_205359_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/001_Bai_001_T1_205359.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_010_omr.jpg",
       "audit_tabs": {
@@ -47991,7 +48322,10 @@
       "score": 6.75,
       "audited_score": 6.75,
       "score_delta": 0.0,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/001_Bai_001_T1_205359.jpg"
+      ]
     },
     {
       "submission_id": "sub_011",
@@ -48459,7 +48793,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/007_Bai_007_T1_210722_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/007_Bai_007_T1_210722.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_011_omr.jpg",
       "audit_tabs": {
@@ -48475,7 +48809,10 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/007_Bai_007_T1_210722.jpg"
+      ]
     },
     {
       "submission_id": "sub_012",
@@ -48953,7 +49290,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/010_Bai_010_T1_210857_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/010_Bai_010_T1_210857.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_012_omr.jpg",
       "audit_tabs": {
@@ -48969,7 +49306,10 @@
       "score": 8.5,
       "audited_score": 8.5,
       "score_delta": 0.0,
-      "original_score": 8.5
+      "original_score": 8.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/010_Bai_010_T1_210857.jpg"
+      ]
     },
     {
       "submission_id": "sub_013",
@@ -49433,7 +49773,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/021_Bai_021_T1_211509_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/021_Bai_021_T1_211509.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_013_omr.jpg",
       "audit_tabs": {
@@ -49449,7 +49789,10 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/021_Bai_021_T1_211509.jpg"
+      ]
     },
     {
       "submission_id": "sub_014",
@@ -49887,8 +50230,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T1_211204_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T2_211204_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T1_211204.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T2_211204.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_014_omr.jpg",
       "score": 9.75,
@@ -49904,7 +50247,11 @@
       "verified_at": "2026-11-21T07:57:55.501Z",
       "audited_score": 9.75,
       "score_delta": 0.0,
-      "original_score": 9.75
+      "original_score": 9.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T1_211204.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T2_211204.jpg"
+      ]
     },
     {
       "submission_id": "sub_015",
@@ -50279,7 +50626,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/003_Bai_003_T1_205617_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/003_Bai_003_T1_205617.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_015_omr.jpg",
       "score": 5.75,
@@ -50295,7 +50642,10 @@
       "verified_at": "2026-11-21T07:58:12.148Z",
       "audited_score": 5.75,
       "score_delta": 0.0,
-      "original_score": 5.75
+      "original_score": 5.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/003_Bai_003_T1_205617.jpg"
+      ]
     },
     {
       "submission_id": "sub_016",
@@ -50759,7 +51109,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/011_Bai_011_T1_210923_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/011_Bai_011_T1_210923.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_016_omr.jpg",
       "audit_tabs": {
@@ -50775,7 +51125,10 @@
       "score": 8.0,
       "audited_score": 8.0,
       "score_delta": 0.0,
-      "original_score": 8.0
+      "original_score": 8.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/011_Bai_011_T1_210923.jpg"
+      ]
     },
     {
       "submission_id": "sub_017",
@@ -51185,7 +51538,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/009_Bai_009_T1_205951_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/009_Bai_009_T1_205951.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_017_omr.jpg",
       "score": 7.25,
@@ -51201,7 +51554,10 @@
       "verified_at": "2026-11-21T07:58:41.928Z",
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/009_Bai_009_T1_205951.jpg"
+      ]
     },
     {
       "submission_id": "sub_018",
@@ -51689,7 +52045,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/023_Bai_023_T1_211605_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/023_Bai_023_T1_211605.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_018_omr.jpg",
       "audit_tabs": {
@@ -51705,7 +52061,10 @@
       "score": 7.75,
       "audited_score": 7.75,
       "score_delta": 0.0,
-      "original_score": 7.75
+      "original_score": 7.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/023_Bai_023_T1_211605.jpg"
+      ]
     },
     {
       "submission_id": "sub_019",
@@ -52198,8 +52557,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/003_Bai_003_T1_210512_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/003_Bai_003_T2_210512_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/003_Bai_003_T1_210512.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/003_Bai_003_T2_210512.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_019_omr.jpg",
       "audit_tabs": {
@@ -52215,7 +52574,11 @@
       "score": 8.75,
       "audited_score": 8.75,
       "score_delta": 0.0,
-      "original_score": 8.75
+      "original_score": 8.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/003_Bai_003_T1_210512.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/003_Bai_003_T2_210512.jpg"
+      ]
     },
     {
       "submission_id": "sub_020",
@@ -52708,8 +53071,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/026_Bai_026_T1_211739_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/026_Bai_026_T2_211739_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/026_Bai_026_T1_211739.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/026_Bai_026_T2_211739.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_020_omr.jpg",
       "audit_tabs": {
@@ -52725,7 +53088,11 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": 0.0,
-      "original_score": 9.75
+      "original_score": 9.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/026_Bai_026_T1_211739.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/026_Bai_026_T2_211739.jpg"
+      ]
     },
     {
       "submission_id": "sub_021",
@@ -53250,8 +53617,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T1_210309_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T2_210309_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T1_210309.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T2_210309.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_021_omr.jpg",
       "audit_tabs": {
@@ -53267,7 +53634,11 @@
       "score": 9.25,
       "audited_score": 9.25,
       "score_delta": 0.0,
-      "original_score": 9.25
+      "original_score": 9.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T1_210309.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/014_Bai_014_T2_210309.jpg"
+      ]
     },
     {
       "submission_id": "sub_022",
@@ -53731,7 +54102,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T1_205806_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T1_205806.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_022_omr.jpg",
       "audit_tabs": {
@@ -53747,7 +54118,10 @@
       "score": 6.75,
       "audited_score": 6.75,
       "score_delta": 0.0,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T1_205806.jpg"
+      ]
     },
     {
       "submission_id": "sub_023",
@@ -54248,8 +54622,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/008_Bai_008_T1_205924_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/008_Bai_008_T2_205924_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/008_Bai_008_T1_205924.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/008_Bai_008_T2_205924.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_023_omr.jpg",
       "audit_tabs": {
@@ -54265,7 +54639,11 @@
       "score": 8.5,
       "audited_score": 8.5,
       "score_delta": 0.0,
-      "original_score": 8.5
+      "original_score": 8.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/008_Bai_008_T1_205924.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/008_Bai_008_T2_205924.jpg"
+      ]
     },
     {
       "submission_id": "sub_024",
@@ -54674,7 +55052,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/024_Bai_024_T1_211625_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/024_Bai_024_T1_211625.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_024_omr.jpg",
       "score": 8.0,
@@ -54690,7 +55068,10 @@
       "verified_at": "2026-11-21T07:59:40.486Z",
       "audited_score": 8.0,
       "score_delta": 0.0,
-      "original_score": 8.0
+      "original_score": 8.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/024_Bai_024_T1_211625.jpg"
+      ]
     },
     {
       "submission_id": "sub_025",
@@ -55154,7 +55535,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/011_Bai_011_T1_210107_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/011_Bai_011_T1_210107.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_025_omr.jpg",
       "audit_tabs": {
@@ -55170,7 +55551,10 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/011_Bai_011_T1_210107.jpg"
+      ]
     },
     {
       "submission_id": "sub_026",
@@ -55638,7 +56022,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/013_Bai_013_T1_211047_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/013_Bai_013_T1_211047.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_026_omr.jpg",
       "audit_tabs": {
@@ -55654,7 +56038,10 @@
       "score": 7.75,
       "audited_score": 7.75,
       "score_delta": 0.0,
-      "original_score": 7.75
+      "original_score": 7.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/013_Bai_013_T1_211047.jpg"
+      ]
     },
     {
       "submission_id": "sub_027",
@@ -56147,8 +56534,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/013_Bai_013_T1_210220_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/013_Bai_013_T2_210220_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/013_Bai_013_T1_210220.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/013_Bai_013_T2_210220.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_027_omr.jpg",
       "audit_tabs": {
@@ -56164,7 +56551,11 @@
       "score": 8.75,
       "audited_score": 8.75,
       "score_delta": 0.0,
-      "original_score": 8.75
+      "original_score": 8.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/013_Bai_013_T1_210220.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/013_Bai_013_T2_210220.jpg"
+      ]
     },
     {
       "submission_id": "sub_028",
@@ -56539,7 +56930,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/005_Bai_005_T1_210608_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/005_Bai_005_T1_210608.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_028_omr.jpg",
       "score": 4.5,
@@ -56555,7 +56946,10 @@
       "verified_at": "2026-11-21T08:00:18.432Z",
       "audited_score": 4.5,
       "score_delta": 0.0,
-      "original_score": 4.5
+      "original_score": 4.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/005_Bai_005_T1_210608.jpg"
+      ]
     },
     {
       "submission_id": "sub_029",
@@ -57025,8 +57419,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/010_Bai_010_T1_210045_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/010_Bai_010_T2_210045_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/010_Bai_010_T1_210045.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/010_Bai_010_T2_210045.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_029_omr.jpg",
       "score": 9.0,
@@ -57042,7 +57436,11 @@
       "verified_at": "2026-11-21T08:00:21.175Z",
       "audited_score": 9.0,
       "score_delta": 0.0,
-      "original_score": 9.0
+      "original_score": 9.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/010_Bai_010_T1_210045.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/010_Bai_010_T2_210045.jpg"
+      ]
     },
     {
       "submission_id": "sub_030",
@@ -57534,7 +57932,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/005_Bai_005_T1_205717_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/005_Bai_005_T1_205717.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_030_omr.jpg",
       "audit_tabs": {
@@ -57550,7 +57948,10 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": 0.0,
-      "original_score": 9.75
+      "original_score": 9.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/005_Bai_005_T1_205717.jpg"
+      ]
     },
     {
       "submission_id": "sub_031",
@@ -58043,8 +58444,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/017_Bai_017_T1_211322_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/017_Bai_017_T2_211322_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/017_Bai_017_T1_211322.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/017_Bai_017_T2_211322.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_031_omr.jpg",
       "audit_tabs": {
@@ -58060,7 +58461,11 @@
       "score": 10.0,
       "audited_score": 10.0,
       "score_delta": 0.0,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/017_Bai_017_T1_211322.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/017_Bai_017_T2_211322.jpg"
+      ]
     },
     {
       "submission_id": "sub_032",
@@ -58575,8 +58980,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T1_210342_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T2_210342_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T1_210342.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T2_210342.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_032_omr.jpg",
       "audit_tabs": {
@@ -58592,7 +58997,11 @@
       "score": 10.0,
       "audited_score": 10.0,
       "score_delta": 0.0,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T1_210342.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/015_Bai_015_T2_210342.jpg"
+      ]
     },
     {
       "submission_id": "sub_033",
@@ -59070,7 +59479,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/020_Bai_020_T1_211446_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/020_Bai_020_T1_211446.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_033_omr.jpg",
       "audit_tabs": {
@@ -59086,7 +59495,10 @@
       "score": 8.25,
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/020_Bai_020_T1_211446.jpg"
+      ]
     },
     {
       "submission_id": "sub_034",
@@ -59590,8 +60002,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/002_Bai_002_T1_210436_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/002_Bai_002_T2_210436_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/002_Bai_002_T1_210436.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/002_Bai_002_T2_210436.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_034_omr.jpg",
       "audit_tabs": {
@@ -59608,7 +60020,11 @@
       "audit_reason": "Trừ 0.25đ Câu 3b: cách kiểm tra 'Thông tin có độ tin cậy cao' mắc lỗi lặp lại câu hỏi (tautology), không đưa ra biện pháp/nguồn kiểm chứng cụ thể.",
       "audited_score": 9.75,
       "score_delta": -0.25,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/002_Bai_002_T1_210436.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/002_Bai_002_T2_210436.jpg"
+      ]
     },
     {
       "submission_id": "sub_035",
@@ -60031,7 +60447,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/009_Bai_009_T1_210837_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/009_Bai_009_T1_210837.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_035_omr.jpg",
       "score": 8.0,
@@ -60047,7 +60463,10 @@
       "verified_at": "2026-11-21T08:01:44.603Z",
       "audited_score": 8.0,
       "score_delta": 0.0,
-      "original_score": 8.0
+      "original_score": 8.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/009_Bai_009_T1_210837.jpg"
+      ]
     },
     {
       "submission_id": "sub_036",
@@ -60563,8 +60982,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/016_Bai_016_T1_211238_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/016_Bai_016_T2_211238_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/016_Bai_016_T1_211238.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/016_Bai_016_T2_211238.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_036_omr.jpg",
       "audit_tabs": {
@@ -60581,7 +61000,11 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": -0.25,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/016_Bai_016_T1_211238.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/016_Bai_016_T2_211238.jpg"
+      ]
     },
     {
       "submission_id": "sub_037",
@@ -61059,7 +61482,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/025_Bai_025_T1_211645_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/025_Bai_025_T1_211645.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_037_omr.jpg",
       "audit_tabs": {
@@ -61075,7 +61498,10 @@
       "score": 8.5,
       "audited_score": 8.5,
       "score_delta": 0.0,
-      "original_score": 8.5
+      "original_score": 8.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/025_Bai_025_T1_211645.jpg"
+      ]
     },
     {
       "submission_id": "sub_038",
@@ -61600,8 +62026,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/012_Bai_012_T1_210143_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/012_Bai_012_T2_210143_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/012_Bai_012_T1_210143.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/012_Bai_012_T2_210143.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_038_omr.jpg",
       "audit_tabs": {
@@ -61617,7 +62043,11 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": 0.0,
-      "original_score": 9.75
+      "original_score": 9.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/012_Bai_012_T1_210143.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/012_Bai_012_T2_210143.jpg"
+      ]
     },
     {
       "submission_id": "sub_039",
@@ -62095,7 +62525,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/004_Bai_004_T1_205646_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/004_Bai_004_T1_205646.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_039_omr.jpg",
       "audit_tabs": {
@@ -62111,7 +62541,10 @@
       "score": 8.0,
       "audited_score": 8.0,
       "score_delta": 0.0,
-      "original_score": 8.0
+      "original_score": 8.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/004_Bai_004_T1_205646.jpg"
+      ]
     },
     {
       "submission_id": "sub_040",
@@ -62604,8 +63037,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T1_210705_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T2_210705_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T1_210705.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T2_210705.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_040_omr.jpg",
       "audit_tabs": {
@@ -62621,7 +63054,11 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": 0.0,
-      "original_score": 9.75
+      "original_score": 9.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T1_210705.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/006_Bai_006_T2_210705.jpg"
+      ]
     },
     {
       "submission_id": "sub_041",
@@ -63085,7 +63522,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A9/002_Bai_002_T1_205556_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/002_Bai_002_T1_205556.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A9/sub_041_omr.jpg",
       "audit_tabs": {
@@ -63101,7 +63538,10 @@
       "score": 5.75,
       "audited_score": 5.75,
       "score_delta": 0.0,
-      "original_score": 5.75
+      "original_score": 5.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A9/002_Bai_002_T1_205556.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084433_005",
@@ -63613,8 +64053,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/005_Bai_005_T1_084433_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/005_Bai_005_T2_084433_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/005_Bai_005_T1_084433.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/005_Bai_005_T2_084433.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084433_005_omr.jpg",
       "audit_tabs": {
@@ -63630,7 +64070,11 @@
       "score": 10.0,
       "audited_score": 10.0,
       "score_delta": 0.0,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/005_Bai_005_T1_084433.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/005_Bai_005_T2_084433.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085941_031",
@@ -64159,8 +64603,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/031_Bai_031_T1_085941_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/031_Bai_031_T2_085941_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/031_Bai_031_T1_085941.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/031_Bai_031_T2_085941.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085941_031_omr.jpg",
       "score": 8.5,
@@ -64177,7 +64621,11 @@
         "last_updated": "2026-11-21T08:02:29.660Z"
       },
       "verified_at": "2026-11-21T08:02:29.660Z",
-      "original_score": 8.5
+      "original_score": 8.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/031_Bai_031_T1_085941.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/031_Bai_031_T2_085941.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084529_007",
@@ -64580,7 +65028,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/007_Bai_007_T1_084529_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/007_Bai_007_T1_084529.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084529_007_omr.jpg",
       "score": 6.25,
@@ -64596,7 +65044,10 @@
       "verified_at": "2026-11-21T08:02:44.185Z",
       "audited_score": 6.25,
       "score_delta": 0.0,
-      "original_score": 6.25
+      "original_score": 6.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/007_Bai_007_T1_084529.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084747_009",
@@ -65140,8 +65591,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/009_Bai_009_T1_084747_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/009_Bai_009_T2_084747_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/009_Bai_009_T1_084747.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/009_Bai_009_T2_084747.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084747_009_omr.jpg",
       "audit_tabs": {
@@ -65157,7 +65608,11 @@
       "score": 8.75,
       "audited_score": 8.75,
       "score_delta": 0.0,
-      "original_score": 8.75
+      "original_score": 8.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/009_Bai_009_T1_084747.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/009_Bai_009_T2_084747.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084324_003",
@@ -65670,8 +66125,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/003_Bai_003_T1_084324_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/003_Bai_003_T2_084324_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/003_Bai_003_T1_084324.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/003_Bai_003_T2_084324.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084324_003_omr.jpg",
       "audit_tabs": {
@@ -65687,7 +66142,11 @@
       "score": 7.5,
       "audited_score": 7.5,
       "score_delta": 0.0,
-      "original_score": 7.5
+      "original_score": 7.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/003_Bai_003_T1_084324.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/003_Bai_003_T2_084324.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084140_001",
@@ -66231,8 +66690,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/001_Bai_001_T1_084140_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/001_Bai_001_T2_084140_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/001_Bai_001_T1_084140.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/001_Bai_001_T2_084140.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084140_001_omr.jpg",
       "audit_tabs": {
@@ -66248,7 +66707,11 @@
       "score": 9.0,
       "audited_score": 9.0,
       "score_delta": 0.0,
-      "original_score": 9.0
+      "original_score": 9.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/001_Bai_001_T1_084140.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/001_Bai_001_T2_084140.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085437_022",
@@ -66673,7 +67136,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/022_Bai_022_T1_085437_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/022_Bai_022_T1_085437.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085437_022_omr.jpg",
       "score": 7.5,
@@ -66689,7 +67152,10 @@
       "verified_at": "2026-11-21T08:03:02.544Z",
       "audited_score": 7.5,
       "score_delta": 0.0,
-      "original_score": 7.5
+      "original_score": 7.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/022_Bai_022_T1_085437.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_090342_038",
@@ -67201,8 +67667,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/038_Bai_038_T1_090342_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/038_Bai_038_T2_090342_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/038_Bai_038_T1_090342.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/038_Bai_038_T2_090342.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_090342_038_omr.jpg",
       "audit_tabs": {
@@ -67218,7 +67684,11 @@
       "score": 7.5,
       "audited_score": 7.5,
       "score_delta": 0.0,
-      "original_score": 7.5
+      "original_score": 7.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/038_Bai_038_T1_090342.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/038_Bai_038_T2_090342.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_090040_033",
@@ -67722,8 +68192,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/033_Bai_033_T1_090040_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/033_Bai_033_T2_090040_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/033_Bai_033_T1_090040.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/033_Bai_033_T2_090040.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_090040_033_omr.jpg",
       "audit_tabs": {
@@ -67739,7 +68209,11 @@
       "score": 8.25,
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/033_Bai_033_T1_090040.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/033_Bai_033_T2_090040.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085630_026",
@@ -68265,8 +68739,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/026_Bai_026_T1_085630_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/026_Bai_026_T2_085630_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/026_Bai_026_T1_085630.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/026_Bai_026_T2_085630.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085630_026_omr.jpg",
       "audit_tabs": {
@@ -68282,7 +68756,11 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": 0.0,
-      "original_score": 9.75
+      "original_score": 9.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/026_Bai_026_T1_085630.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/026_Bai_026_T2_085630.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085138_016",
@@ -68808,8 +69286,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/016_Bai_016_T1_085138_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/016_Bai_016_T2_085138_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/016_Bai_016_T1_085138.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/016_Bai_016_T2_085138.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085138_016_omr.jpg",
       "audit_tabs": {
@@ -68825,7 +69303,11 @@
       "score": 9.5,
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/016_Bai_016_T1_085138.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/016_Bai_016_T2_085138.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085321_019",
@@ -69360,8 +69842,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/019_Bai_019_T1_085321_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/019_Bai_019_T2_085321_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/019_Bai_019_T1_085321.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/019_Bai_019_T2_085321.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085321_019_omr.jpg",
       "audit_tabs": {
@@ -69377,7 +69859,11 @@
       "score": 9.25,
       "audited_score": 9.25,
       "score_delta": 0.0,
-      "original_score": 9.25
+      "original_score": 9.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/019_Bai_019_T1_085321.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/019_Bai_019_T2_085321.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085540_024",
@@ -69927,8 +70413,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/024_Bai_024_T1_085540_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/024_Bai_024_T2_085540_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/024_Bai_024_T1_085540.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/024_Bai_024_T2_085540.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085540_024_omr.jpg",
       "audit_tabs": {
@@ -69945,7 +70431,11 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": -0.25,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/024_Bai_024_T1_085540.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/024_Bai_024_T2_085540.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084805_010",
@@ -70447,7 +70937,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/010_Bai_010_T1_084805_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/010_Bai_010_T1_084805.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084805_010_omr.jpg",
       "audit_tabs": {
@@ -70463,7 +70953,10 @@
       "score": 8.0,
       "audited_score": 8.0,
       "score_delta": 0.0,
-      "original_score": 8.0
+      "original_score": 8.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/010_Bai_010_T1_084805.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085836_030",
@@ -70989,8 +71482,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/030_Bai_030_T1_085836_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/030_Bai_030_T2_085836_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/030_Bai_030_T1_085836.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/030_Bai_030_T2_085836.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085836_030_omr.jpg",
       "audit_tabs": {
@@ -71006,7 +71499,11 @@
       "score": 9.0,
       "audited_score": 9.0,
       "score_delta": 0.0,
-      "original_score": 9.0
+      "original_score": 9.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/030_Bai_030_T1_085836.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/030_Bai_030_T2_085836.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085418_021",
@@ -71478,8 +71975,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/021_Bai_021_T1_085418_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/021_Bai_021_T2_085418_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/021_Bai_021_T1_085418.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/021_Bai_021_T2_085418.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085418_021_omr.jpg",
       "audit_tabs": {
@@ -71495,7 +71992,11 @@
       "score": 7.5,
       "audited_score": 7.5,
       "score_delta": 0.0,
-      "original_score": 7.5
+      "original_score": 7.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/021_Bai_021_T1_085418.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/021_Bai_021_T2_085418.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084402_004",
@@ -72030,8 +72531,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/004_Bai_004_T1_084402_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/004_Bai_004_T2_084402_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/004_Bai_004_T1_084402.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/004_Bai_004_T2_084402.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084402_004_omr.jpg",
       "audit_tabs": {
@@ -72047,7 +72548,11 @@
       "score": 10.0,
       "audited_score": 10.0,
       "score_delta": 0.0,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/004_Bai_004_T1_084402.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/004_Bai_004_T2_084402.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_090014_032",
@@ -72551,8 +73056,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/032_Bai_032_T1_090014_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/032_Bai_032_T2_090014_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/032_Bai_032_T1_090014.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/032_Bai_032_T2_090014.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_090014_032_omr.jpg",
       "audit_tabs": {
@@ -72568,7 +73073,11 @@
       "score": 8.0,
       "audited_score": 8.0,
       "score_delta": 0.0,
-      "original_score": 8.0
+      "original_score": 8.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/032_Bai_032_T1_090014.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/032_Bai_032_T2_090014.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085701_027",
@@ -73070,7 +73579,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/027_Bai_027_T1_085701_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/027_Bai_027_T1_085701.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085701_027_omr.jpg",
       "audit_tabs": {
@@ -73086,7 +73595,10 @@
       "score": 8.75,
       "audited_score": 8.75,
       "score_delta": 0.0,
-      "original_score": 8.75
+      "original_score": 8.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/027_Bai_027_T1_085701.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085027_015",
@@ -73589,8 +74101,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/015_Bai_015_T1_085027_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/015_Bai_015_T2_085027_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/015_Bai_015_T1_085027.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/015_Bai_015_T2_085027.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085027_015_omr.jpg",
       "audit_tabs": {
@@ -73606,7 +74118,11 @@
       "score": 9.5,
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/015_Bai_015_T1_085027.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/015_Bai_015_T2_085027.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085718_028",
@@ -74009,7 +74525,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/028_Bai_028_T1_085718_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/028_Bai_028_T1_085718.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085718_028_omr.jpg",
       "score": 6.75,
@@ -74025,7 +74541,10 @@
       "verified_at": "2026-11-21T08:04:59.611Z",
       "audited_score": 6.75,
       "score_delta": 0.0,
-      "original_score": 6.75
+      "original_score": 6.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/028_Bai_028_T1_085718.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084511_006",
@@ -74529,8 +75048,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/006_Bai_006_T1_084511_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/006_Bai_006_T2_084511_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/006_Bai_006_T1_084511.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/006_Bai_006_T2_084511.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084511_006_omr.jpg",
       "audit_tabs": {
@@ -74546,7 +75065,11 @@
       "score": 8.25,
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/006_Bai_006_T1_084511.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/006_Bai_006_T2_084511.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_090412_039",
@@ -75081,8 +75604,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/039_Bai_039_T1_090412_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/039_Bai_039_T2_090412_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/039_Bai_039_T1_090412.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/039_Bai_039_T2_090412.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_090412_039_omr.jpg",
       "audit_tabs": {
@@ -75098,7 +75621,11 @@
       "score": 8.25,
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/039_Bai_039_T1_090412.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/039_Bai_039_T2_090412.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_090309_037",
@@ -75578,7 +76105,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/037_Bai_037_T1_090309_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/037_Bai_037_T1_090309.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_090309_037_omr.jpg",
       "audit_tabs": {
@@ -75594,7 +76121,10 @@
       "score": 7.25,
       "audited_score": 7.25,
       "score_delta": 0.0,
-      "original_score": 7.25
+      "original_score": 7.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/037_Bai_037_T1_090309.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085557_025",
@@ -75997,7 +76527,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/025_Bai_025_T1_085557_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/025_Bai_025_T1_085557.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085557_025_omr.jpg",
       "score": 6.25,
@@ -76013,7 +76543,10 @@
       "verified_at": "2026-11-21T08:05:29.060Z",
       "audited_score": 6.25,
       "score_delta": 0.0,
-      "original_score": 6.25
+      "original_score": 6.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/025_Bai_025_T1_085557.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_090115_034",
@@ -76470,8 +77003,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/034_Bai_034_T1_090115_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/034_Bai_034_T2_090115_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/034_Bai_034_T1_090115.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/034_Bai_034_T2_090115.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_090115_034_omr.jpg",
       "score": 9.5,
@@ -76487,7 +77020,11 @@
       "verified_at": "2026-11-21T08:05:30.764Z",
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/034_Bai_034_T1_090115.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/034_Bai_034_T2_090115.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084907_012",
@@ -76990,8 +77527,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/012_Bai_012_T1_084907_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/012_Bai_012_T2_084907_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/012_Bai_012_T1_084907.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/012_Bai_012_T2_084907.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084907_012_omr.jpg",
       "audit_tabs": {
@@ -77007,7 +77544,11 @@
       "score": 8.25,
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/012_Bai_012_T1_084907.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/012_Bai_012_T2_084907.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_090155_035",
@@ -77510,8 +78051,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/035_Bai_035_T1_090155_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/035_Bai_035_T2_090155_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/035_Bai_035_T1_090155.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/035_Bai_035_T2_090155.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_090155_035_omr.jpg",
       "audit_tabs": {
@@ -77527,7 +78068,11 @@
       "score": 10.0,
       "audited_score": 10.0,
       "score_delta": 0.0,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/035_Bai_035_T1_090155.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/035_Bai_035_T2_090155.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084227_002",
@@ -78062,8 +78607,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/002_Bai_002_T1_084227_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/002_Bai_002_T2_084227_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/002_Bai_002_T1_084227.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/002_Bai_002_T2_084227.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084227_002_omr.jpg",
       "audit_tabs": {
@@ -78079,7 +78624,11 @@
       "score": 8.25,
       "audited_score": 8.25,
       "score_delta": 0.0,
-      "original_score": 8.25
+      "original_score": 8.25,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/002_Bai_002_T1_084227.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/002_Bai_002_T2_084227.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084924_013",
@@ -78495,7 +79044,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/013_Bai_013_T1_084924_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/013_Bai_013_T1_084924.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084924_013_omr.jpg",
       "score": 7.5,
@@ -78511,7 +79060,10 @@
       "verified_at": "2026-11-21T08:06:01.697Z",
       "audited_score": 7.5,
       "score_delta": 0.0,
-      "original_score": 7.5
+      "original_score": 7.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/013_Bai_013_T1_084924.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085800_029",
@@ -79037,8 +79589,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/029_Bai_029_T1_085800_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/029_Bai_029_T2_085800_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/029_Bai_029_T1_085800.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/029_Bai_029_T2_085800.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085800_029_omr.jpg",
       "audit_tabs": {
@@ -79054,7 +79606,11 @@
       "score": 10.0,
       "audited_score": 10.0,
       "score_delta": 0.0,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/029_Bai_029_T1_085800.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/029_Bai_029_T2_085800.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085350_020",
@@ -79589,8 +80145,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/020_Bai_020_T1_085350_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/020_Bai_020_T2_085350_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/020_Bai_020_T1_085350.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/020_Bai_020_T2_085350.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085350_020_omr.jpg",
       "audit_tabs": {
@@ -79606,7 +80162,11 @@
       "score": 9.5,
       "audited_score": 9.5,
       "score_delta": 0.0,
-      "original_score": 9.5
+      "original_score": 9.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/020_Bai_020_T1_085350.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/020_Bai_020_T2_085350.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084941_014",
@@ -79932,7 +80492,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/014_Bai_014_T1_084941_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/014_Bai_014_T1_084941.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084941_014_omr.jpg",
       "score": 5.5,
@@ -79948,7 +80508,10 @@
       "verified_at": "2026-11-21T08:06:27.946Z",
       "audited_score": 5.5,
       "score_delta": 0.0,
-      "original_score": 5.5
+      "original_score": 5.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/014_Bai_014_T1_084941.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084835_011",
@@ -80474,8 +81037,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/011_Bai_011_T1_084835_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/011_Bai_011_T2_084835_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/011_Bai_011_T1_084835.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/011_Bai_011_T2_084835.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084835_011_omr.jpg",
       "audit_tabs": {
@@ -80491,7 +81054,11 @@
       "score": 9.0,
       "audited_score": 9.0,
       "score_delta": 0.0,
-      "original_score": 9.0
+      "original_score": 9.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/011_Bai_011_T1_084835.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/011_Bai_011_T2_084835.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_090229_036",
@@ -80994,8 +81561,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/036_Bai_036_T1_090229_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/036_Bai_036_T2_090229_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/036_Bai_036_T1_090229.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/036_Bai_036_T2_090229.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_090229_036_omr.jpg",
       "audit_tabs": {
@@ -81011,7 +81578,11 @@
       "score": 10.0,
       "audited_score": 10.0,
       "score_delta": 0.0,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/036_Bai_036_T1_090229.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/036_Bai_036_T2_090229.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085247_018",
@@ -81537,8 +82108,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/018_Bai_018_T1_085247_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/018_Bai_018_T2_085247_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/018_Bai_018_T1_085247.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/018_Bai_018_T2_085247.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085247_018_omr.jpg",
       "audit_tabs": {
@@ -81554,7 +82125,11 @@
       "score": 9.75,
       "audited_score": 9.75,
       "score_delta": 0.0,
-      "original_score": 9.75
+      "original_score": 9.75,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/018_Bai_018_T1_085247.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/018_Bai_018_T2_085247.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085506_023",
@@ -82080,8 +82655,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/023_Bai_023_T1_085506_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/023_Bai_023_T2_085506_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/023_Bai_023_T1_085506.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/023_Bai_023_T2_085506.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085506_023_omr.jpg",
       "audit_tabs": {
@@ -82097,7 +82672,11 @@
       "score": 10.0,
       "audited_score": 10.0,
       "score_delta": 0.0,
-      "original_score": 10.0
+      "original_score": 10.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/023_Bai_023_T1_085506.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/023_Bai_023_T2_085506.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_090435_040",
@@ -82577,7 +83156,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/040_Bai_040_T1_090435_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/040_Bai_040_T1_090435.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_090435_040_omr.jpg",
       "audit_tabs": {
@@ -82593,7 +83172,10 @@
       "score": 8.5,
       "audited_score": 8.5,
       "score_delta": 0.0,
-      "original_score": 8.5
+      "original_score": 8.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/040_Bai_040_T1_090435.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_085212_017",
@@ -83119,8 +83701,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/017_Bai_017_T1_085212_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/017_Bai_017_T2_085212_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/017_Bai_017_T1_085212.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/017_Bai_017_T2_085212.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_085212_017_omr.jpg",
       "audit_tabs": {
@@ -83136,7 +83718,11 @@
       "score": 8.5,
       "audited_score": 8.5,
       "score_delta": 0.0,
-      "original_score": 8.5
+      "original_score": 8.5,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/017_Bai_017_T1_085212.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/017_Bai_017_T2_085212.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261115_084656_008",
@@ -83462,7 +84048,7 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/008_Bai_008_T1_084656_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/008_Bai_008_T1_084656.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261115_084656_008_omr.jpg",
       "audit_status": "verified",
@@ -83479,7 +84065,10 @@
       "verified_at": "2026-11-21T08:07:12.058Z",
       "audited_score": 6.0,
       "score_delta": 0.0,
-      "original_score": 6.0
+      "original_score": 6.0,
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/008_Bai_008_T1_084656.jpg"
+      ]
     },
     {
       "submission_id": "hs_20261118_225910_041",
@@ -84009,8 +84598,8 @@
         }
       ],
       "graded_pages": [
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/041_Bai_041_T1_225910_DaCham.jpg",
-        "images/graded_exams/2026_2027/GK1/Tin8/8A10/041_Bai_041_T2_225910_DaCham.jpg"
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/041_Bai_041_T1_225910.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/041_Bai_041_T2_225910.jpg"
       ],
       "omr_crop_image": "images/omr_crops/2026_2027/GK1/Tin8/8A10/hs_20261118_225910_041_omr.jpg",
       "original_score": 9.75,
@@ -84026,7 +84615,11 @@
         "verified": false,
         "last_updated": "2026-11-21T08:07:15.112Z"
       },
-      "verified_at": "2026-11-21T08:07:15.112Z"
+      "verified_at": "2026-11-21T08:07:15.112Z",
+      "raw_images": [
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/041_Bai_041_T1_225910.jpg",
+        "images/graded_exams/2026_2027/GK1/Tin8/8A10/041_Bai_041_T2_225910.jpg"
+      ]
     }
   ],
   "last_teacher_audit_at": "2026-11-22T12:36:54.998213",
