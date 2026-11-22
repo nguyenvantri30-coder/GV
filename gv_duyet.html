@@ -9,6 +9,183 @@
   <!-- KaTeX hỗ trợ render công thức Toán học -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script>
+    /* QUẢN LÝ GHI CHÚ BẤT CẬP / CHỈ ĐẠO SƯ PHẠM CHO TỪNG CÂU & QUÉT CHỤP VÙNG LỖI */
+    let currentNoteTarget = null; // { part, idx, qId }
+    let isCapturingIssueSnapshot = false;
+    let currentIssueCapture = null; // { qIdx, qNo }
+    let currentEditingIssues = [];
+
+    function renderIssueSnapshotsInModal() {
+      const box = document.getElementById("issueSnapshotsContainer");
+      const countText = document.getElementById("issueCountText");
+      if (!box) return;
+      if (countText) countText.textContent = currentEditingIssues.length;
+
+      if (currentEditingIssues.length === 0) {
+        box.innerHTML = '<span style="font-size:11px; color:#64748b; font-style:italic;">Chưa có ảnh vùng lỗi nào. Bấm nút phía trên để khoanh chụp vùng có vấn đề trên bài thi.</span>';
+        return;
+      }
+
+      box.innerHTML = currentEditingIssues.map((iss, i) => {
+        const thumb = iss.thumbnail || iss.image_path || "";
+        const pNum = (iss.page_index !== undefined ? iss.page_index : 0) + 1;
+        return `
+          <div style="position:relative; flex-shrink:0; background:#1e293b; border:1px solid #38bdf8; border-radius:6px; padding:3px; text-align:center;">
+            <img src="${thumb}" style="height:55px; max-width:110px; object-fit:contain; border-radius:4px; cursor:pointer; display:block;" onclick="openLightbox('${thumb}', 'Vùng lỗi #${i+1} (Trang ${pNum})')" title="Nhấn để phóng to ảnh vùng lỗi">
+            <span style="font-size:9.5px; color:#94a3b8; font-weight:700;">#${i+1} (T${pNum})</span>
+            <button type="button" onclick="deleteIssueSnapshot(${i})" style="position:absolute; top:-5px; right:-5px; width:16px; height:16px; line-height:14px; background:#ef4444; color:#fff; border:none; border-radius:50%; font-size:10px; font-weight:700; cursor:pointer; padding:0;" title="Xóa vùng lỗi này">✕</button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function deleteIssueSnapshot(idx) {
+      currentEditingIssues.splice(idx, 1);
+      renderIssueSnapshotsInModal();
+    }
+
+    function startCaptureIssueSnapshot() {
+      if (!currentNoteTarget) return;
+      const modal = document.getElementById("questionNoteModal");
+      if (modal) modal.style.display = "none";
+
+      isCapturingIssueSnapshot = true;
+      const { part, idx, qId } = currentNoteTarget;
+      startLiveEssayScan(idx, null);
+
+      const targetTitle = document.getElementById("liveScanTargetName");
+      if (targetTitle) targetTitle.textContent = `Bắt lỗi: ${qId} (#${currentEditingIssues.length + 1})`;
+      const instr = document.getElementById("liveScanInstructionText");
+      if (instr) instr.textContent = "👉 Kéo chuột khoanh vùng có vấn đề cần bắt lỗi trên bài thi...";
+    }
+
+    function openQuestionNoteModal(part, idx, qId) {
+      if (studentsList.length === 0) return;
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+
+      currentNoteTarget = { part, idx, qId };
+      currentEditingIssues = [];
+      let currentNote = "";
+
+      if (part === "ESSAY") {
+        const qs = st.questions || [];
+        if (qs[idx]) {
+          currentNote = qs[idx].teacher_note || qs[idx].teacher_hint || "";
+          if (Array.isArray(qs[idx].audit_issues)) {
+            currentEditingIssues = JSON.parse(JSON.stringify(qs[idx].audit_issues));
+          }
+        }
+      } else if (part === "HW") {
+        const p3 = (st.mcq && st.mcq.p3_details) || [];
+        const item = p3.find(it => it.question_id === qId || it.question_no === qId) || p3[idx];
+        if (item) {
+          currentNote = item.teacher_note || item.teacher_hint || "";
+          if (Array.isArray(item.audit_issues)) {
+            currentEditingIssues = JSON.parse(JSON.stringify(item.audit_issues));
+          }
+        }
+      }
+
+      renderIssueSnapshotsInModal();
+
+      const badge = document.getElementById("qNoteContextBadge");
+      if (badge) {
+        badge.innerHTML = `👤 <b>[${escapeHtml(st.student_class || "")}] ${escapeHtml(st.student_name || "")}</b> (STT ${st.stt}) &nbsp;|&nbsp; <b>Phần: ${part === "ESSAY" ? "3. Tự Luận" : "2. Điền Khuyết"}</b> &nbsp;|&nbsp; <span style="color:#fbbf24;">Câu: ${escapeHtml(qId)}</span>`;
+      }
+
+      const ta = document.getElementById("qNoteTextarea");
+      if (ta) {
+        ta.value = currentNote;
+        ta.onkeydown = function(e) {
+          if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) {
+            e.preventDefault();
+            saveCurrentQuestionNote();
+          }
+        };
+        setTimeout(() => { ta.focus(); ta.selectionStart = ta.selectionEnd = ta.value.length; }, 100);
+      }
+
+      const modal = document.getElementById("questionNoteModal");
+      if (modal) modal.style.display = "flex";
+    }
+
+    function closeQuestionNoteModal() {
+      const modal = document.getElementById("questionNoteModal");
+      if (modal) modal.style.display = "none";
+      currentNoteTarget = null;
+    }
+
+    async function saveCurrentQuestionNote() {
+      if (!currentNoteTarget || studentsList.length === 0) return;
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+
+      const ta = document.getElementById("qNoteTextarea");
+      const noteText = ta ? ta.value.trim() : "";
+      const { part, idx, qId } = currentNoteTarget;
+
+      // Cập nhật client trước
+      if (part === "ESSAY") {
+        const qs = st.questions || [];
+        if (qs[idx]) {
+          qs[idx].teacher_note = noteText;
+          qs[idx].teacher_hint = noteText;
+          qs[idx].audit_issues = JSON.parse(JSON.stringify(currentEditingIssues));
+        }
+      } else if (part === "HW") {
+        const p3 = (st.mcq && st.mcq.p3_details) || [];
+        const item = p3.find(it => it.question_id === qId || it.question_no === qId) || p3[idx];
+        if (item) {
+          item.teacher_note = noteText;
+          item.teacher_hint = noteText;
+          item.audit_issues = JSON.parse(JSON.stringify(currentEditingIssues));
+        }
+      }
+
+      // Gửi lên server
+      try {
+        const resp = await fetch("/api/save_question_note", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            data_file: (currentExamConfig && currentExamConfig.data_file) || "",
+            student_class: st.student_class || "",
+            submission_id: st.submission_id || "",
+            student_name: st.student_name || "",
+            part: part,
+            question_id: qId,
+            question_idx: idx,
+            note: noteText,
+            issues: currentEditingIssues
+          })
+        });
+        const res = await resp.json();
+        if (res.ok) {
+          showToast(`📸 Đã lưu ${currentEditingIssues.length} ảnh lỗi & ghi chú cho ${qId} - [${st.student_class}] ${st.student_name}!`);
+        } else {
+          showToast(`⚠️ Không thể lưu: ${res.error || "Lỗi server"}`);
+        }
+      } catch (e) {
+        console.error("Save note error:", e);
+        showToast("⚠️ Đã lưu trên giao diện tạm!");
+      }
+
+      closeQuestionNoteModal();
+      if (part === "ESSAY") renderEssayCards(st);
+      else if (part === "HW") renderHwAuditView(st);
+    }
+
+    async function deleteCurrentQuestionNote() {
+      if (!confirm("Thầy có chắc muốn xóa hết ghi chú và các ảnh vùng lỗi đã chụp của câu này không?")) return;
+      const ta = document.getElementById("qNoteTextarea");
+      if (ta) ta.value = "";
+      currentEditingIssues = [];
+      await saveCurrentQuestionNote();
+    }
+
+</script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
 
   <style>
@@ -710,6 +887,60 @@
       border-bottom: 1px dashed #334155;
       background: #0f172a;
     }
+    .essay-question-tabs {
+      display: flex;
+      gap: 6px;
+      padding: 8px 12px;
+      background: #0f172a;
+      border-bottom: 1px solid #334155;
+      overflow-x: auto;
+      flex-shrink: 0;
+      align-items: center;
+    }
+    .essay-qtab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #1e293b;
+      color: #94a3b8;
+      border: 1.5px solid #334155;
+      border-radius: 6px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .essay-qtab-btn:hover {
+      background: #334155;
+      color: #f8fafc;
+      border-color: #475569;
+    }
+    .essay-qtab-btn.active {
+      background: #1e3a8a;
+      color: #38bdf8;
+      border-color: #38bdf8;
+      box-shadow: 0 2px 8px rgba(56, 189, 248, 0.25);
+    }
+    .essay-qtab-badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 10px;
+    }
+    .essay-qtab-badge.full {
+      background: #166534;
+      color: #bbf7d0;
+    }
+    .essay-qtab-badge.part {
+      background: #854d0e;
+      color: #fef08a;
+    }
+    .essay-qtab-badge.zero {
+      background: #334155;
+      color: #cbd5e1;
+    }
     .essay-cards-scroll {
       flex: 1;
       overflow-y: auto;
@@ -804,6 +1035,166 @@
       padding: 6px 10px;
       border-radius: 6px;
       font-size: 12px;
+    }
+    /* SUB-ITEM / Ý CON CARDS CHO CÂU TỰ LUẬN */
+    .essay-subitem-card {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 7px;
+      padding: 7px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      transition: all 0.15s ease-in-out;
+    }
+    .essay-subitem-card:hover {
+      border-color: #38bdf8;
+      background: #101c30;
+    }
+    .subitem-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #1e293b;
+    }
+    .subitem-title-badge {
+      background: #0284c7;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+    .subitem-score-badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 1px 7px;
+      border-radius: 10px;
+    }
+    .subitem-score-badge.ok { background: #14532d; color: #86efac; }
+    .subitem-score-badge.part { background: #854d0e; color: #fef08a; }
+    .subitem-score-badge.zero { background: #7f1d1d; color: #fca5a5; }
+    .subitem-quick-scores {
+      display: inline-flex;
+      gap: 3px;
+      align-items: center;
+    }
+    .subitem-qscore-btn {
+      background: #1e293b;
+      color: #cbd5e1;
+      border: 1px solid #475569;
+      border-radius: 4px;
+      padding: 2px 7px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .subitem-qscore-btn:hover {
+      background: #0369a1;
+      border-color: #38bdf8;
+      color: #fff;
+    }
+    .subitem-qscore-btn.active {
+      background: #0284c7;
+      border-color: #38bdf8;
+      color: #ffffff;
+      font-weight: 800;
+      box-shadow: 0 0 6px rgba(56, 189, 248, 0.4);
+    }
+    .subitem-actions-row {
+      display: inline-flex;
+      gap: 3px;
+      align-items: center;
+    }
+    .btn-sub-act {
+      background: #1e293b;
+      color: #e2e8f0;
+      border: 1px solid #475569;
+      border-radius: 4px;
+      padding: 2px 6px;
+      font-size: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      transition: all 0.15s;
+    }
+    .btn-sub-act:hover {
+      background: #334155;
+      color: #fff;
+    }
+    .btn-sub-act.btn-crop:hover { background: #0284c7; border-color: #38bdf8; }
+    .btn-sub-act.btn-extract:hover { background: #0d9488; border-color: #2dd4bf; }
+    .btn-sub-act.btn-regrade:hover { background: #7c3aed; border-color: #a78bfa; }
+    .btn-sub-act.btn-issue:hover { background: #b45309; border-color: #f59e0b; }
+    .step-note-rendered {
+      font-size: 12px;
+      color: #f1f5f9;
+      line-height: 1.5;
+      background: #0b1120;
+      border-left: 3px solid #0284c7;
+      padding: 5px 8px;
+      border-radius: 3px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .step-note-text {
+      flex: 1;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .btn-step-edit-note {
+      background: #1e293b;
+      border: 1px solid #475569;
+      color: #f59e0b;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.15s;
+    }
+    .btn-step-edit-note:hover {
+      background: #b45309;
+      color: #fff;
+      border-color: #f59e0b;
+    }
+    .step-note-editor {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      background: #0b1120;
+      border: 1px solid #38bdf8;
+      border-radius: 4px;
+      padding: 6px;
+    }
+    .step-note-editor textarea {
+      width: 100%;
+      min-height: 52px;
+      background: #0f172a;
+      color: #ffffff;
+      border: 1px solid #475569;
+      border-radius: 4px;
+      padding: 5px 7px;
+      font-size: 11.5px;
+      line-height: 1.4;
+      font-family: inherit;
+      resize: vertical;
+      box-sizing: border-box;
     }
     .essay-edit-panel {
       background: #0b1120;
@@ -1597,6 +1988,10 @@
         <div class="essay-col-header">
           <span>📝 BÚT TÍCH &amp; CHẤM ĐIỂM TỰ LUẬN</span>
           <span class="essay-total-pill" id="essayTotalPill">0.00 / 3.00đ</span>
+        </div>
+        <!-- TAB BAR CÁC CÂU TỰ LUẬN -->
+        <div class="essay-question-tabs" id="essayQuestionTabsBar">
+          <!-- Render danh sách tab các câu tự luận bằng JS -->
         </div>
         <div class="essay-cards-scroll" id="essayCardsScroll">
           <!-- Render danh sách các câu tự luận bằng JS -->
@@ -2979,9 +3374,23 @@
                   <button type="button" class="btn btn-dark" style="padding:2px 8px; font-size:10.5px; background:#0f172a; border-color:#38bdf8; color:#38bdf8;" onclick="openPedagogicTextEditModal('HW', ${idx}, '${qId}')" title="Soi ảnh gốc và chỉnh sửa chữ bóc tách">✏️ Sửa chữ / Bút tích</button>
                   <button type="button" class="btn btn-dark" style="padding:2px 8px; font-size:10.5px; background:#166534; border-color:#22c55e; color:#bbf7d0;" onclick="openPedagogicTextEditModal('HW', ${idx}, '${qId}')" title="Chấm lại câu này kèm lời phê sư phạm">🤖 Chấm lại</button>
                   <button type="button" class="btn btn-dark" style="padding:2px 6px; font-size:10.5px;" onclick="toggleHwEdit('${qId}')" title="Sửa điểm nhanh">⚡ Sửa điểm</button>
+                  <button type="button" class="btn btn-dark" style="padding:2px 8px; font-size:10.5px; background:${(q.teacher_note || (q.audit_issues && q.audit_issues.length > 0)) ? 'rgba(245,158,11,0.35)' : '#0f172a'}; border:1px solid #f59e0b; color:#fbbf24; font-weight:700;" onclick="openQuestionNoteModal('HW', ${idx}, '${qId}')" title="Ghi chú bất cập & chỉ đạo sư phạm cho câu này (lưu theo từng HS, lớp)">📸 Bắt lỗi / Ghi chú${(q.teacher_note || (q.audit_issues && q.audit_issues.length > 0)) ? ' 🟡' : ''}</button>
                 </div>
               </div>
             </div>
+            ${((q.teacher_note && q.teacher_note.trim()) || (q.audit_issues && q.audit_issues.length > 0)) ? `
+              <div style="background:rgba(245,158,11,0.15); border:1px solid #f59e0b; border-radius:6px; padding:6px 8px; margin:4px 0; font-size:11px; color:#fde68a;">
+                ${(q.audit_issues && q.audit_issues.length > 0) ? `
+                  <div style="display:flex; gap:4px; margin-bottom:4px; overflow-x:auto;">
+                    ${q.audit_issues.map((iss, ii) => {
+                      const th = iss.thumbnail || iss.image_path || "";
+                      return `<img src="${th}" style="height:38px; max-width:80px; object-fit:contain; border:1px solid #38bdf8; border-radius:3px; cursor:pointer;" onclick="openLightbox('${th}', 'Ảnh vùng lỗi #${ii+1}')">`;
+                    }).join('')}
+                  </div>
+                ` : ''}
+                ${(q.teacher_note && q.teacher_note.trim()) ? `<div><b>📝 Chỉ đạo của Thầy:</b> ${escapeHtml(q.teacher_note)}</div>` : ''}
+              </div>
+            ` : ''}
 
             <!-- Khung sửa nhanh ẩn -->
             <div class="hw-edit-panel" id="hw_edit_${qId}" style="display:none;">
@@ -3144,6 +3553,18 @@
       renderEssayCards(st);
       applyEssayZoom();
       triggerMathRender();
+
+      // 4. Vẽ các vùng lỗi đã bắt trước đó lên canvas Trang 1 và Trang 2
+      drawIssueMarkersOnCanvas(0);
+      if (p2Url && loadedPage2Img && loadedPage2Img.naturalWidth) {
+        drawIssueMarkersOnCanvas(1);
+      }
+
+      // 5. Gắn sự kiện quét bắt lỗi cho canvas
+      const cv1 = document.getElementById("essayCanvasP1");
+      const cv2 = document.getElementById("essayCanvasP2");
+      if (cv1) initLiveScanEvents(cv1, 0);
+      if (cv2) initLiveScanEvents(cv2, 1);
     }
 
     function drawEssayCanvasP1(st) {
@@ -3212,6 +3633,28 @@
       if (c2) c2.style.width = wStr;
     }
 
+    let currentEssayQuestionTabIdx = 0;
+
+    function switchEssayQuestionTab(idx) {
+      const st = studentsList[currentStudentIndex];
+      const qs = (st && st.questions) || [];
+      if (idx < 0 || idx >= qs.length) return;
+      currentEssayQuestionTabIdx = idx;
+
+      qs.forEach((_, i) => {
+        const c = document.getElementById(`essay_q_card_${i}`);
+        if (c) c.style.display = (i === idx) ? "flex" : "none";
+        const b = document.getElementById(`essay_qtab_btn_${i}`);
+        if (b) {
+          if (i === idx) b.classList.add("active");
+          else b.classList.remove("active");
+        }
+      });
+      const scrollBox = document.getElementById("essayCardsScroll");
+      if (scrollBox) scrollBox.scrollTop = 0;
+      triggerMathRender();
+    }
+
     function renderEssayCards(st) {
       const container = document.getElementById("essayCardsScroll");
       if (!container) return;
@@ -3228,6 +3671,36 @@
         st.questions = qs;
       }
 
+      if (currentEssayQuestionTabIdx >= qs.length) {
+        currentEssayQuestionTabIdx = 0;
+      }
+
+      // Render tab bar các câu tự luận
+      const tabsBar = document.getElementById("essayQuestionTabsBar");
+      if (tabsBar) {
+        tabsBar.innerHTML = qs.map((q, idx) => {
+          const qNo = q.question_no || `Câu ${idx + 23}`;
+          const score = Number(q.score || 0);
+          const maxScore = Number(q.max_score || (idx === 0 ? 1.5 : (idx === 1 ? 1.0 : 0.5)));
+          let badgeCls = "zero";
+          if (score >= maxScore && maxScore > 0) badgeCls = "full";
+          else if (score > 0) badgeCls = "part";
+
+          const hasIssues = (q.audit_issues && q.audit_issues.length > 0);
+          const isActive = (idx === currentEssayQuestionTabIdx);
+          const hasAnyBox = Boolean(q.crop_box && q.crop_box.w > 0) || Object.keys(q.sub_boxes || {}).length > 0;
+
+          return `
+            <button type="button" class="essay-qtab-btn ${isActive ? 'active' : ''}" id="essay_qtab_btn_${idx}" onclick="switchEssayQuestionTab(${idx})" title="Chuyển sang ${escapeHtml(qNo)}">
+              <span>📝 ${escapeHtml(qNo)}</span>
+              ${hasAnyBox ? '<span title="Đã có tọa độ quét vùng bài làm trên ảnh gốc (Ground Truth)" style="cursor:help; font-size:12px; color:#38bdf8;">📍</span>' : ''}
+              <span class="essay-qtab-badge ${badgeCls}">${score.toFixed(2)}/${maxScore.toFixed(2)}đ</span>
+              ${hasIssues ? `<span style="font-size:10px; background:#f59e0b; color:#000; font-weight:800; padding:1px 5px; border-radius:10px;" title="${q.audit_issues.length} ảnh vùng lỗi">📸 ${q.audit_issues.length}</span>` : ''}
+            </button>
+          `;
+        }).join("");
+      }
+
       qs.forEach((q, idx) => {
         const qNo = q.question_no || `Câu ${idx + 23}`;
         const score = Number(q.score || 0);
@@ -3242,45 +3715,24 @@
         const card = document.createElement("div");
         card.className = "essay-q-card";
         card.id = `essay_q_card_${idx}`;
+        card.style.display = (idx === currentEssayQuestionTabIdx) ? "flex" : "none";
 
-        let stepsHtml = "";
-        if (steps.length > 0) {
-          stepsHtml = '<div class="essay-step-list">';
-          steps.forEach(s => {
-            const isOk = s.ok !== false && (s.kind !== "missing");
-            const lbl = s.label || (isOk ? "Đúng" : "Sai");
-            const stText = (s.student_text || "").trim();
-            const note = (s.note || "").trim();
-            stepsHtml += `
-              <div class="essay-step-item">
-                <div class="essay-step-top">
-                  <span class="essay-step-pill ${isOk ? 'ok' : 'no'}">${escapeHtml(lbl)}</span>
-                </div>
-                ${stText ? `<div class="essay-step-text">${escapeHtml(stText)}</div>` : ''}
-                ${(note && note !== stText) ? `<div class="essay-step-note">${escapeHtml(note)}</div>` : ''}
-              </div>
-            `;
-          });
-          stepsHtml += '</div>';
-        }
+        // Kiểm tra xem câu này là Kiểu 1 hay Kiểu 2
+        // Kiểu 2: Có nhiều hơn 1 bước, hoặc bước đầu tiên có ký hiệu ý a, b, c..., hoặc có sub_boxes
+        const isCompound = (steps.length > 1) || 
+          (steps.length === 1 && /^(\d*[a-zA-Z]|[Gg][Tt][\-_]?[Kk][Ll]|[Hh]ình\s*vẽ)[)\.:]/.test((steps[0].note || '').trim())) || 
+          (q.sub_boxes && Object.keys(q.sub_boxes).length > 0);
 
-        // Tạo danh sách các nút chọn điểm nhanh
-        let quickBtnsHtml = "";
-        const stepVal = 0.25;
-        for (let sv = 0; sv <= maxScore + 0.001; sv += stepVal) {
-          const v = Math.round(sv * 100) / 100;
-          quickBtnsHtml += `<button type="button" class="essay-qscore-btn" onclick="setEssayQuickScore(${idx}, ${v})">${v.toFixed(2)}đ</button>`;
-        }
-
-        // Kiểm tra vùng quét đã lưu
+        // Kiểm tra vùng quét Ground Truth đã lưu
         const hasMainBox = Boolean(q.crop_box && q.crop_box.w > 0);
         const subBoxes = q.sub_boxes || {};
         const subBoxKeys = Object.keys(subBoxes);
         const hasAnyBox = hasMainBox || subBoxKeys.length > 0;
 
+        // HTML hiển thị danh sách vùng quét đã lưu
         let boxesListHtml = "";
         if (hasAnyBox) {
-          boxesListHtml = '<div style="margin: 6px 0; display:flex; flex-wrap:wrap; gap:4px; align-items:center;">';
+          boxesListHtml = '<div style="margin: 4px 0; display:flex; flex-wrap:wrap; gap:4px; align-items:center;">';
           if (hasMainBox) {
             const pText = (q.crop_box && q.crop_box.is_multipage) ? "Trang 1 + 2" : `Trang ${(q.crop_box && q.crop_box.page_index !== undefined ? q.crop_box.page_index : 0) + 1}`;
             boxesListHtml += `<span class="badge-sub-box" style="background:#0284c7; color:#fff;" onclick="startLiveEssayScan(${idx}, null)" title="Nhấn để quét lại cả bài">📍 Cả bài (${pText})</span>`;
@@ -3290,97 +3742,594 @@
             const pText = (sb && sb.is_multipage) ? "Trang 1 + 2" : `Trang ${(sb && sb.page_index !== undefined ? sb.page_index : 0) + 1}`;
             boxesListHtml += `
               <div style="display:inline-flex; align-items:center; gap:2px; background:#1e293b; border:1px solid #38bdf8; border-radius:14px; padding:1px 5px; margin-right:4px;">
-                <span class="badge-sub-box" style="background:transparent; color:#38bdf8; padding:2px 4px; cursor:pointer;" onclick="startLiveEssayScan(${idx}, '${escapeHtml(k)}')" title="Nhấn để quét lại ý ${escapeHtml(k)}">📍 Ý ${escapeHtml(k)} (${pText})</span>
-                <button type="button" onclick="extractEssayOcr(${idx}, '${escapeHtml(k)}')" style="background:#0284c7; color:#fff; border:none; border-radius:10px; font-size:10px; font-weight:700; padding:2px 6px; cursor:pointer;" title="Bóc tách riêng cho ý ${escapeHtml(k)}">📝 Trích</button>
-                <button type="button" onclick="regradeEssayQuestionDirectly(${idx}, '${escapeHtml(k)}')" style="background:#8b5cf6; color:#fff; border:none; border-radius:10px; font-size:10px; font-weight:700; padding:2px 6px; cursor:pointer;" title="Chấm lại riêng cho ý ${escapeHtml(k)}">🤖 Chấm</button>
+                <span class="badge-sub-box" style="background:transparent; color:#38bdf8; padding:2px 4px; cursor:pointer;" onclick="startLiveEssayScan(${idx}, '${escapeHtml(k)}')" title="Nhấn để quét lại ý ${escapeHtml(k.toUpperCase())}">📍 Ý ${escapeHtml(k.toUpperCase())} (${pText})</span>
+                <button type="button" onclick="extractEssayOcr(${idx}, '${escapeHtml(k)}')" style="background:#0284c7; color:#fff; border:none; border-radius:10px; font-size:10px; font-weight:700; padding:2px 6px; cursor:pointer;" title="Bóc tách riêng cho ý ${escapeHtml(k.toUpperCase())}">📝 Trích</button>
+                <button type="button" onclick="regradeEssayQuestionDirectly(${idx}, '${escapeHtml(k)}')" style="background:#8b5cf6; color:#fff; border:none; border-radius:10px; font-size:10px; font-weight:700; padding:2px 6px; cursor:pointer;" title="Chấm lại riêng cho ý ${escapeHtml(k.toUpperCase())}">🤖 Chấm</button>
               </div>
             `;
           });
           boxesListHtml += '</div>';
         }
 
-        let hintHtml = "";
-        if (q.teacher_hint) {
-          hintHtml = `
-            <div class="essay-teacher-hint-box">
-              <span>💡</span>
-              <div><b>Lưu ý của GV:</b> ${escapeHtml(q.teacher_hint)}</div>
+        let mainContentHtml = "";
+
+        if (isCompound) {
+          // ========================================================
+          // KIỂU 2: CÂU CÓ CÁC Ý CON (Ý a, b, c... / 1, 2, 3...)
+          // ========================================================
+          let subItemsHtml = "";
+          steps.forEach((s, sIdx) => {
+            const subKey = getStepSubKey(s, sIdx);
+            const title = getStepDisplayTitle(s, sIdx);
+            const subScore = getStepScore(s);
+            const note = (s.note || "").trim();
+            const hasSubCrop = Boolean(subBoxes[subKey]);
+
+            // Dàn nút chọn điểm nhanh cho ý con này (thường bước nhảy 0.25đ)
+            let stepMax = Number(s.max_score || 0.5);
+            if (stepMax <= 0) stepMax = 0.5;
+            if (subScore > stepMax) stepMax = subScore;
+            
+            let quickScoreBtns = "";
+            const maxOptions = Math.max(stepMax, 0.5);
+            for (let sv = 0; sv <= maxOptions + 0.001; sv += 0.25) {
+              const v = Math.round(sv * 100) / 100;
+              const isCur = Math.abs(subScore - v) < 0.01;
+              quickScoreBtns += `
+                <button type="button" class="subitem-qscore-btn ${isCur ? 'active' : ''}" 
+                  onclick="setEssayStepScore(${idx}, ${sIdx}, ${v})" 
+                  title="Đặt ${v.toFixed(2)}đ cho ${escapeHtml(title)}">
+                  ${v.toFixed(2)}đ
+                </button>
+              `;
+            }
+
+            subItemsHtml += `
+              <div class="essay-subitem-card" id="essay_subitem_card_${idx}_${sIdx}">
+                
+                <!-- HÀNG 1: TIÊU ĐỀ Ý, ĐIỂM SỐ, NÚT ĐIỂM NHANH & BỘ NÚT TÁC NGHIỆP RIÊNG -->
+                <div class="subitem-header-row">
+                  <div style="display:flex; align-items:center; gap:5px; flex-wrap:wrap;">
+                    <span class="subitem-title-badge">📌 ${escapeHtml(title)}</span>
+                    <span class="subitem-score-badge ${subScore >= stepMax ? 'ok' : (subScore > 0 ? 'part' : 'zero')}">
+                      ${subScore.toFixed(2)}đ
+                    </span>
+                    ${hasSubCrop ? `
+                      <span title="Đã quét vùng bài làm ý ${escapeHtml(subKey.toUpperCase())}" style="cursor:pointer; color:#38bdf8; font-size:11px; font-weight:700; background:#1e293b; padding:1px 5px; border-radius:10px; border:1px solid #38bdf8;" onclick="startLiveEssayScan(${idx}, '${escapeHtml(subKey)}')">
+                        📍 Đã quét
+                      </span>
+                    ` : ''}
+                  </div>
+
+                  <!-- DÀN NÚT CHỌN ĐIỂM NHANH CHO Ý CON -->
+                  <div class="subitem-quick-scores">
+                    <span style="font-size:10px; color:#94a3b8; font-weight:700;">Điểm:</span>
+                    ${quickScoreBtns}
+                  </div>
+
+                  <!-- BỘ NÚT TÁC NGHIỆP RIÊNG CHO Ý CON -->
+                  <div class="subitem-actions-row">
+                    <button type="button" class="btn-sub-act btn-crop" onclick="startLiveEssayScan(${idx}, '${escapeHtml(subKey)}')" title="Quét vùng bài làm riêng cho ${escapeHtml(title)} trên ảnh bài làm bên trái">
+                      🎯 Quét
+                    </button>
+                    <button type="button" class="btn-sub-act btn-extract" onclick="extractEssayOcr(${idx}, '${escapeHtml(subKey)}')" title="Trích xuất chữ viết tay riêng cho ${escapeHtml(title)}">
+                      📝 Trích
+                    </button>
+                    <button type="button" class="btn-sub-act btn-regrade" onclick="regradeEssayQuestionDirectly(${idx}, '${escapeHtml(subKey)}')" title="AI chấm lại riêng cho ${escapeHtml(title)}">
+                      🤖 Chấm
+                    </button>
+                    <button type="button" class="btn-sub-act btn-issue" onclick="startLiveIssueCaptureForEssay(${idx}, '${escapeHtml(subKey)}')" title="Khoanh ảnh vùng lỗi riêng cho ${escapeHtml(title)} trên bài làm bên trái">
+                      📸 Lỗi
+                    </button>
+                    <button type="button" class="btn-sub-act" onclick="deleteEssayStep(${idx}, ${sIdx})" style="color:#ef4444; border-color:#7f1d1d;" title="Xóa ý này khỏi danh sách">
+                      🗑️
+                    </button>
+                  </div>
+                </div>
+
+                <!-- HÀNG 2: LỜI NHẬN XÉT SƯ PHẠM (HIỂN THỊ ĐẸP + CHỈNH SỬA TRỰC TIẾP INLINE) -->
+                <div>
+                  <div id="step_note_view_${idx}_${sIdx}" class="step-note-rendered">
+                    <div class="step-note-text" id="step_note_content_${idx}_${sIdx}">
+                      ${escapeHtml(note || `(Chưa có nhận xét cho ${title})`)}
+                    </div>
+                    <button type="button" class="btn-step-edit-note" onclick="toggleEditStepNote(${idx}, ${sIdx})" title="Nhấn để sửa lời nhận xét này">
+                      ✏️ Sửa nhận xét
+                    </button>
+                  </div>
+
+                  <div id="step_note_edit_${idx}_${sIdx}" class="step-note-editor" style="display:none;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
+                      <span style="font-size:10.5px; font-weight:700; color:#38bdf8;">✏️ Hiệu chỉnh nhận xét sư phạm cho ${escapeHtml(title)}:</span>
+                      <span style="font-size:10px; color:#94a3b8;">(Nhấn Ctrl+Enter để lưu nhanh)</span>
+                    </div>
+                    <textarea id="step_note_input_${idx}_${sIdx}" onkeydown="if(event.ctrlKey && event.key==='Enter') saveEssayStepNote(${idx}, ${sIdx})">${escapeHtml(note)}</textarea>
+                    <div style="display:flex; justify-content:flex-end; gap:6px; margin-top:3px;">
+                      <button type="button" class="btn btn-sm btn-dark" style="font-size:10.5px; padding:2px 8px;" onclick="toggleEditStepNote(${idx}, ${sIdx})">✕ Hủy</button>
+                      <button type="button" class="btn btn-sm btn-primary" style="font-size:10.5px; font-weight:700; padding:2px 10px; background:#0284c7;" onclick="saveEssayStepNote(${idx}, ${sIdx})">💾 Lưu nhận xét</button>
+                    </div>
+                  </div>
+                </div>
+
+                ${s.student_text ? `
+                  <div style="font-size:11px; color:#cbd5e1; font-style:italic; background:#1e293b; padding:2px 6px; border-radius:3px;">
+                    ✍️ Bút tích: ${escapeHtml(s.student_text)}
+                  </div>
+                ` : ''}
+
+              </div>
+            `;
+          });
+
+          mainContentHtml = `
+            <!-- THANH TỔNG QUAN CÂU PHỨC HỢP -->
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; padding:5px 8px; background:#0b1120; border:1px solid #1e293b; border-radius:6px; margin-bottom:6px;">
+              <div style="display:flex; align-items:center; gap:8px;">
+                <span style="font-size:11px; font-weight:800; color:#38bdf8; text-transform:uppercase;">
+                  🧩 Câu phức hợp (Gồm ${steps.length} ý con)
+                </span>
+                <span class="essay-score-badge ${badgeCls}">
+                  Tổng điểm: ${score.toFixed(2)} / ${maxScore.toFixed(2)}đ
+                </span>
+              </div>
+              <div style="display:flex; align-items:center; gap:5px;">
+                <button type="button" class="btn btn-sm btn-dark" style="font-size:10px; padding:2px 7px; background:#1e293b; border-color:#38bdf8; color:#38bdf8;" onclick="startLiveEssayScan(${idx}, null)" title="Quét trọn vẹn cả bài (tất cả các ý)">
+                  🎯 Quét cả bài
+                </button>
+                <button type="button" class="btn btn-sm btn-dark" style="font-size:10px; padding:2px 7px; background:#1e293b; border-color:#8b5cf6; color:#c084fc;" onclick="regradeEssayQuestionDirectly(${idx}, null)" title="AI chấm lại trọn vẹn cả câu này">
+                  🤖 Chấm lại cả câu
+                </button>
+                <button type="button" class="btn btn-sm btn-success" style="font-size:10px; font-weight:700; padding:2px 8px; background:#10b981; border:none;" onclick="addNewEssayStep(${idx})" title="Thêm một ý con mới vào câu này (VD: ý d hoặc hình vẽ)">
+                  ➕ Thêm ý con
+                </button>
+              </div>
+            </div>
+
+            <!-- DANH SÁCH CÁC Ý CON -->
+            <div style="display:flex; flex-direction:column; gap:6px; margin-bottom:8px;">
+              ${subItemsHtml}
+            </div>
+          `;
+
+        } else {
+          // ========================================================
+          // KIỂU 1: CÂU ĐƠN (TOÀN BÀI - KHÔNG CHIA Ý a, b, c...)
+          // ========================================================
+          const singleStep = (steps && steps.length > 0) ? steps[0] : null;
+          const currentNote = singleStep ? (singleStep.note || "") : (q.teacher_note || q.teacher_hint || "");
+
+          // Dàn nút chọn điểm nhanh cả câu
+          let quickBtnsHtml = "";
+          for (let sv = 0; sv <= maxScore + 0.001; sv += 0.25) {
+            const v = Math.round(sv * 100) / 100;
+            const isCurrent = Math.abs(score - v) < 0.01;
+            quickBtnsHtml += `
+              <button type="button" class="essay-qscore-btn ${isCurrent ? 'active' : ''}" 
+                style="${isCurrent ? 'background:#0284c7; color:#fff; border-color:#38bdf8; font-weight:800;' : ''}" 
+                onclick="setEssayQuickScore(${idx}, ${v})" title="Đặt ${v.toFixed(2)}đ cho cả câu">
+                ${v.toFixed(2)}đ
+              </button>
+            `;
+          }
+
+          mainContentHtml = `
+            <!-- THANH TỔNG QUAN CÂU ĐƠN -->
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; padding:5px 8px; background:#0b1120; border:1px solid #1e293b; border-radius:6px; margin-bottom:6px;">
+              <div style="display:flex; align-items:center; gap:8px;">
+                <span style="font-size:11px; font-weight:800; color:#38bdf8; text-transform:uppercase;">
+                  📄 Câu đơn (Toàn bài)
+                </span>
+                <span class="essay-score-badge ${badgeCls}">
+                  ${score.toFixed(2)} / ${maxScore.toFixed(2)}đ
+                </span>
+              </div>
+              <div style="display:flex; align-items:center; gap:5px;">
+                <button type="button" class="btn btn-sm btn-dark" style="font-size:10px; padding:2px 8px; background:#1e293b; border-color:#475569;" onclick="splitEssayQuestionIntoSubSteps(${idx})" title="Nếu đề bài có các ý a, b, c... Thầy nhấn đây để chia câu này thành từng ý con">
+                  🧩 Tách thành các ý con (a, b, c...)
+                </button>
+              </div>
+            </div>
+
+            <!-- THANH CHỌN ĐIỂM NHANH CHO CÂU ĐƠN -->
+            <div style="display:flex; align-items:center; gap:5px; padding:5px 8px; background:#0f172a; border:1px solid #334155; border-radius:6px; margin-bottom:6px; flex-wrap:wrap;">
+              <span style="font-size:11px; color:#94a3b8; font-weight:700;">Chấm điểm nhanh:</span>
+              <div class="essay-quick-scores" style="display:inline-flex; gap:3px;">
+                ${quickBtnsHtml}
+              </div>
+              <button type="button" class="btn btn-sm btn-dark" style="padding:1px 6px; font-size:10px; margin-left:auto; background:#1e293b; border-color:#475569;" onclick="toggleEssayEdit(${idx})">⚙️ Nhập điểm khác</button>
+            </div>
+
+            <!-- LỜI NHẬN XÉT SƯ PHẠM CỦA CÂU ĐƠN (CHỈNH SỬA TRỰC TIẾP INLINE) -->
+            <div style="margin-bottom:6px;">
+              <div id="step_note_view_${idx}_0" class="step-note-rendered">
+                <div class="step-note-text" id="step_note_content_${idx}_0">
+                  ${escapeHtml(currentNote || `(Chưa có nhận xét cho ${qNo})`)}
+                </div>
+                <button type="button" class="btn-step-edit-note" onclick="toggleEditStepNote(${idx}, 0)" title="Nhấn để sửa lời nhận xét này">
+                  ✏️ Sửa nhận xét
+                </button>
+              </div>
+
+              <div id="step_note_edit_${idx}_0" class="step-note-editor" style="display:none;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px;">
+                  <span style="font-size:10.5px; font-weight:700; color:#38bdf8;">✏️ Hiệu chỉnh nhận xét sư phạm ${escapeHtml(qNo)}:</span>
+                  <span style="font-size:10px; color:#94a3b8;">(Nhấn Ctrl+Enter để lưu nhanh)</span>
+                </div>
+                <textarea id="step_note_input_${idx}_0" onkeydown="if(event.ctrlKey && event.key==='Enter') saveEssayStepNote(${idx}, 0)">${escapeHtml(currentNote)}</textarea>
+                <div style="display:flex; justify-content:flex-end; gap:6px; margin-top:3px;">
+                  <button type="button" class="btn btn-sm btn-dark" style="font-size:10.5px; padding:2px 8px;" onclick="toggleEditStepNote(${idx}, 0)">✕ Hủy</button>
+                  <button type="button" class="btn btn-sm btn-primary" style="font-size:10.5px; font-weight:700; padding:2px 10px; background:#0284c7;" onclick="saveEssayStepNote(${idx}, 0)">💾 Lưu nhận xét</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- BỘ CÔNG CỤ TÁC NGHIỆP CỦA CÂU ĐƠN -->
+            <div style="display:flex; align-items:center; gap:5px; flex-wrap:wrap; margin-bottom:6px; padding:4px 8px; background:#0f172a; border:1px solid #1e293b; border-radius:6px;">
+              <button type="button" class="btn-essay-action btn-crop" onclick="startLiveEssayScan(${idx})" title="Kéo chuột quét chọn vùng làm bài trực tiếp trên ảnh bài làm bên trái" style="padding:2px 8px; font-size:10.5px;">
+                🎯 Quét cả bài
+              </button>
+              <button type="button" class="btn-essay-action btn-extract" onclick="extractEssayOcr(${idx})" title="Bóc tách tự động chữ viết tay từ vùng đã chọn" style="padding:2px 8px; font-size:10.5px;">
+                📝 Trích bút tích
+              </button>
+              <button type="button" class="btn-essay-action btn-regrade" onclick="regradeEssayQuestionDirectly(${idx})" title="Chấm lại tự động câu này theo bareme và bút tích" style="padding:2px 8px; font-size:10.5px;">
+                🤖 Chấm lại
+              </button>
+              <button type="button" class="btn btn-dark" style="padding:2px 7px; font-size:10.5px; background:#1e293b; border-color:#475569;" onclick="openPedagogicTextEditModal('ESSAY', ${idx})">
+                ✏️ Sửa chữ / Điểm
+              </button>
+              <button type="button" class="btn btn-warning" style="padding:2px 8px; font-size:10.5px; font-weight:800; background:linear-gradient(135deg, #f59e0b, #d97706); color:#000; border:none; border-radius:4px; margin-left:auto; cursor:pointer;" onclick="startLiveIssueCaptureForEssay(${idx})" title="Kéo chuột khoanh trực tiếp các vùng lỗi trên bài làm bên trái">
+                📸 Quét chụp lỗi ${(q.audit_issues && q.audit_issues.length > 0) ? `(${q.audit_issues.length}) 🟡` : ''}
+              </button>
+            </div>
+          `;
+        }
+
+        // BÚT TÍCH BÓC TÁCH CỦA CẢ BÀI (NẾU CÓ)
+        let rawTextHtml = "";
+        if (rawText) {
+          rawTextHtml = `
+            <div class="essay-raw-box" style="margin-bottom:6px; background:#0f172a; border-left:3px solid #38bdf8; border-radius:4px; padding:6px 9px;">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:3px;">
+                <span style="font-size:10.5px; color:#94a3b8; font-weight:700;">✍️ Bút tích bóc tách:</span>
+                <button type="button" class="btn btn-dark" style="padding:1px 6px; font-size:10px; background:#0284c7; border-color:#38bdf8; border-radius:4px;" onclick="openPedagogicTextEditModal('ESSAY', ${idx})">✏️ Sửa chữ</button>
+              </div>
+              <div id="essay_raw_text_display_${idx}" style="font-family:Consolas, monospace; font-size:12px; line-height:1.4; color:#f1f5f9; max-height:100px; overflow-y:auto;">${escapeHtml(rawText)}</div>
             </div>
           `;
         }
 
         card.innerHTML = `
-          <div class="essay-q-head">
-            <div style="display:flex; align-items:center; gap:8px;">
-              <span class="essay-q-title">${escapeHtml(qNo)}</span>
-              ${hasAnyBox ? '<span class="badge-has-box">📍 Đã quét vùng</span>' : ''}
+          <!-- 1. NỘI DUNG CHÍNH (PHÂN BIỆT THEO KIỂU 1 HOẶC KIỂU 2) -->
+          ${mainContentHtml}
+
+          <!-- 2. BÚT TÍCH BÓC TÁCH -->
+          ${rawTextHtml}
+
+          <!-- 3. KHU VỰC SỔ TAY ẢNH VÙNG LỖI & GHI CHÚ CHUNG CỦA THẦY -->
+          <div class="essay-actions-container" style="background:#0f172a; border:1px solid #334155; border-radius:8px; padding:7px 9px; margin-top:2px; display:flex; flex-direction:column; gap:6px;">
+            
+            <!-- SỔ TAY BẮT LỖI ĐÃ CHỤP -->
+            <div class="essay-issue-audit-box" id="essay_issue_audit_box_${idx}" style="background:rgba(30, 41, 59, 0.5); border:1px solid ${(q.audit_issues && q.audit_issues.length > 0) ? '#f59e0b' : '#334155'}; border-radius:6px; padding:5px 8px;">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:3px;">
+                <span style="font-size:11px; font-weight:700; color:#fbbf24; display:flex; align-items:center; gap:5px;">
+                  📸 Vùng lỗi đã chụp &amp; Ghi chú:
+                  ${(q.audit_issues && q.audit_issues.length > 0) ? `<span style="background:#f59e0b; color:#000; font-size:9.5px; font-weight:800; padding:1px 5px; border-radius:10px;">${q.audit_issues.length} ảnh</span>` : '<span style="color:#64748b; font-size:10px; font-weight:normal;">(Chưa quét chụp)</span>'}
+                </span>
+                <button type="button" class="btn btn-sm" onclick="startLiveIssueCaptureForEssay(${idx})" style="font-size:10px; font-weight:700; padding:1px 7px; border-radius:4px; border:1px solid #f59e0b; color:#fbbf24; background:rgba(245,158,11,0.15); cursor:pointer;" title="Kéo chuột quét chụp thêm vùng lỗi trên bài làm bên trái">
+                  ➕ Quét thêm lỗi
+                </button>
+              </div>
+
+              ${(q.audit_issues && q.audit_issues.length > 0) ? `
+                <div style="display:flex; gap:5px; overflow-x:auto; padding:2px 2px 5px 2px;">
+                  ${q.audit_issues.map((iss, issK) => {
+                    const th = iss.thumbnail || iss.image_path || "";
+                    const pNum = (iss.page_index !== undefined ? iss.page_index : 0) + 1;
+                    const subTag = iss.sub_key ? `(Ý ${iss.sub_key.toUpperCase()})` : `(T${pNum})`;
+                    return `
+                      <div style="position:relative; flex-shrink:0; background:#0f172a; border:1.5px solid #38bdf8; border-radius:4px; padding:2px; text-align:center; box-shadow:0 2px 4px rgba(0,0,0,0.4);">
+                        <img src="${th}" style="height:46px; max-width:105px; object-fit:contain; border-radius:3px; cursor:pointer; display:block;" onclick="openLightbox('${th}', 'Ảnh vùng lỗi #${issK+1} (${escapeHtml(qNo)} ${escapeHtml(subTag)})')" title="Nhấn xem phóng to ảnh vùng lỗi #${issK+1}">
+                        <span style="font-size:8.5px; color:#94a3b8; font-weight:700; display:block; margin-top:1px;">#${issK+1} ${escapeHtml(subTag)}</span>
+                        <button type="button" onclick="deleteIssueSnapshotDirect(${idx}, ${issK})" style="position:absolute; top:-5px; right:-5px; width:17px; height:17px; line-height:13px; background:#ef4444; color:#fff; border:1.5px solid #0f172a; border-radius:50%; font-size:9.5px; font-weight:800; cursor:pointer; padding:0;" title="Xóa ảnh lỗi này">✕</button>
+                      </div>
+                    `;
+                  }).join('')}
+                </div>
+              ` : ''}
+
+              <div style="display:flex; gap:5px; align-items:center; margin-top:3px;">
+                <input type="text" id="essay_note_input_${idx}" class="form-control form-control-sm" style="background:#0f172a; border:1px solid #475569; color:#f8fafc; font-size:11px; padding:3px 7px; border-radius:4px; flex:1;" placeholder="Ghi chú sư phạm chung (VD: Trừ 0.25đ vì không vẽ hình, không cho điểm ý tưởng)..." value="${escapeHtml(q.teacher_note || q.teacher_hint || '')}" onkeydown="if(event.key==='Enter') saveEssayNoteDirect(${idx})">
+                <button type="button" class="btn btn-sm btn-primary" onclick="saveEssayNoteDirect(${idx})" style="font-size:10.5px; font-weight:700; padding:3px 8px; white-space:nowrap;">💾 Lưu</button>
+              </div>
             </div>
-            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-              <span class="essay-score-badge ${badgeCls}" id="essay_score_badge_${idx}">
-                ${score.toFixed(2)} / ${maxScore.toFixed(2)}đ
-              </span>
-              <button type="button" class="btn-essay-action btn-crop" onclick="startLiveEssayScan(${idx})" title="Kéo chuột quét chọn vùng làm bài trực tiếp trên ảnh bài làm bên trái">
-                🎯 Quét chọn
-              </button>
-              <button type="button" class="btn-essay-action btn-extract" onclick="extractEssayOcr(${idx})" title="Bóc tách tự động chữ viết tay từ vùng đã chọn">
-                📝 Trích bút tích
-              </button>
-              <button type="button" class="btn-essay-action btn-regrade" onclick="regradeEssayQuestionDirectly(${idx})" title="Chấm lại tự động câu này theo bareme và bút tích">
-                🤖 Chấm lại
-              </button>
-              <button type="button" class="btn btn-dark" style="padding:2px 8px; font-size:11px;" onclick="openPedagogicTextEditModal('ESSAY', ${idx})">✏️ Sửa chữ / Điểm</button>
+
+            <!-- DANH SÁCH CÁC VÙNG QUÉT GROUND TRUTH -->
+            ${boxesListHtml}
+
+            <!-- KHUNG NHẬP ĐIỂM CHI TIẾT TÙY CHỈNH (ẨN MẶC ĐỊNH) -->
+            <div class="essay-edit-panel" id="essay_edit_panel_${idx}" style="display:none; background:#1e293b; border:1px solid #38bdf8; border-radius:6px; padding:7px 9px; margin-top:3px;">
+              <div style="font-size:11px; font-weight:700; color:#38bdf8; margin-bottom:3px;">Chấm điểm chi tiết ${escapeHtml(qNo)} (Tối đa ${maxScore.toFixed(2)}đ):</div>
+              <div style="display:flex; align-items:center; gap:6px;">
+                <label style="color:#94a3b8; font-weight:600; font-size:11px;">Mức điểm:</label>
+                <input type="number" id="essay_input_score_${idx}" min="0" max="${maxScore}" step="0.125" value="${score}" style="width:80px; padding:2px 6px; background:#0f172a; color:#fff; border:1px solid #475569; border-radius:4px; font-size:12px; font-weight:700;">
+                <span style="color:#94a3b8; font-size:11px;">/ ${maxScore.toFixed(2)}đ</span>
+              </div>
+              <div style="margin-top:4px;">
+                <label style="color:#94a3b8; font-weight:600; font-size:10.5px; display:block; margin-bottom:2px;">Ghi chú / Nhận xét của Thầy:</label>
+                <textarea id="essay_input_note_${idx}" placeholder="Nhập lời phê của Thầy (nếu có)..." style="font-size:11px; width:100%; height:50px; background:#0f172a; color:#fff; border:1px solid #475569; border-radius:4px; padding:3px 6px;">${escapeHtml(q.teacher_note || '')}</textarea>
+              </div>
+              <div style="display:flex; justify-content:flex-end; gap:6px; margin-top:3px;">
+                <button class="btn btn-dark" style="padding:2px 7px; font-size:10.5px;" onclick="toggleEssayEdit(${idx})">Đóng</button>
+                <button class="btn btn-success" style="padding:2px 10px; font-size:10.5px;" onclick="saveEssayQuestion(${idx})">💾 Lưu câu này</button>
+              </div>
             </div>
+
           </div>
 
-          ${boxesListHtml}
-          ${hintHtml}
-
-          <!-- HIỂN THỊ THUMBNAIL VÙNG QUÉT (NẾU CÓ) -->
-          ${(q.crop_thumbnail || hasMainBox) ? `
-            <div class="essay-crop-thumb-wrap">
-              <span style="font-size:11px; color:#94a3b8; font-weight:700;">Vùng quét:</span>
-              ${q.crop_thumbnail ? `<img src="${q.crop_thumbnail}" class="essay-crop-thumb-img" title="Nhấn để phóng to ảnh vùng làm bài" onclick="openLightbox('${q.crop_thumbnail}', 'Ảnh bóc tách ${escapeHtml(qNo)}')">` : ''}
-              <span style="font-size:11px; color:#38bdf8; font-weight:600;">📍 Trang ${(q.crop_box && q.crop_box.page_index !== undefined ? q.crop_box.page_index : 0) + 1}</span>
-              <button type="button" class="btn btn-sm btn-dark" style="padding:1px 8px; font-size:10.5px; margin-left:auto;" onclick="startLiveEssayScan(${idx})">🔄 Quét lại</button>
-            </div>` : ''}
-
-          ${rawText ? `
-            <div class="essay-raw-box">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
-                <span style="font-size:11px; color:#94a3b8; font-weight:700;">Bút tích bóc tách:</span>
-                <button type="button" class="btn btn-dark" style="padding:2px 8px; font-size:10.5px; background:#0284c7; border-color:#38bdf8;" onclick="openPedagogicTextEditModal('ESSAY', ${idx})">✏️ Sửa chữ trực quan</button>
-              </div>
-              <div id="essay_raw_text_display_${idx}" style="font-family:Consolas, monospace; font-size:13px; line-height:1.4;">${escapeHtml(rawText)}</div>
-            </div>` : ''}
-
-          ${stepsHtml}
-
-          ${q.teacher_note ? `<div class="essay-teacher-note"><b>Lời phê GV:</b> ${escapeHtml(q.teacher_note)}</div>` : ''}
-
-          <!-- KHUNG CHỈNH SỬA ĐIỂM & LỜI PHÊ (ẨN/HIỆN) -->
-          <div class="essay-edit-panel" id="essay_edit_panel_${idx}" style="display:none;">
-            <div style="font-size:11.5px; font-weight:700; color:#38bdf8;">Chấm lại ${escapeHtml(qNo)} (Tối đa ${maxScore.toFixed(2)}đ):</div>
-            <div class="essay-quick-scores">
-              ${quickBtnsHtml}
-            </div>
-            <div style="display:flex; align-items:center; gap:8px;">
-              <label style="color:#94a3b8; font-weight:600;">Mức điểm:</label>
-              <input type="number" id="essay_input_score_${idx}" min="0" max="${maxScore}" step="0.125" value="${score}" style="width:90px; padding:4px 8px; background:#1e293b; color:#fff; border:1px solid #475569; border-radius:4px; font-size:13px; font-weight:700;">
-              <span style="color:#94a3b8;">/ ${maxScore.toFixed(2)}đ</span>
-            </div>
-            <div>
-              <label style="color:#94a3b8; font-weight:600; font-size:11.5px; display:block; margin-bottom:4px;">Ghi chú / Nhận xét của Thầy:</label>
-              <textarea id="essay_input_note_${idx}" placeholder="Nhập lời phê của Thầy (nếu có)...">${escapeHtml(q.teacher_note || '')}</textarea>
-            </div>
-            <div style="display:flex; justify-content:flex-end; gap:8px;">
-              <button class="btn btn-dark" style="padding:4px 10px;" onclick="toggleEssayEdit(${idx})">Hủy</button>
-              <button class="btn btn-success" style="padding:4px 14px;" onclick="saveEssayQuestion(${idx})">💾 Lưu câu này</button>
-            </div>
+          <!-- 4. ĐIỀU HƯỚNG CÂU HỎI TRONG TAB (Ở ĐÁY) -->
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:8px; padding-top:6px; border-top:1px dashed #334155;">
+            <button type="button" class="btn btn-sm btn-dark" onclick="switchEssayQuestionTab(${idx - 1})" ${idx === 0 ? 'disabled style="opacity:0.35; cursor:not-allowed;"' : 'style="cursor:pointer;"'}>
+              ◀ ${idx > 0 ? (qs[idx - 1].question_no || `Câu ${idx}`) : 'Đầu phần'}
+            </button>
+            <span style="font-size:11px; color:#94a3b8; font-weight:700;">
+              ${escapeHtml(qNo)} &nbsp;(${idx + 1} / ${qs.length})
+            </span>
+            <button type="button" class="btn btn-sm btn-primary" onclick="switchEssayQuestionTab(${idx + 1})" ${idx === qs.length - 1 ? 'disabled style="opacity:0.35; cursor:not-allowed;"' : 'style="cursor:pointer;"'}>
+              ${idx < qs.length - 1 ? (qs[idx + 1].question_no || `Câu ${idx + 2}`) : 'Hết phần'} ▶
+            </button>
           </div>
         `;
 
         container.appendChild(card);
       });
+    }
+
+    /* Các hàm bổ trợ xử lý ý con & câu đơn tự luận */
+    function getStepSubKey(s, stepIdx) {
+      if (!s) return `y_${stepIdx + 1}`;
+      if (s.sub_key && String(s.sub_key).trim()) return String(s.sub_key).trim().toLowerCase();
+      const note = (s.note || "").trim();
+      const m = note.match(/^(\d*[a-zA-Z]|[Gg][Tt][\-_]?[Kk][Ll]|[Hh]ình\s*vẽ)[)\.:\s]/);
+      if (m) {
+        return m[1].toLowerCase().replace(/\s+/g, '_');
+      }
+      const letters = ["a", "b", "c", "d", "e", "f", "g"];
+      return letters[stepIdx] || `${stepIdx + 1}`;
+    }
+
+    function getStepDisplayTitle(s, stepIdx) {
+      if (!s) return `Ý ${stepIdx + 1}`;
+      if (s.title && String(s.title).trim()) return String(s.title).trim();
+      const note = (s.note || "").trim();
+      const m = note.match(/^(\d*[a-zA-Z]|[Gg][Tt][\-_]?[Kk][Ll]|[Hh]ình\s*vẽ)[)\.:]/);
+      if (m) {
+        const token = m[1];
+        if (/^[a-zA-Z]$/.test(token)) return `Ý ${token.toUpperCase()}`;
+        if (/^\d+[a-zA-Z]$/.test(token)) return `Ý ${token}`;
+        return token;
+      }
+      const letters = ["a", "b", "c", "d", "e", "f", "g"];
+      return `Ý ${(letters[stepIdx] || (stepIdx + 1)).toUpperCase()}`;
+    }
+
+    function getStepScore(s) {
+      if (!s) return 0.0;
+      if (s.score !== undefined && !isNaN(parseFloat(s.score))) {
+        return Math.round(parseFloat(s.score) * 100) / 100;
+      }
+      if (s.label) {
+        const m = s.label.match(/([0-9]+[.,][0-9]+|[0-9]+)/);
+        if (m) return Math.round(parseFloat(m[1].replace(',', '.')) * 100) / 100;
+      }
+      if (s.note) {
+        const m = s.note.match(/\(\+?([0-9]+[.,][0-9]+|[0-9]+)đ\)/);
+        if (m) return Math.round(parseFloat(m[1].replace(',', '.')) * 100) / 100;
+      }
+      return (s.ok === true || s.kind === "correct") ? 0.25 : 0.0;
+    }
+
+    function setEssayStepScore(qIdx, sIdx, newScore) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+      const qs = st.questions || [];
+      const q = qs[qIdx];
+      if (!q || !q.steps || !q.steps[sIdx]) return;
+
+      const s = q.steps[sIdx];
+      s.score = Math.round(newScore * 100) / 100;
+      s.label = (newScore > 0 ? `+${newScore.toFixed(2).replace('.', ',')}đ` : `0,00đ`);
+      s.ok = (newScore > 0);
+      
+      const stepMax = Number(s.max_score || (q.max_score ? q.max_score / q.steps.length : 0.5));
+      if (newScore >= stepMax && stepMax > 0) s.kind = "correct";
+      else if (newScore > 0) s.kind = "part";
+      else s.kind = "wrong";
+
+      // Cập nhật số điểm trong s.note nếu có định dạng (+...đ) hoặc (0,00đ)
+      if (s.note) {
+        if (/\(\+?[0-9]+[.,][0-9]+đ\)/.test(s.note)) {
+          s.note = s.note.replace(/\(\+?[0-9]+[.,][0-9]+đ\)/, `(${s.label})`);
+        } else if (/\([0-9]+[.,][0-9]+đ\)/.test(s.note)) {
+          s.note = s.note.replace(/\([0-9]+[.,][0-9]+đ\)/, `(${s.label})`);
+        }
+      }
+
+      // Tính lại tổng điểm của câu
+      let qSum = 0;
+      q.steps.forEach(it => {
+        qSum += getStepScore(it);
+      });
+      const maxScore = Number(q.max_score || 3.0);
+      q.score = Math.min(maxScore, Math.round(qSum * 100) / 100);
+
+      // Tính lại tổng điểm tự luận của học sinh
+      let essaySum = 0;
+      qs.forEach(it => { essaySum += Number(it.score || 0); });
+      st.essay_score = Math.round(essaySum * 100) / 100;
+
+      recalculateAndSave(st);
+      triggerAutoSaveAudit(false);
+      renderEssayCards(st);
+      triggerMathRender();
+
+      // Cập nhật tab bar và pill tổng
+      const totPill = document.getElementById("essayTotalPill");
+      if (totPill) {
+        const essayMax = Number(st.essay_max || 3.0);
+        totPill.textContent = `${st.essay_score.toFixed(2)} / ${essayMax.toFixed(2)}đ`;
+      }
+
+      const subKey = getStepSubKey(s, sIdx);
+      showToast(`🎯 Đã đổi điểm ý ${subKey.toUpperCase()}: ${newScore.toFixed(2)}đ → ${q.question_no || 'Câu ' + (qIdx + 23)}: ${q.score.toFixed(2)}đ`);
+    }
+
+    function toggleEditStepNote(qIdx, sIdx) {
+      const viewEl = document.getElementById(`step_note_view_${qIdx}_${sIdx}`);
+      const editEl = document.getElementById(`step_note_edit_${qIdx}_${sIdx}`);
+      if (!viewEl || !editEl) return;
+
+      const isEditing = (editEl.style.display !== "none");
+      if (isEditing) {
+        editEl.style.display = "none";
+        viewEl.style.display = "flex";
+      } else {
+        viewEl.style.display = "none";
+        editEl.style.display = "flex";
+        const inp = document.getElementById(`step_note_input_${qIdx}_${sIdx}`);
+        if (inp) {
+          inp.focus();
+          inp.setSelectionRange(inp.value.length, inp.value.length);
+        }
+      }
+    }
+
+    async function saveEssayStepNote(qIdx, sIdx) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+      const qs = st.questions || [];
+      const q = qs[qIdx];
+      if (!q) return;
+
+      const inp = document.getElementById(`step_note_input_${qIdx}_${sIdx}`);
+      if (!inp) return;
+      const newNote = inp.value.trim();
+
+      if (q.steps && q.steps[sIdx]) {
+        q.steps[sIdx].note = newNote;
+      } else {
+        q.teacher_note = newNote;
+        q.teacher_hint = newNote;
+      }
+
+      await sendSaveQuestionNoteApi(qIdx);
+      recalculateAndSave(st);
+      triggerAutoSaveAudit(false);
+      renderEssayCards(st);
+      triggerMathRender();
+
+      const subKey = (q.steps && q.steps[sIdx]) ? getStepSubKey(q.steps[sIdx], sIdx) : "";
+      showToast(`💾 Đã lưu nhận xét mới cho ${subKey ? 'ý ' + subKey.toUpperCase() : (q.question_no || 'Câu')}!`);
+    }
+
+    function addNewEssayStep(qIdx) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+      const qs = st.questions || [];
+      const q = qs[qIdx];
+      if (!q) return;
+
+      if (!Array.isArray(q.steps)) q.steps = [];
+      const nextIdx = q.steps.length;
+      const letters = ["a", "b", "c", "d", "e", "f", "g"];
+      const subLetter = letters[nextIdx] || `${nextIdx + 1}`;
+      
+      const newStep = {
+        label: "0,00đ",
+        ok: false,
+        score: 0.0,
+        kind: "wrong",
+        note: `${subLetter}) Nhập nhận xét cho ý ${subLetter}...`,
+        sub_key: subLetter
+      };
+      q.steps.push(newStep);
+
+      recalculateAndSave(st);
+      triggerAutoSaveAudit(false);
+      renderEssayCards(st);
+      triggerMathRender();
+
+      setTimeout(() => {
+        toggleEditStepNote(qIdx, nextIdx);
+      }, 100);
+
+      showToast(`➕ Đã thêm ý ${subLetter.toUpperCase()} vào ${q.question_no || 'Câu ' + (qIdx + 23)}!`);
+    }
+
+    function deleteEssayStep(qIdx, sIdx) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+      const qs = st.questions || [];
+      const q = qs[qIdx];
+      if (!q || !q.steps || !q.steps[sIdx]) return;
+
+      const subKey = getStepSubKey(q.steps[sIdx], sIdx);
+      if (!confirm(`Thầy có chắc chắn muốn xóa ý ${subKey.toUpperCase()} của ${q.question_no || 'Câu ' + (qIdx + 23)} không?`)) return;
+
+      q.steps.splice(sIdx, 1);
+
+      let qSum = 0;
+      q.steps.forEach(it => { qSum += getStepScore(it); });
+      const maxScore = Number(q.max_score || 3.0);
+      q.score = Math.min(maxScore, Math.round(qSum * 100) / 100);
+
+      let essaySum = 0;
+      qs.forEach(it => { essaySum += Number(it.score || 0); });
+      st.essay_score = Math.round(essaySum * 100) / 100;
+
+      recalculateAndSave(st);
+      triggerAutoSaveAudit(false);
+      renderEssayCards(st);
+      triggerMathRender();
+
+      showToast(`🗑️ Đã xóa ý ${subKey.toUpperCase()}!`);
+    }
+
+    function splitEssayQuestionIntoSubSteps(qIdx) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+      const qs = st.questions || [];
+      const q = qs[qIdx];
+      if (!q) return;
+
+      const currentScore = Number(q.score || 0);
+      const maxScore = Number(q.max_score || 1.0);
+      const halfMax = Math.round((maxScore / 2) * 100) / 100;
+      const curNote = (q.steps && q.steps[0] && q.steps[0].note) || q.teacher_note || "";
+
+      q.steps = [
+        {
+          label: currentScore >= halfMax ? `+${halfMax.toFixed(2).replace('.', ',')}đ` : "0,00đ",
+          ok: currentScore >= halfMax,
+          score: Math.min(currentScore, halfMax),
+          kind: currentScore >= halfMax ? "correct" : "wrong",
+          note: `a) ${curNote || 'Ý a'}`,
+          sub_key: "a"
+        },
+        {
+          label: currentScore > halfMax ? `+${(currentScore - halfMax).toFixed(2).replace('.', ',')}đ` : "0,00đ",
+          ok: currentScore > halfMax,
+          score: Math.max(0, currentScore - halfMax),
+          kind: currentScore > halfMax ? "correct" : "wrong",
+          note: "b) Ý b...",
+          sub_key: "b"
+        }
+      ];
+
+      recalculateAndSave(st);
+      triggerAutoSaveAudit(false);
+      renderEssayCards(st);
+      triggerMathRender();
+      showToast(`🧩 Đã tách ${q.question_no || 'Câu ' + (qIdx + 23)} thành các ý con a, b!`);
     }
 
     function toggleEssayEdit(idx) {
@@ -3391,6 +4340,7 @@
     function setEssayQuickScore(idx, val) {
       const inp = document.getElementById(`essay_input_score_${idx}`);
       if (inp) inp.value = val;
+      saveEssayQuestion(idx);
     }
 
     function saveEssayQuestion(idx) {
@@ -3408,13 +4358,20 @@
 
       q.score = newScore;
       if (newNote) q.teacher_note = newNote;
+      if (q.steps && q.steps.length === 1) {
+        q.steps[0].score = newScore;
+        q.steps[0].label = (newScore > 0 ? `+${newScore.toFixed(2).replace('.', ',')}đ` : `0,00đ`);
+        q.steps[0].ok = (newScore > 0);
+      }
 
       // Tính lại tổng điểm tự luận của học sinh
       let essaySum = 0;
       qs.forEach(it => { essaySum += Number(it.score || 0); });
       st.essay_score = Math.round(essaySum * 100) / 100;
 
+      sendSaveQuestionNoteApi(idx);
       recalculateAndSave(st);
+      triggerAutoSaveAudit(false);
       renderEssayCards(st);
       triggerMathRender();
 
@@ -3686,6 +4643,8 @@
       showToast("💾 Đang ghi nhận toàn bộ tiến độ xuống đĩa cứng...");
 
       let fullCount = 0, partialCount = 0, pendingCount = 0;
+      let nameCount = 0, omrCount = 0, hwCount = 0, essayCount = 0;
+      const totalStudents = (allExamData.students || []).length;
       (allExamData.students || []).forEach(s => {
         const r = getStudentAuditRecord(s);
         s.audit_tabs = { ...r };
@@ -3693,10 +4652,21 @@
         s.audit_status = isFull ? "verified" : (r.name || r.omr || r.hw || r.essay ? "partial" : "pending");
         if (r.last_updated) s.verified_at = r.last_updated;
 
+        if (r.name) nameCount++;
+        if (r.omr) omrCount++;
+        if (r.hw) hwCount++;
+        if (r.essay) essayCount++;
+
         if (isFull) fullCount++;
         else if (r.name || r.omr || r.hw || r.essay) partialCount++;
         else pendingCount++;
       });
+
+      let currentTabProgress = "";
+      if (currentMode === "NAME") currentTabProgress = `[Tab 0 Họ Tên: ${nameCount}/${totalStudents}] `;
+      else if (currentMode === "OMR") currentTabProgress = `[Tab 1 OMR: ${omrCount}/${totalStudents}] `;
+      else if (currentMode === "HW") currentTabProgress = `[Tab 2 Điền Khuyết: ${hwCount}/${totalStudents}] `;
+      else if (currentMode === "ESSAY") currentTabProgress = `[Tab 3 Tự Luận: ${essayCount}/${totalStudents}] `;
 
       if (serverOnline) {
         try {
@@ -3721,7 +4691,7 @@
               indicator.style.color = "#34d399";
               indicator.style.borderColor = "rgba(52,211,153,0.3)";
             }
-            showToast(`💾 ĐÃ LƯU ĐĨA THÀNH CÔNG! (${fullCount} hoàn tất, ${partialCount} đang duyệt, ${pendingCount} chưa duyệt). Hôm sau mở ra Thầy duyệt tiếp được ngay!`);
+            showToast(`💾 ĐÃ LƯU ĐĨA THÀNH CÔNG! ${currentTabProgress}(${fullCount}/${totalStudents} xong đủ 4 tab, ${partialCount} đang duyệt dở).`);
             return;
           }
         } catch (e) {
@@ -3760,6 +4730,265 @@
     let isDraggingLiveScan = false;
     let liveScanStartPt = null;
 
+        /* =========================================================
+       BỘ CÔNG CỤ: QUÉT CHỤP VÙNG LỖI TRỰC TIẾP TRÊN KHUNG BÀI LÀM (TAB 3)
+       - Cho phép Thầy kéo chuột khoanh vùng lỗi nhiều lần liên tiếp
+       - Tự động cắt ảnh crop và lưu ngay xuống backend
+       - Tự động vẽ khung đỏ đánh dấu trên ảnh bài làm
+    ========================================================= */
+
+    function restoreNormalLiveScanBar(targetLabel) {
+      const bar = document.getElementById("essayLiveScanBar");
+      if (!bar) return;
+      bar.style.display = "flex";
+      bar.style.background = "linear-gradient(90deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.95))";
+      bar.style.border = "1.5px solid #0284c7";
+      bar.style.boxShadow = "0 4px 16px rgba(2, 132, 199, 0.35)";
+      bar.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; width:100%; flex-wrap:wrap; gap:8px;">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="live-scan-pulse">🎯</span>
+            <span style="font-weight:700; color:#38bdf8; font-size:13px;">Đang quét vùng cho: <b id="liveScanTargetName" style="color:#facc15;">${escapeHtml(targetLabel)}</b></span>
+            <span id="liveScanInstructionText" style="color:#cbd5e1; font-size:11.5px;">👉 Kéo chuột trên Trang 1 hoặc Trang 2 bên dưới để khoanh vùng</span>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <span id="liveScanCoordsText" style="font-size:11px; font-family:monospace; color:#34d399;"></span>
+            <button type="button" class="btn btn-sm btn-dark" id="btnAddSecondPageScan" onclick="enableSecondPageScan()" style="display:none; border:1px solid #38bdf8; color:#38bdf8; font-size:11px; padding:3px 10px;" title="Nếu bài làm viết tiếp sang trang 2, nhấn vào đây để quét tiếp phần còn lại">➕ Nối thêm Trang 2 (viết tiếp)</button>
+            <button type="button" class="btn btn-sm btn-success" id="btnConfirmLiveScan" onclick="confirmLiveEssayScan()" disabled>💾 Lưu vùng này</button>
+            <button type="button" class="btn btn-sm btn-dark" onclick="cancelLiveEssayScan()" style="border:1px solid #64748b; color:#cbd5e1; font-size:11px; padding:3px 10px;">✕ Hủy</button>
+          </div>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span style="font-size:11.5px; color:#94a3b8; font-weight:600;">Phạm vi quét:</span>
+          <div id="liveScanScopeChips" style="display:flex; gap:4px; flex-wrap:wrap;"></div>
+        </div>
+      `;
+    }
+
+    function redrawSingleEssayCanvas(pageIndex) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+      if (pageIndex === 0) {
+        drawEssayCanvasP1(st);
+      } else if (pageIndex === 1) {
+        drawEssayCanvasP2();
+      }
+    }
+
+    function drawIssueMarkersOnCanvas(pageIndex, targetQIdx) {
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+      const canvas = document.getElementById(pageIndex === 0 ? "essayCanvasP1" : "essayCanvasP2");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+
+      const qs = st.questions || [];
+      qs.forEach((q, qIdx) => {
+        const isTarget = (targetQIdx === undefined || targetQIdx === null || targetQIdx === qIdx);
+        const issues = q.audit_issues || [];
+        issues.forEach((iss, issIdx) => {
+          const pIdx = iss.page_index !== undefined ? iss.page_index : 0;
+          if (pIdx !== pageIndex) return;
+          const b = iss.box;
+          if (!b) return;
+
+          const bx = (b.cvX !== undefined) ? b.cvX : (b.x * canvas.width);
+          const by = (b.cvY !== undefined) ? b.cvY : (b.y * canvas.height);
+          const bw = (b.cvW !== undefined) ? b.cvW : (b.w * canvas.width);
+          const bh = (b.cvH !== undefined) ? b.cvH : (b.h * canvas.height);
+
+          ctx.save();
+          ctx.strokeStyle = isTarget ? "#ef4444" : "rgba(245, 158, 11, 0.75)";
+          ctx.lineWidth = isTarget ? 3.5 : 2;
+          ctx.setLineDash(isTarget ? [8, 5] : [5, 4]);
+          ctx.strokeRect(bx, by, bw, bh);
+
+          const lbl = `#${issIdx + 1} (${q.question_no || ('C' + (qIdx + 23))})`;
+          ctx.fillStyle = isTarget ? "#ef4444" : "rgba(245, 158, 11, 0.85)";
+          ctx.fillRect(bx, Math.max(0, by - 22), 95, 22);
+          ctx.fillStyle = "#ffffff";
+          ctx.font = "bold 12px sans-serif";
+          ctx.fillText(lbl, bx + 6, Math.max(15, by - 6));
+          ctx.restore();
+        });
+      });
+    }
+
+    function startLiveIssueCaptureForEssay(qIdx, subKey = null) {
+      if (studentsList.length === 0) return;
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+
+      if (currentMode !== "ESSAY") {
+        switchMode("ESSAY");
+      }
+
+      const qs = st.questions || [];
+      const q = qs[qIdx] || {};
+      const qNo = q.question_no || `Câu ${qIdx + 23}`;
+      const targetLabel = subKey ? `${qNo} (Ý ${String(subKey).toUpperCase()})` : qNo;
+
+      currentIssueCapture = { qIdx, subKey, qNo: targetLabel };
+      isCapturingIssueSnapshot = true;
+      isLiveScanning = false;
+      liveScanStartPt = null;
+      isDraggingLiveScan = false;
+
+      const bar = document.getElementById("essayLiveScanBar");
+      if (bar) {
+        bar.style.display = "flex";
+        bar.style.background = "linear-gradient(90deg, #7c2d12, #451a03, #0f172a)";
+        bar.style.border = "2px solid #f59e0b";
+        bar.style.boxShadow = "0 4px 20px rgba(245, 158, 11, 0.4)";
+        bar.innerHTML = `
+          <div style="display:flex; justify-content:space-between; align-items:center; width:100%; flex-wrap:wrap; gap:10px;">
+            <div style="display:flex; align-items:center; gap:10px;">
+              <span style="font-size:22px; animation:pulseAnim 1s infinite alternate;">📸</span>
+              <div>
+                <div style="font-weight:800; color:#fbbf24; font-size:13.5px; display:flex; align-items:center; gap:8px;">
+                  ĐANG QUÉT BẮT LỖI CÂU: <span style="color:#fff; background:#b45309; padding:2px 8px; border-radius:5px;">${escapeHtml(qNo)}</span>
+                  <span style="color:#cbd5e1; font-size:12px; font-weight:normal;">[${escapeHtml(st.student_class || '')}] ${escapeHtml(st.student_name || '')} (STT ${st.stt})</span>
+                </div>
+                <div style="color:#fed7aa; font-size:11.5px; margin-top:2px;">
+                  👉 <b>Thầy kéo chuột khoanh trực tiếp vùng bài làm bị lỗi</b> ở Trang 1 hoặc Trang 2 bên dưới (có thể quét nhiều vùng liên tiếp).
+                </div>
+              </div>
+            </div>
+            <div style="display:flex; align-items:center; gap:10px;">
+              <span id="issueCaptureCountBadge" style="background:#0284c7; color:#fff; font-size:11.5px; font-weight:700; padding:4px 10px; border-radius:15px;">
+                Đã chụp: ${q.audit_issues ? q.audit_issues.length : 0} vùng lỗi
+              </span>
+              <button type="button" class="btn btn-success btn-sm" onclick="finishLiveIssueCapture()" style="font-weight:800; font-size:12px; padding:5px 14px; background:#10b981; border:none; box-shadow:0 2px 8px rgba(16,185,129,0.4); cursor:pointer;">
+                ✓ Xong quét lỗi (Thoát)
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      const cv1 = document.getElementById("essayCanvasP1");
+      const cv2 = document.getElementById("essayCanvasP2");
+      if (cv1) {
+        cv1.classList.add("live-scan-active");
+        initLiveScanEvents(cv1, 0);
+      }
+      if (cv2) {
+        cv2.classList.add("live-scan-active");
+        initLiveScanEvents(cv2, 1);
+      }
+
+      redrawSingleEssayCanvas(0);
+      drawIssueMarkersOnCanvas(0, qIdx);
+      redrawSingleEssayCanvas(1);
+      drawIssueMarkersOnCanvas(1, qIdx);
+
+      const leftScroll = document.getElementById("essayImagesScroll");
+      if (leftScroll) leftScroll.scrollTop = 0;
+
+      showToast(`📸 Đã bật chế độ bắt lỗi cho ${qNo}! Thầy hãy kéo chuột khoanh vùng lỗi trên bài làm bên trái.`);
+    }
+
+    function finishLiveIssueCapture() {
+      const target = currentIssueCapture;
+      isCapturingIssueSnapshot = false;
+      currentIssueCapture = null;
+
+      const bar = document.getElementById("essayLiveScanBar");
+      if (bar) bar.style.display = "none";
+
+      const cv1 = document.getElementById("essayCanvasP1");
+      const cv2 = document.getElementById("essayCanvasP2");
+      if (cv1) {
+        cv1.classList.remove("live-scan-active");
+        redrawSingleEssayCanvas(0);
+        drawIssueMarkersOnCanvas(0);
+      }
+      if (cv2) {
+        cv2.classList.remove("live-scan-active");
+        redrawSingleEssayCanvas(1);
+        drawIssueMarkersOnCanvas(1);
+      }
+
+      if (target) {
+        setTimeout(() => {
+          const inp = document.getElementById(`essay_note_input_${target.qIdx}`);
+          if (inp) {
+            inp.focus();
+            inp.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+        }, 120);
+      }
+    }
+
+    async function sendSaveQuestionNoteApi(qIdx) {
+      if (studentsList.length === 0) return;
+      const st = studentsList[currentStudentIndex];
+      if (!st) return;
+      const q = (st.questions || [])[qIdx];
+      if (!q) return;
+
+      const qNo = q.question_no || `Câu ${qIdx + 23}`;
+      const note = (q.teacher_note || q.teacher_hint || "").trim();
+      const issues = q.audit_issues || [];
+
+      try {
+        const res = await fetch("/api/save_question_note", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            data_file: (currentExamConfig && currentExamConfig.data_file) || currentExamFile || "",
+            submission_id: st.submission_id || st.student_id,
+            student_class: st.student_class,
+            student_name: st.student_name,
+            part: "ESSAY",
+            question_id: qNo,
+            question_idx: qIdx,
+            note: note,
+            issues: issues,
+            steps: q.steps || [],
+            score: q.score
+          })
+        });
+        const resJson = await res.json();
+        if (resJson.status === "ok" && Array.isArray(resJson.issues)) {
+          q.audit_issues = resJson.issues;
+        }
+      } catch (err) {
+        console.error("Lỗi gửi API lưu ghi chú/ảnh lỗi:", err);
+      }
+    }
+
+    async function deleteIssueSnapshotDirect(qIdx, issK) {
+      if (!confirm("Thầy có muốn xóa ảnh vùng lỗi này không?")) return;
+      const st = studentsList[currentStudentIndex];
+      if (!st || !st.questions || !st.questions[qIdx]) return;
+      const q = st.questions[qIdx];
+      if (Array.isArray(q.audit_issues)) {
+        q.audit_issues.splice(issK, 1);
+      }
+      await sendSaveQuestionNoteApi(qIdx);
+      renderEssayCards(st);
+      redrawSingleEssayCanvas(0);
+      drawIssueMarkersOnCanvas(0, isCapturingIssueSnapshot && currentIssueCapture ? currentIssueCapture.qIdx : null);
+      redrawSingleEssayCanvas(1);
+      drawIssueMarkersOnCanvas(1, isCapturingIssueSnapshot && currentIssueCapture ? currentIssueCapture.qIdx : null);
+      showToast("🗑️ Đã xóa ảnh vùng lỗi!");
+    }
+
+    async function saveEssayNoteDirect(qIdx) {
+      const st = studentsList[currentStudentIndex];
+      if (!st || !st.questions || !st.questions[qIdx]) return;
+      const q = st.questions[qIdx];
+      const inp = document.getElementById(`essay_note_input_${qIdx}`);
+      const val = inp ? inp.value.trim() : "";
+      q.teacher_note = val;
+      q.teacher_hint = val;
+      await sendSaveQuestionNoteApi(qIdx);
+      showToast(`💾 Đã lưu ghi chú cho ${q.question_no || ('Câu ' + (qIdx + 23))}!`);
+      renderEssayCards(st);
+    }
+
+
     function startLiveEssayScan(qIdx, subKey = null) {
       const st = studentsList[currentStudentIndex];
       if (!st) {
@@ -3776,22 +5005,15 @@
       const qNo = q.question_no || `Bài ${qIdx + 1}`;
       const targetLabel = subKey ? `${qNo} (Ý ${subKey})` : qNo;
 
+      isCapturingIssueSnapshot = false;
+      currentIssueCapture = null;
+      restoreNormalLiveScanBar(targetLabel);
+
       liveScanTarget = { qIdx, subKey, qNo: targetLabel };
       liveScanSelection = null;
       liveScanMultiPages = [];
       isDraggingLiveScan = false;
       liveScanStartPt = null;
-
-      const bar = document.getElementById("essayLiveScanBar");
-      if (bar) {
-        bar.style.display = "flex";
-        document.getElementById("liveScanTargetName").textContent = targetLabel;
-        document.getElementById("liveScanCoordsText").textContent = "";
-        document.getElementById("liveScanInstructionText").textContent = "👉 Kéo chuột trên Trang 1 hoặc Trang 2 bên dưới để khoanh vùng";
-        document.getElementById("btnConfirmLiveScan").disabled = true;
-        document.getElementById("btnConfirmLiveScan").textContent = "💾 Lưu vùng này";
-        document.getElementById("btnAddSecondPageScan").style.display = "none";
-      }
 
       // Render danh sách chips phạm vi: Cả bài / Ý a / Ý b / Ý c...
       renderLiveScanScopeChips(q, subKey);
@@ -3925,7 +5147,7 @@
       canvas.__liveScanAttached = true;
 
       canvas.addEventListener("mousedown", (e) => {
-        if (!isLiveScanning) return;
+        if (!isLiveScanning && !isCapturingIssueSnapshot) return;
         const rect = canvas.getBoundingClientRect();
         const scaleX = canvas.width / rect.width;
         const scaleY = canvas.height / rect.height;
@@ -3937,7 +5159,7 @@
       });
 
       canvas.addEventListener("mousemove", (e) => {
-        if (!isLiveScanning || !isDraggingLiveScan || !liveScanStartPt || liveScanStartPt.pageIndex !== pageIndex) return;
+        if ((!isLiveScanning && !isCapturingIssueSnapshot) || !isDraggingLiveScan || !liveScanStartPt || liveScanStartPt.pageIndex !== pageIndex) return;
 
         const rect = canvas.getBoundingClientRect();
         const scaleX = canvas.width / rect.width;
@@ -3950,18 +5172,37 @@
         const w = Math.abs(currentX - liveScanStartPt.x);
         const h = Math.abs(currentY - liveScanStartPt.y);
 
-        // Vẽ lại canvas và phủ khung nét đứt dạ quang
-        redrawEssayCanvas(pageIndex, () => {
+        if (isCapturingIssueSnapshot) {
+          redrawSingleEssayCanvas(pageIndex);
+          drawIssueMarkersOnCanvas(pageIndex, currentIssueCapture ? currentIssueCapture.qIdx : null);
           const ctx = canvas.getContext("2d");
           ctx.save();
-          ctx.fillStyle = "rgba(250, 204, 21, 0.18)";
+          ctx.fillStyle = "rgba(239, 68, 68, 0.22)";
           ctx.fillRect(x1, y1, w, h);
-          ctx.strokeStyle = "#facc15";
+          ctx.strokeStyle = "#ef4444";
           ctx.lineWidth = 3;
-          ctx.setLineDash([8, 5]);
+          ctx.setLineDash([6, 4]);
           ctx.strokeRect(x1, y1, w, h);
+          ctx.fillStyle = "#ef4444";
+          ctx.fillRect(x1, Math.max(0, y1 - 22), 120, 22);
+          ctx.fillStyle = "#fff";
+          ctx.font = "bold 11px sans-serif";
+          ctx.fillText(`📸 Vùng lỗi (${Math.round(w)}x${Math.round(h)})`, x1 + 5, Math.max(15, y1 - 6));
           ctx.restore();
-        });
+          return;
+        }
+
+        // Vẽ lại canvas và phủ khung nét đứt dạ quang cho normal live scan
+        redrawSingleEssayCanvas(pageIndex);
+        const ctx = canvas.getContext("2d");
+        ctx.save();
+        ctx.fillStyle = "rgba(250, 204, 21, 0.18)";
+        ctx.fillRect(x1, y1, w, h);
+        ctx.strokeStyle = "#facc15";
+        ctx.lineWidth = 3;
+        ctx.setLineDash([8, 5]);
+        ctx.strokeRect(x1, y1, w, h);
+        ctx.restore();
 
         const coordsEl = document.getElementById("liveScanCoordsText");
         if (coordsEl) {
@@ -3970,7 +5211,7 @@
       });
 
       canvas.addEventListener("mouseup", (e) => {
-        if (!isLiveScanning || !isDraggingLiveScan || !liveScanStartPt || liveScanStartPt.pageIndex !== pageIndex) return;
+        if ((!isLiveScanning && !isCapturingIssueSnapshot) || !isDraggingLiveScan || !liveScanStartPt || liveScanStartPt.pageIndex !== pageIndex) return;
         isDraggingLiveScan = false;
 
         const rect = canvas.getBoundingClientRect();
@@ -3984,8 +5225,68 @@
         const w = Math.min(canvas.width - x1, Math.abs(currentX - liveScanStartPt.x));
         const h = Math.min(canvas.height - y1, Math.abs(currentY - liveScanStartPt.y));
 
-        if (w < 20 || h < 20) {
-          redrawEssayCanvas(pageIndex);
+        if (w < 15 || h < 15) {
+          redrawSingleEssayCanvas(pageIndex);
+          if (isCapturingIssueSnapshot && currentIssueCapture) {
+            drawIssueMarkersOnCanvas(pageIndex, currentIssueCapture.qIdx);
+          }
+          return;
+        }
+
+        // XỬ LÝ KHI ĐANG BẮT LỖI (Issue Snapshot)
+        if (isCapturingIssueSnapshot && currentIssueCapture) {
+          let thumbDataUrl = "";
+          try {
+            const thumbCv = document.createElement("canvas");
+            const tw = Math.min(w, 520);
+            const th = Math.round(tw * (h / w));
+            thumbCv.width = tw;
+            thumbCv.height = th;
+            const tctx = thumbCv.getContext("2d");
+            tctx.drawImage(canvas, x1, y1, w, h, 0, 0, tw, th);
+            thumbDataUrl = thumbCv.toDataURL("image/jpeg", 0.90);
+          } catch (err) {
+            console.error("Lỗi trích ảnh vùng lỗi:", err);
+          }
+
+          const st = studentsList[currentStudentIndex];
+          if (!st) return;
+          const q = (st.questions || [])[currentIssueCapture.qIdx];
+          if (!q) return;
+
+          if (!Array.isArray(q.audit_issues)) q.audit_issues = [];
+          const issObj = {
+            issue_id: "iss_" + Date.now(),
+            sub_key: (currentIssueCapture && currentIssueCapture.subKey) || null,
+            page_index: pageIndex,
+            box: {
+              x: Math.round((x1 / canvas.width) * 10000) / 10000,
+              y: Math.round((y1 / canvas.height) * 10000) / 10000,
+              w: Math.round((w / canvas.width) * 10000) / 10000,
+              h: Math.round((h / canvas.height) * 10000) / 10000,
+              cvX: x1,
+              cvY: y1,
+              cvW: w,
+              cvH: h
+            },
+            thumbnail: thumbDataUrl,
+            note: ""
+          };
+          q.audit_issues.push(issObj);
+
+          // Tự động gửi API lưu ngay lập tức
+          sendSaveQuestionNoteApi(currentIssueCapture.qIdx).then(() => {
+            renderEssayCards(st);
+          });
+
+          // Vẽ lại canvas và giữ nguyên dấu vùng lỗi
+          redrawSingleEssayCanvas(pageIndex);
+          drawIssueMarkersOnCanvas(pageIndex, currentIssueCapture.qIdx);
+
+          const cntBadge = document.getElementById("issueCaptureCountBadge");
+          if (cntBadge) cntBadge.textContent = `Đã chụp: ${q.audit_issues.length} vùng lỗi`;
+
+          showToast(`✅ Đã chụp & lưu vùng lỗi #${q.audit_issues.length} cho ${currentIssueCapture.qNo}! Thầy có thể khoanh tiếp vùng khác hoặc bấm [✓ Xong].`);
           return;
         }
 
@@ -4046,26 +5347,35 @@
     }
 
     function redrawEssayCanvas(pageIndex, callback) {
-      const st = studentsList[currentStudentIndex];
-      if (!st) return;
-      const pages = st.graded_pages || [];
-      const imgUrl = pages[pageIndex] || "";
-      const canvas = document.getElementById(pageIndex === 0 ? "essayCanvasP1" : "essayCanvasP2");
-      if (!canvas || !imgUrl) return;
-
-      const img = new Image();
-      img.onload = () => {
-        canvas.width = img.naturalWidth;
-        canvas.height = img.naturalHeight;
-        const ctx = canvas.getContext("2d");
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        ctx.drawImage(img, 0, 0);
-        if (callback) callback();
-      };
-      img.src = imgUrl;
+      redrawSingleEssayCanvas(pageIndex);
+      if (callback) callback();
     }
 
     async function confirmLiveEssayScan() {
+      if (isCapturingIssueSnapshot) {
+        const sel = liveScanSelection || (liveScanMultiPages && liveScanMultiPages[0]);
+        if (sel && sel.thumbnail) {
+          currentEditingIssues.push({
+            issue_id: "iss_" + Date.now(),
+            page_index: sel.pageIndex !== undefined ? sel.pageIndex : (sel.page_index || 0),
+            box: {
+              x: Math.round(sel.x * 10000) / 10000,
+              y: Math.round(sel.y * 10000) / 10000,
+              w: Math.round(sel.w * 10000) / 10000,
+              h: Math.round(sel.h * 10000) / 10000
+            },
+            thumbnail: sel.thumbnail,
+            note: ""
+          });
+          showToast(`📸 Đã chụp vùng lỗi #${currentEditingIssues.length}!`);
+        }
+        isCapturingIssueSnapshot = false;
+        cancelLiveEssayScan();
+        renderIssueSnapshotsInModal();
+        const modal = document.getElementById("questionNoteModal");
+        if (modal) modal.style.display = "flex";
+        return;
+      }
       if (!liveScanSelection && liveScanMultiPages.length === 0) return;
       const st = studentsList[currentStudentIndex];
       if (!st) return;
@@ -4146,6 +5456,10 @@
     }
 
     function cancelLiveEssayScan() {
+      if (isCapturingIssueSnapshot) {
+        finishLiveIssueCapture();
+        return;
+      }
       isLiveScanning = false;
       isDraggingLiveScan = false;
       liveScanStartPt = null;
@@ -4158,11 +5472,13 @@
       const cv2 = document.getElementById("essayCanvasP2");
       if (cv1) {
         cv1.classList.remove("live-scan-active");
-        redrawEssayCanvas(0);
+        redrawSingleEssayCanvas(0);
+        drawIssueMarkersOnCanvas(0);
       }
       if (cv2) {
         cv2.classList.remove("live-scan-active");
-        redrawEssayCanvas(1);
+        redrawSingleEssayCanvas(1);
+        drawIssueMarkersOnCanvas(1);
       }
     }
 
@@ -4288,6 +5604,7 @@
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             data_file: (currentExamConfig && currentExamConfig.data_file) || "",
+            student_class: st.student_class || "",
             submission_id: st.submission_id || "",
             student_name: st.student_name || "",
             question_idx: idx,
@@ -4338,6 +5655,7 @@
             data_file: (currentExamConfig && currentExamConfig.data_file) || "",
             submission_id: st.submission_id || "",
             student_name: st.student_name || "",
+            student_class: st.student_class || "",
             tab: "ESSAY",
             question_idx: idx,
             sub_key: sk,
@@ -4377,6 +5695,7 @@
         data_file: (currentExamConfig && currentExamConfig.data_file) || "",
         submission_id: st.submission_id || "",
         student_name: st.student_name || "",
+        student_class: st.student_class || "",
         tab: currentPedagogicTarget.tab,
         question_idx: currentPedagogicTarget.qIdx,
         question_id: currentPedagogicTarget.qId,
@@ -4396,7 +5715,11 @@
 
         if (res.ok) {
           if (res.student) {
-            Object.assign(st, res.student);
+            // Kiểm tra an toàn bảo vệ danh tính: Chỉ gán đè nếu đúng học sinh hiện tại
+            if ((!st.student_class || res.student.student_class === st.student_class) &&
+                (!st.submission_id || res.student.submission_id === st.submission_id)) {
+              Object.assign(st, res.student);
+            }
           } else {
             // Cập nhật thủ công nếu server trả về đơn giản
             if (currentPedagogicTarget.tab === "ESSAY") {
@@ -5250,6 +6573,7 @@
             data_file: (currentExamConfig && currentExamConfig.data_file) || "",
             submission_id: st.submission_id || "",
             student_name: st.student_name || "",
+            student_class: st.student_class || "",
             tab: "ESSAY",
             question_idx: currentGeminiWebTarget.qIdx,
             sub_key: currentGeminiWebTarget.subKey,
@@ -5524,5 +6848,74 @@
     </div>
   </div>
 
+
+  <!-- MODAL GHI CHÚ BẤT CẬP / CHỈ ĐẠO SƯ PHẠM KÈM QUÉT CHỤP VÙNG LỖI -->
+  <div class="modal-overlay" id="questionNoteModal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.75); z-index:9999; justify-content:center; align-items:center;">
+    <div style="max-width:640px; width:92%; background:#0f172a; border:2px solid #f59e0b; border-radius:12px; padding:18px 20px; box-shadow:0 12px 30px rgba(0,0,0,0.7);">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; border-bottom:1px solid rgba(245,158,11,0.3); padding-bottom:8px;">
+        <h3 style="margin:0; font-size:15px; color:#fbbf24; font-weight:700; display:flex; align-items:center; gap:6px;">
+          📸 SỔ TAY BẮT LỖI &amp; CHỈ ĐẠO SƯ PHẠM (QUÉT CHỤP BẰNG CHỨNG)
+        </h3>
+        <button type="button" class="btn btn-sm btn-dark" onclick="closeQuestionNoteModal()" style="border:none; color:#cbd5e1; font-size:14px; cursor:pointer;">✕</button>
+      </div>
+
+      <div id="qNoteContextBadge" style="background:#1e293b; border:1px solid #475569; border-radius:6px; padding:6px 10px; font-size:12px; color:#38bdf8; margin-bottom:10px; font-weight:600;">
+        <!-- Đang ở [7A9] Nguyễn Đoan Trang - Câu 23 -->
+      </div>
+
+      <!-- KHU VỰC QUÉT CHỤP VÙNG CÓ VẤN ĐỀ (CHO PHÉP QUÉT NHIỀU LẦN) -->
+      <div style="background:#020617; border:1px solid #334155; border-radius:8px; padding:10px; margin-bottom:10px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+          <span style="font-size:12px; font-weight:700; color:#38bdf8; display:flex; align-items:center; gap:5px;">
+            📸 VÙNG ẢNH CÓ VẤN ĐỀ (<span id="issueCountText">0</span> vùng đã chụp)
+          </span>
+          <button type="button" class="btn btn-sm" onclick="startCaptureIssueSnapshot()" style="background:#0284c7; color:#fff; border:none; border-radius:6px; font-size:11px; font-weight:700; padding:4px 10px; cursor:pointer; display:inline-flex; align-items:center; gap:4px;">
+            🎯 + Quét chụp vùng lỗi trên bài thi
+          </button>
+        </div>
+        <div id="issueSnapshotsContainer" style="display:flex; gap:8px; overflow-x:auto; padding:6px 2px; min-height:64px; align-items:center;">
+          <!-- Danh sách ảnh crop vùng lỗi -->
+        </div>
+        <div style="font-size:10.5px; color:#94a3b8; margin-top:2px;">
+          👉 Thầy có thể bấm <b>Quét chụp nhiều lần</b> nếu phát hiện nhiều chỗ sai khác nhau trên Trang 1 hoặc Trang 2.
+        </div>
+      </div>
+
+      <div style="margin-bottom:12px;">
+        <label style="font-size:12px; color:#cbd5e1; font-weight:600; display:block; margin-bottom:4px;">
+          📝 Lời dặn / Chỉ đạo sư phạm cho câu này (áp dụng khi chạy prompt hàng loạt):
+        </label>
+        <textarea id="qNoteTextarea" rows="3" style="width:100%; box-sizing:border-box; background:#020617; color:#f8fafc; border:1px solid #f59e0b; border-radius:6px; padding:8px 10px; font-size:13px; line-height:1.45; outline:none; resize:vertical;" placeholder="Ví dụ: ý c quy đồng sai và mất lũy thừa thì cho 0đ, không cho điểm ý tưởng! Câu 24a chỉ ghi 100° không lập luận kề bù thì trừ 0.25đ..."></textarea>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+        <button type="button" class="btn btn-danger" onclick="deleteCurrentQuestionNote()" style="font-size:12px; padding:5px 12px; background:#ef4444; color:#fff; border:none; border-radius:6px; cursor:pointer;">
+          🗑️ Xóa hết ghi chú &amp; ảnh lỗi
+        </button>
+        <div style="display:flex; gap:8px;">
+          <button type="button" class="btn btn-dark" onclick="closeQuestionNoteModal()" style="font-size:12px; padding:5px 12px; background:#334155; color:#cbd5e1; border:none; border-radius:6px; cursor:pointer;">
+            Đóng
+          </button>
+          <button type="button" class="btn btn-warning" onclick="saveCurrentQuestionNote()" style="font-size:12px; padding:5px 16px; background:#f59e0b; color:#0f172a; font-weight:700; border:none; border-radius:6px; cursor:pointer;">
+            💾 Lưu Bằng Chứng &amp; Ghi Chú (Ctrl+Enter)
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
 </body>
 </html>
+
+  <script>
+    // Escape handler for issue capture
+    document.addEventListener("keydown", function(e) {
+      if (e.key === "Escape") {
+        if (isCapturingIssueSnapshot) {
+          finishLiveIssueCapture();
+        } else if (isLiveScanning) {
+          cancelLiveEssayScan();
+        }
+      }
+    });
+  </script>
