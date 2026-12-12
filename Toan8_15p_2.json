@@ -1,0 +1,392 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN8_063",
+    "_ppct": "027",
+    "questiontext": "Tứ giác \\(ABCD\\) là hình gồm bốn đoạn thẳng \\(AB, BC, CD, DA\\) thỏa mãn điều kiện nào sau đây?",
+    "generalfeedback": "Tứ giác \\(ABCD\\) là hình gồm 4 đoạn thẳng \\(AB, BC, CD, DA\\), trong đó bất kì hai đoạn thẳng nào cũng không cùng nằm trên một đường thẳng.",
+    "answers": [
+      {
+        "text": "Bất kỳ hai đoạn thẳng nào cũng không cùng nằm trên một đường thẳng",
+        "fraction": 100
+      },
+      {
+        "text": "Có hai đoạn thẳng cùng nằm trên một đường thẳng",
+        "fraction": 0
+      },
+      {
+        "text": "Bốn đoạn thẳng đôi một song song với nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Bốn đỉnh \\(A, B, C, D\\) cùng nằm trên một đường thẳng",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm Hình thang",
+    "_ppct": "028",
+    "questiontext": "Hình thang là tứ giác có đặc điểm nào sau đây?",
+    "generalfeedback": "Theo định nghĩa trong SGK, hình thang là tứ giác có hai cạnh đối song song.",
+    "answers": [
+      {
+        "text": "Có hai cạnh đối song song",
+        "fraction": 100
+      },
+      {
+        "text": "Có bốn cạnh bằng nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Có hai đường chéo vuông góc với nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Có hai góc đối bằng nhau",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN8_069",
+    "_ppct": "029",
+    "questiontext": "Dấu hiệu nào sau đây cho phép khẳng định một hình thang là hình thang cân?",
+    "generalfeedback": "Hình thang có hai đường chéo bằng nhau (hoặc hai góc kề một đáy bằng nhau) là hình thang cân.",
+    "answers": [
+      {
+        "text": "Hình thang có hai đường chéo bằng nhau",
+        "fraction": 100
+      },
+      {
+        "text": "Hình thang có hai cạnh bên song song",
+        "fraction": 0
+      },
+      {
+        "text": "Hình thang có hai đường chéo vuông góc",
+        "fraction": 0
+      },
+      {
+        "text": "Hình thang có hai góc đối bằng nhau",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm Hình bình hành",
+    "_ppct": "031",
+    "questiontext": "Hình bình hành là tứ giác như thế nào?",
+    "generalfeedback": "Theo định nghĩa trong SGK, hình bình hành là tứ giác có các cạnh đối song song.",
+    "answers": [
+      {
+        "text": "Có các cạnh đối song song",
+        "fraction": 100
+      },
+      {
+        "text": "Có bốn góc vuông",
+        "fraction": 0
+      },
+      {
+        "text": "Có bốn cạnh bằng nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Có hai đường chéo vuông góc với nhau",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN8_073",
+    "_ppct": "039",
+    "questiontext": "Dấu hiệu nào sau đây KHÔNG phải là dấu hiệu nhận biết một tứ giác là hình bình hành?",
+    "generalfeedback": "Tứ giác là hình bình hành nếu thuộc một trong các trường hợp: các cạnh đối song song; các cạnh đối bằng nhau; hai cạnh đối song song và bằng nhau; các góc đối bằng nhau; hai đường chéo cắt nhau tại trung điểm của mỗi đường. Dấu hiệu 'hai đường chéo vuông góc với nhau' không phải là dấu hiệu nhận biết hình bình hành chung.",
+    "answers": [
+      {
+        "text": "Tứ giác có hai đường chéo cắt nhau tại trung điểm của mỗi đường.",
+        "fraction": 0
+      },
+      {
+        "text": "Tứ giác có các cạnh đối bằng nhau.",
+        "fraction": 0
+      },
+      {
+        "text": "Tứ giác có hai đường chéo vuông góc với nhau.",
+        "fraction": 100
+      },
+      {
+        "text": "Tứ giác có một cặp cạnh đối song song và bằng nhau.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm Hình chữ nhật",
+    "_ppct": "040",
+    "questiontext": "Hình chữ nhật là tứ giác có:",
+    "generalfeedback": "Theo định nghĩa trong SGK, hình chữ nhật là tứ giác có bốn góc vuông.",
+    "answers": [
+      {
+        "text": "Bốn góc vuông",
+        "fraction": 100
+      },
+      {
+        "text": "Bốn cạnh bằng nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Hai đường chéo vuông góc với nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Hai góc kề một đáy bằng nhau",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Nhận biết hình thoi",
+    "_ppct": "041",
+    "questiontext": "Cho tứ giác \\(ABCD\\) như hình vẽ [img:kt15p_Toan8_15p_2_041__page_0_Picture_18.jpeg]. Biết \\(AB = BC = CD = DA\\). Tứ giác \\(ABCD\\) là hình gì?",
+    "generalfeedback": "Tứ giác có bốn cạnh bằng nhau \\(AB = BC = CD = DA\\) là hình thoi.",
+    "answers": [
+      {
+        "text": "Hình thoi",
+        "fraction": 100
+      },
+      {
+        "text": "Hình chữ nhật",
+        "fraction": 0
+      },
+      {
+        "text": "Hình thang cân",
+        "fraction": 0
+      },
+      {
+        "text": "Hình tròn",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_0_Picture_18.jpeg",
+    "imgs": [
+      "kt15p_Toan8_15p_2_041__page_0_Picture_18.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN8_079",
+    "_ppct": "044",
+    "questiontext": "Dấu hiệu nào sau đây nhận biết một hình chữ nhật là hình vuông?",
+    "generalfeedback": "Hình chữ nhật có hai cạnh kề bằng nhau là hình vuông.",
+    "answers": [
+      {
+        "text": "Hình chữ nhật có hai cạnh kề bằng nhau",
+        "fraction": 100
+      },
+      {
+        "text": "Hình chữ nhật có hai đường chéo bằng nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Hình chữ nhật có bốn góc vuông",
+        "fraction": 0
+      },
+      {
+        "text": "Hình chữ nhật có các cạnh đối song song",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Nhận biết tứ giác lồi",
+    "_ppct": "027",
+    "questiontext": "Đặc điểm nào sau đây mô tả một tứ giác KHÔNG phải là tứ giác lồi?",
+    "generalfeedback": "Tứ giác không phải là tứ giác lồi khi có đường thẳng chứa một cạnh cắt qua tứ giác (chia các đỉnh còn lại về hai phía khác nhau) hoặc có đường chéo nằm bên ngoài tứ giác.",
+    "answers": [
+      {
+        "text": "Tứ giác có một đường chéo nằm hoàn toàn bên ngoài tứ giác",
+        "fraction": 100
+      },
+      {
+        "text": "Tứ giác luôn nằm về một phía của đường thẳng chứa bất kỳ cạnh nào",
+        "fraction": 0
+      },
+      {
+        "text": "Tứ giác có hai đường chéo cắt nhau tại một điểm nằm bên trong tứ giác",
+        "fraction": 0
+      },
+      {
+        "text": "Tứ giác có tất cả các đỉnh nằm trên cùng một đường tròn",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Dấu hiệu nhận biết hình bình hành theo góc đối và hai đường chéo cắt nhau tại trung điểm mỗi đường",
+    "_ppct": "037",
+    "questiontext": "Quan sát hình vẽ dưới đây:\n[img:kt15p_Toan8_15p_2_037__page_3_Picture_19.jpeg]\nTứ giác trong hình là hình bình hành vì lý do nào sau đây?",
+    "generalfeedback": "Trong hình, hai đường chéo của tứ giác cắt nhau tại trung điểm của mỗi đường (được đánh dấu các đoạn thẳng bằng nhau tương ứng), nên theo Định lí 3b tứ giác đó là hình bình hành.",
+    "answers": [
+      {
+        "text": "Hai đường chéo cắt nhau tại trung điểm của mỗi đường",
+        "fraction": 100
+      },
+      {
+        "text": "Có các cạnh đối song song",
+        "fraction": 0
+      },
+      {
+        "text": "Có các góc đối bằng nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Có một cặp cạnh đối vừa song song vừa bằng nhau",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_3_Picture_19.jpeg",
+    "imgs": [
+      "kt15p_Toan8_15p_2_037__page_3_Picture_19.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN8_072",
+    "_ppct": "038",
+    "questiontext": "Cho hình bình hành \\(ABCD\\) có hai đường chéo \\(AC\\) và \\(BD\\) cắt nhau tại điểm \\(O\\). Khẳng định nào sau đây là đúng về tính chất đường chéo của hình bình hành?",
+    "generalfeedback": "Trong hình bình hành, hai đường chéo cắt nhau tại trung điểm của mỗi đường. Do đó, điểm \\(O\\) là trung điểm của cả \\(AC\\) và \\(BD\\).",
+    "answers": [
+      {
+        "text": "Điểm \\(O\\) là trung điểm của cả hai đoạn thẳng \\(AC\\) và \\(BD\\).",
+        "fraction": 100
+      },
+      {
+        "text": "Đoạn thẳng \\(AC\\) vuông góc với đoạn thẳng \\(BD\\).",
+        "fraction": 0
+      },
+      {
+        "text": "Đoạn thẳng \\(AC\\) bằng đoạn thẳng \\(BD\\).",
+        "fraction": 0
+      },
+      {
+        "text": "Điểm \\(O\\) chỉ là trung điểm của đoạn thẳng \\(AC\\).",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "Khái niệm Hình chữ nhật",
+    "_ppct": "040",
+    "questiontext": "Nếu một tứ giác có ba góc vuông thì góc còn lại của tứ giác đó cũng là góc vuông.",
+    "generalfeedback": "Tổng bốn góc của một tứ giác bằng \\(360^{\\circ}\\). Nếu tứ giác có ba góc vuông (mỗi góc bằng \\(90^{\\circ}\\)) thì góc còn lại bằng \\(360^{\\circ} - 3 \\times 90^{\\circ} = 90^{\\circ}\\) (là góc vuông). Do đó tứ giác đó là hình chữ nhật.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100
+      },
+      {
+        "text": "Sai",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN8_078",
+    "_ppct": "042",
+    "questiontext": "Cho hình vuông \\(ABCD\\) có hai đường chéo \\(AC\\) và \\(BD\\) cắt nhau tại \\(O\\). Khẳng định nào sau đây là SAI?",
+    "generalfeedback": "Trong hình vuông, hai đường chéo bằng nhau, vuông góc với nhau tại trung điểm mỗi đường và là phân giác các góc của hình vuông.",
+    "answers": [
+      {
+        "text": "Hai đường chéo \\(AC\\) và \\(BD\\) không bằng nhau",
+        "fraction": 100
+      },
+      {
+        "text": "Hai đường chéo \\(AC\\) và \\(BD\\) vuông góc với nhau",
+        "fraction": 0
+      },
+      {
+        "text": "\\(O\\) là trung điểm của \\(AC\\) và \\(BD\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(AC\\) là đường phân giác của góc \\(DAB\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Phân biệt và so sánh tính chất của hình chữ nhật, hình thoi, hình vuông",
+    "_ppct": "043",
+    "questiontext": "Một khung tre hình chữ nhật có lắp đinh vít tại bốn đỉnh. Khi khung tre bị xô lệch khiến các góc không còn vuông nữa thì khung đó trở thành hình gì?",
+    "generalfeedback": "Khung tre có các cặp cạnh đối bằng nhau nên khi bị xô lệch (các góc không vuông nữa) nó trở thành hình bình hành.",
+    "answers": [
+      {
+        "text": "Hình bình hành",
+        "fraction": 100
+      },
+      {
+        "text": "Hình thoi",
+        "fraction": 0
+      },
+      {
+        "text": "Hình thang vuông",
+        "fraction": 0
+      },
+      {
+        "text": "Tứ giác không có đặc điểm gì đặc biệt",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "Tính số đo góc chưa biết của tứ giác lồi",
+    "_ppct": "027",
+    "questiontext": "Tứ giác \\(ABCD\\) có \\(\\hat{A} = 80^\\circ\\), \\(\\hat{B} = 70^\\circ\\) và \\(\\hat{C} - \\hat{D} = 10^\\circ\\). Số đo góc \\(C\\) và góc \\(D\\) lần lượt là bao nhiêu?",
+    "generalfeedback": "Ta có \\(\\hat{A} + \\hat{B} + \\hat{C} + \\hat{D} = 360^\\circ \\Rightarrow \\hat{C} + \\hat{D} = 360^\\circ - 150^\\circ = 210^\\circ\\). Kết hợp với \\(\\hat{C} - \\hat{D} = 10^\\circ\\), ta tính được \\(\\hat{C} = 110^\\circ\\) và \\(\\hat{D} = 100^\\circ\\).",
+    "answers": [
+      {
+        "text": "\\(\\hat{C} = 110^\\circ\\) và \\(\\hat{D} = 100^\\circ\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(\\hat{C} = 100^\\circ\\) và \\(\\hat{D} = 110^\\circ\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\hat{C} = 120^\\circ\\) và \\(\\hat{D} = 90^\\circ\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\hat{C} = 105^\\circ\\) và \\(\\hat{D} = 95^\\circ\\)",
+        "fraction": 0
+      }
+    ]
+  }
+]

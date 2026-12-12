@@ -886,7 +886,7 @@
 
       <div class="header-timer">
         <span>⏱</span>
-        <span id="timerTxt">45:00</span>
+        <span id="timerTxt">15:00</span>
       </div>
     </div>
   </header>
@@ -915,9 +915,10 @@
       </div>
 
       <div class="form-group">
-        <label>Chế độ ôn tập:</label>
+        <label>Chế độ ôn tập & kiểm tra:</label>
         <select id="modeSelect" class="form-control" onchange="onModeChanged()">
-          <option value="DECUONG" selected>📑 Đề cương Ôn tập Tổng hợp (GK1, CK1, GK2, CK2)</option>
+          <option value="KT15P" selected>⏱️ Bài Kiểm tra 15 phút (Đánh giá thường xuyên - Không cần Camera)</option>
+          <option value="DECUONG">📑 Đề cương Ôn tập Tổng hợp (GK1, CK1, GK2, CK2)</option>
           <option value="LESSON">📖 Ôn tập theo từng Bài học (Tiết PPCT)</option>
         </select>
       </div>
@@ -929,13 +930,28 @@
         </select>
       </div>
 
+      <div class="form-group" id="groupKt15p" style="display:none;">
+        <label>Chọn Bài Kiểm tra 15 phút (Tối đa 5 lần làm bài / bài):</label>
+        <select id="kt15pSelect" class="form-control" disabled onchange="onKt15pChanged()">
+          <option value="">-- Vui lòng chọn Môn & Khối trước --</option>
+        </select>
+        <div id="kt15pAttemptInfo" style="font-size:13px;margin-top:6px;font-weight:600;color:#0f6cbf;"></div>
+      </div>
+
       <div class="form-group" id="groupDecuong">
         <label>Chọn Đề cương ôn tập:</label>
-        <select id="decuongSelect" class="form-control">
-          <option value="GK1" selected>Đề cương Ôn tập Giữa Kì I (GK1)</option>
-          <option value="CK1">Đề cương Ôn tập Cuối Kì I (CK1)</option>
-          <option value="GK2">Đề cương Ôn tập Giữa Kì II (GK2)</option>
-          <option value="CK2">Đề cương Ôn tập Cuối Kì II (CK2)</option>
+        <select id="decuongSelect" class="form-control" onchange="onDecuongChanged()">
+          <optgroup label="📑 Đề cương ôn tập học kỳ">
+            <option value="GK1" selected>Đề cương Ôn tập Giữa Kì I (GK1)</option>
+            <option value="CK1">Đề cương Ôn tập Cuối Kì I (CK1)</option>
+            <option value="GK2">Đề cương Ôn tập Giữa Kì II (GK2)</option>
+            <option value="CK2">Đề cương Ôn tập Cuối Kì II (CK2)</option>
+          </optgroup>
+          <optgroup label="⏱️ Bài Kiểm tra 15 phút (Không cần Camera)">
+            <option value="15P_1">⏱️ Kiểm tra 15 phút - Bài số 1</option>
+            <option value="15P_2">⏱️ Kiểm tra 15 phút - Bài số 2</option>
+            <option value="15P_3">⏱️ Kiểm tra 15 phút - Bài số 3 (Toán 7, Toán 8)</option>
+          </optgroup>
         </select>
       </div>
 
@@ -1008,6 +1024,7 @@
           <span style="font-weight:600;">🕒 Lịch sử điểm các lần luyện:</span>
           <span id="historyDots" style="margin-left:6px;font-weight:500;">Chưa có lần luyện nào</span>
         </div>
+        <div id="masteryAttemptLimitBox" style="display:none;font-size:12.5px;margin-top:8px;padding:7px 10px;border-radius:8px;background:#ebf8ff;color:#1e40af;font-weight:700;"></div>
       </div>
 
       <!-- THỬ THÁCH BẢO MẬT XÁC THỰC THIẾT BỊ DÙNG CHUNG (ANH/EM RUỘT) -->
@@ -1042,12 +1059,15 @@
       </div>
 
       <!-- CAMERA PREVIEW & PROCTORING -->
-      <div class="form-group">
+      <div class="form-group" id="cameraProctorGroup">
         <label>Camera giám sát khuôn mặt:</label>
         <div class="camera-box-preview">
           <video id="cameraVideo" autoplay playsinline muted></video>
           <div class="cam-badge" id="camStatusBadge">⏳ Đang khởi động Camera...</div>
         </div>
+      </div>
+      <div id="cameraOptionalBanner" style="display:none;background:#ecfdf5;border:1.5px solid #6ee7b7;color:#065f46;border-radius:10px;padding:12px 14px;margin-bottom:14px;font-size:13.5px;font-weight:600;">
+        ✅ Bài kiểm tra 15 phút: Không yêu cầu bật Camera giám sát khuôn mặt để các em thuận tiện làm bài. (Mỗi học sinh được phép làm tối đa 5 lần cho 1 bài 15 phút).
       </div>
 
       <button id="startBtn" class="btn-main" onclick="startQuiz()" disabled>BẮT ĐẦU LÀM BÀI</button>
@@ -1123,6 +1143,7 @@
           <span>Số câu đã làm đúng thành thạo:</span>
           <b id="resultMasteredTxt" style="color:#276749;">0/0 (0%)</b>
         </div>
+        <div id="resultAttemptLimitTxt" style="display:none;margin-top:8px;padding-top:6px;border-top:1px dashed #cbd5e0;font-size:12px;font-weight:700;color:#1e40af;"></div>
       </div>
       
       <button id="retrySubmitBtn" class="btn-main" style="background:#dd6b20;display:none;margin-bottom:10px;" onclick="retrySendResult()">
@@ -1162,24 +1183,138 @@
     const PATH_SHEET = "https://script.google.com/macros/s/AKfycbxW_OwAu199VbXqN8YmkIWa2ls6Q9l1kPasTtdHqmxt_qtytiB6NOoTU5T3Y56lkm18/exec";
     const FOLDER_ID = "1blXhHW57rTEZXuzS2ArNjgDF5xvLB-PD";
     const MODEL_URL = "https://justadudewhohacks.github.io/face-api.js/models";
+    const MAX_KT15P_ATTEMPTS = 5;
+    const KT15P_CATALOG = {
+      "Toan6": [
+        { key: "15P_1", filename: "Toan6_15p_1.json", title: "Bài kiểm tra 15 phút số 1 (Bài 1 → Bài 7)" },
+        { key: "15P_2", filename: "Toan6_15p_2.json", title: "Bài kiểm tra 15 phút số 2 (Bài 8 → Bài 12)" }
+      ],
+      "Toan7": [
+        { key: "15P_1", filename: "Toan7_15p_1.json", title: "Bài kiểm tra 15 phút số 1 (Bài 1 → Bài 4)" },
+        { key: "15P_2", filename: "Toan7_15p_2.json", title: "Bài kiểm tra 15 phút số 2 (Bài 5 → Bài 9)" },
+        { key: "15P_3", filename: "Toan7_15p_3.json", title: "Bài kiểm tra 15 phút số 3 (Bài 10 → Bài 16)" }
+      ],
+      "Toan8": [
+        { key: "15P_1", filename: "Toan8_15p_1.json", title: "Bài kiểm tra 15 phút số 1 (Bài 1 → Bài 9)" },
+        { key: "15P_2", filename: "Toan8_15p_2.json", title: "Bài kiểm tra 15 phút số 2 (Bài 10 → Bài 14)" },
+        { key: "15P_3", filename: "Toan8_15p_3.json", title: "Bài kiểm tra 15 phút số 3 (Bài 15 → Bài 19)" }
+      ],
+      "Tin8": [
+        { key: "15P_1", filename: "Tin8_15p_1.json", title: "Bài kiểm tra 15 phút số 1 (Bài 1 → Bài 4)" },
+        { key: "15P_2", filename: "Tin8_15p_2.json", title: "Bài kiểm tra 15 phút số 2 (Bài 5 → Bài 8a)" }
+      ]
+    };
 
     let catalog = null;
     let currentQuestions = [];
     let userAnswers = {};
     let currentIndex = 0;
     let timer = null;
-    let timeLeft = 45 * 60;
+    let timeLeft = 15 * 60;
     let quizStartTime = 0;
-    let studentInfo = { hoten: "", lop: "", mon: "", lessonTitle: "", mode: "LESSON", decuongType: "" };
+    let studentInfo = { hoten: "", lop: "", mon: "", lessonTitle: "", mode: "KT15P", decuongType: "", isKt15p: true, kt15pFilename: "", kt15pKey: "" };
     let isSubmitted = false;
 
     // Proctoring & Anti-cheat
     let cameraStream = null;
     let cameraReady = false;
+    let cameraInitPromise = null;
+    let faceModelsLoaded = false;
     let faceMonitorInterval = null;
     let tabWarnings = 0;
     let faceLostCount = 0;
     let multiFaceCount = 0;
+
+    function getSubjectGradeCode(subKey) {
+      if (!subKey) return "";
+      const isTin = subKey.toLowerCase().includes("tin");
+      const m = subKey.match(/(\d+)/);
+      const grade = m ? m[1] : "";
+      if (!grade) return "";
+      return (isTin ? "Tin" : "Toan") + grade;
+    }
+
+    function getKt15pListForSubject(subKey) {
+      const code = getSubjectGradeCode(subKey);
+      return KT15P_CATALOG[code] || [];
+    }
+
+    function isKt15pActive() {
+      const mode = document.getElementById("modeSelect")?.value || "";
+      if (mode === "KT15P") return true;
+      if (mode === "DECUONG") {
+        const dc = document.getElementById("decuongSelect")?.value || "";
+        if (dc.startsWith("15P_")) return true;
+      }
+      return false;
+    }
+
+    function getSelectedKt15pItem() {
+      const subKey = document.getElementById("subjectSelect")?.value || "";
+      const list = getKt15pListForSubject(subKey);
+      if (list.length === 0) return null;
+      const mode = document.getElementById("modeSelect")?.value || "";
+      if (mode === "KT15P") {
+        const fname = document.getElementById("kt15pSelect")?.value || "";
+        return list.find(item => item.filename === fname) || null;
+      }
+      if (mode === "DECUONG") {
+        const dc = document.getElementById("decuongSelect")?.value || "";
+        if (dc.startsWith("15P_")) {
+          return list.find(item => item.key === dc) || null;
+        }
+      }
+      return null;
+    }
+
+    function getCurrentStudentKey() {
+      const hoten = document.getElementById("hotenInput")?.value?.trim() || studentInfo?.hoten || "";
+      const lop = document.getElementById("lopSelect")?.value || studentInfo?.lop || "";
+      if (!hoten || !lop) return "";
+      return normalizeVietnamese(hoten).toLowerCase().replace(/\s+/g, "_") + "_" + lop.toLowerCase();
+    }
+
+    function getKt15pAttemptCount(studentKey, examKey) {
+      if (!studentKey || !examKey) return 0;
+      let count = 0;
+      try {
+        const raw = localStorage.getItem("ALSM_KT15P_ATTEMPTS");
+        const store = raw ? JSON.parse(raw) : {};
+        if (store[studentKey] && typeof store[studentKey][examKey] === "number") {
+          count = store[studentKey][examKey];
+        }
+      } catch (e) {}
+      try {
+        const prof = getStudentMastery(studentKey, "KT15P_" + examKey);
+        if (prof && Array.isArray(prof.history)) {
+          count = Math.max(count, prof.history.length);
+        }
+      } catch (e) {}
+      return count;
+    }
+
+    function incrementKt15pAttemptCount(studentKey, examKey) {
+      if (!studentKey || !examKey) return 0;
+      const current = getKt15pAttemptCount(studentKey, examKey);
+      const next = current + 1;
+      try {
+        const raw = localStorage.getItem("ALSM_KT15P_ATTEMPTS");
+        const store = raw ? JSON.parse(raw) : {};
+        if (!store[studentKey]) store[studentKey] = {};
+        store[studentKey][examKey] = next;
+        localStorage.setItem("ALSM_KT15P_ATTEMPTS", JSON.stringify(store));
+      } catch (e) {}
+      return next;
+    }
+
+    function getCurrentStudentKt15pAttempts() {
+      const stuKey = getCurrentStudentKey();
+      const item = studentInfo?.kt15pFilename
+        ? { filename: studentInfo.kt15pFilename }
+        : getSelectedKt15pItem();
+      if (!stuKey || !item) return 0;
+      return getKt15pAttemptCount(stuKey, item.filename.replace(/\.json$/i, ""));
+    }
 
     let studentMaster = null;
     let schoolClasses = [];
@@ -1290,7 +1425,17 @@
       
       let lessonId = "";
       let lessonName = "";
-      if (mode === "DECUONG") {
+      let isKt15p = false;
+      let ktExamKey = "";
+      if (isKt15pActive() || (studentInfo && studentInfo.isKt15p && !document.getElementById("startScreen")?.style?.display)) {
+        const ktItem = getSelectedKt15pItem();
+        const ktFile = ktItem ? ktItem.filename : (studentInfo?.kt15pFilename || "");
+        if (!ktFile) return null;
+        isKt15p = true;
+        ktExamKey = ktFile.replace(/\.json$/i, "");
+        lessonId = "KT15P_" + ktExamKey;
+        lessonName = ktItem ? ktItem.title : (studentInfo?.lessonTitle || ktExamKey);
+      } else if (mode === "DECUONG") {
         const dcKey = document.getElementById("decuongSelect")?.value || studentInfo?.decuongType || "GK1";
         lessonId = "DECUONG_" + subKey + "_" + dcKey;
         lessonName = "Đề cương " + dcKey;
@@ -1302,7 +1447,7 @@
       }
 
       const studentKey = normalizeVietnamese(hoten).toLowerCase().replace(/\s+/g, "_") + "_" + lop.toLowerCase();
-      return { studentKey, lessonId, lessonName, subKey, mode };
+      return { studentKey, lessonId, lessonName, subKey, mode, isKt15p, ktExamKey };
     }
 
     function getStudentMastery(studentKey, lessonId) {
@@ -1345,17 +1490,25 @@
 
     function updateMasteryDashboard() {
       const card = document.getElementById("masteryCard");
+      const attemptBox = document.getElementById("masteryAttemptLimitBox");
+      const ktInfoEl = document.getElementById("kt15pAttemptInfo");
+      if (ktInfoEl) {
+        ktInfoEl.textContent = "";
+      }
       if (!card) return;
 
       const keys = getMasteryKeys();
       if (!keys) {
         card.style.display = "none";
+        if (attemptBox) attemptBox.style.display = "none";
         return;
       }
 
       // Tìm tổng số câu hỏi của bài học từ catalog hoặc bộ nhớ
       let totalQuestionsInBank = 0;
-      if (keys.mode === "LESSON") {
+      if (keys.isKt15p) {
+        totalQuestionsInBank = 15;
+      } else if (keys.mode === "LESSON") {
         const lesFile = document.getElementById("lessonSelect")?.value || "";
         const lessons = catalog?.subjects?.[keys.subKey]?.lessons || [];
         const found = lessons.find(l => l.filename === lesFile);
@@ -1363,11 +1516,14 @@
           totalQuestionsInBank = found.question_count;
         }
       } else if (keys.mode === "DECUONG") {
-        if (keys.subKey === "Toan_hoc_Khối_6" && (keys.lessonId.includes("GK1") || keys.lessonId.includes("GKI"))) {
+        const sc = getSubjectGradeCode(keys.subKey);
+        if (sc === "Toan6" && (keys.lessonId.includes("GK1") || keys.lessonId.includes("GKI"))) {
           totalQuestionsInBank = 60;
-        } else if (keys.subKey === "Toan_hoc_Khối_7" && (keys.lessonId.includes("GK1") || keys.lessonId.includes("GKI"))) {
+        } else if (sc === "Toan7" && (keys.lessonId.includes("GK1") || keys.lessonId.includes("GKI"))) {
           totalQuestionsInBank = 82;
-        } else if (keys.subKey === "Tin_hoc_Khối_8" && (keys.lessonId.includes("GK1") || keys.lessonId.includes("GKI"))) {
+        } else if (sc === "Toan8" && (keys.lessonId.includes("GK1") || keys.lessonId.includes("GKI"))) {
+          totalQuestionsInBank = 65;
+        } else if (sc === "Tin8" && (keys.lessonId.includes("GK1") || keys.lessonId.includes("GKI"))) {
           totalQuestionsInBank = 60;
         }
       }
@@ -1417,6 +1573,26 @@
           histDots.textContent = "Chưa có lần luyện nào. Bấm 'Bắt đầu' để tích lũy!";
         }
       }
+
+      if (keys.isKt15p && keys.ktExamKey) {
+        const used = getKt15pAttemptCount(keys.studentKey, keys.ktExamKey);
+        const rem = Math.max(0, MAX_KT15P_ATTEMPTS - used);
+        const limitMsg = used >= MAX_KT15P_ATTEMPTS
+          ? `⛔ Đã làm ${used}/${MAX_KT15P_ATTEMPTS} lần — Hết lượt làm bài cho đề 15 phút này!`
+          : `⏱️ Số lần làm bài 15p: Đã làm ${used}/${MAX_KT15P_ATTEMPTS} lần (Còn lại ${rem} lần)`;
+        if (attemptBox) {
+          attemptBox.style.display = "block";
+          attemptBox.textContent = limitMsg;
+          attemptBox.style.background = used >= MAX_KT15P_ATTEMPTS ? "#fee2e2" : "#ebf8ff";
+          attemptBox.style.color = used >= MAX_KT15P_ATTEMPTS ? "#991b1b" : "#1e40af";
+        }
+        if (ktInfoEl) {
+          ktInfoEl.textContent = limitMsg;
+          ktInfoEl.style.color = used >= MAX_KT15P_ATTEMPTS ? "var(--danger)" : "#0f6cbf";
+        }
+      } else if (attemptBox) {
+        attemptBox.style.display = "none";
+      }
     }
 
     function generateQuizQuestions() {
@@ -1430,8 +1606,10 @@
         q._qKey = getQuestionKey(q);
       });
 
-      // 2. Lấy số lượng câu hỏi học sinh muốn luyện tập
-      const numChoice = document.getElementById("numQuestionsSelect") ? document.getElementById("numQuestionsSelect").value : "15";
+      // 2. Lấy số lượng câu hỏi học sinh muốn luyện tập (bài 15p cố định 15 câu)
+      const numChoice = (studentInfo && studentInfo.isKt15p)
+        ? "15"
+        : (document.getElementById("numQuestionsSelect") ? document.getElementById("numQuestionsSelect").value : "15");
       const targetCount = (numChoice === "ALL") ? processed.length : Math.min(parseInt(numChoice) || 15, processed.length);
 
       // 3. THUẬT TOÁN BỐC ĐỀ THÔNG MINH (SMART ADAPTIVE SAMPLING)
@@ -1546,11 +1724,12 @@
        INITIALIZATION & CATALOG LOADING
        ========================================================================= */
     window.addEventListener("DOMContentLoaded", async () => {
-      // Đặt mặc định giao diện chế độ Đề cương
       onModeChanged();
       initServerBanner();
 
-      await initCamera();
+      if (!isKt15pActive()) {
+        await ensureCameraInitialized();
+      }
       await loadCatalog();
       await loadClassesAndStudents();
 
@@ -1562,7 +1741,7 @@
       if (savedSubKey && document.getElementById("subjectSelect").querySelector(`option[value="${savedSubKey}"]`)) {
         document.getElementById("subjectSelect").value = savedSubKey;
       }
-      // Kích hoạt cập nhật combo lớp theo môn đã chọn
+      // Kích hoạt cập nhật combo lớp và bài 15p theo môn đã chọn
       onSubjectChanged();
 
       if (savedLop && document.getElementById("lopSelect").querySelector(`option[value="${savedLop}"]`)) {
@@ -1578,7 +1757,9 @@
         validateStudentName();
       }
 
-      await loadFaceModels();
+      if (!isKt15pActive()) {
+        await loadFaceModels();
+      }
     });
 
     function initServerBanner() {
@@ -1674,15 +1855,58 @@
       }
     }
 
+    function updateKt15pUiState() {
+      const ktActive = isKt15pActive();
+      const camGroup = document.getElementById("cameraProctorGroup");
+      const camBanner = document.getElementById("cameraOptionalBanner");
+      const numGroup = document.getElementById("groupNumQuestions");
+      const numSel = document.getElementById("numQuestionsSelect");
+      const timerTxt = document.getElementById("timerTxt");
+
+      if (camGroup) camGroup.style.display = ktActive ? "none" : "block";
+      if (camBanner) camBanner.style.display = ktActive ? "block" : "none";
+      if (numGroup) numGroup.style.display = ktActive ? "none" : "block";
+      if (ktActive && numSel) numSel.value = "15";
+
+      if (document.getElementById("startScreen")?.style?.display !== "none" && timerTxt) {
+        timerTxt.textContent = ktActive ? "15:00" : "45:00";
+      }
+      if (!ktActive && !cameraReady) {
+        ensureCameraInitialized().then(() => loadFaceModels());
+      }
+    }
+
     function onModeChanged() {
       const mode = document.getElementById("modeSelect").value;
-      if (mode === "DECUONG") {
-        document.getElementById("groupLesson").style.display = "none";
-        document.getElementById("groupDecuong").style.display = "block";
+      const gKt = document.getElementById("groupKt15p");
+      const gDc = document.getElementById("groupDecuong");
+      const gLes = document.getElementById("groupLesson");
+      if (mode === "KT15P") {
+        if (gKt) gKt.style.display = "block";
+        if (gDc) gDc.style.display = "none";
+        if (gLes) gLes.style.display = "none";
+      } else if (mode === "DECUONG") {
+        if (gKt) gKt.style.display = "none";
+        if (gDc) gDc.style.display = "block";
+        if (gLes) gLes.style.display = "none";
       } else {
-        document.getElementById("groupLesson").style.display = "block";
-        document.getElementById("groupDecuong").style.display = "none";
+        if (gKt) gKt.style.display = "none";
+        if (gDc) gDc.style.display = "none";
+        if (gLes) gLes.style.display = "block";
       }
+      updateKt15pUiState();
+      updateMasteryDashboard();
+      checkCanStart();
+    }
+
+    function onDecuongChanged() {
+      updateKt15pUiState();
+      updateMasteryDashboard();
+      checkCanStart();
+    }
+
+    function onKt15pChanged() {
+      updateKt15pUiState();
       updateMasteryDashboard();
       checkCanStart();
     }
@@ -1868,6 +2092,46 @@
       return s.replace(/\[[^\]]*\]/g, "").trim().replace(/^[-_]\s*/, "") || s;
     }
 
+    function populateKt15pOptions(subKey) {
+      const ktSel = document.getElementById("kt15pSelect");
+      if (!ktSel) return;
+      const prevVal = ktSel.value;
+      const list = getKt15pListForSubject(subKey);
+      ktSel.innerHTML = "";
+      if (!subKey) {
+        ktSel.disabled = true;
+        ktSel.innerHTML = '<option value="">-- Vui lòng chọn Môn & Khối trước --</option>';
+      } else if (list.length === 0) {
+        ktSel.disabled = true;
+        ktSel.innerHTML = '<option value="">-- Môn/Khối này chưa có bài kiểm tra 15 phút --</option>';
+      } else {
+        ktSel.disabled = false;
+        list.forEach((item, idx) => {
+          const opt = document.createElement("option");
+          opt.value = item.filename;
+          opt.textContent = item.title;
+          if (idx === 0) opt.selected = true;
+          ktSel.appendChild(opt);
+        });
+        if (prevVal && list.some(x => x.filename === prevVal)) {
+          ktSel.value = prevVal;
+        }
+      }
+
+      // Cập nhật trạng thái tùy chọn 15P_3 trong decuongSelect
+      const dcSel = document.getElementById("decuongSelect");
+      if (dcSel) {
+        const opt3 = dcSel.querySelector('option[value="15P_3"]');
+        if (opt3) {
+          const has3 = list.some(x => x.key === "15P_3");
+          opt3.disabled = subKey ? !has3 : false;
+          if (opt3.disabled && dcSel.value === "15P_3") {
+            dcSel.value = "15P_1";
+          }
+        }
+      }
+    }
+
     function onSubjectChanged() {
       const subKey = document.getElementById("subjectSelect").value;
       const lessonSel = document.getElementById("lessonSelect");
@@ -1876,12 +2140,14 @@
       // Lưu lại môn đã chọn
       if (subKey) localStorage.setItem("quiz_subkey", subKey);
 
-      // CẬP NHẬT DANH SÁCH LỚP CHỈ CHỨA CÁC LỚP THUỘC ĐÚNG KHỐI ĐƯỢC CHỌN
+      // CẬP NHẬT DANH SÁCH LỚP & ĐỀ 15P THEO ĐÚNG MÔN VÀ KHỐI ĐƯỢC CHỌN
       updateClassOptionsForGrade();
+      populateKt15pOptions(subKey);
 
-      if (!subKey || !catalog.subjects[subKey]) {
+      if (!subKey || !catalog || !catalog.subjects[subKey]) {
         lessonSel.disabled = true;
         lessonSel.innerHTML = '<option value="">-- Vui lòng chọn môn trước --</option>';
+        updateMasteryDashboard();
         checkCanStart();
         return;
       }
@@ -1900,12 +2166,13 @@
 
       // Xác thực lại tên nếu có
       validateStudentName();
+      updateKt15pUiState();
       updateMasteryDashboard();
       checkCanStart();
     }
 
     // Input listeners to enable start button and update mastery dashboard
-    ["subjectSelect", "lessonSelect", "decuongSelect", "lopSelect", "hotenInput", "numQuestionsSelect", "modeSelect"].forEach(id => {
+    ["subjectSelect", "lessonSelect", "decuongSelect", "kt15pSelect", "lopSelect", "hotenInput", "numQuestionsSelect", "modeSelect"].forEach(id => {
       const el = document.getElementById(id);
       if (el) {
         el.addEventListener("input", () => {
@@ -1927,9 +2194,12 @@
       const l = document.getElementById("lessonSelect").value;
       const lop = document.getElementById("lopSelect").value;
       const btn = document.getElementById("startBtn");
+      const ktActive = isKt15pActive();
 
       let contentReady = false;
-      if (mode === "DECUONG") {
+      if (ktActive) {
+        contentReady = (s !== "" && getSelectedKt15pItem() !== null);
+      } else if (mode === "DECUONG") {
         contentReady = (s !== "");
       } else {
         contentReady = (s !== "" && l !== "");
@@ -1937,14 +2207,31 @@
 
       // Đặc quyền Giáo viên / Admin Test: Chỉ cần chọn môn/bài là được bấm Bắt đầu ngay
       if (isAdminMode) {
+        btn.textContent = "BẮT ĐẦU LÀM BÀI";
         if (contentReady) {
           btn.disabled = false;
           return;
         }
       }
 
+      // Kiểm tra giới hạn tối đa 5 lần làm bài 15 phút cho mỗi học sinh
+      if (ktActive && !isAdminMode && contentReady && lop && isStudentVerified) {
+        const stuKey = getCurrentStudentKey();
+        const ktItem = getSelectedKt15pItem();
+        if (stuKey && ktItem) {
+          const used = getKt15pAttemptCount(stuKey, ktItem.filename.replace(/\.json$/i, ""));
+          if (used >= MAX_KT15P_ATTEMPTS) {
+            btn.disabled = true;
+            btn.textContent = `⛔ ĐÃ HẾT LƯỢT LÀM BÀI (${used}/${MAX_KT15P_ATTEMPTS} LẦN)`;
+            return;
+          }
+        }
+      }
+
+      btn.textContent = "BẮT ĐẦU LÀM BÀI";
       const siblingOk = (!siblingChallengePending || siblingChallengeResolved);
-      if (contentReady && lop && isStudentVerified && cameraReady && siblingOk) {
+      const camOk = ktActive ? true : cameraReady;
+      if (contentReady && lop && isStudentVerified && camOk && siblingOk) {
         btn.disabled = false;
       } else {
         btn.disabled = true;
@@ -1954,6 +2241,16 @@
     /* =========================================================================
        PROCTORING: CAMERA & FACE-API & ANTI-CHEAT
        ========================================================================= */
+    function ensureCameraInitialized() {
+      if (cameraReady) return Promise.resolve();
+      if (!cameraInitPromise) {
+        cameraInitPromise = initCamera().finally(() => {
+          if (!cameraReady) cameraInitPromise = null;
+        });
+      }
+      return cameraInitPromise;
+    }
+
     async function initCamera() {
       const badge = document.getElementById("camStatusBadge");
       try {
@@ -1964,25 +2261,34 @@
         video.srcObject = cameraStream;
         await video.play();
         cameraReady = true;
-        badge.textContent = "✅ Camera hoạt động tốt";
-        badge.style.background = "rgba(40,167,69,0.8)";
+        if (badge) {
+          badge.textContent = "✅ Camera hoạt động tốt";
+          badge.style.background = "rgba(40,167,69,0.8)";
+        }
         checkCanStart();
       } catch (err) {
         console.warn("Camera init error:", err);
         cameraReady = false;
-        if (isAdminMode) {
-          badge.textContent = "👑 Chế độ Admin: Không bắt buộc camera";
-          badge.style.background = "rgba(124,58,237,0.85)";
+        if (isAdminMode || isKt15pActive()) {
+          if (badge) {
+            badge.textContent = isAdminMode
+              ? "👑 Chế độ Admin: Không bắt buộc camera"
+              : "✅ Bài 15 phút: Không bắt buộc camera";
+            badge.style.background = "rgba(124,58,237,0.85)";
+          }
           checkCanStart();
         } else {
-          badge.textContent = "❌ Vui lòng cấp quyền Camera để làm bài";
-          badge.style.background = "rgba(220,53,69,0.8)";
+          if (badge) {
+            badge.textContent = "❌ Vui lòng cấp quyền Camera để làm bài";
+            badge.style.background = "rgba(220,53,69,0.8)";
+          }
           alert("Bạn bắt buộc phải cho phép Camera để làm bài kiểm tra!");
         }
       }
     }
 
     async function loadFaceModels() {
+      if (faceModelsLoaded || isKt15pActive()) return;
       // Ẩn các log probe WebGL nội bộ của TensorFlow.js để console hoàn toàn sạch đẹp
       const origWarn = console.warn;
       const origError = console.error;
@@ -1998,6 +2304,7 @@
 
       try {
         await faceapi.nets.tinyFaceDetector.loadFromUri(MODEL_URL);
+        faceModelsLoaded = true;
         console.log("✅ AI TinyFaceDetector (CPU) đã sẵn sàng giám sát thi!");
       } catch (err) {
         origWarn("Face-api load error:", err);
@@ -2327,10 +2634,15 @@
 
       // 1. Chèn ảnh minh họa thực tế từ repo
       text = text.replace(/\[img:([^\]]+)\]/g, (m, imgFile) => {
-        let g = grade;
-        const mImg = imgFile.match(/(?:toan|tin)(\d)/i);
-        if (mImg) g = mImg[1];
-        const url = `${GV_RAW}/ON%20TAP%20GK1/Toan${g}/images/${imgFile}`;
+        let url = "";
+        if (imgFile.startsWith("kt15p_")) {
+          url = `${GV_RAW}/images/${imgFile}`;
+        } else {
+          let g = grade;
+          const mImg = imgFile.match(/(?:toan|tin)(\d)/i);
+          if (mImg) g = mImg[1];
+          url = `${GV_RAW}/ON%20TAP%20GK1/Toan${g}/images/${imgFile}`;
+        }
         return `<div style="text-align:center;margin:12px 0;"><img src="${url}" style="max-width:350px;max-height:220px;" alt="Hình minh họa" /><br><i style="font-size:10pt;color:#555;">(Hình minh họa)</i></div>`;
       });
 
@@ -2536,7 +2848,9 @@
         if (Array.isArray(q.imgs) && q.imgs.length > 0) {
           q.imgs.forEach(imgFile => {
             if (!rawStem.includes(imgFile)) {
-              const url = `${GV_RAW}/ON%20TAP%20GK1/Toan${gradeNum}/images/${imgFile}`;
+              const url = imgFile.startsWith("kt15p_")
+                ? `${GV_RAW}/images/${imgFile}`
+                : `${GV_RAW}/ON%20TAP%20GK1/Toan${gradeNum}/images/${imgFile}`;
               htmlDoc += `<div style="text-align:center;margin:10px 0;"><img src="${url}" style="max-width:350px;max-height:220px;" alt="Hình minh họa" /><br><i style="font-size:10pt;color:#555;">(Hình minh họa)</i></div>`;
             }
           });
@@ -2634,7 +2948,22 @@
         let fileName = "";
         let gradeNum = subKey.replace(/\D/g, "") || "8";
 
-        if (mode === "DECUONG") {
+        if (isKt15pActive()) {
+          const ktItem = getSelectedKt15pItem();
+          if (!ktItem) {
+            alert("Chưa có bài kiểm tra 15 phút cho môn/khối đã chọn!");
+            return;
+          }
+          docTitle = `${ktItem.title.toUpperCase()} - MÔN ${subName.toUpperCase()}`;
+          docSub = `Năm học 2026 - 2027 (Trường THCS Nguyễn Văn Trỗi - Thời gian: 15 phút)`;
+          fileName = `${ktItem.filename.replace(/\.json$/i, "")}.doc`;
+          let rKt = await fetch(`${GV_RAW}/${ktItem.filename}?v=` + Date.now());
+          if (!rKt.ok) rKt = await fetch(`${ktItem.filename}?v=` + Date.now());
+          if (rKt.ok) {
+            let ktData = await rKt.json();
+            questionsList = Array.isArray(ktData) ? ktData : (ktData && Array.isArray(ktData.questions) ? ktData.questions : []);
+          }
+        } else if (mode === "DECUONG") {
           const decuongKey = document.getElementById("decuongSelect").value;
           const decuongText = document.getElementById("decuongSelect").selectedOptions[0]?.text || "Đề cương ôn tập";
           docTitle = `${decuongText.toUpperCase()} - MÔN ${subName.toUpperCase()}`;
@@ -2774,9 +3103,28 @@
       const subKey = document.getElementById("subjectSelect").value;
       let lop = document.getElementById("lopSelect").value;
       const hoten = document.getElementById("hotenInput").value.trim();
+      const ktActive = isKt15pActive();
+      const ktItem = ktActive ? getSelectedKt15pItem() : null;
 
       if (isAdminMode && !lop) {
         lop = "GV_TEST";
+      }
+
+      if (ktActive) {
+        if (!ktItem) {
+          alert("Môn/khối này chưa có bài kiểm tra 15 phút. Vui lòng chọn chế độ khác!");
+          return;
+        }
+        if (!isAdminMode) {
+          const stuKey = getCurrentStudentKey();
+          const examKey = ktItem.filename.replace(/\.json$/i, "");
+          const used = getKt15pAttemptCount(stuKey, examKey);
+          if (used >= MAX_KT15P_ATTEMPTS) {
+            alert(`⛔ Em đã làm đủ tối đa ${MAX_KT15P_ATTEMPTS}/${MAX_KT15P_ATTEMPTS} lần cho bài kiểm tra 15 phút này!`);
+            checkCanStart();
+            return;
+          }
+        }
       }
 
       let lessonTitle = "";
@@ -2801,7 +3149,15 @@
       document.getElementById("startBtn").disabled = true;
 
       try {
-        if (mode === "DECUONG") {
+        if (ktActive && ktItem) {
+          lessonTitle = `${ktItem.title} (${subKey.replace(/_/g, " ")})`;
+          let rKt = await fetch(`${GV_RAW}/${ktItem.filename}?v=` + Date.now());
+          if (!rKt.ok) rKt = await fetch(`${ktItem.filename}?v=` + Date.now());
+          if (!rKt.ok) throw new Error("Không tải được đề kiểm tra 15 phút (" + ktItem.filename + ")");
+          let ktData = await rKt.json();
+          let rawList = Array.isArray(ktData) ? ktData : (ktData && Array.isArray(ktData.questions) ? ktData.questions : []);
+          questionsToLoad = rawList;
+        } else if (mode === "DECUONG") {
           const decuongKey = document.getElementById("decuongSelect").value;
           const decuongText = document.getElementById("decuongSelect").selectedOptions[0].text;
           lessonTitle = `${decuongText} (${subKey.replace(/_/g, " ")})`;
@@ -2931,10 +3287,14 @@
           mon: subKey.toLowerCase().includes("tin") ? "Tin học" : "Toán học",
           subKey: subKey,
           lessonTitle: lessonTitle,
-          mode: mode,
-          decuongType: (mode === "DECUONG") ? document.getElementById("decuongSelect").value : ""
+          mode: ktActive ? "KT15P" : mode,
+          decuongType: (!ktActive && mode === "DECUONG") ? document.getElementById("decuongSelect").value : "",
+          isKt15p: ktActive,
+          kt15pFilename: ktItem ? ktItem.filename : "",
+          kt15pKey: ktItem ? ktItem.key : ""
         };
 
+        timeLeft = ktActive ? (15 * 60) : (45 * 60);
         quizStartTime = Date.now();
         localStorage.setItem("quiz_hoten", hoten);
         localStorage.setItem("quiz_lop", lop);
@@ -2960,23 +3320,27 @@
         const revBanner = document.getElementById("reviewBanner");
         if (revBanner) revBanner.style.display = "none";
 
-        // Show floating camera preview during quiz
+        // Show floating camera preview during quiz (chỉ bật cho Đề cương/Bài học, bài 15p không yêu cầu camera)
         const floatBox = document.getElementById("floatingCamBox");
         const floatVideo = document.getElementById("floatingCamVideo");
-        if (floatBox && floatVideo && cameraStream) {
+        if (!ktActive && floatBox && floatVideo && cameraStream) {
           floatBox.style.display = "block";
           floatVideo.srcObject = cameraStream;
           floatVideo.play().catch(e => console.log(e));
+        } else if (floatBox) {
+          floatBox.style.display = "none";
         }
 
         startTimer();
-        startFaceMonitoring();
+        if (!ktActive) {
+          startFaceMonitoring();
+        }
 
       } catch (err) {
         console.error("Lỗi nạp bài học:", err);
         alert("Không thể tải file bài học từ GitHub: " + err.message);
         document.getElementById("startBtn").textContent = "BẮT ĐẦU LÀM BÀI";
-        document.getElementById("startBtn").disabled = false;
+        checkCanStart();
       }
     }
 
@@ -3021,6 +3385,9 @@
         if (imgFile.startsWith("http://") || imgFile.startsWith("https://") || imgFile.startsWith("data:")) {
           return imgFile;
         }
+        if (imgFile.startsWith("kt15p_")) {
+          return `${GV_RAW}/images/${imgFile}`;
+        }
         if (imgFile.startsWith("de_thi_") || imgFile.startsWith("hinh_")) {
           let g = "";
           const mImg = imgFile.match(/(?:toan|tin)(\d)/i);
@@ -3035,20 +3402,27 @@
         return `${q._imgBase || ''}${imgFile}`;
       }
 
-      // Replace [img:xxx.jpeg] tags
-      qText = qText.replace(/\[img:([^\]]+)\]/g, (m, imgFile) => {
+      function buildImgHtml(imgFile, extraBreak = false) {
         const pUrl = resolveImgUrl(imgFile);
+        const relUrl = `images/${imgFile}`;
+        const origName = Array.isArray(q._orig_img) ? q._orig_img[0] : q._orig_img;
+        const qbFallback = (imgFile.startsWith("kt15p_") && origName && q._imgBase) ? `${q._imgBase}${origName}` : "";
+        const br = extraBreak ? "<br>" : "";
+        if (imgFile.startsWith("kt15p_")) {
+          return `${br}<img src="${pUrl}" class="q-img" alt="Hình minh họa" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${relUrl}';}else if(this.dataset.fb==='1'&&'${qbFallback}'){this.dataset.fb='2';this.src='${qbFallback}';}else{this.style.display='none';}" onclick="zoomImage(this.src)">`;
+        }
         const fbUrl = `${GV_RAW}/images/${imgFile}`;
-        return `<img src="${pUrl}" class="q-img" alt="Hình minh họa" onerror="if(this.src!=='${fbUrl}'){this.src='${fbUrl}';}else{this.style.display='none';}" onclick="zoomImage(this.src)">`;
-      });
+        return `${br}<img src="${pUrl}" class="q-img" alt="Hình minh họa" onerror="if(this.src!=='${fbUrl}'){this.src='${fbUrl}';}else{this.style.display='none';}" onclick="zoomImage(this.src)">`;
+      }
+
+      // Replace [img:xxx.jpeg] tags
+      qText = qText.replace(/\[img:([^\]]+)\]/g, (m, imgFile) => buildImgHtml(imgFile, false));
 
       // Also append images from imgs array if not present in text
       if (q.imgs && q.imgs.length > 0) {
         q.imgs.forEach(imgFile => {
           if (!qText.includes(imgFile)) {
-            const pUrl = resolveImgUrl(imgFile);
-            const fbUrl = `${GV_RAW}/images/${imgFile}`;
-            qText += `<br><img src="${pUrl}" class="q-img" alt="Hình minh họa" onerror="if(this.src!=='${fbUrl}'){this.src='${fbUrl}';}else{this.style.display='none';}" onclick="zoomImage(this.src)">`;
+            qText += buildImgHtml(imgFile, true);
           }
         });
       }
@@ -3465,12 +3839,17 @@
        TIMER
        ========================================================================= */
     function startTimer() {
+      if (timer) clearInterval(timer);
       const display = document.getElementById("timerTxt");
-      timer = setInterval(() => {
-        timeLeft--;
+      const updateDisplay = () => {
         const m = Math.floor(timeLeft / 60);
         const s = timeLeft % 60;
-        display.textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+        if (display) display.textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+      };
+      updateDisplay();
+      timer = setInterval(() => {
+        timeLeft--;
+        updateDisplay();
 
         if (timeLeft <= 0) {
           clearInterval(timer);
@@ -3636,12 +4015,39 @@
         }
       }
 
+      // Cập nhật số lần làm bài kiểm tra 15 phút (tối đa 5 lần / bài)
+      const resAttemptEl = document.getElementById("resultAttemptLimitTxt");
+      if (studentInfo?.isKt15p && studentInfo?.kt15pFilename) {
+        const examKey = studentInfo.kt15pFilename.replace(/\.json$/i, "");
+        if (!isAdminMode) {
+          const stuKey = getCurrentStudentKey();
+          const usedCount = incrementKt15pAttemptCount(stuKey, examKey);
+          studentInfo.lastAttemptNum = usedCount;
+          if (resAttemptEl) {
+            resAttemptEl.style.display = "block";
+            if (usedCount >= MAX_KT15P_ATTEMPTS) {
+              resAttemptEl.textContent = `⛔ Em đã hoàn thành ${usedCount}/${MAX_KT15P_ATTEMPTS} lượt (đã hết lượt làm lại bài 15 phút này).`;
+              resAttemptEl.style.color = "#991b1b";
+            } else {
+              resAttemptEl.textContent = `⏱️ Lượt làm bài 15 phút: Đã làm ${usedCount}/${MAX_KT15P_ATTEMPTS} lần (Còn lại ${MAX_KT15P_ATTEMPTS - usedCount} lần).`;
+              resAttemptEl.style.color = "#1e40af";
+            }
+          }
+        } else if (resAttemptEl) {
+          resAttemptEl.style.display = "block";
+          resAttemptEl.textContent = "👑 Chế độ Admin: Không giới hạn số lần làm bài.";
+          resAttemptEl.style.color = "#7c3aed";
+        }
+      } else if (resAttemptEl) {
+        resAttemptEl.style.display = "none";
+      }
+
       // Show result overlay
       document.getElementById("resultScore").textContent = finalScore;
       document.getElementById("resultDetails").textContent = `Số câu đúng: ${correctCount}/${currentQuestions.length}`;
       document.getElementById("resultOverlay").style.display = "flex";
 
-      // Take snapshot & send to Google Sheet
+      // Take snapshot (nếu không phải bài 15p) & send to Google Sheet
       await captureAndSendResult(finalScore, correctCount);
     }
 
@@ -3662,18 +4068,41 @@
       const retryBtn = document.getElementById("retrySubmitBtn");
 
       function enableButtons() {
-        [reviewBtn, retryQuizBtn, homeBtn].forEach(b => {
+        [reviewBtn, homeBtn].forEach(b => {
           if (b) {
             b.disabled = false;
             b.style.opacity = "1";
             b.style.cursor = "pointer";
           }
         });
+        if (retryQuizBtn) {
+          if (studentInfo?.isKt15p && !isAdminMode) {
+            const used = getCurrentStudentKt15pAttempts();
+            if (used >= MAX_KT15P_ATTEMPTS) {
+              retryQuizBtn.disabled = true;
+              retryQuizBtn.style.opacity = "0.5";
+              retryQuizBtn.style.cursor = "not-allowed";
+              retryQuizBtn.textContent = `⛔ ĐÃ HẾT ${MAX_KT15P_ATTEMPTS}/${MAX_KT15P_ATTEMPTS} LƯỢT LÀM BÀI`;
+            } else {
+              retryQuizBtn.disabled = false;
+              retryQuizBtn.style.opacity = "1";
+              retryQuizBtn.style.cursor = "pointer";
+              retryQuizBtn.textContent = `🔄 LÀM LẠI ĐỀ NÀY (Còn ${MAX_KT15P_ATTEMPTS - used}/${MAX_KT15P_ATTEMPTS} lượt)`;
+            }
+          } else {
+            retryQuizBtn.disabled = false;
+            retryQuizBtn.style.opacity = "1";
+            retryQuizBtn.style.cursor = "pointer";
+            retryQuizBtn.textContent = "🔄 LÀM LẠI ĐỀ NÀY";
+          }
+        }
         if (reviewBtn) reviewBtn.textContent = "🔍 XEM LẠI BÀI LÀM";
       }
 
       try {
-        statusTxt.textContent = "⏳ Đang đồng bộ điểm và ảnh xác thực về máy chủ...";
+        statusTxt.textContent = studentInfo?.isKt15p
+          ? "⏳ Đang đồng bộ điểm bài kiểm tra 15 phút về máy chủ..."
+          : "⏳ Đang đồng bộ điểm và ảnh xác thực về máy chủ...";
         statusTxt.style.color = "var(--primary)";
 
         const resp = await fetch(PATH_SHEET, { method: "POST", body: fd });
@@ -3725,33 +4154,36 @@
       const canvas = document.getElementById("snapshotCanvas");
 
       if (!video || !cameraStream) {
-        if (!isAdminMode) {
+        if (!isAdminMode && !studentInfo?.isKt15p) {
           statusTxt.textContent = "Không có camera để chụp ảnh báo cáo.";
           return;
         }
       }
 
       try {
-        canvas.width = (video && video.videoWidth) ? video.videoWidth : 640;
-        canvas.height = (video && video.videoHeight) ? video.videoHeight : 480;
-        const ctx = canvas.getContext("2d");
-        if (video && cameraStream && video.videoWidth > 0) {
-          ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
-        } else {
-          ctx.fillStyle = "#1e293b";
-          ctx.fillRect(0, 0, canvas.width, canvas.height);
+        let imgData = "";
+        if (!studentInfo?.isKt15p) {
+          canvas.width = (video && video.videoWidth) ? video.videoWidth : 640;
+          canvas.height = (video && video.videoHeight) ? video.videoHeight : 480;
+          const ctx = canvas.getContext("2d");
+          if (video && cameraStream && video.videoWidth > 0) {
+            ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+          } else {
+            ctx.fillStyle = "#1e293b";
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+          }
+
+          // Watermark on photo
+          ctx.fillStyle = "rgba(0,0,0,0.6)";
+          ctx.fillRect(10, 10, canvas.width - 20, 100);
+          ctx.fillStyle = "#ffffff";
+          ctx.font = "20px Arial";
+          ctx.fillText(`Học sinh: ${studentInfo.hoten} - Lớp: ${studentInfo.lop}`, 20, 40);
+          ctx.fillText(`Môn: ${studentInfo.mon} - Điểm: ${score}`, 20, 70);
+          ctx.fillText(`Thời gian: ${new Date().toLocaleString()}`, 20, 95);
+
+          imgData = canvas.toDataURL("image/jpeg", 0.75);
         }
-
-        // Watermark on photo
-        ctx.fillStyle = "rgba(0,0,0,0.6)";
-        ctx.fillRect(10, 10, canvas.width - 20, 100);
-        ctx.fillStyle = "#ffffff";
-        ctx.font = "20px Arial";
-        ctx.fillText(`Học sinh: ${studentInfo.hoten} - Lớp: ${studentInfo.lop}`, 20, 40);
-        ctx.fillText(`Môn: ${studentInfo.mon} - Điểm: ${score}`, 20, 70);
-        ctx.fillText(`Thời gian: ${new Date().toLocaleString()}`, 20, 95);
-
-        const imgData = canvas.toDataURL("image/jpeg", 0.75);
 
         // Generate / retrieve device fingerprint (chống làm hộ)
         function getDeviceID() {
@@ -3796,6 +4228,9 @@
         const timeFormatted = `${new Date().toLocaleString()} (Làm trong: ${m}p ${s}s)`;
 
         // Send to Google Sheet (Chuẩn 9 cột đồng bộ với 5 sheet mới)
+        const reportLessonTitle = (studentInfo?.isKt15p && studentInfo?.lastAttemptNum)
+          ? `${studentInfo.lessonTitle} (Lần ${studentInfo.lastAttemptNum}/${MAX_KT15P_ATTEMPTS})`
+          : studentInfo.lessonTitle;
         const fd = new FormData();
         fd.append("mode", studentInfo.mode || "LESSON");
         fd.append("decuongType", studentInfo.decuongType || "");
@@ -3803,7 +4238,7 @@
         fd.append("class", studentInfo.lop);
         fd.append("name", studentInfo.hoten);
         fd.append("mon", studentInfo.mon);
-        fd.append("lessonTitle", studentInfo.lessonTitle);
+        fd.append("lessonTitle", reportLessonTitle);
         fd.append("score", score);
         fd.append("correct", `${correctCount}/${currentQuestions.length}`);
         fd.append("device", deviceID);
@@ -3835,7 +4270,8 @@
 
     function goHome() {
       if (timer) clearInterval(timer);
-      timeLeft = 45 * 60;
+      const ktActive = isKt15pActive();
+      timeLeft = ktActive ? (15 * 60) : (45 * 60);
 
       document.getElementById("resultOverlay").style.display = "none";
       const revBanner = document.getElementById("reviewBanner");
@@ -3865,17 +4301,13 @@
       isSubmitted = false;
       userAnswers = {};
       currentQuestions = [];
-      document.getElementById("timerTxt").textContent = "45:00";
+      document.getElementById("timerTxt").textContent = ktActive ? "15:00" : "45:00";
       document.getElementById("topLessonTitle").textContent = "Đề Cương Ôn Tập";
 
       document.getElementById("startScreen").style.display = "block";
-      const startBtn = document.getElementById("startBtn");
-      if (startBtn) {
-        startBtn.textContent = "BẮT ĐẦU LÀM BÀI";
-        startBtn.disabled = false;
-      }
-
+      updateKt15pUiState();
       updateMasteryDashboard();
+      checkCanStart();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
@@ -3884,8 +4316,16 @@
         goHome();
         return;
       }
+      if (studentInfo?.isKt15p && !isAdminMode) {
+        const used = getCurrentStudentKt15pAttempts();
+        if (used >= MAX_KT15P_ATTEMPTS) {
+          alert(`⛔ Em đã làm đủ tối đa ${MAX_KT15P_ATTEMPTS}/${MAX_KT15P_ATTEMPTS} lần cho bài kiểm tra 15 phút này!`);
+          goHome();
+          return;
+        }
+      }
       if (timer) clearInterval(timer);
-      timeLeft = 45 * 60;
+      timeLeft = studentInfo?.isKt15p ? (15 * 60) : (45 * 60);
       isSubmitted = false;
       userAnswers = {};
 

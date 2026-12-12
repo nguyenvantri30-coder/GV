@@ -1,0 +1,400 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm Tỉ số của hai đoạn thẳng",
+    "_ppct": "046",
+    "questiontext": "Tỉ số của hai đoạn thẳng \\(AB\\) và \\(CD\\) được định nghĩa là gì?",
+    "generalfeedback": "Theo định nghĩa trong SGK, tỉ số của hai đoạn thẳng là tỉ số độ dài của chúng theo cùng một đơn vị đo.",
+    "answers": [
+      {
+        "text": "Tỉ số độ dài của chúng theo cùng một đơn vị đo",
+        "fraction": 100
+      },
+      {
+        "text": "Tích độ dài của hai đoạn thẳng đó",
+        "fraction": 0
+      },
+      {
+        "text": "Hiệu độ dài của hai đoạn thẳng đó",
+        "fraction": 0
+      },
+      {
+        "text": "Tỉ số độ dài của chúng theo hai đơn vị đo khác nhau",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN8_080",
+    "_ppct": "046",
+    "questiontext": "Cho tam giác \\(ABC\\) có \\(B'C' // BC\\) (với \\(B' \\in AB, C' \\in AC\\)) [img:kt15p_Toan8_15p_3_046__page_2_Figure_5.jpeg]. Khẳng định nào sau đây là ĐÚNG theo định lí Thalès?",
+    "generalfeedback": "Theo định lí Thalès, nếu một đường thẳng song song với một cạnh của tam giác và cắt hai cạnh còn lại thì nó định ra trên hai cạnh đó những đoạn thẳng tương ứng tỉ lệ: \\(\\frac{AB'}{AB} = \\frac{AC'}{AC}\\).",
+    "answers": [
+      {
+        "text": "\\(\\frac{AB'}{AB} = \\frac{AC'}{AC}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(\\frac{AB'}{AB} = \\frac{C'C}{AC}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\frac{AB'}{B'B} = \\frac{AC'}{AC}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\frac{B'B}{AB} = \\frac{AC'}{C'C}\\)",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_2_Figure_5.jpeg",
+    "imgs": [
+      "kt15p_Toan8_15p_3_046__page_2_Figure_5.jpeg"
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "Định lí Thalès đảo trong tam giác",
+    "_ppct": "048",
+    "questiontext": "Cho tam giác \\(ABC\\) và đường thẳng \\(d\\) cắt hai cạnh \\(AB, AC\\) lần lượt tại \\(M, N\\). Nếu \\(\\frac{AM}{MB} = \\frac{AN}{NC}\\) thì \\(MN // BC\\). Khẳng định trên đúng hay sai?",
+    "generalfeedback": "Đúng. Đây chính là phát biểu của định lí Thalès đảo trong tam giác.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100
+      },
+      {
+        "text": "Sai",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN8_082",
+    "_ppct": "049",
+    "questiontext": "Đường trung bình của tam giác là đoạn thẳng nối:",
+    "generalfeedback": "Định nghĩa: Đường trung bình của tam giác là đoạn thẳng nối trung điểm hai cạnh của tam giác.",
+    "answers": [
+      {
+        "text": "trung điểm hai cạnh của tam giác",
+        "fraction": 100
+      },
+      {
+        "text": "một đỉnh với trung điểm của cạnh đối diện",
+        "fraction": 0
+      },
+      {
+        "text": "một đỉnh và vuông góc với cạnh đối diện",
+        "fraction": 0
+      },
+      {
+        "text": "trung điểm của một cạnh và song song với cạnh thứ hai",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Định lí Tính chất đường phân giác trong và ngoài của tam giác (chia cạnh đối diện thành hai đoạn thẳng tỉ lệ với hai cạnh kề)",
+    "_ppct": "050",
+    "questiontext": "Cho  \\(\\triangle ABC\\)  có  \\(AD\\)  là đường phân giác trong của góc  \\(A\\)  (với  \\(D \\in BC\\) ). Đẳng thức nào sau đây đúng theo tính chất đường phân giác của tam giác?",
+    "generalfeedback": "Theo định lí tính chất đường phân giác của tam giác, đường phân giác của một góc chia cạnh đối diện thành hai đoạn thẳng tỉ lệ với hai cạnh kề hai đoạn ấy. Do đó  \\(\\frac{DB}{DC} = \\frac{AB}{AC}\\) .",
+    "answers": [
+      {
+        "text": " \\(\\frac{DB}{DC} = \\frac{AB}{AC}\\) ",
+        "fraction": 100
+      },
+      {
+        "text": " \\(\\frac{DB}{DC} = \\frac{AC}{AB}\\) ",
+        "fraction": 0
+      },
+      {
+        "text": " \\(\\frac{DB}{AB} = \\frac{DC}{AC}\\) ",
+        "fraction": 0
+      },
+      {
+        "text": " \\(\\frac{DB}{DC} = \\frac{BC}{AB}\\) ",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm Thu thập dữ liệu",
+    "_ppct": "054",
+    "questiontext": "Phương pháp thu thập dữ liệu nào sau đây là phương pháp thu thập dữ liệu trực tiếp?",
+    "generalfeedback": "Thu thập dữ liệu trực tiếp là việc thu thập dữ liệu thông qua quan sát, làm thí nghiệm, lập bảng hỏi, phỏng vấn,... Các phương pháp lấy từ nguồn có sẵn (sách, báo, Internet) là thu thập gián tiếp.",
+    "answers": [
+      {
+        "text": "Lập bảng hỏi và phỏng vấn trực tiếp người tham gia.",
+        "fraction": 100
+      },
+      {
+        "text": "Thu thập dữ liệu từ các bài báo khoa học đã xuất bản.",
+        "fraction": 0
+      },
+      {
+        "text": "Truy cập website của Cục Thống kê để lấy số liệu.",
+        "fraction": 0
+      },
+      {
+        "text": "Trích xuất dữ liệu từ niên giám thống kê năm trước.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Đọc và giải thích dữ liệu từ bảng và biểu đồ",
+    "_ppct": "055",
+    "questiontext": "Cho biểu đồ Hình 5.1 biểu diễn số vé bán được của một trận bóng đá:\n[img:kt15p_Toan8_15p_3_055__page_0_Figure_18.jpeg]\nSố lượng vé bán được của loại vé 150 000 đồng là bao nhiêu nghìn vé?",
+    "generalfeedback": "Đọc biểu đồ Hình 5.1, cột biểu diễn loại vé 150 000 đồng đạt mức 20 nghìn vé.",
+    "answers": [
+      {
+        "text": "20",
+        "fraction": 100
+      },
+      {
+        "text": "10",
+        "fraction": 0
+      },
+      {
+        "text": "5",
+        "fraction": 0
+      },
+      {
+        "text": "15",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_0_Figure_18.jpeg",
+    "imgs": [
+      "kt15p_Toan8_15p_3_055__page_0_Figure_18.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Lựa chọn biểu đồ phù hợp (biểu đồ cột kép để so sánh hai tập dữ liệu",
+    "_ppct": "056",
+    "questiontext": "Khi muốn so sánh hai tập dữ liệu với nhau, dạng biểu đồ nào sau đây thường được ưu tiên lựa chọn?",
+    "generalfeedback": "Theo SGK, khi muốn so sánh hai tập dữ liệu với nhau ta dùng biểu đồ cột kép.",
+    "answers": [
+      {
+        "text": "Biểu đồ cột kép",
+        "fraction": 100
+      },
+      {
+        "text": "Biểu đồ hình quạt tròn",
+        "fraction": 0
+      },
+      {
+        "text": "Biểu đồ tranh",
+        "fraction": 0
+      },
+      {
+        "text": "Biểu đồ đoạn thẳng đơn",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Nhận biết hai đoạn thẳng tỉ lệ với hai đoạn thẳng khác",
+    "_ppct": "046",
+    "questiontext": "Cho các đoạn thẳng \\(AB = 2\\text{ cm}\\), \\(CD = 3\\text{ cm}\\), \\(A'B' = 4\\text{ cm}\\), \\(C'D' = 6\\text{ cm}\\). Khẳng định nào sau đây là ĐÚNG?",
+    "generalfeedback": "Ta có \\(\\frac{AB}{CD} = \\frac{2}{3}\\) và \\(\\frac{A'B'}{C'D'} = \\frac{4}{6} = \\frac{2}{3}\\). Do đó \\(\\frac{AB}{CD} = \\frac{A'B'}{C'D'}\\), nên \\(AB\\) và \\(CD\\) tỉ lệ với \\(A'B'\\) và \\(C'D'\\).",
+    "answers": [
+      {
+        "text": "Hai đoạn thẳng \\(AB\\) và \\(CD\\) tỉ lệ với hai đoạn thẳng \\(A'B'\\) và \\(C'D'\\) vì \\(\\frac{AB}{CD} = \\frac{A'B'}{C'D'} = \\frac{2}{3}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "Hai đoạn thẳng \\(AB\\) và \\(CD\\) không tỉ lệ với \\(A'B'\\) và \\(C'D'\\) vì \\(2 + 3 \\neq 4 + 6\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Hai đoạn thẳng \\(AB\\) và \\(CD\\) tỉ lệ với \\(A'B'\\) và \\(C'D'\\) vì \\(AB \\cdot CD = A'B' \\cdot C'D'\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Hai đoạn thẳng \\(AB\\) và \\(A'B'\\) không tỉ lệ với \\(CD\\) và \\(C'D'\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN8_081",
+    "_ppct": "048",
+    "questiontext": "Cho tam giác \\(ABC\\). Nếu một đường thẳng cắt hai cạnh \\(AB, AC\\) của tam giác và định ra trên hai cạnh này những đoạn thẳng tương ứng tỉ lệ thì đường thẳng đó có vị trí tương đối như thế nào với cạnh \\(BC\\)?",
+    "generalfeedback": "Theo định lí Thalès đảo: Nếu một đường thẳng cắt hai cạnh của một tam giác và định ra trên hai cạnh này những đoạn thẳng tương ứng tỉ lệ thì đường thẳng đó song song với cạnh còn lại của tam giác.",
+    "answers": [
+      {
+        "text": "Song song với cạnh \\(BC\\)",
+        "fraction": 100
+      },
+      {
+        "text": "Vuông góc với cạnh \\(BC\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Cắt cạnh \\(BC\\) tại trung điểm",
+        "fraction": 0
+      },
+      {
+        "text": "Trùng với cạnh \\(BC\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Chứng minh hai đường thẳng song song",
+    "_ppct": "049",
+    "questiontext": "Cho \\(\\Delta ABC\\). Gọi \\(M\\), \\(N\\) lần lượt là trung điểm của \\(AB\\) và \\(AC\\). Khẳng định nào sau đây giải thích đúng nhất vì sao \\(MN // BC\\)?",
+    "generalfeedback": "Vì \\(M\\) là trung điểm \\(AB\\) và \\(N\\) là trung điểm \\(AC\\) nên \\(MN\\) là đường trung bình của \\(\\Delta ABC\\). Theo tính chất đường trung bình, \\(MN // BC\\).",
+    "answers": [
+      {
+        "text": "Vì \\(MN\\) là đường trung bình của \\(\\Delta ABC\\) nên \\(MN // BC\\)",
+        "fraction": 100
+      },
+      {
+        "text": "Vì \\(MN \\perp AB\\) nên \\(MN // BC\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Vì \\(MN = BC\\) nên \\(MN // BC\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Vì \\(AM = AN\\) nên \\(MN // BC\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Hệ thống hóa toàn bộ kiến thức Chương IV về Định lí Thalès và ứng dụng",
+    "_ppct": "053",
+    "questiontext": "Cho tam giác \\(ABC\\) có chu vi là \\(32\\text{ cm}\\). Gọi \\(M\\), \\(N\\), \\(P\\) lần lượt là trung điểm của các cạnh \\(AB\\), \\(AC\\), \\(BC\\). Chu vi của tam giác \\(MNP\\) bằng:",
+    "generalfeedback": "Các đoạn thẳng \\(MN\\), \\(NP\\), \\(PM\\) lần lượt là các đường trung bình của tam giác \\(ABC\\), do đó \\(MN = \\frac{1}{2}BC\\), \\(NP = \\frac{1}{2}AB\\), \\(PM = \\frac{1}{2}AC\\). Chu vi tam giác \\(MNP\\) bằng \\(MN + NP + PM = \\frac{1}{2}(BC + AB + AC) = \\frac{1}{2} \\times 32 = 16\\text{ cm}\\).",
+    "answers": [
+      {
+        "text": "\\(16\\text{ cm}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(8\\text{ cm}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(64\\text{ cm}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(30\\text{ cm}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN8_097",
+    "_ppct": "054",
+    "questiontext": "Bạn Nam muốn thu thập dữ liệu về số xã/phường của các tỉnh/thành phố thuộc đồng bằng Bắc Bộ bằng cách truy cập vào website của Cục Thống kê. Nam đã sử dụng phương pháp thu thập dữ liệu nào?",
+    "generalfeedback": "Thu thập dữ liệu từ website của Cục Thống kê là việc lấy dữ liệu từ nguồn có sẵn trên mạng Internet, do đó đây là phương pháp thu thập dữ liệu gián tiếp.",
+    "answers": [
+      {
+        "text": "Thu thập dữ liệu gián tiếp.",
+        "fraction": 100
+      },
+      {
+        "text": "Thu thập dữ liệu trực tiếp.",
+        "fraction": 0
+      },
+      {
+        "text": "Thực nghiệm và đo đạc.",
+        "fraction": 0
+      },
+      {
+        "text": "Phỏng vấn và lập bảng hỏi.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN8_105",
+    "_ppct": "056",
+    "questiontext": "[img:kt15p_Toan8_15p_3_056__page_3_Figure_13.jpeg] Quan sát biểu đồ Hình 5.5 biểu diễn tỉ lệ người trẻ tuổi theo số cuốn sách đã đọc trong tháng trước. Tỉ lệ người đọc từ 1 đến 2 cuốn sách chiếm bao nhiêu phần trăm?",
+    "generalfeedback": "Dựa vào biểu đồ hình quạt tròn Hình 5.5, quạt tròn biểu diễn nhóm đọc '1-2 cuốn' có tỉ lệ là 50%.",
+    "answers": [
+      {
+        "text": "50%",
+        "fraction": 100
+      },
+      {
+        "text": "35%",
+        "fraction": 0
+      },
+      {
+        "text": "15%",
+        "fraction": 0
+      },
+      {
+        "text": "20%",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_3_Figure_13.jpeg",
+    "imgs": [
+      "kt15p_Toan8_15p_3_056__page_3_Figure_13.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "Sử dụng tính chất đường phân giác để tính độ dài đoạn thẳng",
+    "_ppct": "050",
+    "questiontext": "Xem Hình 4.22 [img:kt15p_Toan8_15p_3_050__page_1_Figure_18.jpeg]. Trong  \\(\\triangle MNP\\) ,  \\(MI\\)  là đường phân giác của góc  \\(M\\) . Cho  \\(IN = 15\\) ,  \\(MN = 24\\) ,  \\(MP = 32\\) . Độ dài  \\(x = IP\\)  là bao nhiêu?",
+    "generalfeedback": "Áp dụng tính chất đường phân giác trong  \\(\\triangle MNP\\)  với phân giác  \\(MI\\) :  \\(\\frac{IP}{IN} = \\frac{MP}{MN} \\Rightarrow \\frac{x}{15} = \\frac{32}{24} = \\frac{4}{3} \\Rightarrow x = \\frac{15 \\cdot 4}{3} = 20\\) .",
+    "answers": [
+      {
+        "text": "20",
+        "fraction": 100
+      },
+      {
+        "text": "18",
+        "fraction": 0
+      },
+      {
+        "text": "16",
+        "fraction": 0
+      },
+      {
+        "text": "22.5",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_1_Figure_18.jpeg",
+    "imgs": [
+      "kt15p_Toan8_15p_3_050__page_1_Figure_18.jpeg"
+    ]
+  }
+]

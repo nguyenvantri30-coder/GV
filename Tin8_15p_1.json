@@ -1,0 +1,364 @@
+[
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "Cấu tạo và nguyên lý bánh răng của máy tính cơ học",
+    "_ppct": "001",
+    "questiontext": "Chiếc máy tính cơ học Pascaline do Blaise Pascal sáng chế sử dụng các bánh răng để thực hiện phép tính cộng và trừ.",
+    "generalfeedback": "Máy tính Pascaline là chiếc máy tính cơ học hoạt động bằng hệ thống bánh răng, hỗ trợ thực hiện các phép tính cộng và trừ.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100
+      },
+      {
+        "text": "Sai",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TH8_001",
+    "_ppct": "002",
+    "questiontext": "Theo sơ đồ cấu trúc máy tính dựa trên kiến trúc Von Neumann [img:kt15p_Tin8_15p_1_002__page_2_Picture_1.jpeg], máy tính điện tử gồm có các bộ phận cốt lõi nào?",
+    "generalfeedback": "Kiến trúc Von Neumann gồm: bộ xử lý, bộ nhớ, các cổng kết nối với thiết bị vào - ra và đường truyền giữa các bộ phận.",
+    "answers": [
+      {
+        "text": "Bộ xử lý, bộ nhớ, các cổng kết nối với thiết bị vào - ra và đường truyền",
+        "fraction": 100
+      },
+      {
+        "text": "Bộ xử lý, đĩa cứng, bàn phím, màn hình và nguồn điện",
+        "fraction": 0
+      },
+      {
+        "text": "Bộ nhớ trống từ, rơ le điện cơ và máy đọc thẻ đục lỗ",
+        "fraction": 0
+      },
+      {
+        "text": "Bộ vi xử lý, mạch tích hợp cỡ siêu lớn và kết nối Internet",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_2_Picture_1.jpeg",
+    "imgs": [
+      "kt15p_Tin8_15p_1_002__page_2_Picture_1.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Đặc điểm 5 thế hệ máy tính điện tử",
+    "_ppct": "002",
+    "questiontext": "Chiếc máy tính ENIAC [img:kt15p_Tin8_15p_1_002__page_2_Picture_13.jpeg] thuộc thế hệ máy tính thứ nhất (1945 - 1955). Đặc điểm chính về thành phần điện tử và bộ nhớ chính của thế hệ này là gì?",
+    "generalfeedback": "Máy tính thế hệ thứ nhất dùng đèn điện tử chân không làm thành phần điện tử chính và trống từ làm bộ nhớ chính.",
+    "answers": [
+      {
+        "text": "Thành phần điện tử chính là đèn điện tử chân không, bộ nhớ chính là trống từ",
+        "fraction": 100
+      },
+      {
+        "text": "Thành phần điện tử chính là bóng bán dẫn, bộ nhớ chính là lõi từ",
+        "fraction": 0
+      },
+      {
+        "text": "Thành phần điện tử chính là mạch tích hợp (IC), bộ nhớ chính là đĩa từ",
+        "fraction": 0
+      },
+      {
+        "text": "Thành phần điện tử chính là bộ vi xử lý, bộ nhớ chính là RAM, ROM",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_2_Picture_13.jpeg",
+    "imgs": [
+      "kt15p_Tin8_15p_1_002__page_2_Picture_13.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm môi trường số và thông tin số",
+    "_ppct": "003",
+    "questiontext": "Thông tin được mã hoá thành dãy bit và được truyền qua các thiết bị máy tính, điện thoại thông minh để trao đổi trong môi trường kĩ thuật số được gọi là gì?",
+    "generalfeedback": "Thông tin được mã hoá thành dãy bit, được chuyển vào máy tính, điện thoại thông minh, máy tính bảng,... để có thể lan truyền, trao đổi trong môi trường kĩ thuật số được gọi ngắn gọn là thông tin số.",
+    "answers": [
+      {
+        "text": "Thông tin số",
+        "fraction": 100
+      },
+      {
+        "text": "Thông tin in",
+        "fraction": 0
+      },
+      {
+        "text": "Thông tin truyền miệng",
+        "fraction": 0
+      },
+      {
+        "text": "Thông tin giấy",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TH8_003",
+    "_ppct": "003",
+    "questiontext": "Thông tin số tồn tại ở nhiều dạng khác nhau như văn bản, hình ảnh, âm thanh, video, tạo nên tính đa dạng của thông tin trong môi trường số.",
+    "generalfeedback": "Thông tin số có đặc điểm đa dạng, thể hiện ở nhiều dạng dữ liệu khác nhau như văn bản, hình ảnh, âm thanh, video.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100
+      },
+      {
+        "text": "Sai",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Từ khóa tìm kiếm và cú pháp tìm kiếm chính xác",
+    "_ppct": "004",
+    "questiontext": "Để tìm kiếm chính xác một cụm từ trên máy tìm kiếm (ví dụ: cụm từ \"năng lượng tái tạo\"), em cần đặt cụm từ đó trong ký hiệu nào sau đây?",
+    "generalfeedback": "Theo SGK Tin học 8, đặt từ khóa trong dấu ngoặc kép \"...\" giúp máy tìm kiếm trả về các trang chứa chính xác cụm từ đó.",
+    "answers": [
+      {
+        "text": "Dấu ngoặc kép \"\"",
+        "fraction": 100
+      },
+      {
+        "text": "Dấu ngoặc đơn ()",
+        "fraction": 0
+      },
+      {
+        "text": "Dấu ngoặc vuông []",
+        "fraction": 0
+      },
+      {
+        "text": "Dấu ngoặc nhọn {}",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "Tiêu chuẩn đánh giá kết quả tìm kiếm trên máy tìm kiếm",
+    "_ppct": "004",
+    "questiontext": "Trang thông tin có tên miền mở rộng là .gov.vn là trang web chính thức của cơ quan chính phủ Việt Nam.",
+    "generalfeedback": "Đúng. Tên miền .gov.vn đại diện cho các cơ quan chính phủ, có độ tin cậy cao hơn so với các diễn đàn hay trang cá nhân.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100
+      },
+      {
+        "text": "Sai",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TH8_019",
+    "_ppct": "006",
+    "questiontext": "Biển báo trong hình dưới đây [img:kt15p_Tin8_15p_1_006__page_1_Picture_0.jpeg] nhắc nhở người dùng công nghệ kĩ thuật số tránh hành vi vi phạm pháp luật nào?",
+    "generalfeedback": "Hình 4.1 là biển cấm quay phim, chụp ảnh ở nơi không cho phép.",
+    "answers": [
+      {
+        "text": "Quay phim, chụp ảnh ở nơi không cho phép.",
+        "fraction": 100
+      },
+      {
+        "text": "Ghi âm trái phép cuộc nói chuyện của người khác.",
+        "fraction": 0
+      },
+      {
+        "text": "Sử dụng phần mềm bẻ khóa trên máy tính.",
+        "fraction": 0
+      },
+      {
+        "text": "Đăng tải thông tin cá nhân của người khác lên mạng.",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_1_Picture_0.jpeg",
+    "imgs": [
+      "kt15p_Tin8_15p_1_006__page_1_Picture_0.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Trình bày lịch sử ra đời các công cụ tính toán cơ học",
+    "_ppct": "001",
+    "questiontext": "Nhà toán học Gottfried Leibniz người Đức đã có đóng góp gì cho sự phát triển của máy tính cơ học sau thời Blaise Pascal?",
+    "generalfeedback": "Gottfried Leibniz đã cải tiến máy tính của Pascal và thêm phép tính nhân, chia vào để máy thực hiện được cả 4 phép tính số học.",
+    "answers": [
+      {
+        "text": "Cải tiến máy tính của Pascal để thực hiện được cả bốn phép tính cộng, trừ, nhân, chia",
+        "fraction": 100
+      },
+      {
+        "text": "Sáng chế ra bàn tính hạt đầu tiên trên thế giới",
+        "fraction": 0
+      },
+      {
+        "text": "Chế tạo ra máy tính điện tử đầu tiên chạy bằng bóng bán dẫn",
+        "fraction": 0
+      },
+      {
+        "text": "Sáng chế ra hệ thống ghi số thập phân dựa trên 10 ngón tay",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "Linh kiện điện tử cốt lõi qua các thế hệ máy tính",
+    "_ppct": "002",
+    "questiontext": "Mạch tích hợp cỡ siêu lớn (ULSI) được phát triển từ những năm 1980 cho phép tích hợp hàng chục triệu linh kiện bán dẫn vào một mạch, là linh kiện cốt lõi của máy tính thế hệ thứ năm.",
+    "generalfeedback": "Đúng. Máy tính thế hệ thứ năm (1990 - ngày nay) sử dụng thành phần điện tử chính là mạch tích hợp cỡ siêu lớn (ULSI).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100
+      },
+      {
+        "text": "Sai",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TH8_005",
+    "_ppct": "003",
+    "questiontext": "Khả năng lưu trữ thông tin số với dung lượng khổng lồ mang lại lợi ích cơ bản nào sau đây?",
+    "generalfeedback": "Lưu trữ dung lượng khổng lồ giúp tích lũy kho tri thức lớn, cho phép truy cập và khai thác dữ liệu từ xa thuận tiện.",
+    "answers": [
+      {
+        "text": "Giúp quản lý, tích lũy lượng dữ liệu lớn và truy cập từ xa thuận tiện",
+        "fraction": 100
+      },
+      {
+        "text": "Đảm bảo mọi thông tin được lưu trữ đều hoàn toàn chính xác 100%",
+        "fraction": 0
+      },
+      {
+        "text": "Tự động xóa bỏ các thông tin cũ sau một khoảng thời gian cố định",
+        "fraction": 0
+      },
+      {
+        "text": "Giúp người dùng không cần đăng ký quyền truy cập khi sử dụng dữ liệu",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Đánh giá và lựa chọn kết quả tìm kiếm phù hợp với mục tiêu bài tập",
+    "_ppct": "004",
+    "questiontext": "Khi cần tìm thông tin về \"Quy hoạch cơ cấu nguồn điện\" ở Việt Nam, nguồn thông tin nào sau đây có độ tin cậy cao nhất?",
+    "generalfeedback": "Thông tin quy hoạch nguồn điện từ trang web của cơ quan chính phủ (Bộ Công Thương) đáng tin cậy hơn thông tin trên các diễn đàn hay doanh nghiệp.",
+    "answers": [
+      {
+        "text": "Trang web của Bộ Công Thương (erea.gov.vn)",
+        "fraction": 100
+      },
+      {
+        "text": "Diễn đàn thảo luận Cơ điện lạnh",
+        "fraction": 0
+      },
+      {
+        "text": "Trang tin cá nhân trên mạng xã hội",
+        "fraction": 0
+      },
+      {
+        "text": "Blog cá nhân chia sẻ mẹo tiết kiệm điện",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "Quy định trích dẫn nguồn thông tin thu thập",
+    "_ppct": "005",
+    "questiontext": "Trong bài trình chiếu, việc tạo trang 'Tài liệu tham khảo' ghi rõ tên tổ chức và địa chỉ liên kết (URL) của nguồn tin thu thập là tuân thủ quy định trích dẫn nguồn thông tin.",
+    "generalfeedback": "Hình 3.4 mô tả trang 'Tài liệu tham khảo' liệt kê nguồn tin và URL liên kết, thể hiện việc trích dẫn nguồn thông tin đúng quy định.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100
+      },
+      {
+        "text": "Sai",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TH8_022",
+    "_ppct": "006",
+    "questiontext": "Vì sao hành vi tự ý tải về máy tính các tệp bài hát, video có bản quyền từ Internet để sử dụng khi chưa được phép lại vi phạm pháp luật?",
+    "generalfeedback": "Tải và sử dụng sản phẩm số có bản quyền khi chưa được tác giả/chủ sở hữu cho phép là xâm phạm quyền sở hữu trí tuệ.",
+    "answers": [
+      {
+        "text": "Vì hành vi này xâm phạm bản quyền và quyền sở hữu trí tuệ của tác giả.",
+        "fraction": 100
+      },
+      {
+        "text": "Vì tệp nhạc và video tải về sẽ làm suy giảm tốc độ mạng Internet.",
+        "fraction": 0
+      },
+      {
+        "text": "Vì máy tính cá nhân không được phép lưu trữ các tệp giải trí.",
+        "fraction": 0
+      },
+      {
+        "text": "Vì các bài hát có bản quyền luôn chứa virus gây hỏng thiết bị.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "YCCD_TH8_010",
+    "_ppct": "003",
+    "questiontext": "Bạn Nam thấy một quảng cáo trên mạng xã hội cam kết \"uống thuốc sẽ thông minh ngay trong 3 ngày\". Nam không vội mua mà kiểm tra thông tin trên trang web của Bộ Y tế và thấy bài cảnh báo lừa đảo. Ví dụ của Nam minh hoạ cho điều gì?",
+    "generalfeedback": "Ví dụ minh họa việc kiểm chứng nguồn tin uy tín giúp tránh tin vào quảng cáo quá mức, đưa ra quyết định đúng đắn và không tiêu tiền lãng phí.",
+    "answers": [
+      {
+        "text": "Tầm quan trọng của việc kiểm chứng và khai thác nguồn thông tin đáng tin cậy",
+        "fraction": 100
+      },
+      {
+        "text": "Việc mua hàng qua mạng xã hội luôn luôn an toàn hơn mua trực tiếp",
+        "fraction": 0
+      },
+      {
+        "text": "Tất cả các bài viết trên mạng xã hội đều do Bộ Y tế kiểm duyệt",
+        "fraction": 0
+      },
+      {
+        "text": "Tốc độ truyền tải thông tin của các diễn đàn mạng xã hội",
+        "fraction": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,384 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TH8_033",
+    "_ppct": "008",
+    "questiontext": "Trong phần mềm soạn thảo văn bản, sau khi chọn các hàng và cột của bảng dữ liệu, em sử dụng lệnh nào trong nhóm Clipboard của thẻ Home để sao chép bảng sang trang tính?",
+    "generalfeedback": "Để sao chép dữ liệu, em dùng lệnh Copy trong nhóm lệnh Clipboard của thẻ Home hoặc dùng tổ hợp phím Ctrl + C.",
+    "answers": [
+      {
+        "text": "Copy",
+        "fraction": 100
+      },
+      {
+        "text": "Paste",
+        "fraction": 0
+      },
+      {
+        "text": "Cut",
+        "fraction": 0
+      },
+      {
+        "text": "Undo",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Ý nghĩa của chức năng sắp xếp dữ liệu trong bảng tính",
+    "_ppct": "010",
+    "questiontext": "Chức năng sắp xếp dữ liệu trong phần mềm bảng tính nhằm mục đích chính là gì?",
+    "generalfeedback": "Chức năng sắp xếp dữ liệu giúp hoán đổi vị trí các hàng để dữ liệu được sắp xếp theo thứ tự tăng dần hoặc giảm dần, giúp dễ quan sát và tìm kiếm.",
+    "answers": [
+      {
+        "text": "Hoán đổi vị trí các hàng để dữ liệu được sắp xếp theo thứ tự tăng dần hoặc giảm dần",
+        "fraction": 100
+      },
+      {
+        "text": "Xóa bỏ các hàng dữ liệu không cần thiết trong bảng tính",
+        "fraction": 0
+      },
+      {
+        "text": "Tính tổng tự động các giá trị số trong bảng tính",
+        "fraction": 0
+      },
+      {
+        "text": "Thay đổi màu sắc và phông chữ của các ô dữ liệu",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Xác định cột cần sắp xếp và thứ tự sắp xếp tăng dần hoặc giảm dần",
+    "_ppct": "010",
+    "questiontext": "Trong hộp thoại Sort, tùy chọn Order nào dùng để sắp xếp dữ liệu văn bản theo thứ tự bảng chữ cái từ A đến Z?",
+    "generalfeedback": "Sắp xếp từ A đến Z tương ứng với lựa chọn 'A to Z' trong mục Order.",
+    "answers": [
+      {
+        "text": "A to Z",
+        "fraction": 100
+      },
+      {
+        "text": "Z to A",
+        "fraction": 0
+      },
+      {
+        "text": "Smallest to Largest",
+        "fraction": 0
+      },
+      {
+        "text": "Largest to Smallest",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm và mục đích của lọc dữ liệu trong bảng tính",
+    "_ppct": "011",
+    "questiontext": "Chức năng lọc dữ liệu của phần mềm bảng tính được sử dụng nhằm mục đích gì?",
+    "generalfeedback": "Chức năng lọc dữ liệu được sử dụng để chọn và chỉ hiển thị các dòng thỏa mãn các điều kiện nhất định.",
+    "answers": [
+      {
+        "text": "Chọn và chỉ hiển thị các dòng thỏa mãn các điều kiện nhất định",
+        "fraction": 100
+      },
+      {
+        "text": "Xóa vĩnh viễn các dòng dữ liệu không thỏa mãn điều kiện",
+        "fraction": 0
+      },
+      {
+        "text": "Sắp xếp dữ liệu theo thứ tự tăng dần hoặc giảm dần",
+        "fraction": 0
+      },
+      {
+        "text": "Tính tổng và trung bình cộng của các ô trong bảng dữ liệu",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Bật và tắt chức năng lọc dữ liệu AutoFilter",
+    "_ppct": "011",
+    "questiontext": "Để bật chức năng lọc dữ liệu (Filter) cho vùng dữ liệu đã chọn trong phần mềm bảng tính, em chọn thẻ nào và nhóm lệnh nào?",
+    "generalfeedback": "Để bật lọc dữ liệu, chọn thẻ Data, tại nhóm Sort & Filter chọn lệnh Filter.",
+    "answers": [
+      {
+        "text": "Thẻ Data, nhóm Sort & Filter, chọn Filter",
+        "fraction": 100
+      },
+      {
+        "text": "Thẻ Home, nhóm Font, chọn Filter",
+        "fraction": 0
+      },
+      {
+        "text": "Thẻ Insert, nhóm Tables, chọn Filter",
+        "fraction": 0
+      },
+      {
+        "text": "Thẻ View, nhóm Show, chọn Filter",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Đặc điểm và công dụng của biểu đồ cột, biểu đồ đường, biểu đồ hình quạt",
+    "_ppct": "012",
+    "questiontext": "Loại biểu đồ nào thường được sử dụng nhất khi cần so sánh dữ liệu giữa các đối tượng?",
+    "generalfeedback": "Theo SGK, biểu đồ cột thường được sử dụng để so sánh dữ liệu giữa các đối tượng.",
+    "answers": [
+      {
+        "text": "Biểu đồ cột",
+        "fraction": 100
+      },
+      {
+        "text": "Biểu đồ đoạn thẳng",
+        "fraction": 0
+      },
+      {
+        "text": "Biểu đồ hình quạt tròn",
+        "fraction": 0
+      },
+      {
+        "text": "Biểu đồ diện tích",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Quy trình các bước tạo biểu đồ từ bảng dữ liệu cho trước",
+    "_ppct": "013",
+    "questiontext": "Quan sát nhóm lệnh Charts trong thẻ Insert [img:kt15p_Tin8_15p_2_013__page_1_Picture_15.jpeg]. Để chèn biểu đồ cột hoặc biểu đồ thanh, em chọn nút lệnh nào?",
+    "generalfeedback": "Trong nhóm lệnh Charts của thẻ Insert, nút lệnh Insert Column or Bar Chart được dùng để chèn biểu đồ cột hoặc biểu đồ thanh.",
+    "answers": [
+      {
+        "text": "Insert Column or Bar Chart",
+        "fraction": 100
+      },
+      {
+        "text": "Insert Pie or Doughnut Chart",
+        "fraction": 0
+      },
+      {
+        "text": "Insert Line or Area Chart",
+        "fraction": 0
+      },
+      {
+        "text": "Insert Scatter (X, Y) or Bubble Chart",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_1_Picture_15.jpeg",
+    "imgs": [
+      "kt15p_Tin8_15p_2_013__page_1_Picture_15.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm danh sách liệt kê dạng Bullets và Numbering",
+    "_ppct": "014",
+    "questiontext": "Phần mềm soạn thảo văn bản cung cấp những kiểu danh sách dạng liệt kê nào?",
+    "generalfeedback": "Phần mềm soạn thảo văn bản cung cấp hai kiểu danh sách dạng liệt kê: danh sách dấu đầu dòng và danh sách có thứ tự.",
+    "answers": [
+      {
+        "text": "Danh sách dấu đầu dòng và danh sách có thứ tự",
+        "fraction": 100
+      },
+      {
+        "text": "Danh sách hình ảnh và danh sách ký tự đặc biệt",
+        "fraction": 0
+      },
+      {
+        "text": "Danh sách cột và danh sách dòng",
+        "fraction": 0
+      },
+      {
+        "text": "Danh sách tự do và danh sách cố định",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TH8_033",
+    "_ppct": "008",
+    "questiontext": "Việc sao chép bảng dữ liệu từ tệp văn bản sang phần mềm bảng tính giúp người dùng dễ dàng thực hiện các tính toán và quản lý số liệu nhanh chóng, hiệu quả hơn.",
+    "generalfeedback": "Theo SGK, khi cần tính toán trên các bảng dữ liệu được tạo từ văn bản, việc sao chép sang phần mềm bảng tính sẽ giúp công việc được giải quyết nhanh chóng và hiệu quả.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100
+      },
+      {
+        "text": "Sai",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Nguyên tắc chọn vùng dữ liệu khi sắp xếp để tránh lệch dữ liệu",
+    "_ppct": "010",
+    "questiontext": "Khi chọn vùng dữ liệu để sắp xếp trong bảng tính, tại sao cần chọn toàn bộ bảng dữ liệu thay vì chỉ chọn duy nhất một cột cần sắp xếp?",
+    "generalfeedback": "Nếu chỉ chọn một cột để sắp xếp, dữ liệu cột đó sẽ hoán đổi độc lập, làm sai lệch mối tương quan giữa các thông tin trong cùng một hàng.",
+    "answers": [
+      {
+        "text": "Để tránh làm sai lệch mối tương quan dữ liệu giữa các cột trong cùng một hàng",
+        "fraction": 100
+      },
+      {
+        "text": "Vì phần mềm bảng tính không cho phép chọn một cột đơn lẻ",
+        "fraction": 0
+      },
+      {
+        "text": "Để phần mềm tự động xóa các hàng dữ liệu bị trùng lặp",
+        "fraction": 0
+      },
+      {
+        "text": "Để công thức tính toán trong bảng tính không bị lỗi hiển thị",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "Sự khác biệt giữa ẩn dữ liệu bằng lọc và xóa dữ liệu",
+    "_ppct": "011",
+    "questiontext": "Khi thực hiện lọc dữ liệu trong bảng tính, các hàng không thỏa mãn điều kiện lọc sẽ bị xóa vĩnh viễn khỏi tệp bảng tính.",
+    "generalfeedback": "Khi lọc dữ liệu, các hàng không thỏa mãn điều kiện chỉ bị ẩn đi chứ không bị xóa.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0
+      },
+      {
+        "text": "Sai",
+        "fraction": 100
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Đặc điểm và công dụng của biểu đồ cột, biểu đồ đường, biểu đồ hình quạt",
+    "_ppct": "012",
+    "questiontext": "Để quan sát xu hướng tăng hay giảm của dữ liệu theo thời gian hoặc quá trình, người ta thường dùng loại biểu đồ nào?",
+    "generalfeedback": "Biểu đồ đoạn thẳng thường được sử dụng để quan sát xu hướng tăng giảm của dữ liệu theo thời gian hay quá trình nào đó.",
+    "answers": [
+      {
+        "text": "Biểu đồ đoạn thẳng",
+        "fraction": 100
+      },
+      {
+        "text": "Biểu đồ cột",
+        "fraction": 0
+      },
+      {
+        "text": "Biểu đồ hình quạt tròn",
+        "fraction": 0
+      },
+      {
+        "text": "Biểu đồ hình thanh",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TH8_027",
+    "_ppct": "013",
+    "questiontext": "Để tạo biểu đồ hình quạt tròn biểu diễn tỉ lệ phần trăm số học sinh quan tâm các nội dung Tin học, sau khi chọn vùng dữ liệu, em thực hiện thao tác nào tiếp theo?",
+    "generalfeedback": "Trong thẻ Insert, tại nhóm Charts, chọn lệnh Insert Pie or Doughnut Chart, sau đó chọn kiểu biểu đồ Pie trong nhóm 2-D Pie.",
+    "answers": [
+      {
+        "text": "Vào thẻ Insert -> nhóm Charts -> chọn Insert Pie or Doughnut Chart -> chọn Pie trong nhóm 2-D Pie",
+        "fraction": 100
+      },
+      {
+        "text": "Vào thẻ Insert -> nhóm Charts -> chọn Insert Column or Bar Chart -> chọn Clustered Column",
+        "fraction": 0
+      },
+      {
+        "text": "Vào thẻ Home -> nhóm Charts -> chọn Insert Pie or Doughnut Chart",
+        "fraction": 0
+      },
+      {
+        "text": "Vào thẻ Data -> chọn Insert Pie or Doughnut Chart",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Các chế độ bố trí vị trí hình ảnh so với văn bản",
+    "_ppct": "014",
+    "questiontext": "Quan sát hình [img:kt15p_Tin8_15p_2_014__page_4_Picture_15.jpeg], khi muốn đặt hình ảnh nằm ở lớp dưới văn bản (văn bản nổi lên trên hình ảnh), em chọn tùy chọn nào trong lệnh Wrap Text?",
+    "generalfeedback": "Để ảnh nằm ở lớp dưới, văn bản nằm ở lớp trên, em chọn Format -> Wrap Text -> Behind Text.",
+    "answers": [
+      {
+        "text": "Behind Text",
+        "fraction": 100
+      },
+      {
+        "text": "In Front of Text",
+        "fraction": 0
+      },
+      {
+        "text": "Square",
+        "fraction": 0
+      },
+      {
+        "text": "Top and Bottom",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_4_Picture_15.jpeg",
+    "imgs": [
+      "kt15p_Tin8_15p_2_014__page_4_Picture_15.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "YCCD_TH8_035",
+    "_ppct": "008",
+    "questiontext": "Trong bài toán quản lý doanh thu phần mềm (Hình 5.1), để tính Doanh thu cho phần mềm 'Quản lí thời gian' tại ô E4 (biết Đơn giá ở ô C4 và Số lượt mua ở ô D4), em nhập công thức nào?",
+    "generalfeedback": "Doanh thu của mỗi phần mềm = Đơn giá * Số lượt mua. Do đó công thức tại ô E4 là =C4*D4.",
+    "answers": [
+      {
+        "text": "=C4*D4",
+        "fraction": 100
+      },
+      {
+        "text": "=C4+D4",
+        "fraction": 0
+      },
+      {
+        "text": "=C4/D4",
+        "fraction": 0
+      },
+      {
+        "text": "=C4-D4",
+        "fraction": 0
+      }
+    ]
+  }
+]

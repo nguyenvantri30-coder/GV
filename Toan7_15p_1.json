@@ -1,0 +1,396 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN7_001",
+    "_ppct": "001",
+    "questiontext": "Số hữu tỉ là số được viết dưới dạng phân số \\(a/b\\) với điều kiện nào của \\(a\\) và \\(b\\)?",
+    "generalfeedback": "Số hữu tỉ là số viết được dưới dạng phân số \\(\\frac{a}{b}\\) với \\(a, b \\in \\mathbb{Z}, b \\neq 0\\).",
+    "answers": [
+      {
+        "text": "\\(a, b \\in \\mathbb{Z}, b \\neq 0\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(a, b \\in \\mathbb{N}, b \\neq 0\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(a, b \\in \\mathbb{Z}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(a \\in \\mathbb{N}, b \\in \\mathbb{Z}, b \\neq 0\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN7_005",
+    "_ppct": "002",
+    "questiontext": "Số đối của số hữu tỉ \\(6\\frac{1}{5}\\) là:",
+    "generalfeedback": "Số đối của số hữu tỉ \\(a\\) là số \\(-a\\), thoả mãn \\(a + (-a) = 0\\). Do đó, số đối của \\(6\\frac{1}{5}\\) là \\(-6\\frac{1}{5}\\) (hay \\(-\\frac{31}{5}\\)).",
+    "answers": [
+      {
+        "text": "\\(-6\\frac{1}{5}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(6\\frac{1}{5}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\frac{5}{31}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-\\frac{5}{31}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Quy tắc nhân hai số hữu tỉ",
+    "_ppct": "004",
+    "questiontext": "Cho hai số hữu tỉ \\(x = \\frac{a}{b}\\) và \\(y = \\frac{c}{d}\\) (với \\(a, b, c, d \\in \\mathbb{Z}; b, d \\neq 0\\)). Khẳng định nào sau đây là ĐÚNG về tích \\(x \\cdot y\\)?",
+    "generalfeedback": "Tích của hai số hữu tỉ \\(x = \\frac{a}{b}\\) và \\(y = \\frac{c}{d}\\) được tính theo công thức: \\(x \\cdot y = \\frac{a \\cdot c}{b \\cdot d}\\).",
+    "answers": [
+      {
+        "text": "\\(x \\cdot y = \\frac{a \\cdot c}{b \\cdot d}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(x \\cdot y = \\frac{a \\cdot d}{b \\cdot c}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(x \\cdot y = \\frac{a + c}{b + d}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(x \\cdot y = \\frac{a \\cdot d + b \\cdot c}{b \\cdot d}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN7_008",
+    "_ppct": "005",
+    "questiontext": "Kết quả của phép tính \\(-\\frac{3}{5} + \\frac{1}{5}\\) là:",
+    "generalfeedback": "Ta có: \\(-\\frac{3}{5} + \\frac{1}{5} = \\frac{-3 + 1}{5} = -\\frac{2}{5}\\).",
+    "answers": [
+      {
+        "text": "\\(-\\frac{2}{5}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(\\frac{2}{5}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-\\frac{4}{5}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\frac{4}{5}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Vị trí điểm biểu diễn số hữu tỉ trên trục số",
+    "_ppct": "006",
+    "questiontext": "Trên trục số, điểm biểu diễn số hữu tỉ âm \\(-\\frac{5}{4}\\) nằm ở vị trí nào so với gốc \\(O\\)?",
+    "generalfeedback": "Số hữu tỉ âm luôn được biểu diễn bởi điểm nằm bên trái gốc \\(O\\) trên trục số nằm ngang.",
+    "answers": [
+      {
+        "text": "Bên trái gốc \\(O\\)",
+        "fraction": 100
+      },
+      {
+        "text": "Bên phải gốc \\(O\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Trùng với gốc \\(O\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Không xác định được vị trí",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Công thức nhân hai lũy thừa cùng cơ số",
+    "_ppct": "008",
+    "questiontext": "Công thức đúng khi nhân hai lũy thừa cùng cơ số \\(x^{m} \\cdot x^{n}\\) (với \\(x \\in \\mathbb{Q}\\), \\(m, n \\in \\mathbb{N}\\)) là:",
+    "generalfeedback": "Khi nhân hai lũy thừa cùng cơ số, ta giữ nguyên cơ số và cộng các số mũ: \\(x^{m} \\cdot x^{n} = x^{m+n}\\).",
+    "answers": [
+      {
+        "text": "\\(x^{m+n}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(x^{m-n}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(x^{m \\cdot n}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\((2x)^{m+n}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Công thức lũy thừa của lũy thừa",
+    "_ppct": "009",
+    "questiontext": "Khi tính lũy thừa của một lũy thừa \\((x^m)^n\\) \\((x \\in \\mathbb{Q}; m, n \\in \\mathbb{N})\\), ta thực hiện như thế nào?",
+    "generalfeedback": "Khi tính lũy thừa của một lũy thừa, ta giữ nguyên cơ số và nhân hai số mũ: \\((x^m)^n = x^{m \\cdot n}\\).",
+    "answers": [
+      {
+        "text": "Giữ nguyên cơ số và nhân hai số mũ",
+        "fraction": 100
+      },
+      {
+        "text": "Giữ nguyên cơ số và cộng hai số mũ",
+        "fraction": 0
+      },
+      {
+        "text": "Nhân hai cơ số và giữ nguyên số mũ",
+        "fraction": 0
+      },
+      {
+        "text": "Giữ nguyên cơ số và trừ hai số mũ",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN7_016",
+    "_ppct": "012",
+    "questiontext": "Thứ tự thực hiện các phép tính đối với biểu thức không có dấu ngoặc gồm các phép tính cộng, trừ, nhân, chia, nâng lên lũy thừa trong tập hợp số hữu tỉ là:",
+    "generalfeedback": "Đối với biểu thức không có dấu ngoặc, ta thực hiện phép tính nâng lên lũy thừa trước, sau đó đến nhân và chia, cuối cùng đến cộng và trừ.",
+    "answers": [
+      {
+        "text": "Nâng lên lũy thừa \\(\\rightarrow\\) Nhân và chia \\(\\rightarrow\\) Cộng và trừ",
+        "fraction": 100
+      },
+      {
+        "text": "Cộng và trừ \\(\\rightarrow\\) Nhân và chia \\(\\rightarrow\\) Nâng lên lũy thừa",
+        "fraction": 0
+      },
+      {
+        "text": "Nhân và chia \\(\\rightarrow\\) Nâng lên lũy thừa \\(\\rightarrow\\) Cộng và trừ",
+        "fraction": 0
+      },
+      {
+        "text": "Nâng lên lũy thừa \\(\\rightarrow\\) Cộng và trừ \\(\\rightarrow\\) Nhân và chia",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN7_004",
+    "_ppct": "001",
+    "questiontext": "Cho trục số như hình bên dưới: [img:kt15p_Toan7_15p_1_001__page_2_Figure_12.jpeg] Mỗi đoạn đơn vị cũ (từ 0 đến 1) được chia thành 4 đoạn bằng nhau. Điểm \\(A\\) trên trục số biểu diễn số hữu tỉ nào?",
+    "generalfeedback": "Đoạn đơn vị từ 0 đến 1 được chia thành 4 phần bằng nhau nên mỗi đoạn nhỏ là \\(\\frac{1}{4}\\). Điểm A nằm bên phải gốc O và cách O một khoảng 7 đoạn nhỏ, do đó điểm A biểu diễn số hữu tỉ \\(\\frac{7}{4}\\).",
+    "answers": [
+      {
+        "text": "\\(\\frac{7}{4}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(\\frac{3}{4}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\frac{5}{4}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-\\frac{7}{4}\\)",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_2_Figure_12.jpeg",
+    "imgs": [
+      "kt15p_Toan7_15p_1_001__page_2_Figure_12.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "So sánh hai số hữu tỉ",
+    "_ppct": "002",
+    "questiontext": "Khẳng định nào sau đây là đúng khi so sánh hai số hữu tỉ \\(-0,375\\) và \\(-\\frac{5}{8}\\)?",
+    "generalfeedback": "Ta viết \\(-0,375\\) dưới dạng phân số tối giản: \\(-0,375 = -\\frac{375}{1000} = -\\frac{3}{8}\\). So sánh hai phân số cùng mẫu số dương \\(-\\frac{3}{8}\\) và \\(-\\frac{5}{8}\\), vì tử số \\(-3 > -5\\) nên \\(-\\frac{3}{8} > -\\frac{5}{8}\\). Vậy \\(-0,375 > -\\frac{5}{8}\\).",
+    "answers": [
+      {
+        "text": "\\(-0,375 > -\\frac{5}{8}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(-0,375 < -\\frac{5}{8}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-0,375 = -\\frac{5}{8}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-0,375 \\le -\\frac{5}{8}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN7_009",
+    "_ppct": "005",
+    "questiontext": "Kết quả của phép tính \\(\\frac{1}{4} - (-0,75)\\) là:",
+    "generalfeedback": "Ta đổi \\(-0,75 = -\\frac{3}{4}\\). Khi đó: \\(\\frac{1}{4} - \\left(-\\frac{3}{4}\\right) = \\frac{1}{4} + \\frac{3}{4} = 1\\).",
+    "answers": [
+      {
+        "text": "\\(1\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(-0,5\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(0,5\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-1\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Tính giá trị lũy thừa của một số hữu tỉ",
+    "_ppct": "007",
+    "questiontext": "Giá trị của lũy thừa \\((-3)^3\\) bằng:",
+    "generalfeedback": "Ta có: \\((-3)^3 = (-3) \\cdot (-3) \\cdot (-3) = -27\\).",
+    "answers": [
+      {
+        "text": "\\(-27\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(27\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-9\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(9\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Vận dụng quy tắc chuyển vế để tìm x",
+    "_ppct": "011",
+    "questiontext": "Tìm \\(x\\), biết \\(x - \\frac{1}{3} = \\frac{2}{5}\\).",
+    "generalfeedback": "Chuyển \\(-\\frac{1}{3}\\) sang vế phải: \\(x = \\frac{2}{5} + \\frac{1}{3} = \\frac{6}{15} + \\frac{5}{15} = \\frac{11}{15}\\).",
+    "answers": [
+      {
+        "text": "\\(x = \\frac{11}{15}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(x = \\frac{1}{15}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(x = -\\frac{1}{15}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(x = \\frac{3}{8}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Quy tắc chuyển vế và bỏ ngoặc",
+    "_ppct": "012",
+    "questiontext": "Khi bỏ dấu ngoặc trong biểu thức \\(-\\left(\\frac{1}{2} - \\frac{1}{3}\\right)\\), ta thu được biểu thức nào sau đây?",
+    "generalfeedback": "Khi bỏ dấu ngoặc có dấu trừ đằng trước, ta đổi dấu tất cả các số hạng trong ngoặc: \\(\\frac{1}{2}\\) thành \\(-\\frac{1}{2}\\) và \\(-\\frac{1}{3}\\) thành \\(+\\frac{1}{3}\\). Do đó ta thu được \\(-\\frac{1}{2} + \\frac{1}{3}\\).",
+    "answers": [
+      {
+        "text": "\\(-\\frac{1}{2} + \\frac{1}{3}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(\\frac{1}{2} - \\frac{1}{3}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\frac{1}{2} + \\frac{1}{3}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-\\frac{1}{2} - \\frac{1}{3}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "YCCD_TOAN7_021",
+    "_ppct": "004",
+    "questiontext": "Tính giá trị biểu thức \\(B = \\frac{7}{6} \\cdot 3\\frac{1}{4} + \\frac{7}{6} \\cdot (-0,25)\\) một cách hợp lí:",
+    "generalfeedback": "\\(B = \\frac{7}{6} \\cdot \\left(3,25 + (-0,25)\\right) = \\frac{7}{6} \\cdot 3 = \\frac{7}{2}\\).",
+    "answers": [
+      {
+        "text": "\\(\\frac{7}{2}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(\\frac{7}{3}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\frac{7}{6}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\frac{35}{12}\\)",
+        "fraction": 0
+      }
+    ]
+  }
+]

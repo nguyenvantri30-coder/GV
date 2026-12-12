@@ -1,0 +1,400 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Nội dung Tiên đề Euclid về đường thẳng song song",
+    "_ppct": "032",
+    "questiontext": "Phát biểu nào sau đây thể hiện đúng nội dung Tiên đề Euclid về đường thẳng song song?",
+    "generalfeedback": "Tiên đề Euclid khẳng định: Qua một điểm ở ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó.",
+    "answers": [
+      {
+        "text": "Qua một điểm ở ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó.",
+        "fraction": 100
+      },
+      {
+        "text": "Qua một điểm ở ngoài một đường thẳng có vô số đường thẳng song song với đường thẳng đó.",
+        "fraction": 0
+      },
+      {
+        "text": "Qua một điểm ở ngoài một đường thẳng có ít nhất hai đường thẳng song song với đường thẳng đó.",
+        "fraction": 0
+      },
+      {
+        "text": "Qua một điểm nằm trên một đường thẳng có duy nhất một đường thẳng song song với đường thẳng đó.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm định lí",
+    "_ppct": "037",
+    "questiontext": "Định lí là gì?",
+    "generalfeedback": "Định lí là một khẳng định được suy ra từ những khẳng định được coi là đúng.",
+    "answers": [
+      {
+        "text": "Khẳng định được suy ra từ những khẳng định được coi là đúng.",
+        "fraction": 100
+      },
+      {
+        "text": "Một câu hỏi chưa có lời giải đáp trong toán học.",
+        "fraction": 0
+      },
+      {
+        "text": "Một hình vẽ minh họa cho bài toán hình học.",
+        "fraction": 0
+      },
+      {
+        "text": "Một quy tắc tính toán số học thực nghiệm.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Định lí tổng ba góc trong một tam giác bằng 180 độ",
+    "_ppct": "040",
+    "questiontext": "Tổng số đo ba góc trong một tam giác bằng bao nhiêu?",
+    "generalfeedback": "Theo định lí tổng ba góc trong một tam giác, tổng số đo ba góc của một tam giác luôn bằng \\(180^\\circ\\).",
+    "answers": [
+      {
+        "text": "\\(180^\\circ\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(90^\\circ\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(360^\\circ\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(120^\\circ\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN7_088",
+    "_ppct": "041",
+    "questiontext": "Hai tam giác bằng nhau là hai tam giác có:",
+    "generalfeedback": "Hai tam giác bằng nhau là hai tam giác có các cạnh tương ứng bằng nhau và các góc tương ứng bằng nhau.",
+    "answers": [
+      {
+        "text": "Các cạnh tương ứng bằng nhau và các góc tương ứng bằng nhau",
+        "fraction": 100
+      },
+      {
+        "text": "Các cạnh tương ứng bằng nhau nhưng các góc không bằng nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Các góc tương ứng bằng nhau nhưng các cạnh không bằng nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Chu vi bằng nhau nhưng các cạnh tương ứng không bằng nhau",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Trường hợp bằng nhau thứ nhất của tam giác: Cạnh - Cạnh - Cạnh (c.c.c)",
+    "_ppct": "042",
+    "questiontext": "Phát biểu nào sau đây là đúng về trường hợp bằng nhau cạnh - cạnh - cạnh (c.c.c) của hai tam giác?",
+    "generalfeedback": "Trường hợp bằng nhau thứ nhất của tam giác (cạnh - cạnh - cạnh): Nếu ba cạnh của tam giác này bằng ba cạnh của tam giác kia thì hai tam giác đó bằng nhau.",
+    "answers": [
+      {
+        "text": "Nếu ba cạnh của tam giác này bằng ba cạnh của tam giác kia thì hai tam giác đó bằng nhau.",
+        "fraction": 100
+      },
+      {
+        "text": "Nếu hai cạnh và một góc của tam giác này bằng hai cạnh và một góc của tam giác kia thì hai tam giác đó bằng nhau.",
+        "fraction": 0
+      },
+      {
+        "text": "Nếu một cạnh và hai góc của tam giác này bằng một cạnh và hai góc của tam giác kia thì hai tam giác đó bằng nhau.",
+        "fraction": 0
+      },
+      {
+        "text": "Nếu ba góc của tam giác này bằng ba góc của tam giác kia thì hai tam giác đó bằng nhau.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm góc xen giữa hai cạnh",
+    "_ppct": "044",
+    "questiontext": "Trong \\(\\triangle ABC\\), góc xen giữa hai cạnh \\(AB\\) và \\(AC\\) là góc nào?",
+    "generalfeedback": "Theo định nghĩa trong SGK, trong \\(\\triangle ABC\\), góc \\(BAC\\) (hay góc \\(A\\)) được gọi là góc xen giữa hai cạnh \\(AB\\) và \\(AC\\).",
+    "answers": [
+      {
+        "text": "Góc \\(A\\) (hay \\(\\widehat{BAC}\\))",
+        "fraction": 100
+      },
+      {
+        "text": "Góc \\(B\\) (hay \\(\\widehat{ABC}\\))",
+        "fraction": 0
+      },
+      {
+        "text": "Góc \\(C\\) (hay \\(\\widehat{ACB}\\))",
+        "fraction": 0
+      },
+      {
+        "text": "Góc ngoài tại đỉnh \\(A\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Trường hợp bằng nhau đặc biệt của tam giác vuông: Cạnh huyền - Cạnh góc vuông",
+    "_ppct": "048",
+    "questiontext": "Phát biểu nào sau đây là ĐÚNG về trường hợp bằng nhau đặc biệt của hai tam giác vuông?",
+    "generalfeedback": "Trường hợp bằng nhau đặc biệt 'cạnh huyền - cạnh góc vuông' phát biểu: Nếu cạnh huyền và một cạnh góc vuông của tam giác vuông này bằng cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.",
+    "answers": [
+      {
+        "text": "Nếu cạnh huyền và một cạnh góc vuông của tam giác vuông này bằng cạnh huyền và một cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.",
+        "fraction": 100
+      },
+      {
+        "text": "Nếu hai cạnh góc vuông của tam giác vuông này bằng hai cạnh góc vuông của tam giác vuông kia thì hai tam giác vuông đó bằng nhau theo trường hợp cạnh huyền - cạnh góc vuông.",
+        "fraction": 0
+      },
+      {
+        "text": "Nếu một cạnh góc vuông và một góc nhọn của tam giác vuông này bằng một cạnh góc vuông và một góc nhọn của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.",
+        "fraction": 0
+      },
+      {
+        "text": "Nếu hai cạnh bất kỳ của tam giác vuông này bằng hai cạnh bất kỳ của tam giác vuông kia thì hai tam giác vuông đó bằng nhau.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm đường trung trực của đoạn thẳng",
+    "_ppct": "050",
+    "questiontext": "Đường thẳng như thế nào với một đoạn thẳng tại trung điểm của nó được gọi là đường trung trực của đoạn thẳng đó?",
+    "generalfeedback": "Định nghĩa: Đường thẳng vuông góc với một đoạn thẳng tại trung điểm của nó được gọi là đường trung trực của đoạn thẳng đó.",
+    "answers": [
+      {
+        "text": "Vuông góc",
+        "fraction": 100
+      },
+      {
+        "text": "Song song",
+        "fraction": 0
+      },
+      {
+        "text": "Cắt nhau nhưng không vuông góc",
+        "fraction": 0
+      },
+      {
+        "text": "Trùng với đoạn thẳng",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Biện luận tính song song và vuông góc",
+    "_ppct": "033",
+    "questiontext": "Cho hai đường thẳng phân biệt \\(a\\) và \\(b\\) cùng vuông góc với đường thẳng \\(c\\). Khẳng định nào sau đây là đúng về vị trí tương đối giữa \\(a\\) và \\(b\\)?",
+    "generalfeedback": "Định lí: Hai đường thẳng phân biệt cùng vuông góc với một đường thẳng thứ ba thì chúng song song với nhau.",
+    "answers": [
+      {
+        "text": "\\(a // b\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(a \\perp b\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(a\\) cắt \\(b\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(a\\) trùng \\(b\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Giả thiết và kết luận của định lí",
+    "_ppct": "037",
+    "questiontext": "Khi định lí được phát biểu dưới dạng \"Nếu ... thì ...\", phần nằm giữa từ \"Nếu\" và từ \"thì\" gọi là gì?",
+    "generalfeedback": "Phần nằm giữa từ \"Nếu\" và từ \"thì\" là giả thiết (GT) của định lí.",
+    "answers": [
+      {
+        "text": "Giả thiết",
+        "fraction": 100
+      },
+      {
+        "text": "Kết luận",
+        "fraction": 0
+      },
+      {
+        "text": "Chứng minh",
+        "fraction": 0
+      },
+      {
+        "text": "Định nghĩa",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Nhận biết loại tam giác theo góc",
+    "_ppct": "040",
+    "questiontext": "Cho tam giác \\(ABC\\) có \\(\\widehat{A} = 50^\\circ\\) và \\(\\widehat{B} = 40^\\circ\\). Tam giác \\(ABC\\) là tam giác gì?",
+    "generalfeedback": "Ta có \\(\\widehat{C} = 180^\\circ - 50^\\circ - 40^\\circ = 90^\\circ\\). Do tam giác có một góc vuông nên \\(\\triangle ABC\\) là tam giác vuông.",
+    "answers": [
+      {
+        "text": "Tam giác vuông",
+        "fraction": 100
+      },
+      {
+        "text": "Tam giác nhọn",
+        "fraction": 0
+      },
+      {
+        "text": "Tam giác tù",
+        "fraction": 0
+      },
+      {
+        "text": "Tam giác đều",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN7_089",
+    "_ppct": "043",
+    "questiontext": "Cho hình vẽ hai tam giác có các ký hiệu bằng nhau trên các cạnh. [img:kt15p_Toan7_15p_3_043__page_1_Picture_14.jpeg] Dựa vào hình vẽ (Hình 4.30), hai tam giác \\(\\triangle ABC\\) và \\(\\triangle ADC\\) bằng nhau theo trường hợp nào?",
+    "generalfeedback": "Xét \\(\\triangle ABC\\) và \\(\\triangle ADC\\) có \\(AB = AD\\), \\(\\widehat{BAC} = \\widehat{DAC}\\) và \\(AC\\) chung, do đó \\(\\triangle ABC = \\triangle ADC\\) (c.g.c).",
+    "answers": [
+      {
+        "text": "c.g.c (cạnh - góc - cạnh)",
+        "fraction": 100
+      },
+      {
+        "text": "c.c.c (cạnh - cạnh - cạnh)",
+        "fraction": 0
+      },
+      {
+        "text": "g.c.g (góc - cạnh - góc)",
+        "fraction": 0
+      },
+      {
+        "text": "g.g.g (góc - góc - góc)",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_1_Picture_14.jpeg",
+    "imgs": [
+      "kt15p_Toan7_15p_3_043__page_1_Picture_14.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Trường hợp bằng nhau Góc - Cạnh - Góc (g.c.g)",
+    "_ppct": "045",
+    "questiontext": "Cho \\(\\triangle ABC\\) và \\(\\triangle DEF\\) có \\(\\widehat{B} = \\widehat{E}\\), \\(\\widehat{C} = \\widehat{F}\\). Để \\(\\triangle ABC = \\triangle DEF\\) theo trường hợp góc - cạnh - góc (g.c.g) thì cần thêm điều kiện nào sau đây?",
+    "generalfeedback": "Để hai tam giác bằng nhau theo trường hợp g.c.g, cạnh bằng nhau phải là cạnh kề của hai góc tương ứng bằng nhau. Hai góc bằng nhau là \\(\\widehat{B} = \\widehat{E}\\) và \\(\\widehat{C} = \\widehat{F}\\), nên cạnh kề tương ứng là \\(BC\\) và \\(EF\\). Do đó cần điều kiện \\(BC = EF\\).",
+    "answers": [
+      {
+        "text": "\\(BC = EF\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(AB = DE\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(AC = DF\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(AC = DE\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Chứng minh điểm thuộc đường trung trực",
+    "_ppct": "050",
+    "questiontext": "Cho đoạn thẳng \\(AB\\) và điểm \\(M\\) không thuộc đoạn thẳng \\(AB\\) sao cho \\(MA = MB\\). Khẳng định nào sau đây là đúng?",
+    "generalfeedback": "Theo ví dụ trong SGK, nếu MA = MB thì điểm M thuộc đường trung trực của đoạn thẳng AB.",
+    "answers": [
+      {
+        "text": "M thuộc đường trung trực của đoạn thẳng AB",
+        "fraction": 100
+      },
+      {
+        "text": "M là trung điểm của đoạn thẳng AB",
+        "fraction": 0
+      },
+      {
+        "text": "M trùng với điểm A",
+        "fraction": 0
+      },
+      {
+        "text": "Đường thẳng MA vuông góc với AB",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "Nhận biết và chứng minh hai tam giác vuông bằng nhau theo các trường hợp cơ bản",
+    "_ppct": "047",
+    "questiontext": "Cho Hình 4.56 [img:kt15p_Toan7_15p_3_047__page_4_Picture_17.jpeg], biết \\(AB = CD\\), \\(\\widehat{BAC} = \\widehat{BDC} = 90^\\circ\\). Để chứng minh \\(\\triangle ABE = \\triangle DCE\\), ta áp dụng trường hợp bằng nhau nào?",
+    "generalfeedback": "\\(\\triangle ABE\\) vuông tại \\(A\\) và \\(\\triangle DCE\\) vuông tại \\(D\\) có \\(AB = CD\\) và \\(\\widehat{AEB} = \\widehat{DEC}\\) (hai góc đối đỉnh), nên \\(\\triangle ABE = \\triangle DCE\\) (cạnh góc vuông - góc nhọn kề).",
+    "answers": [
+      {
+        "text": "Cạnh góc vuông - góc nhọn kề",
+        "fraction": 100
+      },
+      {
+        "text": "Hai cạnh góc vuông",
+        "fraction": 0
+      },
+      {
+        "text": "Cạnh huyền - góc nhọn",
+        "fraction": 0
+      },
+      {
+        "text": "Cạnh huyền - cạnh góc vuông",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_4_Picture_17.jpeg",
+    "imgs": [
+      "kt15p_Toan7_15p_3_047__page_4_Picture_17.jpeg"
+    ]
+  }
+]

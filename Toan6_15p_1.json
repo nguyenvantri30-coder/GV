@@ -1,0 +1,380 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Phương pháp liệt kê phần tử",
+    "_ppct": "001",
+    "questiontext": "Khi mô tả một tập hợp bằng cách liệt kê các phần tử, quy tắc nào sau đây là đúng?",
+    "generalfeedback": "Các phần tử được viết trong dấu ngoặc nhọn \\(\\{\\}\\), cách nhau bởi dấu \";\", mỗi phần tử chỉ được viết một lần theo thứ tự tuỳ ý.",
+    "answers": [
+      {
+        "text": "Các phần tử viết trong dấu ngoặc nhọn \\(\\{\\}\\), mỗi phần tử chỉ được viết một lần.",
+        "fraction": 100
+      },
+      {
+        "text": "Các phần tử viết trong dấu ngoặc đơn \\(()\\), viết lặp lại bao nhiêu lần cũng được.",
+        "fraction": 0
+      },
+      {
+        "text": "Các phần tử viết trong dấu ngoặc vuông \\([]\\), bắt buộc phải xếp theo thứ tự tăng dần.",
+        "fraction": 0
+      },
+      {
+        "text": "Các phần tử viết cách nhau bởi dấu cộng \\(+\\), không cần ngoặc.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN6_001",
+    "_ppct": "001",
+    "questiontext": "Kí hiệu \\(\\mathbb{N}^*\\) được dùng để chỉ tập hợp nào sau đây?",
+    "generalfeedback": "Kí hiệu \\(\\mathbb{N}^*\\) dùng để chỉ tập hợp các số tự nhiên khác 0, nghĩa là \\(\\mathbb{N}^* = \\{1; 2; 3; ...\\}\\).",
+    "answers": [
+      {
+        "text": "Tập hợp các số tự nhiên khác 0.",
+        "fraction": 100
+      },
+      {
+        "text": "Tập hợp tất cả các số tự nhiên.",
+        "fraction": 0
+      },
+      {
+        "text": "Tập hợp các số tự nhiên chẵn.",
+        "fraction": 0
+      },
+      {
+        "text": "Tập hợp các số tự nhiên nhỏ hơn 10.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Giá trị theo vị trí của chữ số",
+    "_ppct": "002",
+    "questiontext": "Trong số \\(32\\ 019\\), chữ số \\(2\\) nằm ở hàng nào và có giá trị bằng bao nhiêu?",
+    "generalfeedback": "Trong số \\(32\\ 019\\), chữ số \\(2\\) ở vị trí hàng nghìn nên có giá trị là \\(2 \\times 1\\ 000 = 2\\ 000\\).",
+    "answers": [
+      {
+        "text": "Hàng nghìn, giá trị bằng 2 000",
+        "fraction": 100
+      },
+      {
+        "text": "Hàng trăm, giá trị bằng 200",
+        "fraction": 0
+      },
+      {
+        "text": "Hàng chục nghìn, giá trị bằng 20 000",
+        "fraction": 0
+      },
+      {
+        "text": "Hàng chục, giá trị bằng 20",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "Thứ tự trên tập hợp số tự nhiên",
+    "_ppct": "003",
+    "questiontext": "Số 0 là số tự nhiên nhỏ nhất và không có số tự nhiên liền trước.",
+    "generalfeedback": "Theo SGK, số 0 không có số tự nhiên liền trước và là số tự nhiên nhỏ nhất.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100
+      },
+      {
+        "text": "Sai",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "Tính chất giao hoán, kết hợp và phân phối của phép nhân",
+    "_ppct": "005",
+    "questiontext": "Khẳng định sau đây đúng hay sai: \"Với mọi số tự nhiên \\(a\\), ta luôn có \\(a \\cdot 0 = 0\\) và \\(a \\cdot 1 = a\\)\"?",
+    "generalfeedback": "Theo chú ý về tính chất phép nhân: với mọi số tự nhiên \\(a\\), ta có \\(a \\cdot 1 = 1 \\cdot a = a\\) và \\(a \\cdot 0 = 0 \\cdot a = 0\\). Khẳng định trên là Đúng.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100
+      },
+      {
+        "text": "Sai",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm phép chia hết và phép chia có dư",
+    "_ppct": "006",
+    "questiontext": "Trong phép chia có dư \\(a = b \\cdot q + r\\) (với \\(b \\neq 0\\)), khẳng định nào sau đây về số dư \\(r\\) là đúng?",
+    "generalfeedback": "Trong phép chia có dư, số dư \\(r\\) luôn thỏa mãn điều kiện \\(0 < r < b\\) (số dư nhỏ hơn số chia và lớn hơn 0).",
+    "answers": [
+      {
+        "text": "\\(0 < r < b\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(0 \\le r \\le b\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(r > b\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(r = b\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm lũy thừa, cơ số và số mũ",
+    "_ppct": "008",
+    "questiontext": "Trong biểu thức lũy thừa \\(a^n\\) \\((n \\in \\mathbb{N}^*)\\), \\(a\\) được gọi là gì và \\(n\\) được gọi là gì?",
+    "generalfeedback": "Trong lũy thừa \\(a^n\\), \\(a\\) gọi là cơ số, \\(n\\) gọi là số mũ.",
+    "answers": [
+      {
+        "text": "\\(a\\) là cơ số, \\(n\\) là số mũ",
+        "fraction": 100
+      },
+      {
+        "text": "\\(a\\) là số mũ, \\(n\\) là cơ số",
+        "fraction": 0
+      },
+      {
+        "text": "\\(a\\) là thừa số, \\(n\\) là tích",
+        "fraction": 0
+      },
+      {
+        "text": "\\(a\\) là cơ số, \\(n\\) là số hạng",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN6_019",
+    "_ppct": "010",
+    "questiontext": "Đối với biểu thức không có dấu ngoặc, chỉ gồm các phép tính cộng, trừ, nhân, chia, nâng lên lũy thừa, thứ tự thực hiện các phép tính đúng là:",
+    "generalfeedback": "Thứ tự thực hiện phép tính đối với biểu thức không có dấu ngoặc là: Lũy thừa \\(\\rightarrow\\) Nhân và chia \\(\\rightarrow\\) Cộng và trừ.",
+    "answers": [
+      {
+        "text": "Lũy thừa \\(\\rightarrow\\) Nhân và chia \\(\\rightarrow\\) Cộng và trừ",
+        "fraction": 100
+      },
+      {
+        "text": "Cộng và trừ \\(\\rightarrow\\) Nhân và chia \\(\\rightarrow\\) Lũy thừa",
+        "fraction": 0
+      },
+      {
+        "text": "Nhân và chia \\(\\rightarrow\\) Lũy thừa \\(\\rightarrow\\) Cộng và trừ",
+        "fraction": 0
+      },
+      {
+        "text": "Lũy thừa \\(\\rightarrow\\) Cộng và trừ \\(\\rightarrow\\) Nhân và chia",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Phương pháp nêu dấu hiệu đặc trưng",
+    "_ppct": "001",
+    "questiontext": "Cách viết nào sau đây mô tả tập hợp \\(P\\) các số tự nhiên nhỏ hơn 6 bằng cách nêu dấu hiệu đặc trưng?",
+    "generalfeedback": "Mô tả bằng dấu hiệu đặc trưng cho tập hợp \\(P\\) các số tự nhiên nhỏ hơn 6 là \\(P = \\{n \\in \\mathbb{N} \\mid n < 6\\}\\).",
+    "answers": [
+      {
+        "text": "\\(P = \\{n \\in \\mathbb{N} \\mid n < 6\\}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(P = \\{0; 1; 2; 3; 4; 5\\}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(P = \\{n \\in \\mathbb{N}^* \\mid n < 6\\}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(P = \\{n \\in \\mathbb{N} \\mid n \\le 6\\}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Đọc và viết số La Mã từ 1 đến 30",
+    "_ppct": "002",
+    "questiontext": "Số \\(25\\) được viết bằng chữ số La Mã là:",
+    "generalfeedback": "Số \\(25 = 10 + 10 + 5\\), viết dưới dạng số La Mã là \\(XXV\\).",
+    "answers": [
+      {
+        "text": "XXV",
+        "fraction": 100
+      },
+      {
+        "text": "XXIV",
+        "fraction": 0
+      },
+      {
+        "text": "XVV",
+        "fraction": 0
+      },
+      {
+        "text": "VVVVV",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Biểu diễn số tự nhiên trên tia số",
+    "_ppct": "003",
+    "questiontext": "Quan sát tia số dưới đây:\n[img:kt15p_Toan6_15p_1_003__page_0_Figure_12.jpeg]\nTrong hai điểm 5 và 8 trên tia số nằm ngang, khẳng định nào sau đây là đúng?",
+    "generalfeedback": "Vì \\(5 < 8\\) nên trên tia số nằm ngang, điểm 5 nằm bên trái điểm 8 (hay điểm 5 nằm trước điểm 8).",
+    "answers": [
+      {
+        "text": "Điểm 5 nằm bên trái điểm 8",
+        "fraction": 100
+      },
+      {
+        "text": "Điểm 5 nằm bên phải điểm 8",
+        "fraction": 0
+      },
+      {
+        "text": "Điểm 8 nằm bên trái điểm 5",
+        "fraction": 0
+      },
+      {
+        "text": "Điểm 8 và điểm 5 trùng nhau",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_0_Figure_12.jpeg",
+    "imgs": [
+      "kt15p_Toan6_15p_1_003__page_0_Figure_12.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN6_013",
+    "_ppct": "004",
+    "questiontext": "Khi thực hiện tính toán tổng  \\(285 + 470 + 115 + 230\\) , việc nhóm  \\((285 + 115) + (470 + 230)\\)  dựa trên các tính chất nào của phép cộng?",
+    "generalfeedback": "Việc thay đổi vị trí các số hạng và nhóm chúng lại sử dụng cả tính chất giao hoán và tính chất kết hợp của phép cộng.",
+    "answers": [
+      {
+        "text": "Tính chất giao hoán và tính chất kết hợp",
+        "fraction": 100
+      },
+      {
+        "text": "Chỉ tính chất giao hoán",
+        "fraction": 0
+      },
+      {
+        "text": "Chỉ tính chất kết hợp",
+        "fraction": 0
+      },
+      {
+        "text": "Không sử dụng tính chất nào",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Viết tích nhiều thừa số bằng nhau dưới dạng lũy thừa",
+    "_ppct": "008",
+    "questiontext": "Viết tích \\(9 \\cdot 9 \\cdot 9 \\cdot 9 \\cdot 9\\) dưới dạng một lũy thừa.",
+    "generalfeedback": "Tích của 5 thừa số 9 bằng nhau được viết dưới dạng lũy thừa là \\(9^5\\).",
+    "answers": [
+      {
+        "text": "\\(9^5\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(9 \\cdot 5\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(5^9\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(9 + 5\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN6_016",
+    "_ppct": "011",
+    "questiontext": "Kết quả của phép tính \\(8^3 \\cdot 8^2\\) được viết dưới dạng một lũy thừa là:",
+    "generalfeedback": "Áp dụng quy tắc nhân hai lũy thừa cùng cơ số: \\(a^m \\cdot a^n = a^{m+n}\\). Ta có \\(8^3 \\cdot 8^2 = 8^{3+2} = 8^5\\).",
+    "answers": [
+      {
+        "text": "\\(8^5\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(8^6\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(64^5\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(8^1\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "YCCD_TOAN6_021",
+    "_ppct": "010",
+    "questiontext": "Giá trị của biểu thức \\(120 : \\{54 - [50 - (2^3 \\cdot 5 - 2^3 \\cdot 3)]\\}\\) là:",
+    "generalfeedback": "Thực hiện trong ngoặc tròn trước: \\(2^3 \\cdot 5 - 2^3 \\cdot 3 = 8 \\cdot 5 - 8 \\cdot 3 = 40 - 24 = 16\\).\nNgoặc vuông: \\(50 - 16 = 34\\).\nNgoặc nhọn: \\(54 - 34 = 20\\).\nPhép chia: \\(120 : 20 = 6\\).",
+    "answers": [
+      {
+        "text": "6",
+        "fraction": 100
+      },
+      {
+        "text": "12",
+        "fraction": 0
+      },
+      {
+        "text": "3",
+        "fraction": 0
+      },
+      {
+        "text": "20",
+        "fraction": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm số thập phân hữu hạn",
+    "_ppct": "015",
+    "questiontext": "Số nào sau đây là số thập phân hữu hạn?",
+    "generalfeedback": "Số 0,8 là số thập phân hữu hạn vì phần thập phân có hữu hạn chữ số.",
+    "answers": [
+      {
+        "text": "0,8",
+        "fraction": 100
+      },
+      {
+        "text": "0,2(7)",
+        "fraction": 0
+      },
+      {
+        "text": "-1,(54)",
+        "fraction": 0
+      },
+      {
+        "text": "0,3(18)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm căn bậc hai số học của số không âm",
+    "_ppct": "018",
+    "questiontext": "Căn bậc hai số học của một số không âm \\(a\\) là:",
+    "generalfeedback": "Theo định nghĩa SGK, căn bậc hai số học của số không âm \\(a\\) là số không âm \\(x\\) sao cho \\(x^2 = a\\).",
+    "answers": [
+      {
+        "text": "Số không âm \\(x\\) sao cho \\(x^2 = a\\)",
+        "fraction": 100
+      },
+      {
+        "text": "Số âm \\(x\\) sao cho \\(x^2 = a\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Số \\(x\\) bất kỳ sao cho \\(x = a^2\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Số dương \\(x\\) sao cho \\(x = 2a\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN7_029",
+    "_ppct": "020",
+    "questiontext": "Số hữu tỉ và số vô tỉ được gọi chung là gì?",
+    "generalfeedback": "Số hữu tỉ và số vô tỉ được gọi chung là số thực.",
+    "answers": [
+      {
+        "text": "Số thực",
+        "fraction": 100
+      },
+      {
+        "text": "Số nguyên",
+        "fraction": 0
+      },
+      {
+        "text": "Số tự nhiên",
+        "fraction": 0
+      },
+      {
+        "text": "Số vô tỉ",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN7_033",
+    "_ppct": "021",
+    "questiontext": "Số đối của số thực \\(-\\sqrt{5}\\) là bao nhiêu?",
+    "generalfeedback": "Số đối của số thực \\(a\\) là \\(-a\\). Do đó số đối của \\(-\\sqrt{5}\\) là \\(\\sqrt{5}\\).",
+    "answers": [
+      {
+        "text": "\\(\\sqrt{5}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(-\\sqrt{5}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(5\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-5\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN7_035",
+    "_ppct": "022",
+    "questiontext": "Giá trị tuyệt đối của một số thực \\(x\\), ký hiệu là \\(|x|\\), được định nghĩa là khoảng cách từ điểm \\(x\\) đến điểm nào trên trục số?",
+    "generalfeedback": "Giá trị tuyệt đối của một số thực \\(x\\) là khoảng cách từ điểm \\(x\\) đến điểm gốc \\(0\\) trên trục số.",
+    "answers": [
+      {
+        "text": "Điểm gốc \\(0\\)",
+        "fraction": 100
+      },
+      {
+        "text": "Điểm \\(1\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Điểm \\(-1\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Điểm \\(x\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN7_027",
+    "_ppct": "025",
+    "questiontext": "Số nào sau đây là số thập phân vô hạn tuần hoàn?",
+    "generalfeedback": "Số thập phân vô hạn tuần hoàn có phần thập phân lặp lại theo chu kỳ. Ví dụ \\(0,333... = 0,(3)\\).",
+    "answers": [
+      {
+        "text": "\\(0,(35)\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(0,25\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(1,5\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(3,14159265...\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm hai góc kề bù",
+    "_ppct": "026",
+    "questiontext": "Hai góc kề bù là hai góc:",
+    "generalfeedback": "Hai góc kề bù là hai góc có một cạnh chung, hai cạnh còn lại là hai tia đối nhau.",
+    "answers": [
+      {
+        "text": "Có một cạnh chung, hai cạnh còn lại là hai tia đối nhau",
+        "fraction": 100
+      },
+      {
+        "text": "Có chung đỉnh và có tổng số đo bằng \\(90^\\circ\\)",
+        "fraction": 0
+      },
+      {
+        "text": "Mà mỗi cạnh của góc này là tia đối của một cạnh của góc kia",
+        "fraction": 0
+      },
+      {
+        "text": "Có chung một cạnh và nằm cùng phía đối với đường thẳng chứa cạnh đó",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm cặp góc so le trong",
+    "_ppct": "029",
+    "questiontext": "Cho Hình 3.35 [img:kt15p_Toan7_15p_2_029__page_1_Figure_24.jpeg]. Cặp góc nào sau đây là cặp góc so le trong?",
+    "generalfeedback": "Cặp góc \\(\\widehat{ABx'}\\) và \\(\\widehat{BAy}\\) nằm ở vị trí so le trong.",
+    "answers": [
+      {
+        "text": "Góc ABx' và góc BAy",
+        "fraction": 100
+      },
+      {
+        "text": "Góc ABx' và góc y'Bz'",
+        "fraction": 0
+      },
+      {
+        "text": "Góc BAy và góc y'Bz'",
+        "fraction": 0
+      },
+      {
+        "text": "Góc xAB và góc y'Bz'",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_1_Figure_24.jpeg",
+    "imgs": [
+      "kt15p_Toan7_15p_2_029__page_1_Figure_24.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Viết phân số dưới dạng số thập phân",
+    "_ppct": "015",
+    "questiontext": "Viết phân số \\(\\frac{5}{18}\\) dưới dạng số thập phân ta được kết quả là:",
+    "generalfeedback": "Khi thực hiện phép chia 5 cho 18, ta được thương 0,2777... = 0,2(7).",
+    "answers": [
+      {
+        "text": "\\(0,2(7)\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(0,27\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(0,(27)\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(0,277\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "Khái niệm số vô tỉ I",
+    "_ppct": "017",
+    "questiontext": "Khẳng định sau đúng hay sai: \"Mọi số thập phân vô hạn đều là số vô tỉ.\"",
+    "generalfeedback": "Khẳng định trên là sai vì chỉ có số thập phân vô hạn KHÔNG tuần hoàn mới là số vô tỉ. Số thập phân vô hạn tuần hoàn là số hữu tỉ.",
+    "answers": [
+      {
+        "text": "Sai",
+        "fraction": 100
+      },
+      {
+        "text": "Đúng",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Nhận biết điều kiện tồn tại căn bậc hai",
+    "_ppct": "018",
+    "questiontext": "Trong các biểu thức sau, biểu thức nào KHÔNG tồn tại căn bậc hai số học?",
+    "generalfeedback": "Căn bậc hai số học \\(\\sqrt{a}\\) chỉ tồn tại khi \\(a \\ge 0\\). Do \\(-16 < 0\\) nên \\(\\sqrt{-16}\\) không tồn tại.",
+    "answers": [
+      {
+        "text": "\\(\\sqrt{-16}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(\\sqrt{0}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\sqrt{25}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\sqrt{0,36}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "làm tròn",
+    "_ppct": "025",
+    "questiontext": "Khi làm tròn số \\(7,8142\\) đến hàng phần trăm, ta được số nào?",
+    "generalfeedback": "Chữ số hàng phần trăm là 1, chữ số ngay sau nó là 4 < 5 nên giữ nguyên chữ số 1. Ta được 7,81.",
+    "answers": [
+      {
+        "text": "\\(7,81\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(7,82\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(7,8\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(7,814\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Tính chất tia phân giác",
+    "_ppct": "027",
+    "questiontext": "Nếu tia \\(Oz\\) là tia phân giác của góc \\(xOy\\) thì công thức nào sau đây thể hiện tính chất của tia phân giác?",
+    "generalfeedback": "Nếu tia \\(Oz\\) là tia phân giác của góc \\(xOy\\) thì \\(\\widehat{xOz} = \\widehat{zOy} = \\frac{1}{2}\\widehat{xOy}\\).",
+    "answers": [
+      {
+        "text": "\\(\\widehat{xOz} = \\widehat{zOy} = \\frac{1}{2}\\widehat{xOy}\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(\\widehat{xOz} + \\widehat{zOy} = 2\\widehat{xOy}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\widehat{xOy} = \\frac{1}{2}\\widehat{xOz}\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\widehat{xOz} = 2\\widehat{xOy}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN7_082",
+    "_ppct": "030",
+    "questiontext": "Cho đường thẳng \\(c\\) cắt hai đường thẳng \\(a\\) và \\(b\\) tại \\(A\\) và \\(B\\). Biết cặp góc so le trong \\(\\widehat{A_1} = 60^\\circ\\) và \\(\\widehat{B_1} = 60^\\circ\\). Kết luận nào sau đây là đúng?",
+    "generalfeedback": "Vì cặp góc so le trong bằng nhau (cùng bằng \\(60^\\circ\\)) nên hai đường thẳng \\(a\\) và \\(b\\) song song với nhau.",
+    "answers": [
+      {
+        "text": "Hai đường thẳng \\(a\\) và \\(b\\) song song với nhau",
+        "fraction": 100
+      },
+      {
+        "text": "Hai đường thẳng \\(a\\) và \\(b\\) vuông góc với nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Hai đường thẳng \\(a\\) và \\(b\\) trùng nhau",
+        "fraction": 0
+      },
+      {
+        "text": "Hai đường thẳng \\(a\\) và \\(b\\) cắt nhau",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "YCCD_TOAN7_082",
+    "_ppct": "029",
+    "questiontext": "Cho Hình 3.36 [img:kt15p_Toan7_15p_2_029__page_2_Figure_5.jpeg], biết \\(MN // BC\\) và góc \\(\\widehat{ABC} = 60^\\circ\\). Số đo góc \\(\\widehat{BMN}\\) bằng bao nhiêu?",
+    "generalfeedback": "Góc \\(\\widehat{BMN}\\) và góc \\(\\widehat{ABC}\\) là hai góc trong cùng phía bù nhau, hoặc từ \\(\\widehat{AMN} = \\widehat{ABC} = 60^\\circ\\) suy ra \\(\\widehat{BMN} = 180^\\circ - 60^\\circ = 120^\\circ\\).",
+    "answers": [
+      {
+        "text": "120 độ",
+        "fraction": 100
+      },
+      {
+        "text": "60 độ",
+        "fraction": 0
+      },
+      {
+        "text": "150 độ",
+        "fraction": 0
+      },
+      {
+        "text": "30 độ",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_2_Figure_5.jpeg",
+    "imgs": [
+      "kt15p_Toan7_15p_2_029__page_2_Figure_5.jpeg"
+    ]
+  }
+]

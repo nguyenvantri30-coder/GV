@@ -1,0 +1,400 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN8_001",
+    "_ppct": "001",
+    "questiontext": "Trong các biểu thức đại số sau, biểu thức nào là đơn thức?",
+    "generalfeedback": "Đơn thức là biểu thức đại số chỉ gồm một số hoặc một biến, hoặc có dạng tích của những số và biến. Do đó \\(3x^2y\\) là đơn thức.",
+    "answers": [
+      {
+        "text": "\\(3x^2y\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(x + 2y\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(\\frac{3}{x} + y^2\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(5x\\sqrt{y}\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm hai đơn thức đồng dạng",
+    "_ppct": "002",
+    "questiontext": "Hai đơn thức như thế nào được gọi là hai đơn thức đồng dạng?",
+    "generalfeedback": "Hai đơn thức đồng dạng là hai đơn thức với hệ số khác 0 và có phần biến giống nhau.",
+    "answers": [
+      {
+        "text": "Hai đơn thức có cùng hệ số và có phần biến giống nhau.",
+        "fraction": 0
+      },
+      {
+        "text": "Hai đơn thức với hệ số khác 0 và có phần biến giống nhau.",
+        "fraction": 100
+      },
+      {
+        "text": "Hai đơn thức có cùng bậc và hệ số bằng nhau.",
+        "fraction": 0
+      },
+      {
+        "text": "Hai đơn thức có cùng phần biến nhưng hệ số có thể bằng 0.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Khái niệm đa thức thu gọn",
+    "_ppct": "004",
+    "questiontext": "Thế nào là một đa thức thu gọn?",
+    "generalfeedback": "Đa thức thu gọn là đa thức không có hai hạng tử nào đồng dạng.",
+    "answers": [
+      {
+        "text": "Là đa thức không có hai hạng tử nào đồng dạng.",
+        "fraction": 100
+      },
+      {
+        "text": "Là đa thức chỉ có duy nhất một hạng tử.",
+        "fraction": 0
+      },
+      {
+        "text": "Là đa thức có tất cả các hệ số đều bằng 1.",
+        "fraction": 0
+      },
+      {
+        "text": "Là đa thức không chứa biến ở mẫu thức.",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN8_011",
+    "_ppct": "012",
+    "questiontext": "Kết quả của phép chia đơn thức \\(4x^3y^2\\) cho đơn thức \\(-2xy\\) là:",
+    "generalfeedback": "Ta có: \\(4x^3y^2 : (-2xy) = [4 : (-2)] \\cdot (x^3 : x) \\cdot (y^2 : y) = -2x^2y\\).",
+    "answers": [
+      {
+        "text": "\\(-2x^2y\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(2x^2y\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-2xy^2\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-2x^3y\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Hệ thống hóa kiến thức Chương I về đa thức nhiều biến",
+    "_ppct": "013",
+    "questiontext": "Đơn thức \\(-2^3x^2yz^3\\) có hệ số và bậc lần lượt là:",
+    "generalfeedback": "Đơn thức \\(-2^3x^2yz^3\\) có hệ số là \\(-2^3 = -8\\), bậc là tổng các số mũ của biến: \\(2 + 1 + 3 = 6\\). Do đó hệ số là \\(-2^3\\) và bậc là 6.",
+    "answers": [
+      {
+        "text": "Hệ số \\(-2^3\\), bậc 6",
+        "fraction": 100
+      },
+      {
+        "text": "Hệ số -2, bậc 8",
+        "fraction": 0
+      },
+      {
+        "text": "Hệ số \\(-2^3\\), bậc 5",
+        "fraction": 0
+      },
+      {
+        "text": "Hệ số -1, bậc 9",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN8_017",
+    "_ppct": "016",
+    "questiontext": "Khẳng định nào sau đây là đúng về hằng đẳng thức lập phương của một tổng hai biểu thức \\(A\\) và \\(B\\)?",
+    "generalfeedback": "Lập phương của một tổng hai biểu thức \\(A\\) và \\(B\\) bằng lập phương biểu thức thứ nhất cộng ba lần tích bình phương biểu thức thứ nhất với biểu thức thứ hai cộng ba lần tích biểu thức thứ nhất với bình phương biểu thức thứ hai cộng lập phương biểu thức thứ hai: \\((A+B)^3 = A^3 + 3A^2B + 3AB^2 + B^3\\).",
+    "answers": [
+      {
+        "text": "\\((A+B)^3 = A^3 + 3A^2B + 3AB^2 + B^3\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\((A+B)^3 = A^3 + A^2B + AB^2 + B^3\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\((A+B)^3 = A^3 + 3A^2B - 3AB^2 + B^3\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\((A+B)^3 = A^3 - 3A^2B + 3AB^2 - B^3\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "Công thức Tổng hai lập phương A^3 + B^3 = (A+B)(A^2 - AB + B^2)",
+    "_ppct": "018",
+    "questiontext": "Công thức tính tổng hai lập phương của hai biểu thức \\(A\\) và \\(B\\) là:",
+    "generalfeedback": "Hằng đẳng thức tổng hai lập phương là \\(A^3 + B^3 = (A+B)(A^2 - AB + B^2)\\).",
+    "answers": [
+      {
+        "text": "\\(A^3 + B^3 = (A+B)(A^2 - AB + B^2)\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(A^3 + B^3 = (A-B)(A^2 + AB + B^2)\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(A^3 + B^3 = (A+B)(A^2 + AB + B^2)\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(A^3 + B^3 = (A+B)(A^2 - 2AB + B^2)\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "YCCD_TOAN8_021",
+    "_ppct": "024",
+    "questiontext": "Khẳng định nào sau đây là đúng khi áp dụng hằng đẳng thức hiệu hai bình phương để phân tích đa thức \\(x^2 - 9\\) thành nhân tử?",
+    "generalfeedback": "Ta có \\(x^2 - 9 = x^2 - 3^2 = (x - 3)(x + 3)\\).",
+    "answers": [
+      {
+        "text": "\\((x - 3)(x + 3)\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\((x - 9)(x + 9)\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\((x - 3)^2\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\((x + 3)^2\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "YCCD_TOAN8_008",
+    "_ppct": "005",
+    "questiontext": "Tổng của hai đa thức \\(A = 5x^2y + 5x - 3\\) và \\(B = xy - 4x^2y + 5x - 1\\) là đa thức nào dưới đây?",
+    "generalfeedback": "\\(A + B = (5x^2y + 5x - 3) + (xy - 4x^2y + 5x - 1) = (5x^2y - 4x^2y) + xy + (5x + 5x) + (-3 - 1) = x^2y + xy + 10x - 4\\).",
+    "answers": [
+      {
+        "text": "\\(x^2y + xy + 10x - 4\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(9x^2y + xy + 10x - 4\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(x^2y + xy + 4\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(x^2y - xy + 10x - 2\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Thực hiện phép nhân hai đơn thức",
+    "_ppct": "008",
+    "questiontext": "Kết quả của phép nhân hai đơn thức \\(8x^2yz\\) và \\(-\\frac{1}{4}xy\\) là:",
+    "generalfeedback": "\\(8x^2yz \\cdot \\left(-\\frac{1}{4}xy\\right) = 8 \\cdot \\left(-\\frac{1}{4}\\right) \\cdot (x^2yz)(xy) = -2x^3y^2z\\).",
+    "answers": [
+      {
+        "text": "\\(-2x^3y^2z\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(2x^3y^2z\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-2x^2y^2z\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(-2x^3yz\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Thực hiện phép nhân đa thức với đa thức",
+    "_ppct": "009",
+    "questiontext": "Kết quả của phép nhân hai đa thức \\((2x + 3)(x - 5)\\) là:",
+    "generalfeedback": "Ta có: \\((2x + 3)(x - 5) = 2x \\cdot x - 2x \\cdot 5 + 3 \\cdot x - 3 \\cdot 5 = 2x^2 - 10x + 3x - 15 = 2x^2 - 7x - 15\\).",
+    "answers": [
+      {
+        "text": "\\(2x^2 - 7x - 15\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(2x^2 + 7x - 15\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(2x^2 - 10x - 15\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(2x^2 - 7x + 15\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Áp dụng hằng đẳng thức hiệu hai bình phương để khai triển",
+    "_ppct": "014",
+    "questiontext": "Quan sát Hình 2.1 dưới đây:\n[img:kt15p_Toan8_15p_1_014__page_1_Figure_26.jpeg]\nPhần hình màu xanh ở Hình 2.1a gồm hình vuông cạnh \\(a\\) bị cắt đi hình vuông cạnh \\(b\\) (với \\(a > b\\)). Diện tích của phần hình màu xanh ở Hình 2.1a được biểu diễn bởi biểu thức nào?",
+    "generalfeedback": "Diện tích hình vuông lớn cạnh a là \\(a^2\\), diện tích hình vuông nhỏ cạnh b bị cắt đi là \\(b^2\\). Do đó diện tích phần màu xanh là \\(a^2 - b^2\\).",
+    "answers": [
+      {
+        "text": "\\(a^2 - b^2\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\((a - b)^2\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(a^2 + b^2\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(ab\\)",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_1_Figure_26.jpeg",
+    "imgs": [
+      "kt15p_Toan8_15p_1_014__page_1_Figure_26.jpeg"
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Khai triển bình phương của một tổng",
+    "_ppct": "015",
+    "questiontext": "Khai triển biểu thức \\((2x + y)^2\\) ta được kết quả là:",
+    "generalfeedback": "Áp dụng hằng đẳng thức \\((A+B)^2 = A^2 + 2AB + B^2\\) với \\(A = 2x\\), \\(B = y\\), ta có \\((2x+y)^2 = (2x)^2 + 2 \\cdot 2x \\cdot y + y^2 = 4x^2 + 4xy + y^2\\).",
+    "answers": [
+      {
+        "text": "\\(4x^2 + 4xy + y^2\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(2x^2 + 4xy + y^2\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(4x^2 + 2xy + y^2\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(4x^2 + y^2\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "Phân tích đa thức thành nhân tử bằng phương pháp đặt nhân tử chung",
+    "_ppct": "022",
+    "questiontext": "Phân tích đa thức \\(6y^3 + 2y\\) thành nhân tử ta được:",
+    "generalfeedback": "Ta có: \\(6y^3 + 2y = 2y \\cdot 3y^2 + 2y \\cdot 1 = 2y(3y^2 + 1)\\).",
+    "answers": [
+      {
+        "text": "\\(2y(3y^2 + 1)\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(2y(3y^2 + 2)\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(6y(y^2 + 1)\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(2y^2(3y + 1)\\)",
+        "fraction": 0
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "YCCD_TOAN8_021",
+    "_ppct": "022",
+    "questiontext": "Một mảnh vườn hình vuông có độ dài cạnh bằng \\(x\\) (m). Người ta làm đường đi xung quanh mảnh vườn có độ rộng bằng \\(y\\) (m) như hình vẽ:\n[img:kt15p_Toan8_15p_1_022__page_2_Picture_31.jpeg]\nBiểu thức tính diện tích \\(S\\) của đường bao quanh mảnh vườn là \\(S = x^2 - (x - 2y)^2\\). Phân tích \\(S\\) thành nhân tử ta được:",
+    "generalfeedback": "Áp dụng hằng đẳng thức hiệu hai bình phương: \\(S = x^2 - (x - 2y)^2 = [x - (x - 2y)][x + (x - 2y)] = 2y(2x - 2y) = 4y(x - y)\\).",
+    "answers": [
+      {
+        "text": "\\(4y(x - y)\\)",
+        "fraction": 100
+      },
+      {
+        "text": "\\(2y(x - y)\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(4xy\\)",
+        "fraction": 0
+      },
+      {
+        "text": "\\(2y(2x - y)\\)",
+        "fraction": 0
+      }
+    ],
+    "_orig_img": "_page_2_Picture_31.jpeg",
+    "imgs": [
+      "kt15p_Toan8_15p_1_022__page_2_Picture_31.jpeg"
+    ]
+  }
+]
