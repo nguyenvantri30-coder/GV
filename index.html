@@ -3088,6 +3088,11 @@
 
         // Chuyển đổi các câu có biến ngẫu nhiên {a}, {b} thành giá trị cụ thể
         const processedList = questionsList.map(processQuestionWildcards);
+        if (isKt15pActive()) {
+          processedList.forEach(q => {
+            if (Array.isArray(q.answers)) q.answers = shuffleArray(q.answers);
+          });
+        }
 
         // Xuất tài liệu Word
         const wordHtml = generateWordDocument(processedList, docTitle, docSub, gradeNum);
@@ -3484,8 +3489,8 @@
 
       html += `</div>`; // Close q-options
 
-      // If already submitted, show explanation/feedback
-      if (isSubmitted && q.generalfeedback) {
+      // If already submitted, show explanation/feedback (ẩn lời giải với bài kiểm tra 15 phút)
+      if (isSubmitted && q.generalfeedback && !studentInfo?.isKt15p) {
         html += `
           <div class="feedback-box">
             <b>💡 Hướng dẫn & Giải thích:</b><br>
@@ -3524,7 +3529,7 @@
         }
 
         let extraClass = isSelected ? "selected" : "";
-        if (isSubmitted) {
+        if (isSubmitted && !studentInfo?.isKt15p) {
           if (ans.fraction > 0) extraClass += " correct";
           else if (isSelected && ans.fraction <= 0) extraClass += " wrong";
         }
