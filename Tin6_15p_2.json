@@ -1,0 +1,467 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B5_NB_01",
+    "_ppct": "005",
+    "lesson": "Bài 5. Internet",
+    "questiontext": "Phát biểu nào sau đây nêu đúng nhất về <b>Internet</b>?",
+    "generalfeedback": "Internet là mạng liên kết các mạng máy tính trên khắp thế giới.",
+    "answers": [
+      {
+        "text": "Internet là mạng liên kết các mạng máy tính trên khắp thế giới.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Internet là mạng chỉ kết nối hai máy tính ở trong cùng một phòng học.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Internet là một phần mềm dùng để gõ văn bản và vẽ hình trên máy tính cá nhân.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Internet là mạng máy tính thuộc quyền sở hữu riêng của một cá nhân duy nhất.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B5_NB_02",
+    "_ppct": "005",
+    "lesson": "Bài 5. Internet",
+    "questiontext": "Bốn đặc điểm chính của Internet được nêu trong bài học là gì?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 5), bốn đặc điểm chính của Internet gồm: tính toàn cầu, tính tương tác, tính dễ tiếp cận và tính không chủ sở hữu.",
+    "answers": [
+      {
+        "text": "Tính toàn cầu, tính tương tác, tính dễ tiếp cận và tính không chủ sở hữu.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tính cục bộ, tính một chiều, tính cố định và tính độc quyền sở hữu.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tính ngoại tuyến, tính giới hạn vùng miền, tính đóng kín và tính thủ công.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tính chỉ đọc, tính không lưu trữ, tính đơn dạng và tính thuộc một công ty duy nhất.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B5_TH_01",
+    "_ppct": "005",
+    "lesson": "Bài 5. Internet",
+    "questiontext": "Để máy tính ở gia đình có thể kết nối và truy cập được Internet, người sử dụng cần làm gì?",
+    "generalfeedback": "Muốn truy cập Internet, máy tính cần kết nối với Internet thông qua việc đăng kí với một nhà cung cấp dịch vụ Internet (ISP) để được hỗ trợ cài đặt và cấp quyền truy cập.",
+    "answers": [
+      {
+        "text": "Đăng kí với một nhà cung cấp dịch vụ Internet (ISP) để được hỗ trợ cài đặt đường truyền và cấp quyền truy cập Internet.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ cần cài đặt phần mềm soạn thảo văn bản vào máy tính là tự động có Internet mà không cần đường truyền.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ cần nối máy tính với một chiếc máy in trong phòng là tự động truy cập được mọi trang web thế giới.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ cần đổi tên máy tính trùng với tên một trang web bất kì.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B5_TH_02",
+    "_ppct": "005",
+    "lesson": "Bài 5. Internet",
+    "questiontext": "Khác với việc đọc sách báo in hay xem truyền hình truyền thống (chỉ tiếp nhận thông tin một chiều), khi sử dụng Internet người dùng có thể tức thời vừa nhận vừa gửi phản hồi, trao đổi thông tin hai chiều. Điều này thể hiện đặc điểm nào của Internet?",
+    "generalfeedback": "Tính tương tác của Internet cho phép người sử dụng tức thời nhận và gửi thông tin hai chiều, khác với cách truyền thông một chiều của sách báo, phát thanh, truyền hình truyền thống.",
+    "answers": [
+      {
+        "text": "Tính tương tác.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tính không chủ sở hữu.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tính ẩn danh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tính chỉ lưu trữ cục bộ.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B6_NB_01",
+    "_ppct": "006",
+    "lesson": "Bài 6. Mạng thông tin toàn cầu",
+    "questiontext": "Loại trang văn bản đặc biệt tích hợp nhiều dạng dữ liệu khác nhau (văn bản, hình ảnh, âm thanh, video,...) và chứa các siêu liên kết trỏ đến vị trí khác trong trang hoặc trang web khác được gọi là gì?",
+    "generalfeedback": "Trang siêu văn bản (Hypertext) là trang văn bản đặc biệt, tích hợp nhiều dạng dữ liệu khác nhau và chứa các siêu liên kết.",
+    "answers": [
+      {
+        "text": "Trang siêu văn bản (Hypertext).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tệp văn bản thuần tuý trên giấy.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bộ chuyển mạch mạng (Switch).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Hộp thư giấy tại bưu điện.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B6_NB_02",
+    "_ppct": "006",
+    "lesson": "Bài 6. Mạng thông tin toàn cầu",
+    "questiontext": "Phần mềm ứng dụng giúp người sử dụng truy cập và xem các trang web trên Internet được gọi là gì, và nhóm nào sau đây đều là các phần mềm đó?",
+    "generalfeedback": "Để truy cập các trang web trên Internet ta cần phần mềm trình duyệt web (Web browser) như Mozilla Firefox, Google Chrome, Safari, Cốc Cốc, Microsoft Edge.",
+    "answers": [
+      {
+        "text": "Trình duyệt web (Web browser), ví dụ: Google Chrome, Mozilla Firefox, Cốc Cốc, Microsoft Edge, Safari.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Phần mềm bảng tính, ví dụ: Microsoft Excel, Calculator, Paint.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thiết bị kết nối mạng, ví dụ: Hub, Switch, Router, dây cáp mạng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Hệ thống phần cứng lưu trữ, ví dụ: ổ đĩa cứng, đĩa CD, thẻ nhớ.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B6_TH_01",
+    "_ppct": "006",
+    "lesson": "Bài 6. Mạng thông tin toàn cầu",
+    "questiontext": "Nhận định nào sau đây phân biệt đúng giữa <b>trang web</b>, <b>website</b>, <b>trang chủ (homepage)</b> và <b>World Wide Web (WWW)</b>?",
+    "generalfeedback": "Website là tập hợp các trang web liên quan được truy cập qua một địa chỉ (địa chỉ trang chủ mở đầu tiên); các website trên Internet liên kết tạo thành mạng thông tin toàn cầu (WWW).",
+    "answers": [
+      {
+        "text": "Website là tập hợp các trang web liên quan được truy cập qua một địa chỉ (địa chỉ của trang chủ mở ra đầu tiên); hệ thống các website trên Internet liên kết với nhau tạo thành World Wide Web.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Mỗi trang web là một hệ thống gồm hàng triệu website khác nhau; trang chủ là trang cuối cùng khi đóng trình duyệt.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "World Wide Web là tên của một chiếc máy tính cá nhân không kết nối mạng; website là tên của dây cáp mạng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Trang chủ là phần mềm cài đặt mạng; website chỉ chứa duy nhất một dòng chữ và không bao giờ có liên kết.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B6_TH_02",
+    "_ppct": "006",
+    "lesson": "Bài 6. Mạng thông tin toàn cầu",
+    "questiontext": "Khi đang xem một trang web học tập trên trình duyệt, em thấy con trỏ chuột chuyển thành <b>hình bàn tay</b> khi di chuyển qua một cụm từ, và em muốn lưu lại địa chỉ trang web này để lần sau mở lại nhanh trên thanh đánh dấu. Em hiểu và thực hiện như thế nào là đúng?",
+    "generalfeedback": "Khi trỏ vào siêu liên kết, con trỏ chuột chuyển thành hình bàn tay và nháy vào sẽ mở tới trang/nội dung liên kết; để lưu địa chỉ trang web trên thanh đánh dấu (Bookmarks bar), nháy vào biểu tượng ngôi sao Đánh dấu trang (Bookmark).",
+    "answers": [
+      {
+        "text": "Vị trí con trỏ chuột chuyển thành hình bàn tay là một siêu liên kết (nháy chuột vào sẽ chuyển tới trang/nội dung được liên kết); để lưu địa chỉ trang web, em nháy chuột vào nút Đánh dấu trang (Bookmark - biểu tượng ngôi sao) trên trình duyệt.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Con trỏ chuột hình bàn tay báo hiệu trang web bị lỗi không được nháy vào; để lưu địa chỉ trang web, em phải rút dây mạng ra khỏi máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Con trỏ chuột hình bàn tay chỉ xuất hiện khi máy tính bị mất kết nối Internet; để lưu địa chỉ trang web, em nhấn nút tắt nguồn màn hình.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Nháy vào biểu tượng ngôi sao (Bookmark) sẽ xoá vĩnh viễn trang web đó khỏi mạng Internet toàn cầu.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B7_NB_01",
+    "_ppct": "007",
+    "lesson": "Bài 7. Tìm kiếm thông tin trên Internet",
+    "questiontext": "Công cụ hỗ trợ người sử dụng tìm kiếm thông tin trên Internet theo yêu cầu thông qua các từ khoá được gọi là gì và kết quả trả về hiển thị dưới dạng nào?",
+    "generalfeedback": "Máy tìm kiếm (Search Engine) là website đặc biệt giúp tìm kiếm thông tin qua từ khoá; kết quả trả về là danh sách các liên kết (văn bản, hình ảnh, video) trỏ đến các trang web chứa từ khoá.",
+    "answers": [
+      {
+        "text": "Máy tìm kiếm (Search Engine, như Google, Bing, Cốc Cốc,...); kết quả trả về là danh sách các liên kết trỏ đến các trang web có chứa từ khoá.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Bộ định tuyến không dây; kết quả trả về chỉ là một tệp âm thanh duy nhất lưu sẵn trong ổ cứng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Phần mềm vẽ hình học; kết quả trả về là danh sách mật khẩu của tất cả người dùng Internet.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Trình quản lí ổ đĩa; kết quả trả về là dung lượng trống của đĩa CD.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B7_NB_02",
+    "_ppct": "007",
+    "lesson": "Bài 7. Tìm kiếm thông tin trên Internet",
+    "questiontext": "Khi tìm kiếm thông tin bằng máy tìm kiếm Google và muốn lưu một hình ảnh từ trang web về máy tính thành tệp hình ảnh, em thực hiện thao tác nào?",
+    "generalfeedback": "Trong phần thực hành Bài 7 (Hình 3.8): nháy nút phải chuột vào hình ảnh trên trang web và chọn lệnh \"Lưu hình ảnh thành...\" (Save image as...) để lưu thành tệp trên máy tính.",
+    "answers": [
+      {
+        "text": "Nháy nút phải chuột vào hình ảnh cần lưu, trong bảng chọn tắt xuất hiện chọn lệnh \"Lưu hình ảnh thành...\" (Save image as...).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Nhấn phím Esc trên bàn phím rồi đóng cửa sổ trình duyệt web.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Nháy đúp chuột vào nút Quay về trang trước (Back) của trình duyệt.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Gõ tên hình ảnh vào thanh địa chỉ rồi nhấn tổ hợp phím Ctrl + Z.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B7_TH_01",
+    "_ppct": "007",
+    "lesson": "Bài 7. Tìm kiếm thông tin trên Internet",
+    "questiontext": "Để tìm kiếm thông tin chính xác về <b>\"lớp vỏ Trái Đất\"</b> bằng máy tìm kiếm với phạm vi tìm kiếm được thu hẹp và kết quả sát nhất, em nên nhập từ khoá theo cách nào?",
+    "generalfeedback": "Đặt cụm từ khoá trong dấu ngoặc kép \"lớp vỏ Trái Đất\" giúp máy tìm kiếm chỉ tìm đúng nguyên cụm từ đó và thu hẹp phạm vi tìm kiếm (câu 2 Luyện tập trang 31).",
+    "answers": [
+      {
+        "text": "Đặt cụm từ khoá trong dấu ngoặc kép: \"lớp vỏ Trái Đất\".",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ nhập từ khoá chung chung là Trái Đất.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ nhập một từ đơn lẻ là lớp không có dấu ngoặc kép.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Nhập các chữ cái rời rạc không liên quan đến nội dung cần tìm.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B8_NB_01",
+    "_ppct": "008",
+    "lesson": "Bài 8. Thư điện tử",
+    "questiontext": "Địa chỉ thư điện tử (email) hợp lệ luôn có cấu trúc chung như thế nào?",
+    "generalfeedback": "Địa chỉ thư điện tử có dạng: <tên đăng nhập>@<địa chỉ máy chủ thư điện tử>, trong đó kí tự @ là kí tự bắt buộc.",
+    "answers": [
+      {
+        "text": "<Tên đăng nhập>@<Địa chỉ máy chủ thư điện tử> (bắt buộc có kí tự @ ở giữa).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "<Tên đăng nhập>.<Mật khẩu>#<Tên trang web> (không có kí tự @).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "http://<Họ và tên khoảng trắng>/<Số điện thoại>.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "<Địa chỉ nhà riêng>&<Ngày tháng năm sinh>.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B8_NB_02",
+    "_ppct": "008",
+    "lesson": "Bài 8. Thư điện tử",
+    "questiontext": "Trong các địa chỉ dưới đây, địa chỉ nào <b>không phải</b> là địa chỉ thư điện tử đúng quy cách?",
+    "generalfeedback": "minhtuan.gmail.com không đúng vì thiếu kí tự bắt buộc @ ngăn cách giữa tên đăng nhập và địa chỉ máy chủ thư điện tử.",
+    "answers": [
+      {
+        "text": "minhtuan.gmail.com (do thiếu kí tự bắt buộc @).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "khoa123@gmail.com.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "nmha@hnmu.edu.vn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "thuyk39@yahoo.com.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B8_TH_01",
+    "_ppct": "008",
+    "lesson": "Bài 8. Thư điện tử",
+    "questiontext": "So với việc gửi thư truyền thống qua đường bưu điện, dịch vụ thư điện tử có ưu điểm và hạn chế (nhược điểm) cơ bản nào?",
+    "generalfeedback": "Thư điện tử gửi/nhận nhanh, chi phí thấp, gửi cùng lúc cho nhiều người, đính kèm tệp và dễ lưu trữ tìm kiếm; nhưng phải có kết nối mạng và có thể gặp thư rác, virus máy tính hoặc thư lừa đảo giả mạo.",
+    "answers": [
+      {
+        "text": "Ưu điểm là chi phí thấp, gửi/nhận gần như tức thời, gửi cùng lúc cho nhiều người và đính kèm được tệp; hạn chế là phải có kết nối mạng và có thể gặp nguy cơ virus máy tính, thư rác hoặc thư lừa đảo giả mạo.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Ưu điểm là không cần thiết bị điện tử hay mạng Internet vẫn gửi được; hạn chế là phải mất nhiều tuần bức thư mới tới nơi.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Ưu điểm là hoàn toàn không bao giờ có thư rác hay virus; hạn chế là mỗi bức thư chỉ gửi được tối đa 5 chữ cái và không thể gửi kèm hình ảnh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Ưu điểm là người lạ không cần mật khẩu cũng tự do mở xem hộp thư của em; hạn chế là mỗi người chỉ được gửi 1 bức thư trong suốt cuộc đời.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN6_B8_VD_01",
+    "_ppct": "008",
+    "lesson": "Bài 8. Thư điện tử",
+    "questiontext": "Khi kiểm tra hộp thư đến, bạn Hà thấy có 4 bức thư mới: (1) <i>\"Danh sách học sinh tham gia thi học sinh giỏi môn Tin học\"</i> từ thầy chủ nhiệm; (2) <i>\"Ảnh tập thể lớp 6A ngày khai trường\"</i> từ bạn lớp trưởng; (3) <i>\"Quà tặng miễn phí, hãy nháy chuột nhanh vào đường dẫn lạ\"</i>; (4) <i>\"Bạn đã trúng một chuyến đi miễn phí đến Mĩ, hãy gửi ngay mật khẩu và thông tin tài khoản\"</i>. Để đảm bảo an toàn thông tin khi sử dụng thư điện tử, Hà nên xử lí như thế nào và cần làm gì sau khi dùng xong hộp thư trên máy tính dùng chung ở phòng tin học?",
+    "generalfeedback": "Thư (3) và (4) có dấu hiệu thư rác/lừa đảo giả mạo nên tuyệt đối không mở liên kết lạ hay tiết lộ mật khẩu; chỉ mở thư tin cậy (1), (2); sau khi dùng xong trên máy tính dùng chung phải Đăng xuất để tránh người khác truy cập hộp thư.",
+    "answers": [
+      {
+        "text": "Xác định thư (3) và (4) là thư rác/thư lừa đảo giả mạo nên tuyệt đối không nháy vào liên kết lạ hay cung cấp mật khẩu; chỉ mở xem thư (1), (2) của thầy cô và bạn bè; sau khi dùng xong hộp thư trên máy tính chung phải nháy nút Đăng xuất để tránh bị người khác sử dụng.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Nháy ngay vào mọi đường dẫn trong thư (3) và (4) rồi gửi mật khẩu hộp thư cho người lạ để nhận thưởng; khi dùng xong máy tính ở phòng tin học thì để nguyên tài khoản đang đăng nhập cho người sau dùng tiếp.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Xoá hết thư (1) và (2) của thầy chủ nhiệm, chỉ mở thư (3) và (4) để tải tệp đính kèm không rõ nguồn gốc về cài đặt vào máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chia sẻ công khai tên đăng nhập và mật khẩu hộp thư điện tử của mình lên mạng xã hội để nhờ mọi người kiểm tra thư rác giúp.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  }
+]

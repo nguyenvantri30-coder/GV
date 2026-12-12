@@ -1,0 +1,467 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B1_NB_01",
+    "_ppct": "001",
+    "lesson": "Bài 1. Thông tin và dữ liệu",
+    "questiontext": "Phát biểu nào sau đây nêu đúng khái niệm về <b>thông tin</b>?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 1), thông tin là những gì đem lại hiểu biết cho con người về thế giới xung quanh và về chính bản thân mình.",
+    "answers": [
+      {
+        "text": "Thông tin là những gì đem lại hiểu biết cho con người về thế giới xung quanh và về chính bản thân mình.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Thông tin là phương tiện được dùng để lưu trữ và truyền tải dữ liệu như giấy viết, thẻ nhớ, đĩa CD.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thông tin chỉ bao gồm các con số và văn bản được lưu trữ bên trong bộ nhớ của máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thông tin là các thiết bị điện tử giúp kết nối nhiều máy tính lại với nhau thành một mạng.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B1_NB_02",
+    "_ppct": "001",
+    "lesson": "Bài 1. Thông tin và dữ liệu",
+    "questiontext": "Phương tiện được dùng để lưu trữ và truyền tải thông tin (ví dụ như giấy viết, đĩa CD, thẻ nhớ,...) được gọi là gì?",
+    "generalfeedback": "Vật mang tin là phương tiện được dùng để lưu trữ và truyền tải thông tin (như giấy viết, tấm bảng, đĩa CD, thẻ nhớ...).",
+    "answers": [
+      {
+        "text": "Vật mang tin.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Thiết bị xử lí.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bộ định tuyến.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Phần mềm mạng.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B1_TH_01",
+    "_ppct": "001",
+    "lesson": "Bài 1. Thông tin và dữ liệu",
+    "questiontext": "Trên tấm bảng ở bến tàu có ghi dòng chữ: <i>\"Đảo Cò, xuồng máy, 40 000đ, 35 phút\"</i>. Nhận định nào sau đây phân biệt đúng giữa <b>dữ liệu</b>, <b>thông tin</b> và <b>vật mang tin</b> trong tình huống trên?",
+    "generalfeedback": "Các số và chữ viết trên bảng là dữ liệu; hiểu biết của khách du lịch (giá vé đi ra Đảo Cò bằng xuồng máy là 40 000 đồng, mất 35 phút) là thông tin; tấm bảng chứa các chữ và số đó là vật mang tin.",
+    "answers": [
+      {
+        "text": "Các chữ và số viết trên bảng là dữ liệu; điều khách du lịch hiểu được về giá vé và thời gian đi ra Đảo Cò là thông tin; tấm bảng là vật mang tin.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tấm bảng là dữ liệu; các chữ và số viết trên bảng là vật mang tin; chiếc xuồng máy là thông tin.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Điều khách du lịch biết được là vật mang tin; tấm bảng là thông tin; các chữ và số trên bảng là dữ liệu.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Các chữ và số trên bảng là thông tin; tấm bảng là dữ liệu; hành trình 35 phút là vật mang tin.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B1_TH_02",
+    "_ppct": "001",
+    "lesson": "Bài 1. Thông tin và dữ liệu",
+    "questiontext": "Khi chuẩn bị sang nhà bạn học nhóm, An nghe mẹ nói: <i>\"Trời sắp mưa đấy nhé\"</i> nên An quay vào nhà cầm theo chiếc ô. Tình huống này thể hiện vai trò nào của thông tin?",
+    "generalfeedback": "Thông tin có khả năng làm thay đổi hành động của con người, giúp con người đưa ra những lựa chọn phù hợp để hoạt động đạt hiệu quả.",
+    "answers": [
+      {
+        "text": "Thông tin đem lại hiểu biết và có khả năng làm thay đổi hành động, giúp con người đưa ra lựa chọn hợp lí.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Thông tin chỉ có giá trị khi được ghi chép thành văn bản trên giấy hoặc lưu vào thẻ nhớ.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Mọi dữ liệu đều mang lại cùng một sự hiểu biết như nhau cho tất cả mọi người không phụ thuộc vào người tiếp nhận.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thông tin chỉ tồn tại khi được truyền tải qua mạng máy tính hoặc mạng Internet.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B2_NB_01",
+    "_ppct": "002",
+    "lesson": "Bài 2. Xử lí thông tin",
+    "questiontext": "Quá trình xử lí thông tin gồm bốn hoạt động cơ bản nào?",
+    "generalfeedback": "Quá trình xử lí thông tin gồm 4 hoạt động cơ bản: thu nhận thông tin, lưu trữ thông tin, xử lí thông tin và truyền thông tin.",
+    "answers": [
+      {
+        "text": "Thu nhận thông tin, lưu trữ thông tin, xử lí thông tin và truyền thông tin.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Nhập dữ liệu, xoá dữ liệu, mã hoá nhị phân và ngắt kết nối mạng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Soạn thảo văn bản, vẽ hình ảnh, nghe âm thanh và trình chiếu.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tìm kiếm từ khoá, đánh dấu trang web, đăng nhập và gửi thư điện tử.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B2_NB_02",
+    "_ppct": "002",
+    "lesson": "Bài 2. Xử lí thông tin",
+    "questiontext": "Trong máy tính, thành phần nào có chức năng <b>thu nhận thông tin</b>?",
+    "generalfeedback": "Máy tính gồm 4 thành phần: Thiết bị vào (thu nhận thông tin: bàn phím, chuột, máy quét...), Bộ nhớ (lưu trữ thông tin), Bộ xử lí (xử lí thông tin) và Thiết bị ra (truyền, chia sẻ thông tin).",
+    "answers": [
+      {
+        "text": "Thiết bị vào (như bàn phím, chuột, máy quét,...).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Thiết bị ra (như màn hình, máy in, loa,...).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bộ xử lí trung tâm (CPU).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bộ nhớ (như đĩa quang, đĩa từ, thẻ nhớ,...).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B2_TH_01",
+    "_ppct": "002",
+    "lesson": "Bài 2. Xử lí thông tin",
+    "questiontext": "Trong giờ học trên lớp, em thực hiện một phép tính nhẩm trong đầu để tìm kết quả của bài toán thầy giáo vừa giao. Việc làm này thuộc hoạt động nào trong quá trình xử lí thông tin của con người?",
+    "generalfeedback": "Thực hiện phép tính nhẩm trong đầu là quá trình bộ não phân tích, suy luận để biến đổi thông tin ban đầu thành thông tin mới (kết quả phép tính), tức là hoạt động xử lí thông tin.",
+    "answers": [
+      {
+        "text": "Xử lí thông tin (biến đổi thông tin ban đầu thành thông tin mới).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Thu nhận thông tin qua các giác quan.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Lưu trữ thông tin vào vật mang tin bên ngoài.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Truyền thông tin để chia sẻ kết quả cho bạn khác.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B2_TH_02",
+    "_ppct": "002",
+    "lesson": "Bài 2. Xử lí thông tin",
+    "questiontext": "Vì sao máy tính là công cụ hiệu quả hỗ trợ con người trong quá trình xử lí thông tin?",
+    "generalfeedback": "Máy tính hỗ trợ con người xử lí thông tin hiệu quả vì thực hiện nhanh các lệnh, tính toán chính xác, xử lí được nhiều dạng thông tin, lưu trữ dung lượng lớn và hoạt động bền bỉ.",
+    "answers": [
+      {
+        "text": "Máy tính thu nhận thông tin nhanh chóng, thực hiện tính toán với tốc độ rất cao, chính xác, làm việc bền bỉ và lưu trữ được dung lượng thông tin rất lớn.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Máy tính có thể tự suy nghĩ và thay thế hoàn toàn bộ não con người trong mọi quyết định cảm xúc.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Máy tính không cần nguồn điện hay chương trình do con người viết ra mà vẫn tự động giải quyết mọi công việc.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Máy tính chỉ xử lí được dữ liệu dạng số nguyên và không làm việc được với văn bản, hình ảnh hay âm thanh.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B3_NB_01",
+    "_ppct": "003",
+    "lesson": "Bài 3. Thông tin trong máy tính",
+    "questiontext": "Trong máy tính, mọi thông tin (số, văn bản, hình ảnh, âm thanh,...) đều được biểu diễn dưới dạng nào để máy tính xử lí được?",
+    "generalfeedback": "Trong máy tính, mọi thông tin dạng số, văn bản, hình ảnh, âm thanh... đều được biểu diễn bằng dãy các bit (chỉ gồm hai kí hiệu 0 và 1).",
+    "answers": [
+      {
+        "text": "Dãy bit (dãy chỉ gồm hai kí hiệu 0 và 1).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Dãy các chữ cái tiếng Việt có dấu từ A đến Z.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Dãy các chữ số thập phân từ 0 đến 9.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Các sóng âm thanh truyền trực tiếp qua dây dẫn mạng.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B3_NB_02",
+    "_ppct": "003",
+    "lesson": "Bài 3. Thông tin trong máy tính",
+    "questiontext": "Đơn vị nhỏ nhất dùng để đo lượng thông tin lưu trữ trong máy tính là gì và 1 byte bằng bao nhiêu bit?",
+    "generalfeedback": "Bit là đơn vị đo nhỏ nhất trong lưu trữ thông tin; 1 byte gồm một dãy 8 bit liên tục.",
+    "answers": [
+      {
+        "text": "Đơn vị nhỏ nhất là bit; 1 byte bằng một dãy 8 bit liên tục.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Đơn vị nhỏ nhất là byte; 1 byte bằng 10 bit liên tục.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đơn vị nhỏ nhất là kilobyte (KB); 1 byte bằng 100 bit.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đơn vị nhỏ nhất là bit; 1 byte bằng 1024 bit.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B3_TH_01",
+    "_ppct": "003",
+    "lesson": "Bài 3. Thông tin trong máy tính",
+    "questiontext": "Theo bảng đơn vị đo dung lượng thông tin, thứ tự sắp xếp các đơn vị nào sau đây là <b>tăng dần</b> và một đơn vị gigabyte (GB) xấp xỉ bao nhiêu byte?",
+    "generalfeedback": "Thứ tự tăng dần các đơn vị cơ bản là B < KB < MB < GB < TB (mỗi đơn vị liền sau lớn gấp 1024 lần đơn vị liền trước). Do đó 1 GB = 1024 MB, xấp xỉ 1 tỉ byte.",
+    "answers": [
+      {
+        "text": "B < KB < MB < GB < TB; 1 GB bằng 1024 MB và xấp xỉ 1 tỉ byte.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "B < MB < KB < GB < TB; 1 GB xấp xỉ 1 triệu byte.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "KB < B < MB < TB < GB; 1 GB xấp xỉ 1 nghìn byte.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "B < KB < GB < MB < TB; 1 GB xấp xỉ 1 nghìn tỉ byte.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN6_B3_VD_01",
+    "_ppct": "003",
+    "lesson": "Bài 3. Thông tin trong máy tính",
+    "questiontext": "Giả sử mỗi bức ảnh chụp bằng máy ảnh kĩ thuật số có dung lượng trung bình là 16 MB. Hỏi một chiếc thẻ nhớ có dung lượng trống 8 GB (lấy 1 GB = 1024 MB) có thể lưu trữ được tối đa bao nhiêu bức ảnh như vậy?",
+    "generalfeedback": "Đổi 8 GB = 8 × 1024 MB = 8192 MB. Số bức ảnh lưu trữ được tối đa là 8192 : 16 = 512 bức ảnh.",
+    "answers": [
+      {
+        "text": "512 bức ảnh.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "500 bức ảnh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "256 bức ảnh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "1024 bức ảnh.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B4_NB_01",
+    "_ppct": "004",
+    "lesson": "Bài 4. Mạng máy tính",
+    "questiontext": "Một mạng máy tính thường gồm ba thành phần chính nào?",
+    "generalfeedback": "Mạng máy tính gồm ba thành phần chính: các thiết bị đầu cuối, các thiết bị kết nối và phần mềm mạng.",
+    "answers": [
+      {
+        "text": "Các thiết bị đầu cuối, các thiết bị kết nối và phần mềm mạng.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Bàn phím, chuột và màn hình hiển thị.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Trình duyệt web, máy tìm kiếm và hộp thư điện tử.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đĩa cứng, đĩa quang CD và thẻ nhớ USB.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B4_NB_02",
+    "_ppct": "004",
+    "lesson": "Bài 4. Mạng máy tính",
+    "questiontext": "Trong các nhóm thiết bị sau, nhóm nào chỉ gồm <b>các thiết bị kết nối</b> trong mạng máy tính?",
+    "generalfeedback": "Các thiết bị kết nối dùng để nối các thiết bị đầu cuối gồm: đường truyền dữ liệu (có dây, không dây), bộ chia (Hub), bộ chuyển mạch (Switch), bộ định tuyến (Router), điểm truy cập không dây...",
+    "answers": [
+      {
+        "text": "Đường truyền dữ liệu, bộ chia (Hub), bộ chuyển mạch (Switch), bộ định tuyến (Router).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Máy tính để bàn, máy tính xách tay, điện thoại thông minh, máy in.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Máy quét, máy ảnh số, loa, màn hình máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Phần mềm trình duyệt web, hệ điều hành và phần mềm soạn thảo văn bản.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B4_TH_01",
+    "_ppct": "004",
+    "lesson": "Bài 4. Mạng máy tính",
+    "questiontext": "Trong phòng làm việc có 4 máy tính và 1 chiếc máy in được kết nối chung vào cùng một mạng máy tính; ngoài ra các nhân viên trên xe khách vẫn truy cập mạng bằng điện thoại di động qua Wi-Fi. Tình huống này minh hoạ lợi ích nào của mạng máy tính và kết nối không dây?",
+    "generalfeedback": "Mạng máy tính cho phép trao đổi dữ liệu và dùng chung các thiết bị (như in chung từ bất kì máy tính nào tới một máy in); kết nối không dây giúp các thiết bị di động linh hoạt thay đổi vị trí mà vẫn duy trì kết nối thuận tiện, không cần đi dây.",
+    "answers": [
+      {
+        "text": "Mạng máy tính giúp trao đổi dữ liệu và dùng chung thiết bị (máy in); kết nối không dây giúp thiết bị di động linh hoạt thay đổi vị trí mà vẫn duy trì kết nối mà không cần đi dây.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Mạng máy tính chỉ cho phép truyền văn bản chứ không thể chia sẻ máy in; kết nối không dây bắt buộc mỗi điện thoại phải cắm cáp mạng vào bộ chuyển mạch.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Kết nối không dây làm các thiết bị phải đặt cố định một chỗ và tốn nhiều dây dẫn mạng hơn kết nối có dây.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ khi mỗi máy tính mua riêng một máy in thì mới có thể in tài liệu trong mạng máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  }
+]

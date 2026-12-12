@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:40:00+07:00",
+  "updated_at": "2026-12-12T11:36:00+07:00",
   "registry": [
     {
       "subject_key": "Toan_hoc_Khối_6",
@@ -156,6 +156,30 @@
       "max_attempts": 5,
       "require_camera": false,
       "title": "Kiểm tra 15 phút số 2 - Tin học 8 (Bài 5 → Bài 8a)"
+    },
+    {
+      "subject_key": "Tin_hoc_Khối_6",
+      "subject_name": "Tin học",
+      "grade": 6,
+      "semester": "15P_1",
+      "filename": "Tin6_15p_1.json",
+      "total_questions": 15,
+      "duration_minutes": 15,
+      "max_attempts": 5,
+      "require_camera": false,
+      "title": "Kiểm tra 15 phút số 1 - Tin học 6 (Bài 1 → Bài 4)"
+    },
+    {
+      "subject_key": "Tin_hoc_Khối_6",
+      "subject_name": "Tin học",
+      "grade": 6,
+      "semester": "15P_2",
+      "filename": "Tin6_15p_2.json",
+      "total_questions": 15,
+      "duration_minutes": 15,
+      "max_attempts": 5,
+      "require_camera": false,
+      "title": "Kiểm tra 15 phút số 2 - Tin học 6 (Bài 5 → Bài 8)"
     }
   ]
 }

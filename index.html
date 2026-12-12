@@ -1199,6 +1199,10 @@
         { key: "15P_2", filename: "Toan8_15p_2.json", title: "Bài kiểm tra 15 phút số 2 (Bài 10 → Bài 14)" },
         { key: "15P_3", filename: "Toan8_15p_3.json", title: "Bài kiểm tra 15 phút số 3 (Bài 15 → Bài 19)" }
       ],
+      "Tin6": [
+        { key: "15P_1", filename: "Tin6_15p_1.json", title: "Bài kiểm tra 15 phút số 1 (Bài 1 → Bài 4)" },
+        { key: "15P_2", filename: "Tin6_15p_2.json", title: "Bài kiểm tra 15 phút số 2 (Bài 5 → Bài 8)" }
+      ],
       "Tin8": [
         { key: "15P_1", filename: "Tin8_15p_1.json", title: "Bài kiểm tra 15 phút số 1 (Bài 1 → Bài 4)" },
         { key: "15P_2", filename: "Tin8_15p_2.json", title: "Bài kiểm tra 15 phút số 2 (Bài 5 → Bài 8a)" }
@@ -2059,6 +2063,7 @@
         sel.innerHTML = '<option value="">-- Chọn Môn & Khối --</option>';
 
         const subjectLabels = {
+          "Tin_hoc_Khối_6": "Tin học - Khối 6 (GDPT 2018)",
           "Tin_hoc_Khối_8": "Tin học - Khối 8 (GDPT 2018)",
           "Toán_hoc_Khối_6": "Toán học - Khối 6 (GDPT 2018)",
           "Toán_hoc_Khối_7": "Toán học - Khối 7 (GDPT 2018)",
@@ -2069,6 +2074,11 @@
           "Toan_hoc_Khối_8": "Toán học - Khối 8 (GDPT 2018)",
           "Toan_hoc_Khối_9": "Toán học - Khối 9 (GDPT 2018)"
         };
+
+        if (!catalog.subjects) catalog.subjects = {};
+        if (!catalog.subjects["Tin_hoc_Khối_6"]) {
+          catalog.subjects["Tin_hoc_Khối_6"] = { lessons: [] };
+        }
 
         for (const key in catalog.subjects) {
           const opt = document.createElement("option");
@@ -2153,16 +2163,21 @@
       }
 
       const lessons = catalog.subjects[subKey].lessons || [];
-      lessonSel.disabled = false;
-      lessonSel.innerHTML = '<option value="">-- Chọn Bài học (Tổng số ' + lessons.length + ' bài) --</option>';
+      if (lessons.length === 0) {
+        lessonSel.disabled = true;
+        lessonSel.innerHTML = '<option value="">-- Môn này hiện chỉ có Bài kiểm tra 15 phút --</option>';
+      } else {
+        lessonSel.disabled = false;
+        lessonSel.innerHTML = '<option value="">-- Chọn Bài học (Tổng số ' + lessons.length + ' bài) --</option>';
 
-      lessons.forEach((les, idx) => {
-        const opt = document.createElement("option");
-        opt.value = les.filename;
-        const cleanTitle = extractCleanLessonTitle(les.title || les.filename);
-        opt.textContent = `Tiết ${les.ppct || (idx+1)}: ${cleanTitle}`;
-        lessonSel.appendChild(opt);
-      });
+        lessons.forEach((les, idx) => {
+          const opt = document.createElement("option");
+          opt.value = les.filename;
+          const cleanTitle = extractCleanLessonTitle(les.title || les.filename);
+          opt.textContent = `Tiết ${les.ppct || (idx+1)}: ${cleanTitle}`;
+          lessonSel.appendChild(opt);
+        });
+      }
 
       // Xác thực lại tên nếu có
       validateStudentName();
@@ -3011,6 +3026,7 @@
 
           if (questionsList.length === 0) {
             const folderMap = {
+              "Tin_hoc_Khối_6": "Tin_hoc/Khối_6",
               "Tin_hoc_Khối_8": "Tin_hoc/Khối_8",
               "Toán_hoc_Khối_6": "Toán_hoc/Khối_6",
               "Toán_hoc_Khối_7": "Toán_hoc/Khối_7",
@@ -3045,6 +3061,7 @@
           fileName = `Bai_tap_${cleanT.replace(/[^a-zA-Z0-9]/g, "_")}.doc`;
 
           const folderMap = {
+            "Tin_hoc_Khối_6": "Tin_hoc/Khối_6",
             "Tin_hoc_Khối_8": "Tin_hoc/Khối_8",
             "Toán_hoc_Khối_6": "Toán_hoc/Khối_6",
             "Toán_hoc_Khối_7": "Toán_hoc/Khối_7",
@@ -3132,6 +3149,7 @@
 
       // Map folder path in GitHub
       const folderMap = {
+        "Tin_hoc_Khối_6": "Tin_hoc/Khối_6",
         "Tin_hoc_Khối_8": "Tin_hoc/Khối_8",
         "Toán_hoc_Khối_6": "Toán_hoc/Khối_6",
         "Toán_hoc_Khối_7": "Toán_hoc/Khối_7",
