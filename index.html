@@ -1085,7 +1085,7 @@
       </div>
 
       <button id="startBtn" class="btn-main" onclick="startQuiz()" disabled>BẮT ĐẦU LÀM BÀI</button>
-      <button id="downloadBankBtn" type="button" class="btn-download-bank" onclick="downloadExamDoc()" title="Tải toàn bộ câu hỏi và các phương án lựa chọn về máy dưới dạng file Word">
+      <button id="downloadBankBtn" type="button" class="btn-download-bank" style="display:none;" onclick="downloadExamDoc()" title="Tải toàn bộ câu hỏi và các phương án lựa chọn về máy dưới dạng file Word">
         📥 TẢI BỘ ĐỀ (WORD)
       </button>
     </div>
@@ -1319,6 +1319,46 @@
       return false;
     }
 
+    // Cờ tạm tắt camera & AI theo dõi khuôn mặt riêng cho chế độ Ôn luyện Đề cương (GK1, CK1, GK2, CK2)
+    // Đổi thành false khi muốn bật lại giám sát khuôn mặt bằng camera cho đề cương
+    const TEMP_DISABLE_DECUONG_FACE_TRACKING = true;
+
+    function isDecuongReviewActive() {
+      const mode = document.getElementById("modeSelect")?.value || "";
+      if (mode !== "DECUONG") return false;
+      const dc = document.getElementById("decuongSelect")?.value || "";
+      return !dc.startsWith("15P_");
+    }
+
+    function isCameraProctoringDisabled() {
+      return isKt15pActive() || (TEMP_DISABLE_DECUONG_FACE_TRACKING && isDecuongReviewActive());
+    }
+
+    function isSessionCameraDisabled() {
+      if (studentInfo?.isKt15p) return true;
+      if (TEMP_DISABLE_DECUONG_FACE_TRACKING && studentInfo?.mode === "DECUONG") return true;
+      return false;
+    }
+
+    function stopCameraStream() {
+      if (faceMonitorInterval) {
+        clearInterval(faceMonitorInterval);
+        faceMonitorInterval = null;
+      }
+      if (cameraStream) {
+        try {
+          cameraStream.getTracks().forEach(t => t.stop());
+        } catch (e) {}
+        cameraStream = null;
+      }
+      cameraReady = false;
+      cameraInitPromise = null;
+      const previewVideo = document.getElementById("cameraVideo");
+      if (previewVideo) previewVideo.srcObject = null;
+      const floatVideo = document.getElementById("floatingCamVideo");
+      if (floatVideo) floatVideo.srcObject = null;
+    }
+
     function getSelectedKt15pItem() {
       const subKey = document.getElementById("subjectSelect")?.value || "";
       const list = getKt15pListForSubject(subKey);
@@ -1452,9 +1492,14 @@
       try { if (lastStuStr) lastStu = JSON.parse(lastStuStr); } catch (e) {}
 
       siblingChallengeResolved = true;
-      siblingStatusTag = lastStu ? `CẦN GV DUYỆT ẢNH: Chung máy với ${lastStu.hoten} (${lastStu.lop})` : "CẦN GV DUYỆT ẢNH (Chung máy)";
+      const camDisabled = isCameraProctoringDisabled();
+      siblingStatusTag = camDisabled
+        ? (lastStu ? `CẦN GV KIỂM TRA: Chung máy với ${lastStu.hoten} (${lastStu.lop})` : "CẦN GV KIỂM TRA (Chung máy)")
+        : (lastStu ? `CẦN GV DUYỆT ẢNH: Chung máy với ${lastStu.hoten} (${lastStu.lop})` : "CẦN GV DUYỆT ẢNH (Chung máy)");
       const resMsg = document.getElementById("challengeResultMsg");
-      resMsg.innerHTML = `🟡 <b>Đã bật Xác thực mềm:</b> Em có thể bắt đầu làm bài. Hệ thống sẽ chụp ảnh khuôn mặt để thầy/cô đối chiếu duyệt sau, em không lo bị mất bài nhé!`;
+      resMsg.innerHTML = camDisabled
+        ? `🟡 <b>Đã bật Xác thực mềm:</b> Em có thể bắt đầu làm bài. Hệ thống đã ghi nhận dùng chung thiết bị để thầy/cô kiểm tra trên bảng điểm nhé!`
+        : `🟡 <b>Đã bật Xác thực mềm:</b> Em có thể bắt đầu làm bài. Hệ thống sẽ chụp ảnh khuôn mặt để thầy/cô đối chiếu duyệt sau, em không lo bị mất bài nhé!`;
       resMsg.style.color = "#b7791f";
       checkCanStart();
     }
@@ -1829,7 +1874,7 @@
         validateStudentName();
       }
 
-      if (!isKt15pActive()) {
+      if (!isCameraProctoringDisabled()) {
         await ensureCameraInitialized();
       }
 
@@ -1851,7 +1896,7 @@
       updateMasteryDashboard();
       checkCanStart();
 
-      if (!isKt15pActive()) {
+      if (!isCameraProctoringDisabled()) {
         await loadFaceModels();
       }
     });
@@ -2006,6 +2051,8 @@
 
     function updateKt15pUiState() {
       const ktActive = isKt15pActive();
+      const camDisabled = isCameraProctoringDisabled();
+      const canDownloadWord = isDecuongReviewActive();
       const camGroup = document.getElementById("cameraProctorGroup");
       const camBanner = document.getElementById("cameraOptionalBanner");
       const numGroup = document.getElementById("groupNumQuestions");
@@ -2014,17 +2061,26 @@
       const dlBtn = document.getElementById("downloadBankBtn");
       const sibCard = document.getElementById("siblingChallengeCard");
 
-      if (camGroup) camGroup.style.display = ktActive ? "none" : "block";
-      if (camBanner) camBanner.style.display = ktActive ? "block" : "none";
+      if (camGroup) camGroup.style.display = camDisabled ? "none" : "block";
+      if (camBanner) {
+        camBanner.style.display = camDisabled ? "block" : "none";
+        if (ktActive) {
+          camBanner.textContent = "✅ Bài kiểm tra 15 phút: Không yêu cầu bật Camera giám sát khuôn mặt để các em thuận tiện làm bài. (Mỗi học sinh được phép làm tối đa 5 lần cho 1 bài 15 phút).";
+        } else if (camDisabled) {
+          camBanner.textContent = "✅ Ôn luyện Đề cương: Tạm tắt giám sát khuôn mặt bằng Camera để các em thuận tiện ôn tập. Các cơ chế giám sát khác (chống chuyển tab/rời màn hình, chặn sao chép, xác thực thiết bị) vẫn hoạt động bình thường.";
+        }
+      }
       if (numGroup) numGroup.style.display = ktActive ? "none" : "block";
-      if (dlBtn) dlBtn.style.display = (ktActive && !isAdminMode) ? "none" : "flex";
+      if (dlBtn) dlBtn.style.display = canDownloadWord ? "flex" : "none";
       if (ktActive && sibCard) sibCard.style.display = "none";
       if (ktActive && numSel) numSel.value = "15";
 
       if (document.getElementById("startScreen")?.style?.display !== "none" && timerTxt) {
         timerTxt.textContent = ktActive ? "15:00" : "45:00";
       }
-      if (!ktActive && !cameraReady) {
+      if (camDisabled) {
+        if (cameraStream) stopCameraStream();
+      } else if (!cameraReady) {
         ensureCameraInitialized().then(() => loadFaceModels());
       }
     }
@@ -2047,12 +2103,18 @@
         if (gDc) gDc.style.display = "none";
         if (gLes) gLes.style.display = "block";
       }
+      if (document.getElementById("hotenInput")?.value?.trim()) {
+        validateStudentName();
+      }
       updateKt15pUiState();
       updateMasteryDashboard();
       checkCanStart();
     }
 
     function onDecuongChanged() {
+      if (document.getElementById("hotenInput")?.value?.trim()) {
+        validateStudentName();
+      }
       updateKt15pUiState();
       updateMasteryDashboard();
       checkCanStart();
@@ -2092,6 +2154,7 @@
 
       if (!rawName) {
         msgEl.textContent = "";
+        updateKt15pUiState();
         return false;
       }
 
@@ -2136,6 +2199,7 @@
 
       if (!lop) {
         msgEl.textContent = "";
+        updateKt15pUiState();
         return false;
       }
 
@@ -2147,6 +2211,7 @@
           isStudentVerified = false;
           msgEl.textContent = `❌ Lớp ${lop} không thuộc Khối ${m[1]} của môn học đã chọn!`;
           msgEl.style.color = "var(--danger)";
+          updateKt15pUiState();
           checkCanStart();
           return false;
         }
@@ -2157,6 +2222,7 @@
         isStudentVerified = (rawName.length >= 3);
         msgEl.textContent = "ℹ️ Đang chạy chế độ xác thực mềm";
         msgEl.style.color = "var(--gray-700)";
+        updateKt15pUiState();
         checkCanStart();
         return isStudentVerified;
       }
@@ -2217,6 +2283,7 @@
         if (card) card.style.display = "none";
         siblingChallengePending = false;
         siblingChallengeResolved = false;
+        updateKt15pUiState();
         updateMasteryDashboard();
         checkCanStart();
         return false;
@@ -2439,7 +2506,7 @@
       }
 
       const siblingOk = ktActive ? true : (!siblingChallengePending || siblingChallengeResolved);
-      const camOk = ktActive ? true : cameraReady;
+      const camOk = isCameraProctoringDisabled() ? true : cameraReady;
       if (contentReady && lop && isStudentVerified && camOk && siblingOk) {
         btn.textContent = "BẮT ĐẦU LÀM BÀI";
         btn.disabled = false;
@@ -2486,11 +2553,13 @@
       } catch (err) {
         console.warn("Camera init error:", err);
         cameraReady = false;
-        if (isAdminMode || isKt15pActive()) {
+        if (isAdminMode || isCameraProctoringDisabled()) {
           if (badge) {
             badge.textContent = isAdminMode
               ? "👑 Chế độ Admin: Không bắt buộc camera"
-              : "✅ Bài 15 phút: Không bắt buộc camera";
+              : (isKt15pActive()
+                ? "✅ Bài 15 phút: Không bắt buộc camera"
+                : "✅ Ôn luyện Đề cương: Tạm tắt camera giám sát khuôn mặt");
             badge.style.background = "rgba(124,58,237,0.85)";
           }
           checkCanStart();
@@ -2505,7 +2574,7 @@
     }
 
     async function loadFaceModels() {
-      if (faceModelsLoaded || isKt15pActive()) return;
+      if (faceModelsLoaded || isCameraProctoringDisabled()) return;
       // Ẩn các log probe WebGL nội bộ của TensorFlow.js để console hoàn toàn sạch đẹp
       const origWarn = console.warn;
       const origError = console.error;
@@ -2550,7 +2619,12 @@
     }
 
     function startFaceMonitoring() {
-      // Vô hiệu hóa toàn bộ cơ chế giám sát mặt AI khi là Admin
+      if (faceMonitorInterval) {
+        clearInterval(faceMonitorInterval);
+        faceMonitorInterval = null;
+      }
+      // Vô hiệu hóa toàn bộ cơ chế giám sát mặt AI khi là Admin hoặc chế độ đã tắt camera (KT15P / Đề cương)
+      if (isSessionCameraDisabled()) return;
       if (isAdminMode) {
         const dotEl = document.getElementById("headerCamDot");
         const statusEl = document.getElementById("floatingCamStatus");
@@ -2570,7 +2644,7 @@
       if (!video || !window.faceapi) return;
 
       faceMonitorInterval = setInterval(async () => {
-        if (isAdminMode) {
+        if (isAdminMode || isSessionCameraDisabled()) {
           clearInterval(faceMonitorInterval);
           faceMonitorInterval = null;
           return;
@@ -3154,8 +3228,8 @@
     }
 
     async function downloadExamDoc() {
-      if (isKt15pActive() && !isAdminMode) {
-        alert("🔒 Bài kiểm tra 15 phút không hỗ trợ tải bộ đề Word!");
+      if (!isDecuongReviewActive()) {
+        alert("🔒 Chức năng tải bộ đề Word chỉ mở khi chọn chế độ Đề cương Ôn tập!");
         return;
       }
       const btn = document.getElementById("downloadBankBtn");
@@ -3572,10 +3646,11 @@
         const revBanner = document.getElementById("reviewBanner");
         if (revBanner) revBanner.style.display = "none";
 
-        // Show floating camera preview during quiz (chỉ bật cho Đề cương/Bài học, bài 15p không yêu cầu camera)
+        // Show floating camera preview during quiz (chỉ bật khi chế độ không tắt camera giám sát)
+        const camDisabledForQuiz = isSessionCameraDisabled();
         const floatBox = document.getElementById("floatingCamBox");
         const floatVideo = document.getElementById("floatingCamVideo");
-        if (!ktActive && floatBox && floatVideo && cameraStream) {
+        if (!camDisabledForQuiz && floatBox && floatVideo && cameraStream) {
           floatBox.style.display = "block";
           floatVideo.srcObject = cameraStream;
           floatVideo.play().catch(e => console.log(e));
@@ -3584,7 +3659,7 @@
         }
 
         startTimer();
-        if (!ktActive) {
+        if (!camDisabledForQuiz) {
           startFaceMonitoring();
         }
 
@@ -4382,7 +4457,9 @@
       try {
         statusTxt.textContent = studentInfo?.isKt15p
           ? "⏳ Đang đồng bộ điểm bài kiểm tra 15 phút về máy chủ..."
-          : "⏳ Đang đồng bộ điểm và ảnh xác thực về máy chủ...";
+          : (isSessionCameraDisabled()
+            ? "⏳ Đang đồng bộ kết quả ôn luyện đề cương về máy chủ..."
+            : "⏳ Đang đồng bộ điểm và ảnh xác thực về máy chủ...");
         statusTxt.style.color = "var(--primary)";
 
         const resp = await fetch(PATH_SHEET, { method: "POST", body: fd });
@@ -4433,8 +4510,9 @@
       const video = document.getElementById("floatingCamVideo") || document.getElementById("cameraVideo");
       const canvas = document.getElementById("snapshotCanvas");
 
+      const noCameraMode = isSessionCameraDisabled();
       if (!video || !cameraStream) {
-        if (!isAdminMode && !studentInfo?.isKt15p) {
+        if (!isAdminMode && !noCameraMode) {
           statusTxt.textContent = "Không có camera để chụp ảnh báo cáo.";
           return;
         }
@@ -4442,7 +4520,7 @@
 
       try {
         let imgData = "";
-        if (!studentInfo?.isKt15p) {
+        if (!noCameraMode) {
           canvas.width = (video && video.videoWidth) ? video.videoWidth : 640;
           canvas.height = (video && video.videoHeight) ? video.videoHeight : 480;
           const ctx = canvas.getContext("2d");
@@ -4550,6 +4628,10 @@
 
     function goHome() {
       if (timer) clearInterval(timer);
+      if (faceMonitorInterval) {
+        clearInterval(faceMonitorInterval);
+        faceMonitorInterval = null;
+      }
       const ktActive = isKt15pActive();
       timeLeft = ktActive ? (15 * 60) : (45 * 60);
 
@@ -4573,7 +4655,7 @@
         floatBox.classList.remove("alerting");
       }
       const previewVideo = document.getElementById("cameraVideo");
-      if (previewVideo && cameraStream) {
+      if (previewVideo && !isCameraProctoringDisabled() && cameraStream) {
         previewVideo.srcObject = cameraStream;
         previewVideo.play().catch(e => console.log(e));
       }
