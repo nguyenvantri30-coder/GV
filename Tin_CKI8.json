@@ -1,0 +1,1304 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI1_LUOC_SU_CONG_CU_TINH_TOAN",
+    "questiontext": "Trong lịch sử phát triển của máy tính điện tử, thành phần điện tử chính được dùng để chế tạo máy tính thế hệ thứ ba (giai đoạn 1965 – 1974), giúp thu nhỏ kích thước xuống tương đương một chiếc bàn làm việc là gì?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 1), năm thế hệ máy tính điện tử có thành phần điện tử chính lần lượt là: thế hệ 1 dùng đèn điện tử chân không; thế hệ 2 dùng bóng bán dẫn; thế hệ 3 (1965 – 1974) dùng mạch tích hợp (IC – Integrated Circuit); thế hệ 4 dùng mạch tích hợp cỡ rất lớn (VLSI) và bộ vi xử lí; thế hệ 5 dùng mạch tích hợp cỡ siêu lớn (ULSI).",
+    "answers": [
+      {
+        "text": "Đèn điện tử chân không.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bóng bán dẫn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Mạch tích hợp (IC).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Mạch tích hợp cỡ siêu lớn (ULSI).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI2_THONG_TIN_MOI_TRUONG_SO",
+    "questiontext": "Phát biểu nào sau đây nêu đúng khái niệm về thông tin số trong môi trường kĩ thuật số?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 2), thông tin số là thông tin được mã hoá thành dãy bit, được chuyển vào máy tính, điện thoại thông minh, máy tính bảng,... để có thể lưu trữ, xử lí, lan truyền và trao đổi trong môi trường kĩ thuật số. Thông tin số rất đa dạng (văn bản, hình ảnh, âm thanh, video...) và có độ tin cậy khác nhau nên vẫn cần kiểm chứng.",
+    "answers": [
+      {
+        "text": "Là thông tin chỉ bao gồm các chữ số từ 0 đến 9 dùng để tính toán.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là thông tin được mã hoá thành dãy bit để lưu trữ, xử lí và trao đổi trên các thiết bị số.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Là thông tin được in trên sách báo giấy và lưu trữ cố định tại thư viện.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là mọi thông tin xuất hiện trên Internet và luôn có độ tin cậy tuyệt đối.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI4_DAO_DUC_VAN_HOA_SO",
+    "questiontext": "Lan tải một tệp bài trình chiếu của tác giả khác trên Internet về máy, xoá tên tác giả gốc, thay bằng tên của mình rồi nộp cho giáo viên để lấy điểm. Hành vi của Lan vi phạm vì lí do nào sau đây?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 4), việc sao chép sản phẩm số của người khác rồi nhận là của mình là hành vi thiếu trung thực (vi phạm đạo đức) đồng thời xâm phạm quyền tác giả/bản quyền của chủ sở hữu sản phẩm số.",
+    "answers": [
+      {
+        "text": "Tệp bài trình chiếu tải từ mạng có dung lượng quá lớn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chưa chuyển tệp bài trình chiếu sang định dạng PDF trước khi nộp.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thiếu trung thực và xâm phạm quyền tác giả đối với sản phẩm số.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sử dụng phần mềm trình chiếu chưa được cập nhật phiên bản mới nhất.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
+    "questiontext": "Trong Microsoft Excel, khi sao chép một công thức có chứa địa chỉ tương đối (ví dụ sao chép công thức =C4*D4 ở ô E4 sang ô E5), địa chỉ ô trong công thức sẽ thay đổi như thế nào?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 5), địa chỉ tương đối tự động thay đổi khi sao chép công thức nhưng vẫn giữ nguyên vị trí tương đối giữa ô chứa công thức và ô có địa chỉ trong công thức (ví dụ =C4*D4 ở E4 khi sao chép sang E5 trở thành =C5*D5). Chỉ địa chỉ tuyệt đối (có dấu $) mới giữ nguyên không đổi.",
+    "answers": [
+      {
+        "text": "Giữ nguyên hoàn toàn tên cột và tên hàng, không thay đổi.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tự động thay đổi nhưng vẫn giữ nguyên vị trí tương đối giữa các ô.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tự động thêm kí hiệu $ vào trước tên cột và tên hàng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chương trình bảng tính sẽ báo lỗi và không thể tính toán.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "Trong phần mềm bảng tính Microsoft Excel, hai lệnh sắp xếp (Sort) và lọc dữ liệu (Filter) thuộc nhóm lệnh Sort & Filter nằm trong thẻ nào?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 6), để sắp xếp hoặc lọc dữ liệu trong Excel, ta chọn vùng dữ liệu rồi vào thẻ Data, tại nhóm lệnh Sort & Filter chọn lệnh Sort hoặc Filter.",
+    "answers": [
+      {
+        "text": "Thẻ Insert.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thẻ Home.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thẻ View.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thẻ Data.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "Trong Excel, để sắp xếp một bảng danh sách học sinh (có dòng tiêu đề ở hàng đầu tiên) theo thứ tự tăng dần của cột Tổ, nếu cùng Tổ thì xếp tăng dần theo cột Tên (A to Z), thiết lập nào trong hộp thoại Sort là đúng?",
+    "generalfeedback": "Khi bảng có dòng tiêu đề, bắt buộc đánh dấu chọn My data has headers để không sắp xếp lẫn tiêu đề. Vì yêu cầu ưu tiên xếp theo Tổ trước, cùng Tổ mới xếp theo Tên nên Sort by chọn Tổ (A to Z hoặc Smallest to Largest), sau đó nhấn Add Level để thêm tiêu chí thứ hai Then by chọn Tên (A to Z). Đảo ngược thứ tự cột sẽ cho kết quả sai yêu cầu.",
+    "answers": [
+      {
+        "text": "Đánh dấu chọn My data has headers; Sort by: Tên (A to Z) → Add Level → Then by: Tổ.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đánh dấu chọn My data has headers; Sort by: Tổ → Add Level → Then by: Tên (A to Z).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Bỏ chọn My data has headers; Sort by: Tổ (A to Z) rồi nhấn OK.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Mở lệnh Filter, tích chọn lần lượt cột Tổ và cột Tên rồi nhấn OK.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
+    "questiontext": "Trong Microsoft Excel, sau khi chọn vùng dữ liệu cần trực quan hoá, để tạo biểu đồ ta vào thẻ và nhóm lệnh nào sau đây?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 7), thao tác tạo biểu đồ trong Excel thực hiện bằng cách chọn vùng dữ liệu, sau đó vào thẻ Insert, tại nhóm lệnh Charts chọn kiểu biểu đồ phù hợp (Column, Line, Pie,...).",
+    "answers": [
+      {
+        "text": "Thẻ Insert, nhóm lệnh Charts.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Thẻ Data, nhóm lệnh Sort & Filter.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thẻ Home, nhóm lệnh Number.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thẻ Page Layout, nhóm lệnh Themes.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
+    "questiontext": "Loại biểu đồ nào sau đây thích hợp nhất để quan sát và nhận định xu hướng tăng hoặc giảm của dữ liệu theo thời gian qua nhiều năm?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 7): biểu đồ đoạn thẳng (Line) thường dùng để quan sát xu hướng tăng, giảm của dữ liệu theo thời gian hay quá trình; biểu đồ cột (Column) dùng để so sánh dữ liệu; biểu đồ hình quạt tròn (Pie) dùng để so sánh tỉ lệ từng phần với tổng thể.",
+    "answers": [
+      {
+        "text": "Biểu đồ hình quạt tròn (Pie).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ cột (Column).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ đoạn thẳng (Line).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ thanh ngang (Bar).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
+    "questiontext": "Sau khi vẽ xong biểu đồ hình quạt tròn trong Excel, để hiển thị nhãn dữ liệu dưới dạng tỉ lệ phần trăm (%) trên các hình quạt, em thực hiện thao tác nào sau đây?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 7, Hình 7.7), để hiển thị tỉ lệ phần trăm trên biểu đồ hình quạt tròn, ta chọn biểu đồ → nháy nút Chart Elements (+) ở góc trên bên phải biểu đồ → chọn mũi tên bên cạnh Data Labels → More Options... → trong khung Format Data Labels đánh dấu chọn Percentage.",
+    "answers": [
+      {
+        "text": "Chọn biểu đồ → Chart Elements (+) → Gridlines → Percentage.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chọn biểu đồ → thẻ Data → Filter → tích chọn Percentage.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chọn biểu đồ → Chart Elements (+) → Axis Titles → Percentage.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chọn biểu đồ → Chart Elements (+) → Data Labels → More Options... → tích chọn Percentage.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
+    "questiontext": "Bảng thống kê tỉ lệ học sinh lớp 8B đăng kí 4 câu lạc bộ gồm: Tin học (40%), Thể thao (25%), Mĩ thuật (20%) và Âm nhạc (15%). Để so sánh tỉ lệ của từng câu lạc bộ so với tổng số học sinh cả lớp, em nên chọn loại biểu đồ nào?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 7), biểu đồ hình quạt tròn (Pie Chart) rất hữu ích khi cần so sánh tỉ lệ phần trăm của từng thành phần trên tổng thể (tổng các phần bằng 100%).",
+    "answers": [
+      {
+        "text": "Biểu đồ hình quạt tròn.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ đoạn thẳng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ phân tán.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Không thể tạo biểu đồ khi số liệu ở dạng phần trăm.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
+    "questiontext": "Trong Microsoft Word, một danh sách có thứ tự gồm 4 mục (đánh số từ 1 đến 4) được tạo tự động bằng lệnh Numbering. Nếu đặt con trỏ soạn thảo ở cuối dòng của mục 2 rồi nhấn phím Enter thì kết quả nào sẽ xảy ra?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 8a, Hình 8a.4), thứ tự trong danh sách có thứ tự được tạo và cập nhật tự động khi thêm hoặc bớt đoạn văn bản. Do đó, nhấn Enter ở cuối mục 2 sẽ chèn thêm mục số 3 mới và tự động đẩy hai mục 3, 4 cũ thành mục 4 và mục 5.",
+    "answers": [
+      {
+        "text": "Chèn thêm một dòng trống không có số thứ tự vào giữa mục 2 và mục 3.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tạo thêm mục số 3 mới; các mục 3 và 4 cũ tự động cập nhật thành mục 4 và 5.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Toàn bộ số thứ tự của danh sách bị xoá mất.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tạo thêm một mục mang số 2 trùng lặp ngay bên dưới mục 2 cũ.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
+    "questiontext": "Khi thiết kế tờ rơi trong Microsoft Word, ảnh nền sau khi chèn vào đã che khuất toàn bộ nội dung chữ. Để đưa ảnh nền nằm ở lớp dưới còn văn bản hiển thị nổi lên phía trên ảnh, em chọn ảnh rồi thực hiện lệnh nào?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 8a, Nhiệm vụ 2), để đưa ảnh nền xuống lớp dưới văn bản, ta nháy chọn ảnh → thẻ Format → nhóm Arrange → nháy mũi tên lệnh Wrap Text → chọn Behind Text. Ngược lại, In Front of Text sẽ đặt ảnh đè lên trên chữ.",
+    "answers": [
+      {
+        "text": "Format → Wrap Text → In Front of Text.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Insert → Shapes → Block Arrows.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Format → Wrap Text → Behind Text.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Home → Paragraph → Numbering.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI3_KHAI_THAC_THONG_TIN_SO",
+    "questiontext": "Khi nhóm học sinh tìm kiếm thông tin trên mạng để làm bài trình chiếu chủ đề \"Bảo vệ môi trường xanh\": Việc lập dàn ý dưới dạng các câu hỏi cụ thể giúp xác định từ khoá tìm kiếm chính xác và sát nội dung hơn.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 3, Nhiệm vụ 1), phát triển ý tưởng thành các nội dung cụ thể dưới dạng câu hỏi giúp học sinh xác định đúng trọng tâm và lựa chọn từ khoá tìm kiếm tư liệu hiệu quả hơn.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI3_KHAI_THAC_THONG_TIN_SO",
+    "questiontext": "Khi nhóm học sinh tìm kiếm thông tin trên mạng để làm bài trình chiếu chủ đề \"Bảo vệ môi trường xanh\": Trong quá trình ghi chép kết quả tìm kiếm, chỉ cần chép nội dung chính mà không cần lưu lại địa chỉ trang web, nguồn gốc và thời gian công bố.",
+    "generalfeedback": "Sai. Theo SGK Tin học 8 (Bài 3, Bảng 3.1), khi ghi chép kết quả tìm kiếm cần lưu đầy đủ nội dung, địa chỉ trang web, nguồn gốc và thời gian để thuận tiện cho việc đánh giá độ tin cậy, tính thời sự và trích dẫn tài liệu tham khảo.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI3_KHAI_THAC_THONG_TIN_SO",
+    "questiontext": "Khi nhóm học sinh tìm kiếm thông tin trên mạng để làm bài trình chiếu chủ đề \"Bảo vệ môi trường xanh\": Đối với các số liệu thống kê cấp quốc gia, thông tin lấy từ trang web có tên miền .gov.vn (cơ quan chính phủ) thường đáng tin cậy hơn bài đăng của tài khoản ẩn danh trên mạng xã hội.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 3, Hình 3.1), trang web có địa chỉ kết thúc bằng .gov.vn là trang thông tin chính thức của cơ quan nhà nước/chính phủ nên có thẩm quyền và độ tin cậy cao hơn nhiều so với bài đăng ẩn danh hoặc diễn đàn tự do.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI3_KHAI_THAC_THONG_TIN_SO",
+    "questiontext": "Khi nhóm học sinh tìm kiếm thông tin trên mạng để làm bài trình chiếu chủ đề \"Bảo vệ môi trường xanh\": Sau khi hoàn thiện tệp bài trình chiếu trên máy tính, học sinh chỉ có thể in ra giấy để nộp mà không thể chia sẻ qua thư điện tử (email) hay không gian lưu trữ dùng chung (như Google Drive).",
+    "generalfeedback": "Sai. Theo SGK Tin học 8 (Bài 3, Nhiệm vụ 3), sản phẩm số như bài trình chiếu có thể dễ dàng chia sẻ trong môi trường số thông qua thư điện tử, mạng xã hội hoặc không gian lưu trữ dùng chung (Google Drive, OneDrive...).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
+    "questiontext": "Về địa chỉ ô tính trong Microsoft Excel: Địa chỉ tuyệt đối được nhận biết bằng kí hiệu $ đặt trước cả tên cột và tên hàng (ví dụ: $D$2 hoặc $F$2).",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 5), phần mềm bảng tính quy định địa chỉ tuyệt đối có kí hiệu $ trước tên cột và trước tên hàng, ví dụ $F$2.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
+    "questiontext": "Về cách nhập địa chỉ ô trong Microsoft Excel: Sau khi nhập một địa chỉ tương đối vào công thức, em có thể nhấn phím F4 trên bàn phím để chuyển nhanh địa chỉ đó thành địa chỉ tuyệt đối.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 5), có 2 cách nhập địa chỉ tuyệt đối: gõ trực tiếp kí hiệu $ từ bàn phím hoặc nhấn phím F4 ngay sau khi nhập địa chỉ tương đối.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
+    "questiontext": "Về sao chép công thức trong Microsoft Excel: Khi sao chép công thức có chứa địa chỉ tuyệt đối sang một ô tính khác, cả tên cột và tên hàng của địa chỉ tuyệt đối đó sẽ tự động thay đổi theo vị trí mới.",
+    "generalfeedback": "Sai. Đặc điểm cốt lõi của địa chỉ tuyệt đối là KHÔNG thay đổi khi sao chép công thức sang bất kì ô nào khác. Chỉ địa chỉ tương đối mới tự động thay đổi.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
+    "questiontext": "Về trao đổi dữ liệu giữa các phần mềm văn phòng: Em có thể sao chép trực tiếp bảng số liệu từ tệp văn bản (Word) hoặc trang trình chiếu (PowerPoint) rồi dán sang trang tính Excel để thực hiện tính toán.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 5, mục 4), khi cần tính toán trên bảng dữ liệu đã tạo ở phần mềm soạn thảo văn bản hoặc phần mềm trình chiếu, ta có thể chọn bảng, Copy (Ctrl+C) và Paste sang trang tính Excel.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "Về chức năng lọc dữ liệu trong Microsoft Excel: Chức năng lọc dữ liệu (Filter) được sử dụng để chọn và chỉ hiển thị những hàng dữ liệu thoả mãn các điều kiện đặt ra.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 6, mục 3), chức năng lọc dữ liệu giúp chọn và chỉ hiển thị các dòng thoả mãn điều kiện lọc nhất định.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "Về chức năng lọc dữ liệu trong Microsoft Excel: Khi thực hiện lọc dữ liệu theo điều kiện, các hàng không thoả mãn điều kiện lọc sẽ bị xoá vĩnh viễn khỏi bảng tính.",
+    "generalfeedback": "Sai. Theo SGK Tin học 8 (Bài 6, tr. 30), khi lọc dữ liệu, các dòng không thoả mãn điều kiện chỉ bị ẩn đi tạm thời, không hề bị xoá; khi bỏ lọc (chọn Select All hoặc tắt Filter), các dòng đó sẽ hiển thị lại đầy đủ.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "Về chức năng sắp xếp dữ liệu trong Microsoft Excel: Đánh dấu chọn vào ô My data has headers trong hộp thoại Sort giúp phần mềm nhận biết hàng tiêu đề và không sắp xếp lẫn dòng tiêu đề vào vùng dữ liệu.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 6, Hình 6.3 và 6.5), cần tích chọn ô My data has headers để giữ cố định dòng tiêu đề trên cùng, tránh việc dòng tiêu đề bị trộn lẫn khi sắp xếp.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "Về chức năng sắp xếp dữ liệu trong Microsoft Excel: Phần mềm bảng tính chỉ cho phép sắp xếp dữ liệu theo duy nhất một cột (một tiêu chí) trong mỗi lần thực hiện lệnh Sort.",
+    "generalfeedback": "Sai. Theo SGK Tin học 8 (Bài 6, mục 2b), trong hộp thoại Sort ta có thể nhấn nút Add Level để thêm nhiều tiêu chí sắp xếp cùng lúc (ví dụ xếp theo Tên, trùng Tên xếp theo Họ đệm).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
+    "questiontext": "Khi thiết kế một tờ rơi quảng bá hoạt động câu lạc bộ bằng Microsoft Word (có ảnh nền, hình mũi tên và danh sách thông tin): Em có thể sử dụng kết hợp danh sách có thứ tự (Numbering) cho các mục lớn và danh sách dấu đầu dòng (Bullets) cho các ý nhỏ bên trong.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 8a, Hình 8a.3), trong cùng một văn bản Word hoàn toàn có thể kết hợp danh sách có thứ tự và danh sách dấu đầu dòng để trình bày cấu trúc phân cấp rõ ràng, thẩm mĩ.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
+    "questiontext": "Khi thiết kế một tờ rơi quảng bá hoạt động câu lạc bộ bằng Microsoft Word (có ảnh nền, hình mũi tên và danh sách thông tin): Để vẽ hình mũi tên trang trí, em chọn Insert → Shapes → nhóm Block Arrows; sau đó muốn đổi màu nền cho mũi tên thì chọn đối tượng rồi vào Format → Shape Fill.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 8a, Hình 8a.10 và 8a.11), vẽ hình mũi tên dùng Insert → Shapes → Block Arrows, và đổ màu nền cho đối tượng đồ hoạ dùng Format → Shape Styles → Shape Fill.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
+    "questiontext": "Khi thiết kế một tờ rơi quảng bá hoạt động câu lạc bộ bằng Microsoft Word (có ảnh nền, hình mũi tên và danh sách thông tin): Phần mềm Word không hỗ trợ co dãn kích thước hình ảnh nên muốn phóng to hoặc thu nhỏ ảnh nền bắt buộc phải chỉnh bằng phần mềm khác trước khi chèn.",
+    "generalfeedback": "Sai. Theo SGK Tin học 8 (Bài 8a, tr. 40), Word hỗ trợ trực tiếp thao tác thay đổi kích thước ảnh bằng cách chọn ảnh rồi kéo thả các ô vuông nhỏ màu trắng ở góc hoặc cạnh của ảnh.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
+    "questiontext": "Khi thiết kế một tờ rơi quảng bá hoạt động câu lạc bộ bằng Microsoft Word (có ảnh nền, hình mũi tên và danh sách thông tin): Nếu chèn nhầm hình ảnh hoặc vẽ nhầm hình đồ hoạ, em chỉ cần nháy chuột chọn đối tượng đó rồi nhấn phím Delete để xoá bỏ.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 8a, tr. 41), để xoá hình ảnh hay mẫu hình đồ hoạ trong văn bản Word, ta chỉ cần nháy chuột chọn đối tượng đó rồi nhấn phím Delete trên bàn phím.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
+    "questiontext": "[Ôn tập dạng Tự luận – Bài 8a, Bước 1] Trong phần mềm soạn thảo văn bản Microsoft Word, hai kiểu danh sách dạng liệt kê cơ bản được cung cấp sẵn là những kiểu nào?",
+    "generalfeedback": "Khi làm câu tự luận về danh sách liệt kê (Bài 8a), ý đầu tiên cần nêu chính xác tên 2 kiểu danh sách: danh sách dấu đầu dòng (Bullets) và danh sách có thứ tự (Numbering). Lưu ý không nhầm sang định dạng đầu trang/chân trang (Header/Footer) hay bảng biểu (Table).",
+    "answers": [
+      {
+        "text": "Danh sách dấu đầu dòng (Bullets) và danh sách có thứ tự (Numbering).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Danh sách đầu trang (Header) và danh sách chân trang (Footer).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Danh sách bảng biểu (Table) và danh sách hình đồ hoạ (Shapes).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Danh sách căn trái (Align Left) và danh sách căn giữa (Center).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
+    "questiontext": "[Ôn tập dạng Tự luận – Bài 8a, Bước 2] Phương án nào sau đây nêu đúng và đầy đủ các lợi ích chính khi sử dụng danh sách dạng liệt kê (Bullets/Numbering) trong Microsoft Word?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 8a) và yêu cầu chấm tự luận, lợi ích của danh sách dạng liệt kê gồm: (1) giúp trình bày văn bản rõ ràng, có tính thẩm mĩ hơn; (2) dấu đầu dòng và số thứ tự được tự động tạo và cập nhật khi thêm hoặc bớt đoạn văn bản; (3) chia nhỏ đoạn văn bản dài giúp người đọc dễ theo dõi, tra cứu thông tin nhanh chóng.",
+    "answers": [
+      {
+        "text": "Tự động dịch văn bản sang tiếng Anh và tự động sửa mọi lỗi chính tả.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Giúp văn bản rõ ràng, thẩm mĩ; tự động tạo và cập nhật dấu đầu dòng/số thứ tự khi thêm bớt đoạn; dễ theo dõi và tra cứu.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Giảm dung lượng tệp văn bản xuống một nửa và tự động bảo mật bằng mật khẩu.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tự động chuyển đổi toàn bộ nội dung văn bản thành biểu đồ cột và bảng tính Excel.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
+    "questiontext": "[Ôn tập dạng Tự luận – Bài 8a, Bước 3] Phương án nào sau đây liệt kê đúng 4 thao tác cơ bản có thể thực hiện với hình ảnh hoặc hình đồ hoạ (Shapes) trong Microsoft Word?",
+    "generalfeedback": "Trong bài tự luận Bài 8a, học sinh cần kể được tối thiểu 4 thao tác cơ bản với hình ảnh/hình đồ hoạ trong Word như: chèn thêm hình ảnh, xoá bỏ hình ảnh, co dãn/thay đổi kích thước, thay đổi vị trí/lớp hiển thị (Wrap Text), vẽ hình đồ hoạ (Shapes), đổi màu nền (Shape Fill). Các thao tác như lọc dữ liệu (Filter), sắp xếp (Sort), địa chỉ tuyệt đối thuộc Excel chứ không phải xử lí ảnh trong Word.",
+    "answers": [
+      {
+        "text": "Chèn hình ảnh; lọc dữ liệu (Filter); tạo biểu đồ quạt tròn; gán địa chỉ tuyệt đối.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vẽ hình đồ hoạ (Shapes); sắp xếp tăng dần (Sort); tính hàm SUM; gõ phím F4.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chèn thêm hình ảnh; xoá bỏ hình ảnh; co dãn/thay đổi kích thước ảnh; thay đổi vị trí/lớp hiển thị (Wrap Text) hoặc vẽ và tô màu hình đồ hoạ (Shapes).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Nén tệp ảnh thành tệp âm thanh; lập trình khối lệnh lặp; thiết lập bảng mã Unicode; lọc theo màu.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
+    "questiontext": "[Ôn tập dạng Tự luận – Bài 7, Bước 1] Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Vì sao trình bày dữ liệu trên bằng biểu đồ lại trực quan và hiệu quả hơn so với chỉ xem bảng số liệu?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 7), biểu đồ minh hoạ dữ liệu trực quan bằng hình ảnh/đồ thị, giúp người xem dễ dàng, nhanh chóng so sánh các giá trị hoặc nhận định xu hướng tăng, giảm của dữ liệu mà không cần đọc và đối chiếu thủ công từng con số trong bảng.",
+    "answers": [
+      {
+        "text": "Vì biểu đồ tự động xoá bỏ các tháng có số lượng sách mượn ít để bảng gọn hơn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì biểu đồ minh hoạ dữ liệu trực quan bằng hình ảnh/đồ thị, giúp người xem dễ dàng so sánh giá trị và nhận ra xu hướng tăng, giảm nhanh chóng hơn đọc từng con số.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Vì biểu đồ có thể thay thế hoàn toàn các hàm tính toán và tự động sửa số liệu sai trong bảng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì bảng số liệu trong Excel không thể lưu trữ số liệu lớn hơn 500.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
+    "questiontext": "[Ôn tập dạng Tự luận – Bài 7, Bước 2] Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Để quan sát rõ nhất XU HƯỚNG tăng hoặc giảm số sách mượn qua từng tháng, em nên chọn loại biểu đồ nào?",
+    "generalfeedback": "Để quan sát xu hướng tăng hay giảm của dữ liệu theo tiến trình thời gian (Tháng 9 → Tháng 10 → Tháng 11 → Tháng 12), loại biểu đồ phù hợp nhất là biểu đồ đoạn thẳng (Line Chart).",
+    "answers": [
+      {
+        "text": "Biểu đồ đoạn thẳng (Line Chart).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ hình quạt tròn (Pie Chart).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ phân tán (Scatter Chart).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ hình khuyên (Doughnut Chart).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
+    "questiontext": "[Ôn tập dạng Tự luận – Bài 7, Bước 3] Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Để SO SÁNH TRỰC TIẾP số lượng sách mượn giữa các tháng (thấy ngay tháng nào nhiều nhất, tháng nào ít nhất), em nên chọn loại biểu đồ nào khác với biểu đồ đoạn thẳng?",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 7), biểu đồ cột (Column Chart) thường được sử dụng để so sánh trực tiếp độ lớn dữ liệu giữa các đối tượng/thời điểm nhờ chiều cao của các cột.",
+    "answers": [
+      {
+        "text": "Biểu đồ hình quạt tròn (Pie Chart).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ cột (Column Chart).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ phân tán (Scatter Chart).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ đường gấp khúc (Line Chart).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
+    "questiontext": "[Ôn tập dạng Tự luận – Bài 7, Bước 4] Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Nhận xét nào sau đây đúng nhất về xu hướng mượn sách trong 4 tháng trên?",
+    "generalfeedback": "So sánh số liệu qua 4 tháng: 280 < 360 < 445 < 510. Như vậy số lượng sách mượn tại thư viện có xu hướng tăng dần liên tục qua các tháng trong học kì I (tăng từ 280 quyển ở tháng 9 lên 510 quyển ở tháng 12). Khi làm bài tự luận, cần nêu rõ xu hướng (tăng dần liên tục) kèm dẫn chứng số liệu mốc đầu và mốc cuối.",
+    "answers": [
+      {
+        "text": "Số lượng sách mượn giảm dần đều từ tháng 9 đến tháng 12.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Số lượng sách mượn biến động thất thường, tăng ở tháng 10 rồi giảm mạnh ở tháng 11.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Số lượng sách mượn có xu hướng tăng dần liên tục qua các tháng (tăng từ 280 quyển ở tháng 9 lên 510 quyển ở tháng 12).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Số lượng sách mượn giữ nguyên không thay đổi giữa các tháng trong học kì I.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "[Ôn tập dạng Tự luận – Bài 6, Bước 1] Quan sát hình ảnh bảng khảo sát CLB Tin học 8A trong Excel (vùng A1:E4, hàng 1 là tiêu đề gồm 5 cột: A - TT, B - Họ đệm, C - Tên, D - Tổ, E - Nội dung; hàng 2: 1 | Trần Minh | Anh | 1 | Lập trình; hàng 3: 2 | Nguyễn Hoàng | Anh | 2 | Thiết kế đồ họa; hàng 4: 3 | Lê Văn | Bình | 1 | Tin học văn phòng). Để bật các nút mũi tên lọc dữ liệu tại dòng tiêu đề (hàng 1), em cần thực hiện thao tác khởi đầu nào sau đây? [img:ck1_tin8_image1.png]",
+    "generalfeedback": "Bước đầu tiên khi trình bày câu tự luận lọc dữ liệu trong Excel: chọn vùng dữ liệu của bảng (bao gồm dòng tiêu đề, ví dụ A1:E4 trong hình minh hoạ), vào thẻ Data → nhóm lệnh Sort & Filter → chọn lệnh Filter để hiển thị các nút mũi tên lọc ở dòng tiêu đề.",
+    "imgs": [
+      "ck1_tin8_image1.png"
+    ],
+    "answers": [
+      {
+        "text": "Chọn vùng dữ liệu A1:E4 → vào thẻ Data → nhóm lệnh Sort & Filter → chọn lệnh Filter.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chọn vùng dữ liệu A1:E4 → vào thẻ Insert → nhóm lệnh Charts → chọn lệnh Filter.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ chọn riêng ô A1 → vào thẻ Home → chọn lệnh Wrap Text.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chọn vùng dữ liệu A2:E4 (bỏ dòng tiêu đề hàng 1) → vào thẻ View → chọn lệnh Sort.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "[Ôn tập dạng Tự luận – Bài 6, Bước 2] Quan sát hình ảnh bảng khảo sát CLB Tin học 8A trong Excel (vùng A1:E4, hàng 1 là tiêu đề: TT, Họ đệm, Tên, Tổ, Nội dung; hàng 2: 1 | Trần Minh | Anh | 1 | Lập trình; hàng 3: 2 | Nguyễn Hoàng | Anh | 2 | Thiết kế đồ họa; hàng 4: 3 | Lê Văn | Bình | 1 | Tin học văn phòng). Sau khi đã bật Filter, để lọc ra danh sách học sinh Tổ 1 chọn nội dung Tin học văn phòng (lọc theo 2 tiêu chí), bước thực hiện tiếp theo nào là đúng? [img:ck1_tin8_image1.png]",
+    "generalfeedback": "Để lọc đồng thời theo 2 tiêu chí (cột Tổ và cột Nội dung): lần lượt mở nút mũi tên lọc ở cột Tổ → bỏ chọn (Select All), tích chọn 1 → nhấn OK; tiếp tục mở nút mũi tên lọc ở cột Nội dung → bỏ chọn (Select All), tích chọn Tin học văn phòng → nhấn OK. Quy trình này áp dụng tương tự khi đề yêu cầu lọc Tổ 1 chọn nội dung Lập trình.",
+    "imgs": [
+      "ck1_tin8_image1.png"
+    ],
+    "answers": [
+      {
+        "text": "Nháy nút lọc cột Tổ → giữ nguyên (Select All) → bỏ chọn 1 → OK; nháy nút lọc cột Nội dung → bỏ chọn Tin học văn phòng → OK.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Nháy nút lọc cột Tổ → bỏ chọn (Select All), đánh dấu chọn 1 → OK; tiếp tục nháy nút lọc cột Nội dung → bỏ chọn (Select All), đánh dấu chọn Tin học văn phòng → OK.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ cần nháy nút lọc cột Tổ chọn 1 rồi nhấn OK là Excel tự lọc riêng nội dung Tin học văn phòng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vào thẻ Data → chọn Sort → thêm hai mức Tổ và Nội dung để ẩn các dòng không đạt điều kiện.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "[Ôn tập dạng Tự luận – Bài 6, Bước 3] Quan sát hình ảnh bảng khảo sát CLB Tin học 8A trong Excel (vùng A1:E4, hàng 1 là tiêu đề: TT, Họ đệm, Tên, Tổ, Nội dung; hàng 2: 1 | Trần Minh | Anh | 1 | Lập trình; hàng 3: 2 | Nguyễn Hoàng | Anh | 2 | Thiết kế đồ họa; hàng 4: 3 | Lê Văn | Bình | 1 | Tin học văn phòng). Sau khi bỏ lọc, để sắp xếp bảng tăng dần theo Tên (A→Z), nếu trùng tên thì xếp tăng dần theo Họ đệm (A→Z) mà không làm xáo trộn dòng tiêu đề, thiết lập hộp thoại Sort nào sau đây là chính xác? [img:ck1_tin8_image1.png]",
+    "generalfeedback": "Khi viết câu tự luận về hộp thoại Sort cho 2 tiêu chí: (1) Chọn vùng A1:E4 → thẻ Data → Sort; (2) Đánh dấu chọn ô My data has headers để giữ nguyên dòng tiêu đề; (3) Tại Sort by chọn Tên, Order chọn A to Z; (4) Nhấn Add Level để thêm mức Then by chọn Họ đệm, Order chọn A to Z → nhấn OK.",
+    "imgs": [
+      "ck1_tin8_image1.png"
+    ],
+    "answers": [
+      {
+        "text": "Chọn A1:E4 → Data → Sort; bỏ chọn My data has headers; Sort by: Tên (A to Z) → Add Level → Then by: Họ đệm (A to Z) → OK.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chọn A1:E4 → Data → Sort; tích chọn My data has headers; Sort by: Họ đệm (A to Z) → Add Level → Then by: Tên (A to Z) → OK.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chọn A1:E4 → Data → Sort; tích chọn My data has headers; Sort by: Tên (A to Z) → Add Level → Then by: Họ đệm (A to Z) → OK.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chọn A1:E4 → Data → Sort; tích chọn My data has headers; Sort by: Tên (Z to A) → Add Level → Then by: Họ đệm (Z to A) → OK.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "[Ôn tập dạng Tự luận – Bài 6, Bước 4] Quan sát 3 học sinh minh hoạ trong hình ảnh bảng khảo sát CLB Tin học 8A (hàng 2: Trần Minh | Anh; hàng 3: Nguyễn Hoàng | Anh; hàng 4: Lê Văn | Bình). Sau khi thực hiện đúng lệnh Sort tăng dần theo cột Tên (A→Z), nếu trùng tên xếp tăng dần theo cột Họ đệm (A→Z), thứ tự các học sinh từ hàng 2 đến hàng 4 sẽ là gì? [img:ck1_tin8_image1.png]",
+    "generalfeedback": "Xét cột Tên trước theo thứ tự A→Z: hai bạn tên \"Anh\" đứng trước bạn tên \"Bình\". Tiếp tục xét cột Họ đệm cho hai bạn trùng tên \"Anh\" theo thứ tự A→Z: \"Nguyễn Hoàng\" (bắt đầu bằng chữ N) đứng trước \"Trần Minh\" (bắt đầu bằng chữ T). Do đó thứ tự đúng là: (1) Nguyễn Hoàng Anh → (2) Trần Minh Anh → (3) Lê Văn Bình.",
+    "imgs": [
+      "ck1_tin8_image1.png"
+    ],
+    "answers": [
+      {
+        "text": "1. Trần Minh Anh → 2. Nguyễn Hoàng Anh → 3. Lê Văn Bình.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "1. Nguyễn Hoàng Anh → 2. Trần Minh Anh → 3. Lê Văn Bình.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "1. Lê Văn Bình → 2. Nguyễn Hoàng Anh → 3. Trần Minh Anh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "1. Lê Văn Bình → 2. Trần Minh Anh → 3. Nguyễn Hoàng Anh.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI1_LUOC_SU_CONG_CU_TINH_TOAN",
+    "questiontext": "Trong lịch sử phát triển máy tính điện tử, thành phần điện tử chính đặc trưng của máy tính <b>thế hệ thứ nhất (1945 – 1955)</b> và <b>thế hệ thứ hai (1955 – 1965)</b> lần lượt là gì?",
+    "generalfeedback": "Thế hệ 1 sử dụng đèn điện tử chân không; thế hệ 2 sử dụng bóng bán dẫn (transistor); thế hệ 3 sử dụng mạch tích hợp (IC); thế hệ 4 dùng vi xử lí (VLSI).",
+    "answers": [
+      {
+        "text": "Đèn điện tử chân không và bóng bán dẫn (transistor).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Mạch tích hợp (IC) và mạch tích hợp cỡ siêu lớn (ULSI).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bóng bán dẫn và vi xử lí trí tuệ nhân tạo.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bánh răng cơ học và mạch tích hợp (IC).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI1_LUOC_SU_CONG_CU_TINH_TOAN",
+    "questiontext": "Ai là người sáng chế ra chiếc máy tính cơ học đầu tiên <b>Pascaline</b> (năm 1642) thực hiện được phép cộng và phép trừ?",
+    "generalfeedback": "Blaise Pascal (nhà toán học người Pháp) sáng chế máy tính cơ học Pascaline năm 1642; Charles Babbage thiết kế máy phân tích (Analytical Engine).",
+    "answers": [
+      {
+        "text": "Blaise Pascal.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Charles Babbage.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Alan Turing.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "John von Neumann.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN8_BAI2_THONG_TIN_MOI_TRUONG_SO",
+    "questiontext": "Đặc điểm nào sau đây là một trong những đặc điểm cơ bản của <b>thông tin trong môi trường số</b>?",
+    "generalfeedback": "Thông tin số dễ dàng sao chép và lan truyền nhanh trên diện rộng nên rất khó bị xoá bỏ hoàn toàn; ngoài ra có tính đa dạng, dung lượng lớn, có tính bản quyền và độ tin cậy khác nhau.",
+    "answers": [
+      {
+        "text": "Dễ sao chép, lan truyền nhanh trên diện rộng và rất khó bị xoá bỏ hoàn toàn.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ tồn tại duy nhất dưới dạng văn bản chữ viết, không thể lưu trữ hình ảnh hay video.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Mọi thông tin đăng tải trên mạng đều có độ tin cậy tuyệt đối 100%.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Khi xoá một bức ảnh trên máy tính cá nhân thì mọi bản sao trên Internet lập tức biến mất hoàn toàn.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI3_KHAI_THAC_THONG_TIN_SO",
+    "questiontext": "Khi tra cứu số liệu thống kê về giáo dục hoặc y tế cấp quốc gia để làm báo cáo, nguồn thông tin nào sau đây thường có <b>độ tin cậy cao nhất</b>?",
+    "generalfeedback": "Các trang web chính thức của cơ quan nhà nước (.gov.vn) hoặc tổ chức giáo dục uy tín (.edu.vn) có nguồn gốc, thời gian công bố và kiểm duyệt rõ ràng nên có độ tin cậy cao hơn các bài đăng ẩn danh.",
+    "answers": [
+      {
+        "text": "Trang thông tin điện tử chính thức của cơ quan nhà nước có tên miền .gov.vn công bố rõ nguồn và thời gian.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Một bài viết ẩn danh trên mạng xã hội không ghi tác giả và không có nguồn dẫn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bình luận truyền miệng trong một nhóm trò chuyện công cộng không kiểm chứng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Trang web quảng cáo bán hàng có tiêu đề giật gân để câu lượt xem.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI4_DAO_DUC_VAN_HOA_SO",
+    "questiontext": "Hành vi nào sau đây thể hiện <b>vi phạm đạo đức, pháp luật hoặc thiếu văn hoá</b> khi sử dụng công nghệ kĩ thuật số?",
+    "generalfeedback": "Chụp ảnh, chỉnh sửa ác ý rồi đăng lên mạng xã hội xúc phạm bạn cùng lớp là hành vi thiếu văn hoá, xâm phạm danh dự, nhân phẩm và vi phạm pháp luật.",
+    "answers": [
+      {
+        "text": "Chụp ảnh bạn cùng lớp, chỉnh sửa chế giễu rồi đăng công khai lên mạng xã hội khi chưa được phép.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Ghi rõ tên tác giả và đường dẫn nguồn khi trích dẫn một đoạn tư liệu từ Internet vào bài thuyết trình.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sử dụng ngôn từ lịch sự, tôn trọng người khác khi trao đổi bài tập trong nhóm học tập trực tuyến.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Cài đặt phần mềm nguồn mở miễn phí hợp pháp để phục vụ việc học tập.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
+    "questiontext": "Trong Microsoft Excel, ô <code>E4</code> chứa công thức tính thành tiền <code>=C4*$F$2</code> (trong đó <code>$F$2</code> là ô chứa đơn giá cố định). Khi sao chép công thức từ ô <code>E4</code> xuống ô <code>E6</code>, công thức tại ô <code>E6</code> sẽ là gì?",
+    "generalfeedback": "Địa chỉ tương đối C4 tự động đổi theo hàng xuống 2 dòng thành C6; địa chỉ tuyệt đối $F$2 giữ nguyên không thay đổi. Vậy công thức tại E6 là =C6*$F$2.",
+    "answers": [
+      {
+        "text": "<code>=C6*$F$2</code>",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "<code>=C4*$F$4</code>",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "<code>=C6*$F$4</code>",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "<code>=C4*$F$2</code>",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
+    "questiontext": "Trong công thức Excel, nếu muốn cố định cả cột và hàng của ô <code>B2</code> để khi sao chép sang các ô khác địa chỉ không bị thay đổi, ta viết như thế nào và có thể dùng phím tắt nào để chuyển nhanh?",
+    "generalfeedback": "Địa chỉ tuyệt đối của ô B2 được viết là $B$2 (có kí hiệu $ trước tên cột B và tên hàng 2). Sau khi nhập B2 trong công thức, nhấn phím F4 để chuyển nhanh sang $B$2.",
+    "answers": [
+      {
+        "text": "Viết là <code>$B$2</code> và có thể nhấn phím <code>F4</code> để chuyển nhanh từ địa chỉ tương đối sang tuyệt đối.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Viết là <code>#B#2</code> và nhấn phím <code>F2</code>.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Viết là <code>@B@2</code> và nhấn phím <code>Ctrl + S</code>.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Viết là <code>%B%2</code> và nhấn phím <code>F5</code>.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "Cho bảng danh sách học sinh lớp 8A tại vùng <code>A2:E12</code> (hàng 2 là dòng tiêu đề) gồm các cột: <i>TT, Họ đệm, Tên, Tổ, Nội dung</i>. Để lọc ra các học sinh thuộc <b>Tổ 1</b> đăng kí nội dung <b>Lập trình</b>, sau khi bật lệnh <code>Data → Filter</code>, em cần thao tác tiếp như thế nào?",
+    "generalfeedback": "Lọc theo 2 điều kiện đồng thời: nháy mũi tên lọc ở cột Tổ chỉ chọn giá trị 1 (OK), sau đó nháy mũi tên lọc ở cột Nội dung chỉ chọn Lập trình (OK).",
+    "answers": [
+      {
+        "text": "Nháy mũi tên lọc tại cột <b>Tổ</b> chỉ chọn <b>1</b> (nhấn OK), tiếp theo nháy mũi tên lọc tại cột <b>Nội dung</b> chỉ chọn <b>Lập trình</b> (nhấn OK).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Xoá thủ công tất cả các hàng không phải Tổ 1 rồi gõ lại chữ Lập trình vào mọi ô.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vào thẻ Insert → Charts → chọn Filter để ẩn các cột khác.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Nháy mũi tên lọc tại cột TT rồi chọn Sort Smallest to Largest.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
+    "questiontext": "Trong Excel, sau khi đã thực hiện lọc dữ liệu xong và muốn <b>hiển thị lại toàn bộ danh sách ban đầu</b> để tiến hành sắp xếp toàn lớp, em thực hiện cách nào?",
+    "generalfeedback": "Các hàng không thoả mãn điều kiện lọc chỉ bị ẩn tạm thời chứ không bị xoá. Để hiển thị lại toàn bộ danh sách, vào thẻ Data → chọn Clear (hoặc nháy lại nút Filter để tắt chế độ lọc).",
+    "answers": [
+      {
+        "text": "Vào thẻ <b>Data → Clear</b> (hoặc nháy lại nút lệnh <b>Filter</b> để tắt bộ lọc), toàn bộ các hàng bị ẩn sẽ hiện lại đầy đủ.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Không thể khôi phục lại vì lệnh Filter đã xoá vĩnh viễn các hàng không thoả mãn điều kiện.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Phải đóng Excel không lưu rồi gõ lại toàn bộ bảng từ đầu.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vào thẻ Home → chọn lệnh Delete Sheet Rows.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
+    "questiontext": "Với bảng thống kê số lượng sách mượn tại thư viện trong 4 tháng (Tháng 9: 320, Tháng 10: 410, Tháng 11: 485, Tháng 12: 530), cặp lựa chọn biểu đồ nào sau đây là phù hợp nhất cho hai mục đích: (1) <b>so sánh trực tiếp số lượng giữa các tháng</b> và (2) <b>quan sát xu hướng tăng/giảm qua các tháng</b>?",
+    "generalfeedback": "Biểu đồ cột (Column Chart) rất hiệu quả để so sánh trực tiếp độ lớn giá trị giữa các tháng; biểu đồ đoạn thẳng (Line Chart) thích hợp nhất để quan sát xu hướng tăng/giảm theo thời gian.",
+    "answers": [
+      {
+        "text": "(1) Biểu đồ cột (Column Chart) và (2) Biểu đồ đoạn thẳng (Line Chart).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "(1) Biểu đồ hình quạt tròn và (2) Biểu đồ hình quạt tròn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "(1) Biểu đồ đoạn thẳng và (2) Biểu đồ hình quạt tròn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "(1) Biểu đồ phân tán và (2) Không thể vẽ biểu đồ.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
+    "questiontext": "Trong Microsoft Word, khi đã vẽ một hình mũi tên đồ hoạ bằng lệnh <code>Insert → Shapes</code> và muốn <b>đổi màu nền bên trong</b> của hình mũi tên đó thành màu vàng, em chọn hình rồi dùng lệnh nào trên thẻ ngữ cảnh <code>Format</code> (Shape Format)?",
+    "generalfeedback": "Lệnh Shape Fill dùng để thay đổi màu nền bên trong hình đồ hoạ; Shape Outline đổi màu viền; Wrap Text đổi kiểu bố trí chữ quanh hình.",
+    "answers": [
+      {
+        "text": "<code>Shape Fill</code> (chọn màu vàng).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "<code>Bullets</code>.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "<code>Numbering</code>.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "<code>Page Margins</code>.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  }
+]

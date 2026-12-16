@@ -1,0 +1,1393 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH1_SO_HUU_TI",
+    "questiontext": "Phân số nào sau đây cùng biểu diễn số hữu tỉ \\(\\frac{2}{5}\\)?",
+    "generalfeedback": "Các phân số bằng nhau cùng biểu diễn một số hữu tỉ. Nhân cả tử và mẫu của \\(\\frac{2}{5}\\) với \\(3\\) ta được \\(\\frac{6}{15}\\). Các phân số còn lại: \\(\\frac{4}{15} \\ne \\frac{2}{5}\\), \\(-\\frac{4}{10} = -\\frac{2}{5}\\) (khác dấu), \\(\\frac{5}{2}\\) là nghịch đảo.",
+    "answers": [
+      {
+        "text": "\\(\\frac{6}{15}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{4}{15}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-\\frac{4}{10}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{5}{2}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH1_LUY_THUA",
+    "questiontext": "Kết quả của phép tính \\(\\left(\\frac{1}{4}\\right)^5 \\cdot \\left(\\frac{1}{4}\\right)^3\\) dưới dạng một luỹ thừa là",
+    "generalfeedback": "Áp dụng quy tắc nhân hai luỹ thừa cùng cơ số: \\(x^m \\cdot x^n = x^{m+n}\\). Ta có \\(\\left(\\frac{1}{4}\\right)^5 \\cdot \\left(\\frac{1}{4}\\right)^3 = \\left(\\frac{1}{4}\\right)^{5+3} = \\left(\\frac{1}{4}\\right)^8\\). Lưu ý không nhân hai số mũ (ra 15) và không trừ hai số mũ (ra 2).",
+    "answers": [
+      {
+        "text": "\\(\\left(\\frac{1}{4}\\right)^2\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\left(\\frac{1}{4}\\right)^8\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\left(\\frac{1}{4}\\right)^{15}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\left(\\frac{1}{16}\\right)^8\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH2_SO_THAP_PHAN_VO_HAN_TUAN_HOAN",
+    "questiontext": "Trong các số sau, số nào là số thập phân vô hạn tuần hoàn?",
+    "generalfeedback": "Số thập phân vô hạn tuần hoàn có phần thập phân kéo dài vô hạn và lặp lại mãi theo một chu kì (được viết gọn trong dấu ngoặc đơn). Ở đây \\(0{,}3(12) = 0{,}3121212\\dots\\) có chu kì là \\(12\\). Các số \\(-0{,}75\\); \\(2\\frac{1}{4} = 2{,}25\\); \\(0{,}31212\\) đều là số thập phân hữu hạn.",
+    "answers": [
+      {
+        "text": "\\(-0{,}75\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(2\\frac{1}{4}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(0{,}31212\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(0{,}3(12)\\)",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH2_GIA_TRI_TUYET_DOI",
+    "questiontext": "Giá trị tuyệt đối của số thực \\(-\\sqrt{5}\\) là",
+    "generalfeedback": "Theo SGK Toán 7 Tập 1 (Bài 7), giá trị tuyệt đối của một số âm là số đối của nó: \\(|a| = -a\\) khi \\(a < 0\\). Vì \\(-\\sqrt{5} < 0\\) nên \\(|-\\sqrt{5}| = \\sqrt{5}\\). Giá trị tuyệt đối của một số thực luôn không âm.",
+    "answers": [
+      {
+        "text": "\\(\\sqrt{5}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-\\sqrt{5}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{1}{\\sqrt{5}}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-\\frac{1}{\\sqrt{5}}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH2_LAM_TRON_SO",
+    "questiontext": "Làm tròn số \\(34\\,742\\) đến hàng trăm ta được kết quả là",
+    "generalfeedback": "Chữ số hàng trăm của \\(34\\,742\\) là \\(7\\), chữ số đứng ngay bên phải hàng trăm (hàng chục) là \\(4 < 5\\) nên ta giữ nguyên chữ số \\(7\\) ở hàng trăm và thay các chữ số hàng chục, hàng đơn vị bằng \\(0\\), được \\(34\\,700\\).",
+    "answers": [
+      {
+        "text": "\\(34\\,000\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(34\\,700\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(34\\,800\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(35\\,000\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH3_DINH_LI",
+    "questiontext": "Trong Toán học, mỗi định lí thường được phát biểu dưới dạng câu điều kiện nào sau đây?",
+    "generalfeedback": "Theo SGK Toán 7 Tập 1 (Bài 11), mỗi định lí thường được phát biểu dưới dạng \"Nếu ... thì ...\", trong đó phần nằm giữa từ \"nếu\" và từ \"thì\" là giả thiết, phần sau từ \"thì\" là kết luận.",
+    "answers": [
+      {
+        "text": "Thì ... là ...",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Do ... nên ...",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Nếu ... thì ...",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Vì ... nên ...",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH3_HAI_DUONG_THANG_SONG_SONG",
+    "questiontext": "Quan sát hình vẽ bên (hai đường thẳng chứa \\(AD\\) và \\(BC\\) cùng vuông góc với đường thẳng \\(AB\\); đường thẳng \\(CD\\) cắt hai đường thẳng đó tạo thành góc tại đỉnh \\(D\\) bằng \\(50^{\\circ}\\)). Số đo của góc \\(\\widehat{DCB}\\) (vị trí đánh dấu ?) là [img:ck1_toan7_image30.png]",
+    "generalfeedback": "Vì hai đường thẳng chứa \\(AD\\) và \\(BC\\) cùng vuông góc với đường thẳng \\(AB\\) nên \\(AD \\parallel BC\\). Do \\(AD \\parallel BC\\), góc \\(\\widehat{DCB}\\) và góc \\(50^{\\circ}\\) tại đỉnh \\(D\\) là hai góc ở vị trí so le trong nên bằng nhau, suy ra \\(\\widehat{DCB} = 50^{\\circ}\\).",
+    "imgs": [
+      "ck1_toan7_image30.png"
+    ],
+    "answers": [
+      {
+        "text": "\\(40^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(50^{\\circ}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(90^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(130^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH4_TAM_GIAC_CAN",
+    "questiontext": "Cho \\(\\triangle MNP\\) cân tại \\(M\\). Khẳng định nào sau đây là đúng theo định nghĩa tam giác cân?",
+    "generalfeedback": "Theo SGK Toán 7 Tập 1 (Bài 16), tam giác cân tại đỉnh \\(M\\) có hai cạnh bên xuất phát từ đỉnh \\(M\\) bằng nhau, tức là \\(MN = MP\\). Chưa đủ điều kiện để kết luận cả ba cạnh bằng nhau.",
+    "answers": [
+      {
+        "text": "\\(MN = NP\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(MP = NP\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(MN = MP = NP\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(MN = MP\\)",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH4_HAI_TAM_GIAC_BANG_NHAU",
+    "questiontext": "Quan sát \\(\\triangle ABC\\) và \\(\\triangle MNP\\) trong hình vẽ bên (có \\(AB = MN\\), \\(BC = NP\\) và \\(\\widehat{B} = \\widehat{N}\\)). Cách viết kí hiệu bằng nhau nào sau đây đúng thứ tự đỉnh tương ứng? [img:ck1_toan7_image38.png]",
+    "generalfeedback": "Xét hai tam giác có \\(AB = MN\\), \\(\\widehat{B} = \\widehat{N}\\) và \\(BC = NP\\) nên hai tam giác bằng nhau theo trường hợp c.g.c. Xác định đỉnh tương ứng: \\(B \\leftrightarrow N\\), do \\(AB = MN\\) nên \\(A \\leftrightarrow M\\), do \\(BC = NP\\) nên \\(C \\leftrightarrow P\\). Vậy viết đúng thứ tự đỉnh là \\(\\triangle ABC = \\triangle MNP\\).",
+    "imgs": [
+      "ck1_toan7_image38.png"
+    ],
+    "answers": [
+      {
+        "text": "\\(\\triangle ABC = \\triangle MNP\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\triangle ABC = \\triangle MPN\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\triangle ABC = \\triangle PMN\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\triangle ABC = \\triangle NMP\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH4_DUONG_TRUNG_TRUC",
+    "questiontext": "Cho điểm \\(K\\) nằm trên đường trung trực \\(d\\) của đoạn thẳng \\(EF\\). Khẳng định nào sau đây là đúng?",
+    "generalfeedback": "Theo tính chất đường trung trực của đoạn thẳng (SGK Toán 7 Tập 1, Bài 16), điểm nằm trên đường trung trực của một đoạn thẳng thì cách đều hai mút của đoạn thẳng đó. Vì \\(K\\) thuộc đường trung trực của \\(EF\\) nên \\(KE = KF\\).",
+    "answers": [
+      {
+        "text": "\\(KE < KF\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(KE = KF\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(KE > KF\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(KE = 2KF\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH5_THU_THAP_PHAN_LOAI_DU_LIEU",
+    "questiontext": "Kết quả kiểm tra môn Toán của học sinh lớp 7B được thống kê như sau: Điểm 1: 0 HS | Điểm 2: 1 HS | Điểm 3: 2 HS | Điểm 4: 2 HS | Điểm 5: 5 HS | Điểm 6: 7 HS | Điểm 7: 9 HS | Điểm 8: 13 HS | Điểm 9: 4 HS | Điểm 10: 2 HS. Số điểm mà học sinh lớp 7B đạt được nhiều nhất là",
+    "generalfeedback": "Quan sát bảng số liệu, số học sinh lớn nhất là \\(13\\) học sinh, tương ứng với mức Điểm 8. Do đó điểm 8 là số điểm học sinh lớp 7B đạt được nhiều nhất.",
+    "answers": [
+      {
+        "text": "Điểm 6.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Điểm 7.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Điểm 8.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Điểm 10.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH5_THU_THAP_PHAN_LOAI_DU_LIEU",
+    "questiontext": "Trong các dãy dữ liệu thu thập về học sinh khối 7 dưới đây, dữ liệu nào là dữ liệu định lượng (dữ liệu là số)?",
+    "generalfeedback": "Theo SGK Toán 7 Tập 1 (Bài 17), dữ liệu là số gọi là dữ liệu định lượng (ví dụ: cân nặng, chiều cao, điểm kiểm tra); dữ liệu không là số gọi là dữ liệu định tính (ví dụ: màu sắc, loại phương tiện, môn học yêu thích, tên quê quán).",
+    "answers": [
+      {
+        "text": "Màu cặp sách học sinh đang dùng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Loại phương tiện học sinh dùng để đến trường.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Môn thể thao yêu thích của học sinh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Cân nặng (đơn vị kilôgam) của học sinh.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH3_HAI_DUONG_THANG_SONG_SONG",
+    "questiontext": "Cho hình vẽ bên, biết \\(\\widehat{aAx'} = 60^{\\circ}\\), \\(\\widehat{ABC} = 60^{\\circ}\\) và tia \\(AC\\) là tia phân giác của \\(\\widehat{BAx'}\\). Xét khẳng định sau: \\(\\widehat{aAx'}\\) và \\(\\widehat{ABC}\\) là hai góc ở vị trí so le trong. [img:ck1_toan7_image50.png]",
+    "generalfeedback": "Sai. Quan sát hình image50.png, đường thẳng \\(aB\\) cắt hai đường thẳng \\(xx'\\) và \\(yy'\\) lần lượt tại \\(A\\) và \\(B\\). Hai góc \\(\\widehat{aAx'}\\) và \\(\\widehat{ABC}\\) nằm ở cùng phía đối với đường thẳng cắt \\(aB\\) và cùng ở phía trên hai đường thẳng \\(xx', yy'\\), nên chúng là hai góc ĐỒNG VỊ (không phải so le trong).",
+    "imgs": [
+      "ck1_toan7_image50.png"
+    ],
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH3_HAI_DUONG_THANG_SONG_SONG",
+    "questiontext": "Cho hình vẽ bên, biết \\(\\widehat{aAx'} = 60^{\\circ}\\), \\(\\widehat{ABC} = 60^{\\circ}\\) và tia \\(AC\\) là tia phân giác của \\(\\widehat{BAx'}\\). Xét khẳng định sau: Hai đường thẳng \\(xx'\\) và \\(yy'\\) song song với nhau (\\(xx' \\parallel yy'\\)). [img:ck1_toan7_image50.png]",
+    "generalfeedback": "Đúng. Vì \\(\\widehat{aAx'} = \\widehat{ABC} = 60^{\\circ}\\) và hai góc này ở vị trí đồng vị nên theo dấu hiệu nhận biết hai đường thẳng song song, ta suy ra \\(xx' \\parallel yy'\\).",
+    "imgs": [
+      "ck1_toan7_image50.png"
+    ],
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH3_GOC_TIA_PHAN_GIAC",
+    "questiontext": "Cho hình vẽ bên, biết \\(\\widehat{aAx'} = 60^{\\circ}\\), \\(\\widehat{ABC} = 60^{\\circ}\\) và tia \\(AC\\) là tia phân giác của \\(\\widehat{BAx'}\\). Xét khẳng định sau: Số đo góc \\(\\widehat{BAx'}\\) bằng \\(120^{\\circ}\\). [img:ck1_toan7_image50.png]",
+    "generalfeedback": "Đúng. Vì hai tia \\(Aa\\) và \\(AB\\) là hai tia đối nhau nên \\(\\widehat{aAx'}\\) và \\(\\widehat{BAx'}\\) là hai góc kề bù, suy ra \\(\\widehat{BAx'} = 180^{\\circ} - \\widehat{aAx'} = 180^{\\circ} - 60^{\\circ} = 120^{\\circ}\\).",
+    "imgs": [
+      "ck1_toan7_image50.png"
+    ],
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH3_GOC_TIA_PHAN_GIAC",
+    "questiontext": "Cho hình vẽ bên, biết \\(\\widehat{aAx'} = 60^{\\circ}\\), \\(\\widehat{ABC} = 60^{\\circ}\\) và tia \\(AC\\) là tia phân giác của \\(\\widehat{BAx'}\\). Xét khẳng định sau: Tia \\(AB\\) là tia phân giác của góc \\(\\widehat{xAC}\\). [img:ck1_toan7_image50.png]",
+    "generalfeedback": "Đúng. Ta có: \\(\\widehat{xAB} = \\widehat{aAx'} = 60^{\\circ}\\) (hai góc đối đỉnh). Mặt khác \\(\\widehat{BAx'} = 120^{\\circ}\\) và \\(AC\\) là tia phân giác của \\(\\widehat{BAx'}\\) nên \\(\\widehat{BAC} = \\frac{1}{2}\\widehat{BAx'} = 60^{\\circ}\\). Vì tia \\(AB\\) nằm giữa hai tia \\(Ax, AC\\) và \\(\\widehat{xAB} = \\widehat{BAC} = 60^{\\circ}\\) nên \\(AB\\) là tia phân giác của \\(\\widehat{xAC}\\).",
+    "imgs": [
+      "ck1_toan7_image50.png"
+    ],
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH5_BIEU_DO_HINH_QUAT_TRON",
+    "questiontext": "Biểu đồ hình quạt tròn thể hiện tỉ lệ các loại phương tiện di chuyển đến trường của \\(500\\) học sinh tại một trường THCS như sau: Xe điện \\(45\\%\\); Xe buýt \\(25\\%\\); Xe đạp \\(18\\%\\); Đi bộ \\(12\\%\\). Xét khẳng định sau: Phương tiện được học sinh sử dụng nhiều nhất để đến trường là xe điện.",
+    "generalfeedback": "Đúng. So sánh các tỉ lệ phần trăm trên biểu đồ: \\(45\\% > 25\\% > 18\\% > 12\\%\\), nên xe điện (\\(45\\%\\)) là phương tiện được học sinh sử dụng nhiều nhất.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH5_BIEU_DO_HINH_QUAT_TRON",
+    "questiontext": "Biểu đồ hình quạt tròn thể hiện tỉ lệ các loại phương tiện di chuyển đến trường của \\(500\\) học sinh tại một trường THCS như sau: Xe điện \\(45\\%\\); Xe buýt \\(25\\%\\); Xe đạp \\(18\\%\\); Đi bộ \\(12\\%\\). Xét khẳng định sau: Tỉ lệ học sinh đi bộ đến trường chiếm \\(18\\%\\).",
+    "generalfeedback": "Sai. Theo dữ liệu biểu đồ, tỉ lệ học sinh đi bộ đến trường là \\(12\\%\\), còn \\(18\\%\\) là tỉ lệ học sinh đi xe đạp.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH5_BIEU_DO_HINH_QUAT_TRON",
+    "questiontext": "Biểu đồ hình quạt tròn thể hiện tỉ lệ các loại phương tiện di chuyển đến trường của \\(500\\) học sinh tại một trường THCS như sau: Xe điện \\(45\\%\\); Xe buýt \\(25\\%\\); Xe đạp \\(18\\%\\); Đi bộ \\(12\\%\\). Xét khẳng định sau: Có đúng \\(90\\) học sinh đi xe đạp đến trường.",
+    "generalfeedback": "Đúng. Số học sinh đi xe đạp đến trường là: \\(500 \\cdot 18\\% = 500 \\cdot \\frac{18}{100} = 90\\) (học sinh).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH5_BIEU_DO_HINH_QUAT_TRON",
+    "questiontext": "Biểu đồ hình quạt tròn thể hiện tỉ lệ các loại phương tiện di chuyển đến trường của \\(500\\) học sinh tại một trường THCS như sau: Xe điện \\(45\\%\\); Xe buýt \\(25\\%\\); Xe đạp \\(18\\%\\); Đi bộ \\(12\\%\\). Xét khẳng định sau: Số học sinh đi xe điện, đi xe buýt và đi bộ đến trường lần lượt là \\(225\\) học sinh; \\(125\\) học sinh và \\(75\\) học sinh.",
+    "generalfeedback": "Sai. Ta tính từng nhóm: Xe điện là \\(500 \\cdot 45\\% = 225\\) học sinh (đúng); Xe buýt là \\(500 \\cdot 25\\% = 125\\) học sinh (đúng); nhưng Đi bộ là \\(500 \\cdot 12\\% = 60\\) học sinh (không phải \\(75\\) học sinh).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH1_QUY_TAC_CHUYEN_VE",
+    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 15] Tìm giá trị của \\(x\\) biết \\(\\frac{1}{4}x - \\frac{3}{2} = \\frac{1}{8}\\) (kết quả viết dưới dạng số thập phân).",
+    "generalfeedback": "Áp dụng quy tắc chuyển vế: \\(\\frac{1}{4}x = \\frac{1}{8} + \\frac{3}{2} = \\frac{1}{8} + \\frac{12}{8} = \\frac{13}{8}\\). Suy ra \\(x = \\frac{13}{8} : \\frac{1}{4} = \\frac{13}{8} \\cdot 4 = \\frac{13}{2} = 6{,}5\\). Lỗi thường gặp là chuyển vế quên đổi dấu (ra \\(-5{,}5\\)) hoặc nhân nhầm với \\(\\frac{1}{4}\\) thay vì chia.",
+    "answers": [
+      {
+        "text": "\\(6{,}5\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(5{,}5\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-5{,}5\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(1{,}625\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH2_GIA_TRI_TUYET_DOI",
+    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 16] Tìm giá trị của \\(x > 0\\) biết \\(\\left|2x + \\frac{1}{5}\\right| = \\frac{7}{10}\\) (kết quả viết dưới dạng số thập phân).",
+    "generalfeedback": "Vì \\(x > 0\\) nên \\(2x + \\frac{1}{5} > 0\\), do đó \\(\\left|2x + \\frac{1}{5}\\right| = 2x + \\frac{1}{5}\\). Ta giải \\(2x + \\frac{1}{5} = \\frac{7}{10} \\Rightarrow 2x = \\frac{7}{10} - \\frac{2}{10} = \\frac{5}{10} = \\frac{1}{2} \\Rightarrow x = \\frac{1}{4} = 0{,}25\\) (thỏa mãn \\(x > 0\\)). Lưu ý không cộng nhầm \\(\\frac{7}{10} + \\frac{1}{5}\\) (ra \\(0{,}45\\)) hoặc quên chia cho \\(2\\) (ra \\(0{,}5\\)).",
+    "answers": [
+      {
+        "text": "\\(0{,}5\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(0{,}25\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(0{,}45\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(0{,}15\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH4_TONG_CAC_GOC_TAM_GIAC",
+    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 17] Cho \\(\\triangle DEF\\) có \\(\\widehat{D} = 55^{\\circ}\\) và \\(\\widehat{F} = 50^{\\circ}\\). Số đo góc \\(\\widehat{E}\\) bằng bao nhiêu độ?",
+    "generalfeedback": "Áp dụng định lí tổng ba góc trong một tam giác bằng \\(180^{\\circ}\\): \\(\\widehat{D} + \\widehat{E} + \\widehat{F} = 180^{\\circ} \\Rightarrow \\widehat{E} = 180^{\\circ} - (55^{\\circ} + 50^{\\circ}) = 180^{\\circ} - 105^{\\circ} = 75^{\\circ}\\).",
+    "answers": [
+      {
+        "text": "\\(65^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(70^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(75^{\\circ}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(105^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH5_BIEU_DO_HINH_QUAT_TRON",
+    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 18] Kết quả điểm kiểm tra cuối học kì môn Toán của một trường THCS được biểu thị trong biểu đồ hình quạt tròn ở hình bên (Điểm Tốt chiếm \\(35\\%\\), Điểm Khá chiếm \\(45\\%\\), phần còn lại là Điểm Đạt). Biết trường có \\(600\\) học sinh, hỏi số học sinh đạt điểm Khá của trường đó bằng bao nhiêu? [img:ck1_toan7_image66.png]",
+    "generalfeedback": "Quan sát chú giải trên hình image66.png: phần gạch chéo đậm là Điểm Khá, chiếm \\(45\\%\\) tổng số học sinh. Với \\(600\\) học sinh, số học sinh đạt điểm Khá là: \\(600 \\cdot 45\\% = 600 \\cdot \\frac{45}{100} = 270\\) (học sinh). Lưu ý không nhầm sang Điểm Tốt (\\(210\\) HS) hay Điểm Đạt (\\(20\\% = 120\\) HS).",
+    "imgs": [
+      "ck1_toan7_image66.png"
+    ],
+    "answers": [
+      {
+        "text": "\\(120\\) học sinh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(210\\) học sinh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(270\\) học sinh.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(330\\) học sinh.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH1_PHEP_TINH_SO_HUU_TI",
+    "questiontext": "[Ôn tập Tự luận – Bài 1a, Bước 1] Để tính một cách hợp lí biểu thức \\(A = \\frac{11}{17} \\cdot \\frac{27}{16} - \\frac{11}{17} \\cdot \\frac{11}{16}\\), bước biến đổi đầu tiên áp dụng tính chất phân phối của phép nhân đối với phép trừ nào sau đây là đúng?",
+    "generalfeedback": "Nhận thấy hai tích đều có thừa số chung là \\(\\frac{11}{17}\\). Áp dụng tính chất phân phối \\(a \\cdot b - a \\cdot c = a \\cdot (b - c)\\), ta đặt \\(\\frac{11}{17}\\) ra ngoài ngoặc: \\(A = \\frac{11}{17} \\cdot \\left(\\frac{27}{16} - \\frac{11}{16}\\right)\\).",
+    "answers": [
+      {
+        "text": "\\(A = \\frac{11}{17} \\cdot \\left(\\frac{27}{16} - \\frac{11}{16}\\right)\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(A = \\frac{11}{17} \\cdot \\left(\\frac{27}{16} + \\frac{11}{16}\\right)\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(A = \\left(\\frac{11}{17} - \\frac{11}{17}\\right) \\cdot \\left(\\frac{27}{16} - \\frac{11}{16}\\right)\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(A = \\frac{27}{16} \\cdot \\left(\\frac{11}{17} - \\frac{11}{16}\\right)\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH1_PHEP_TINH_SO_HUU_TI",
+    "questiontext": "[Ôn tập Tự luận – Bài 1a, Bước 2] Tiếp tục thực hiện phép tính cho biểu thức \\(A = \\frac{11}{17} \\cdot \\frac{27}{16} - \\frac{11}{17} \\cdot \\frac{11}{16}\\), giá trị cuối cùng của \\(A\\) bằng bao nhiêu?",
+    "generalfeedback": "Ta có: \\(A = \\frac{11}{17} \\cdot \\left(\\frac{27}{16} - \\frac{11}{16}\\right) = \\frac{11}{17} \\cdot \\frac{16}{16} = \\frac{11}{17} \\cdot 1 = \\frac{11}{17}\\).",
+    "answers": [
+      {
+        "text": "\\(0\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(1\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{11}{17}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{22}{17}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_SO_HOC",
+    "questiontext": "[Ôn tập Tự luận – Bài 1b, Bước 1] Để tính giá trị biểu thức \\(B = \\sqrt{9} - \\sqrt{49} + 0{,}25\\), sau khi tính các căn bậc hai số học và đổi số thập phân sang phân số tối giản, biểu thức \\(B\\) trở thành biểu thức nào sau đây?",
+    "generalfeedback": "Theo định nghĩa căn bậc hai số học (SGK Toán 7 Tập 1, Bài 6): \\(\\sqrt{9} = 3\\) (vì \\(3 > 0\\) và \\(3^2 = 9\\)), \\(\\sqrt{49} = 7\\) (vì \\(7 > 0\\) và \\(7^2 = 49\\)), và \\(0{,}25 = \\frac{25}{100} = \\frac{1}{4}\\). Do đó \\(B = 3 - 7 + \\frac{1}{4}\\).",
+    "answers": [
+      {
+        "text": "\\(B = 9 - 49 + \\frac{1}{4}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(B = 3 - 7 + \\frac{1}{4}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(B = 3 - 7 + \\frac{1}{25}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(B = -3 + 7 + \\frac{1}{4}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_SO_HOC",
+    "questiontext": "[Ôn tập Tự luận – Bài 1b, Bước 2] Quy đồng và hoàn tất phép tính cho biểu thức \\(B = \\sqrt{9} - \\sqrt{49} + 0{,}25\\), kết quả cuối cùng của \\(B\\) là",
+    "generalfeedback": "Ta có: \\(B = 3 - 7 + \\frac{1}{4} = -4 + \\frac{1}{4} = \\frac{-16}{4} + \\frac{1}{4} = -\\frac{15}{4}\\). Cẩn thận tránh nhầm dấu thành \\(-\\frac{17}{4}\\) (nếu làm \\(-4 - \\frac{1}{4}\\)) hoặc \\(\\frac{17}{4}\\).",
+    "answers": [
+      {
+        "text": "\\(-\\frac{17}{4}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{15}{4}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-\\frac{15}{4}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-\\frac{11}{4}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH4_TAM_GIAC_VUONG_CAN",
+    "questiontext": "[Ôn tập Tự luận – Bài 2a, Bước 1] Cho \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)). Kẻ \\(NE \\perp MP\\) tại \\(E\\) và \\(PF \\perp MN\\) tại \\(F\\). Biết \\(NE\\) và \\(PF\\) cắt nhau tại \\(O\\). Để chứng minh \\(\\triangle MNE = \\triangle MPF\\), cặp điều kiện và trường hợp bằng nhau của tam giác vuông nào sau đây là chính xác?",
+    "generalfeedback": "Xét \\(\\triangle MNE\\) (vuông tại \\(E\\)) và \\(\\triangle MPF\\) (vuông tại \\(F\\)): ta có cạnh huyền \\(MN = MP\\) (vì \\(\\triangle MNP\\) cân tại \\(M\\)) và góc nhọn \\(\\widehat{NME} = \\widehat{PMF}\\) (góc \\(\\widehat{M}\\) chung). Do đó \\(\\triangle MNE = \\triangle MPF\\) theo trường hợp cạnh huyền – góc nhọn (ch – gn).",
+    "answers": [
+      {
+        "text": "\\(\\widehat{MEN} = \\widehat{MFP} = 90^{\\circ}\\), \\(MN = MP\\) (\\(\\triangle MNP\\) cân tại \\(M\\)), \\(\\widehat{M}\\) chung \\(\\Rightarrow \\triangle MNE = \\triangle MPF\\) (cạnh huyền – góc nhọn).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\widehat{MEN} = \\widehat{MFP} = 90^{\\circ}\\), \\(ME = MF\\), \\(NE = PF \\Rightarrow \\triangle MNE = \\triangle MPF\\) (hai cạnh góc vuông).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\widehat{MEN} = \\widehat{MFP} = 90^{\\circ}\\), \\(MN = MP\\), \\(EN = FP \\Rightarrow \\triangle MNE = \\triangle MPF\\) (cạnh huyền – cạnh góc vuông).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(MN = MP\\), \\(ME = MF\\), \\(NE = PF \\Rightarrow \\triangle MNE = \\triangle MPF\\) (cạnh – cạnh – cạnh).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH4_TAM_GIAC_VUONG_CAN",
+    "questiontext": "[Ôn tập Tự luận – Bài 2b, Bước 2] Cho \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)). Kẻ \\(NE \\perp MP\\) tại \\(E\\), \\(PF \\perp MN\\) tại \\(F\\); \\(NE\\) cắt \\(PF\\) tại \\(O\\). Biết đã chứng minh được \\(\\triangle MNE = \\triangle MPF\\). Để chứng minh \\(ON = OP\\), bước suy luận trung gian về góc nào sau đây là đúng?",
+    "generalfeedback": "Từ \\(\\triangle MNE = \\triangle MPF\\) suy ra \\(\\widehat{MNE} = \\widehat{MPF}\\) (hai góc tương ứng). Lại có \\(\\widehat{MNP} = \\widehat{MPN}\\) (vì \\(\\triangle MNP\\) cân tại \\(M\\)). Vì tia \\(NE\\) nằm giữa \\(NM, NP\\) và tia \\(PF\\) nằm giữa \\(PM, PN\\) nên \\(\\widehat{MNP} = \\widehat{MNE} + \\widehat{ENP}\\) và \\(\\widehat{MPN} = \\widehat{MPF} + \\widehat{FPN}\\), suy ra \\(\\widehat{ENP} = \\widehat{FPN}\\) (hay \\(\\widehat{ONP} = \\widehat{OPN}\\)).",
+    "answers": [
+      {
+        "text": "Vì \\(\\widehat{MNE} = \\widehat{MPF}\\) và \\(\\widehat{MNP} = \\widehat{MPN}\\) (\\(\\triangle MNP\\) cân tại \\(M\\)) nên \\(\\widehat{MNP} - \\widehat{MNE} = \\widehat{MPN} - \\widehat{MPF}\\), suy ra \\(\\widehat{ONP} = \\widehat{OPN}\\).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Vì \\(\\triangle MNE = \\triangle MPF\\) nên trực tiếp suy ra \\(ON = OP\\) là hai cạnh tương ứng của hai tam giác đó.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì \\(NE \\perp MP\\) và \\(PF \\perp MN\\) nên \\(\\widehat{ONP} = \\widehat{OPN} = 45^{\\circ}\\) với mọi tam giác cân \\(\\triangle MNP\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì \\(\\widehat{MNE} = \\widehat{MPF}\\) nên hai góc này kề bù với nhau, suy ra \\(\\widehat{ONP} + \\widehat{OPN} = 180^{\\circ}\\).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH4_TAM_GIAC_CAN",
+    "questiontext": "[Ôn tập Tự luận – Bài 2b, Bước 3] Trong bài toán \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)), \\(NE \\perp MP\\) tại \\(E\\), \\(PF \\perp MN\\) tại \\(F\\), \\(NE\\) cắt \\(PF\\) tại \\(O\\). Từ kết quả \\(\\widehat{ONP} = \\widehat{OPN}\\) đã suy ra ở bước trước, lập luận nào giúp kết luận \\(ON = OP\\)?",
+    "generalfeedback": "Theo dấu hiệu nhận biết tam giác cân (SGK Toán 7 Tập 1, Bài 16): một tam giác có hai góc bằng nhau thì tam giác đó là tam giác cân. Trong \\(\\triangle ONP\\) có \\(\\widehat{ONP} = \\widehat{OPN}\\) nên \\(\\triangle ONP\\) cân tại \\(O\\), suy ra hai cạnh bên \\(ON = OP\\).",
+    "answers": [
+      {
+        "text": "\\(\\triangle ONP\\) có \\(\\widehat{ONP} = \\widehat{OPN}\\) nên \\(\\triangle ONP\\) là tam giác đều, suy ra \\(ON = OP\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\triangle ONP\\) có \\(\\widehat{ONP} = \\widehat{OPN}\\) nên \\(\\triangle ONP\\) cân tại \\(O\\), suy ra \\(ON = OP\\).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\triangle ONP\\) có \\(\\widehat{ONP} = \\widehat{OPN}\\) nên \\(\\triangle ONP\\) vuông tại \\(O\\), suy ra \\(ON = OP\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\triangle ONP\\) có \\(\\widehat{ONP} = \\widehat{OPN}\\) nên \\(\\triangle ONP\\) cân tại \\(N\\), suy ra \\(ON = OP\\).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH4_TAM_GIAC_VUONG_CAN",
+    "questiontext": "[Ôn tập Tự luận – Bài 2c, Bước 4] Cho \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)). Kẻ \\(NE \\perp MP\\) tại \\(E\\), \\(PF \\perp MN\\) tại \\(F\\), \\(NE\\) cắt \\(PF\\) tại \\(O\\). Biết từ \\(\\triangle MNE = \\triangle MPF\\) ta đã có \\(ME = MF\\). Để chứng minh \\(MO\\) là tia phân giác của \\(\\widehat{NMP}\\), ta xét hai tam giác vuông \\(\\triangle MFO\\) (vuông tại \\(F\\)) và \\(\\triangle MEO\\) (vuông tại \\(E\\)) rồi chứng minh chúng bằng nhau theo trường hợp nào?",
+    "generalfeedback": "Xét \\(\\triangle MFO\\) (vuông tại \\(F\\)) và \\(\\triangle MEO\\) (vuông tại \\(E\\)) có: cạnh huyền \\(MO\\) chung và cạnh góc vuông \\(MF = ME\\) (do \\(\\triangle MNE = \\triangle MPF\\)). Do đó \\(\\triangle MFO = \\triangle MEO\\) theo trường hợp cạnh huyền – cạnh góc vuông (ch – cgv). Suy ra \\(\\widehat{FMO} = \\widehat{EMO}\\) (hai góc tương ứng), mà tia \\(MO\\) nằm giữa hai tia \\(MN, MP\\) nên \\(MO\\) là tia phân giác của \\(\\widehat{NMP}\\).",
+    "answers": [
+      {
+        "text": "Trường hợp cạnh huyền – góc nhọn (vì đã biết trước \\(\\widehat{FMO} = \\widehat{EMO}\\)).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Trường hợp cạnh huyền – cạnh góc vuông (vì có cạnh huyền \\(MO\\) chung và cạnh góc vuông \\(MF = ME\\)), từ đó suy ra \\(\\widehat{FMO} = \\widehat{EMO}\\).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Trường hợp hai cạnh góc vuông (vì có \\(MF = ME\\) và \\(MN = MP\\)).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Trường hợp góc – cạnh – góc (vì có \\(\\widehat{MFO} = \\widehat{MEO} = 90^{\\circ}\\) và \\(\\widehat{FOM} = \\widehat{EOM}\\)).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_GIA_TRI_TUYET_DOI",
+    "questiontext": "[Ôn tập Tự luận – Bài 3, Bước 1] Tìm các số thực \\(x, y, z\\) thoả mãn \\(\\sqrt{(x-4)^2} + \\sqrt{(y+2)^2} + |x + y + z| = 0\\). Dựa vào tính chất không âm của căn bậc hai số học và giá trị tuyệt đối, điều kiện tương đương nào sau đây là đúng?",
+    "generalfeedback": "Với mọi số thực \\(x, y, z\\), ta luôn có \\(\\sqrt{(x-4)^2} \\ge 0\\), \\(\\sqrt{(y+2)^2} \\ge 0\\) và \\(|x + y + z| \\ge 0\\). Do đó tổng của ba số không âm này luôn \\(\\ge 0\\). Để tổng bằng \\(0\\) thì ĐỒNG THỜI cả ba số hạng phải bằng \\(0\\): \\(\\sqrt{(x-4)^2} = 0\\), \\(\\sqrt{(y+2)^2} = 0\\) và \\(|x + y + z| = 0\\).",
+    "answers": [
+      {
+        "text": "Chỉ cần ít nhất một trong ba số hạng \\(\\sqrt{(x-4)^2}\\), \\(\\sqrt{(y+2)^2}\\), \\(|x+y+z|\\) bằng \\(0\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đồng thời cả ba điều kiện: \\(\\sqrt{(x-4)^2} = 0\\), \\(\\sqrt{(y+2)^2} = 0\\) và \\(|x + y + z| = 0\\).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\((x-4)^2 + (y+2)^2 = |x + y + z|\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(x - 4 = -(y + 2)\\) và \\(z = 0\\).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_GIA_TRI_TUYET_DOI",
+    "questiontext": "[Ôn tập Tự luận – Bài 3, Bước 2] Tiếp tục giải bài toán tìm các số thực \\(x, y, z\\) thoả mãn \\(\\sqrt{(x-4)^2} + \\sqrt{(y+2)^2} + |x + y + z| = 0\\). Từ hai điều kiện \\(\\sqrt{(x-4)^2} = 0\\) và \\(\\sqrt{(y+2)^2} = 0\\), ta tìm được giá trị của \\(x\\) và \\(y\\) là",
+    "generalfeedback": "Giải \\(\\sqrt{(x-4)^2} = 0 \\Rightarrow (x-4)^2 = 0 \\Rightarrow x - 4 = 0 \\Rightarrow x = 4\\). Giải \\(\\sqrt{(y+2)^2} = 0 \\Rightarrow (y+2)^2 = 0 \\Rightarrow y + 2 = 0 \\Rightarrow y = -2\\). Chú ý đổi dấu đúng khi chuyển vế.",
+    "answers": [
+      {
+        "text": "\\(x = -4\\) và \\(y = 2\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(x = 4\\) và \\(y = 2\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(x = 4\\) và \\(y = -2\\).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(x = -4\\) và \\(y = -2\\).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_GIA_TRI_TUYET_DOI",
+    "questiontext": "[Ôn tập Tự luận – Bài 3, Bước 3] Cho bài toán tìm các số thực \\(x, y, z\\) thoả mãn \\(\\sqrt{(x-4)^2} + \\sqrt{(y+2)^2} + |x + y + z| = 0\\). Thay \\(x = 4\\) và \\(y = -2\\) vào điều kiện \\(|x + y + z| = 0\\), ta tìm được bộ ba số \\((x; y; z)\\) thoả mãn bài toán là",
+    "generalfeedback": "Từ \\(|x + y + z| = 0\\) suy ra \\(x + y + z = 0\\). Thay \\(x = 4\\) và \\(y = -2\\) vào ta được \\(4 + (-2) + z = 0 \\Rightarrow 2 + z = 0 \\Rightarrow z = -2\\). Vậy bộ ba số cần tìm là \\(x = 4\\), \\(y = -2\\), \\(z = -2\\).",
+    "answers": [
+      {
+        "text": "\\(x = 4\\), \\(y = -2\\), \\(z = 0\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(x = 4\\), \\(y = -2\\), \\(z = 2\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(x = 4\\), \\(y = -2\\), \\(z = -2\\).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(x = 4\\), \\(y = -2\\), \\(z = -6\\).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH1_SO_HUU_TI",
+    "questiontext": "Phân số nào sau đây cùng biểu diễn số hữu tỉ \\(-\\frac{3}{4}\\)?",
+    "generalfeedback": "Ta có \\(-\\frac{3}{4} = \\frac{-3 \\cdot 3}{4 \\cdot 3} = \\frac{-9}{12}\\). Các phân số còn lại rút gọn ra \\(\\frac{3}{4}\\), \\(-\\frac{2}{3}\\) hoặc \\(-\\frac{1}{2}\\).",
+    "answers": [
+      {
+        "text": "\\(\\frac{-9}{12}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{9}{12}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{-6}{9}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{-4}{8}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH1_LUY_THUA",
+    "questiontext": "Kết quả của phép tính \\(\\left(\\frac{2}{3}\\right)^7 : \\left(\\frac{2}{3}\\right)^2\\) dưới dạng một luỹ thừa là",
+    "generalfeedback": "Chia hai luỹ thừa cùng cơ số: \\(x^m : x^n = x^{m-n}\\) (\\(x \\ne 0\\)). Do đó \\(\\left(\\frac{2}{3}\\right)^7 : \\left(\\frac{2}{3}\\right)^2 = \\left(\\frac{2}{3}\\right)^{7-2} = \\left(\\frac{2}{3}\\right)^5\\).",
+    "answers": [
+      {
+        "text": "\\(\\left(\\frac{2}{3}\\right)^5\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\left(\\frac{2}{3}\\right)^9\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\left(\\frac{2}{3}\\right)^{14}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\left(\\frac{4}{9}\\right)^5\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH1_QUY_TAC_CHUYEN_VE",
+    "questiontext": "Tìm giá trị của \\(x\\) biết \\(\\frac{1}{2}x - \\frac{5}{4} = \\frac{3}{4}\\) (kết quả ghi dưới dạng số thập phân).",
+    "generalfeedback": "Ta có \\(\\frac{1}{2}x = \\frac{3}{4} + \\frac{5}{4} = \\frac{8}{4} = 2 \\Rightarrow x = 2 : \\frac{1}{2} = 4\\).",
+    "answers": [
+      {
+        "text": "\\(4\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(1\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(2\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(0{,}5\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH1_PHEP_TINH_SO_HUU_TI",
+    "questiontext": "Tính hợp lí giá trị của biểu thức \\(M = \\frac{7}{15} \\cdot \\frac{23}{11} - \\frac{7}{15} \\cdot \\frac{12}{11}\\) ta được kết quả là",
+    "generalfeedback": "Áp dụng tính chất phân phối: \\(M = \\frac{7}{15}\\left(\\frac{23}{11} - \\frac{12}{11}\\right) = \\frac{7}{15} \\cdot \\frac{11}{11} = \\frac{7}{15} \\cdot 1 = \\frac{7}{15}\\).",
+    "answers": [
+      {
+        "text": "\\(\\frac{7}{15}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{14}{15}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{7}{11}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(1\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH2_SO_THAP_PHAN_VO_HAN_TUAN_HOAN",
+    "questiontext": "Trong các số sau, số nào là <b>số thập phân vô hạn tuần hoàn</b>?",
+    "generalfeedback": "Số \\(1{,}(36) = 1{,}363636\\dots\\) có chu kì \\(36\\) lặp lại vô hạn nên là số thập phân vô hạn tuần hoàn; các số \\(-0{,}75\\), \\(\\frac{3}{4} = 0{,}75\\) là số thập phân hữu hạn, còn \\(\\sqrt{2}\\) là số vô tỉ (thập phân vô hạn không tuần hoàn).",
+    "answers": [
+      {
+        "text": "\\(1{,}(36)\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-0{,}75\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{3}{4}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\sqrt{2}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN7_CH2_LAM_TRON_SO",
+    "questiontext": "Làm tròn số \\(48\\,675\\) đến <b>hàng trăm</b> ta được kết quả là",
+    "generalfeedback": "Chữ số hàng trăm là \\(6\\), chữ số ngay sau hàng trăm (hàng chục) là \\(7 \\ge 5\\) nên ta làm tròn lên thành \\(48\\,700\\).",
+    "answers": [
+      {
+        "text": "\\(48\\,700\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(48\\,600\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(49\\,000\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(48\\,680\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH2_GIA_TRI_TUYET_DOI",
+    "questiontext": "Tìm giá trị \\(x > 0\\) thoả mãn \\(\\left|2x + \\frac{1}{4}\\right| = \\frac{3}{4}\\) (kết quả viết dưới dạng số thập phân).",
+    "generalfeedback": "Vì \\(x > 0\\) nên \\(2x + \\frac{1}{4} > 0\\), suy ra \\(2x + \\frac{1}{4} = \\frac{3}{4} \\Rightarrow 2x = \\frac{2}{4} = \\frac{1}{2} \\Rightarrow x = \\frac{1}{4} = 0{,}25\\).",
+    "answers": [
+      {
+        "text": "\\(0{,}25\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(0{,}5\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(0{,}75\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(1{,}25\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_SO_HOC",
+    "questiontext": "Giá trị của biểu thức \\(N = \\sqrt{16} - \\sqrt{36} + 0{,}5\\) bằng",
+    "generalfeedback": "Ta có \\(\\sqrt{16} = 4\\) và \\(\\sqrt{36} = 6\\). Suy ra \\(N = 4 - 6 + \\frac{1}{2} = -2 + \\frac{1}{2} = -\\frac{3}{2}\\).",
+    "answers": [
+      {
+        "text": "\\(-\\frac{3}{2}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{3}{2}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-\\frac{5}{2}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-\\frac{1}{2}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_GIA_TRI_TUYET_DOI",
+    "questiontext": "Tìm bộ ba số thực \\((x;\\, y;\\, z)\\) thoả mãn \\(\\sqrt{(x - 5)^2} + \\sqrt{(y + 1)^2} + |x + y + z| = 0\\).",
+    "generalfeedback": "Vì \\(\\sqrt{(x-5)^2} \\ge 0\\), \\(\\sqrt{(y+1)^2} \\ge 0\\) và \\(|x+y+z| \\ge 0\\) với mọi \\(x, y, z\\), tổng bằng \\(0\\) khi và chỉ khi đồng thời \\(x - 5 = 0 \\Rightarrow x = 5\\); \\(y + 1 = 0 \\Rightarrow y = -1\\); \\(x + y + z = 0 \\Rightarrow 5 + (-1) + z = 0 \\Rightarrow z = -4\\).",
+    "answers": [
+      {
+        "text": "\\(x = 5;\\; y = -1;\\; z = -4\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(x = -5;\\; y = 1;\\; z = 4\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(x = 5;\\; y = -1;\\; z = 4\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(x = 5;\\; y = 1;\\; z = -6\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH3_HAI_DUONG_THANG_SONG_SONG",
+    "questiontext": "Cho hai đường thẳng \\(a\\) và \\(b\\) cùng vuông góc với đường thẳng \\(c\\). Một đường thẳng \\(d\\) cắt \\(a\\) tại \\(M\\) và cắt \\(b\\) tại \\(N\\) sao cho một góc tại \\(M\\) tạo bởi \\(d\\) và \\(a\\) bằng \\(65^{\\circ}\\). Góc so le trong với góc đó tại đỉnh \\(N\\) có số đo bằng bao nhiêu?",
+    "generalfeedback": "Vì \\(a \\perp c\\) và \\(b \\perp c\\) nên \\(a \\parallel b\\). Khi đường thẳng \\(d\\) cắt hai đường thẳng song song \\(a\\) và \\(b\\), hai góc so le trong bằng nhau nên góc tại \\(N\\) bằng \\(65^{\\circ}\\).",
+    "answers": [
+      {
+        "text": "\\(65^{\\circ}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(25^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(115^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(90^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH3_GOC_TIA_PHAN_GIAC",
+    "questiontext": "Cho hai góc kề bù \\(\\widehat{xOy}\\) và \\(\\widehat{yOz}\\), biết \\(\\widehat{xOy} = 50^{\\circ}\\). Kẻ tia \\(Om\\) là tia phân giác của \\(\\widehat{yOz}\\). Số đo của \\(\\widehat{yOm}\\) bằng",
+    "generalfeedback": "Vì \\(\\widehat{xOy}\\) và \\(\\widehat{yOz}\\) kề bù nên \\(\\widehat{yOz} = 180^{\\circ} - 50^{\\circ} = 130^{\\circ}\\). Tia \\(Om\\) là tia phân giác của \\(\\widehat{yOz}\\) nên \\(\\widehat{yOm} = \\frac{130^{\\circ}}{2} = 65^{\\circ}\\).",
+    "answers": [
+      {
+        "text": "\\(65^{\\circ}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(25^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(130^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(115^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH4_TONG_CAC_GOC_TAM_GIAC",
+    "questiontext": "Cho \\(\\triangle PQR\\) có \\(\\widehat{P} = 72^{\\circ}\\) và \\(\\widehat{Q} = 38^{\\circ}\\). Số đo của \\(\\widehat{R}\\) bằng",
+    "generalfeedback": "Tổng ba góc trong một tam giác bằng \\(180^{\\circ}\\), do đó \\(\\widehat{R} = 180^{\\circ} - (72^{\\circ} + 38^{\\circ}) = 180^{\\circ} - 110^{\\circ} = 70^{\\circ}\\).",
+    "answers": [
+      {
+        "text": "\\(70^{\\circ}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(80^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(110^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(60^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH4_HAI_TAM_GIAC_BANG_NHAU",
+    "questiontext": "Cho hai tam giác \\(\\triangle ABC\\) và \\(\\triangle DEF\\) có \\(AB = DE\\), \\(\\widehat{B} = \\widehat{E}\\) và \\(BC = EF\\). Cách viết kí hiệu hai tam giác bằng nhau đúng theo thứ tự đỉnh tương ứng và trường hợp bằng nhau là",
+    "generalfeedback": "Các đỉnh tương ứng là \\(A \\leftrightarrow D\\), \\(B \\leftrightarrow E\\), \\(C \\leftrightarrow F\\) với hai cạnh và góc xen giữa bằng nhau nên \\(\\triangle ABC = \\triangle DEF\\) theo trường hợp cạnh – góc – cạnh (c.g.c).",
+    "answers": [
+      {
+        "text": "\\(\\triangle ABC = \\triangle DEF\\) (c.g.c).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\triangle ABC = \\triangle DFE\\) (c.g.c).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\triangle ABC = \\triangle EDF\\) (g.c.g).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\triangle ABC = \\triangle FED\\) (c.c.c).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH4_TAM_GIAC_VUONG_CAN",
+    "questiontext": "Cho \\(\\triangle ABC\\) cân tại \\(A\\) (\\(\\widehat{A} < 90^{\\circ}\\)). Kẻ \\(BH \\perp AC\\) tại \\(H\\) và \\(CK \\perp AB\\) tại \\(K\\). Hai tam giác vuông \\(\\triangle ABH\\) và \\(\\triangle ACK\\) bằng nhau theo trường hợp nào?",
+    "generalfeedback": "Xét \\(\\triangle ABH\\) vuông tại \\(H\\) và \\(\\triangle ACK\\) vuông tại \\(K\\) có cạnh huyền \\(AB = AC\\) (do \\(\\triangle ABC\\) cân tại \\(A\\)) và góc nhọn \\(\\widehat{A}\\) chung. Vậy \\(\\triangle ABH = \\triangle ACK\\) theo trường hợp cạnh huyền – góc nhọn (ch – gn).",
+    "answers": [
+      {
+        "text": "Cạnh huyền – góc nhọn (vì có \\(AB = AC\\) và \\(\\widehat{A}\\) chung).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Cạnh huyền – cạnh góc vuông (vì có \\(BH = CK\\) cho trước ở giả thiết).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Cạnh – cạnh – cạnh (vì có \\(AB = BC = CA\\)).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Hai tam giác này không bằng nhau.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN7_CH5_BIEU_DO_HINH_QUAT_TRON",
+    "questiontext": "Một trường THCS có \\(500\\) học sinh. Biểu đồ hình quạt tròn thống kê xếp loại học lực môn Toán cho biết: Tốt chiếm \\(30\\%\\), Khá chiếm \\(46\\%\\), phần còn lại là Đạt. Hỏi trường đó có bao nhiêu học sinh đạt mức <b>Đạt</b>?",
+    "generalfeedback": "Tỉ lệ học sinh mức Đạt là \\(100\\% - (30\\% + 46\\%) = 24\\%\\). Số học sinh mức Đạt là \\(500 \\cdot 24\\% = 120\\) học sinh.",
+    "answers": [
+      {
+        "text": "\\(120\\) học sinh.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(150\\) học sinh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(230\\) học sinh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(24\\) học sinh.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  }
+]

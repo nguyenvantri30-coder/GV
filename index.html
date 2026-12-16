@@ -1590,6 +1590,10 @@
           totalQuestionsInBank = 65;
         } else if (sc === "Tin8" && (keys.lessonId.includes("GK1") || keys.lessonId.includes("GKI"))) {
           totalQuestionsInBank = 60;
+        } else if (sc === "Toan7" && (keys.lessonId.includes("CK1") || keys.lessonId.includes("CKI"))) {
+          totalQuestionsInBank = 50;
+        } else if (sc === "Tin8" && (keys.lessonId.includes("CK1") || keys.lessonId.includes("CKI"))) {
+          totalQuestionsInBank = 50;
         }
       }
 
@@ -2839,7 +2843,7 @@
       // 1. Chèn ảnh minh họa thực tế từ repo
       text = text.replace(/\[img:([^\]]+)\]/g, (m, imgFile) => {
         let url = "";
-        if (imgFile.startsWith("kt15p_")) {
+        if (imgFile.startsWith("kt15p_") || imgFile.startsWith("ck1_")) {
           url = `${GV_RAW}/images/${imgFile}`;
         } else {
           let g = grade;
@@ -3052,7 +3056,7 @@
         if (Array.isArray(q.imgs) && q.imgs.length > 0) {
           q.imgs.forEach(imgFile => {
             if (!rawStem.includes(imgFile)) {
-              const url = imgFile.startsWith("kt15p_")
+              const url = (imgFile.startsWith("kt15p_") || imgFile.startsWith("ck1_"))
                 ? `${GV_RAW}/images/${imgFile}`
                 : `${GV_RAW}/ON%20TAP%20GK1/Toan${gradeNum}/images/${imgFile}`;
               htmlDoc += `<div style="text-align:center;margin:10px 0;"><img src="${url}" style="max-width:350px;max-height:220px;" alt="Hình minh họa" /><br><i style="font-size:10pt;color:#555;">(Hình minh họa)</i></div>`;
@@ -3179,22 +3183,26 @@
           fileName = `De_cuong_${subKey.replace(/[^a-zA-Z0-9]/g, "_")}_${decuongKey}.doc`;
 
           const KNOWN_DECUONG_FILES = [
-            "Toan_GKI6.json", "Toan6.json", "Toan_GKI7.json", "Toan7.json", "Toan_GKI8.json", "Toan8.json", "Toan_GKII8.json",
-            "Tin_GKI8.json", "Tin8.json", "Tin6.json", "Tin7.json", "Tin_GKII6.json", "Tin_GKII7.json"
+            "Toan_GKI6.json", "Toan6.json", "Toan_GKI7.json", "Toan_CKI7.json", "Toan7.json", "Toan_GKI8.json", "Toan8.json", "Toan_GKII8.json",
+            "Tin_GKI8.json", "Tin_CKI8.json", "Tin8.json", "Tin6.json", "Tin7.json", "Tin_GKII6.json", "Tin_GKII7.json"
           ];
           let monShort = subKey.toLowerCase().includes("tin") ? "Tin" : "Toan";
           let khoiShort = subKey.replace(/\D/g, "");
           const romanKey = decuongKey.replace("1", "I").replace("2", "II");
 
           let targetFile = null;
-          if (subKey === "Toan_hoc_Khối_6" && (decuongKey === "GK1" || decuongKey === "GKI")) {
+          if ((subKey === "Toan_hoc_Khối_6" || subKey === "Toán_hoc_Khối_6") && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Toan_GKI6.json";
-          } else if (subKey === "Toan_hoc_Khối_7" && (decuongKey === "GK1" || decuongKey === "GKI")) {
+          } else if ((subKey === "Toan_hoc_Khối_7" || subKey === "Toán_hoc_Khối_7") && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Toan_GKI7.json";
-          } else if (subKey === "Toan_hoc_Khối_8" && (decuongKey === "GK1" || decuongKey === "GKI")) {
+          } else if ((subKey === "Toan_hoc_Khối_7" || subKey === "Toán_hoc_Khối_7") && (decuongKey === "CK1" || decuongKey === "CKI")) {
+            targetFile = "Toan_CKI7.json";
+          } else if ((subKey === "Toan_hoc_Khối_8" || subKey === "Toán_hoc_Khối_8") && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Toan_GKI8.json";
           } else if (subKey === "Tin_hoc_Khối_8" && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Tin_GKI8.json";
+          } else if (subKey === "Tin_hoc_Khối_8" && (decuongKey === "CK1" || decuongKey === "CKI")) {
+            targetFile = "Tin_CKI8.json";
           } else {
             const candidates = [
               `${monShort}_${romanKey}${khoiShort}.json`,
@@ -3210,8 +3218,8 @@
           }
 
           if (targetFile) {
-            let rDc = await fetch(`${GV_RAW}/${targetFile}?v=` + Date.now());
-            if (rDc.ok) {
+            let rDc = await fetchLocalOrGvRaw(targetFile);
+            if (rDc && rDc.ok) {
               let dcData = await rDc.json();
               questionsList = Array.isArray(dcData) ? dcData : (dcData && Array.isArray(dcData.questions) ? dcData.questions : []);
             }
@@ -3379,8 +3387,8 @@
 
           // 1. Danh sách các file đề cương ôn tập thực tế có trên repo GV (tránh gọi URL không tồn tại sinh lỗi 404)
           const KNOWN_DECUONG_FILES = [
-            "Toan_GKI6.json", "Toan6.json", "Toan_GKI7.json", "Toan7.json", "Toan_GKI8.json", "Toan8.json", "Toan_GKII8.json",
-            "Tin_GKI8.json", "Tin8.json", "Tin6.json", "Tin7.json", "Tin_GKII6.json", "Tin_GKII7.json"
+            "Toan_GKI6.json", "Toan6.json", "Toan_GKI7.json", "Toan_CKI7.json", "Toan7.json", "Toan_GKI8.json", "Toan8.json", "Toan_GKII8.json",
+            "Tin_GKI8.json", "Tin_CKI8.json", "Tin8.json", "Tin6.json", "Tin7.json", "Tin_GKII6.json", "Tin_GKII7.json"
           ];
 
           let monShort = subKey.toLowerCase().includes("tin") ? "Tin" : "Toan";
@@ -3389,14 +3397,18 @@
 
           // Khóa trực tiếp file đề cương chính thức: nạp chính xác bộ mới nhất, không fallback
           let targetFile = null;
-          if (subKey === "Toan_hoc_Khối_6" && (decuongKey === "GK1" || decuongKey === "GKI")) {
+          if ((subKey === "Toan_hoc_Khối_6" || subKey === "Toán_hoc_Khối_6") && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Toan_GKI6.json";
-          } else if (subKey === "Toan_hoc_Khối_7" && (decuongKey === "GK1" || decuongKey === "GKI")) {
+          } else if ((subKey === "Toan_hoc_Khối_7" || subKey === "Toán_hoc_Khối_7") && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Toan_GKI7.json";
-          } else if (subKey === "Toan_hoc_Khối_8" && (decuongKey === "GK1" || decuongKey === "GKI")) {
+          } else if ((subKey === "Toan_hoc_Khối_7" || subKey === "Toán_hoc_Khối_7") && (decuongKey === "CK1" || decuongKey === "CKI")) {
+            targetFile = "Toan_CKI7.json";
+          } else if ((subKey === "Toan_hoc_Khối_8" || subKey === "Toán_hoc_Khối_8") && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Toan_GKI8.json";
           } else if (subKey === "Tin_hoc_Khối_8" && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Tin_GKI8.json";
+          } else if (subKey === "Tin_hoc_Khối_8" && (decuongKey === "CK1" || decuongKey === "CKI")) {
+            targetFile = "Tin_CKI8.json";
           } else {
             const candidates = [
               `${monShort}_${romanKey}${khoiShort}.json`,
@@ -3414,8 +3426,8 @@
           let loaded = false;
           if (targetFile) {
             try {
-              let rDc = await fetch(`${GV_RAW}/${targetFile}?v=` + Date.now());
-              if (rDc.ok) {
+              let rDc = await fetchLocalOrGvRaw(targetFile);
+              if (rDc && rDc.ok) {
                 let dcData = await rDc.json();
                 let rawList = Array.isArray(dcData) ? dcData : (dcData && Array.isArray(dcData.questions) ? dcData.questions : []);
                 if (rawList.length > 0) {
@@ -3602,7 +3614,7 @@
         if (imgFile.startsWith("http://") || imgFile.startsWith("https://") || imgFile.startsWith("data:")) {
           return imgFile;
         }
-        if (imgFile.startsWith("kt15p_")) {
+        if (imgFile.startsWith("kt15p_") || imgFile.startsWith("ck1_")) {
           return `images/${imgFile}`;
         }
         if (imgFile.startsWith("de_thi_") || imgFile.startsWith("hinh_")) {
@@ -3625,7 +3637,7 @@
         const origName = Array.isArray(q._orig_img) ? q._orig_img[0] : q._orig_img;
         const qbFallback = (imgFile.startsWith("kt15p_") && origName && q._imgBase) ? `${q._imgBase}${origName}` : "";
         const br = extraBreak ? "<br>" : "";
-        if (imgFile.startsWith("kt15p_")) {
+        if (imgFile.startsWith("kt15p_") || imgFile.startsWith("ck1_")) {
           const gvFallback = `${GV_RAW}/images/${imgFile}`;
           return `${br}<img src="${pUrl}" class="q-img" alt="Hình minh họa" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${gvFallback}';}else if(this.dataset.fb==='1'&&'${qbFallback}'){this.dataset.fb='2';this.src='${qbFallback}';}else{this.style.display='none';}" onclick="zoomImage(this.src)">`;
         }
