@@ -1592,6 +1592,8 @@
           totalQuestionsInBank = 60;
         } else if (sc === "Toan7" && (keys.lessonId.includes("CK1") || keys.lessonId.includes("CKI"))) {
           totalQuestionsInBank = 50;
+        } else if (sc === "Toan8" && (keys.lessonId.includes("CK1") || keys.lessonId.includes("CKI"))) {
+          totalQuestionsInBank = 50;
         } else if (sc === "Tin8" && (keys.lessonId.includes("CK1") || keys.lessonId.includes("CKI"))) {
           totalQuestionsInBank = 50;
         }
@@ -3183,7 +3185,7 @@
           fileName = `De_cuong_${subKey.replace(/[^a-zA-Z0-9]/g, "_")}_${decuongKey}.doc`;
 
           const KNOWN_DECUONG_FILES = [
-            "Toan_GKI6.json", "Toan6.json", "Toan_GKI7.json", "Toan_CKI7.json", "Toan7.json", "Toan_GKI8.json", "Toan8.json", "Toan_GKII8.json",
+            "Toan_GKI6.json", "Toan6.json", "Toan_GKI7.json", "Toan_CKI7.json", "Toan7.json", "Toan_GKI8.json", "Toan_CKI8.json", "Toan8.json", "Toan_GKII8.json",
             "Tin_GKI8.json", "Tin_CKI8.json", "Tin8.json", "Tin6.json", "Tin7.json", "Tin_GKII6.json", "Tin_GKII7.json"
           ];
           let monShort = subKey.toLowerCase().includes("tin") ? "Tin" : "Toan";
@@ -3199,6 +3201,8 @@
             targetFile = "Toan_CKI7.json";
           } else if ((subKey === "Toan_hoc_Khối_8" || subKey === "Toán_hoc_Khối_8") && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Toan_GKI8.json";
+          } else if ((subKey === "Toan_hoc_Khối_8" || subKey === "Toán_hoc_Khối_8") && (decuongKey === "CK1" || decuongKey === "CKI")) {
+            targetFile = "Toan_CKI8.json";
           } else if (subKey === "Tin_hoc_Khối_8" && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Tin_GKI8.json";
           } else if (subKey === "Tin_hoc_Khối_8" && (decuongKey === "CK1" || decuongKey === "CKI")) {
@@ -3387,7 +3391,7 @@
 
           // 1. Danh sách các file đề cương ôn tập thực tế có trên repo GV (tránh gọi URL không tồn tại sinh lỗi 404)
           const KNOWN_DECUONG_FILES = [
-            "Toan_GKI6.json", "Toan6.json", "Toan_GKI7.json", "Toan_CKI7.json", "Toan7.json", "Toan_GKI8.json", "Toan8.json", "Toan_GKII8.json",
+            "Toan_GKI6.json", "Toan6.json", "Toan_GKI7.json", "Toan_CKI7.json", "Toan7.json", "Toan_GKI8.json", "Toan_CKI8.json", "Toan8.json", "Toan_GKII8.json",
             "Tin_GKI8.json", "Tin_CKI8.json", "Tin8.json", "Tin6.json", "Tin7.json", "Tin_GKII6.json", "Tin_GKII7.json"
           ];
 
@@ -3405,6 +3409,8 @@
             targetFile = "Toan_CKI7.json";
           } else if ((subKey === "Toan_hoc_Khối_8" || subKey === "Toán_hoc_Khối_8") && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Toan_GKI8.json";
+          } else if ((subKey === "Toan_hoc_Khối_8" || subKey === "Toán_hoc_Khối_8") && (decuongKey === "CK1" || decuongKey === "CKI")) {
+            targetFile = "Toan_CKI8.json";
           } else if (subKey === "Tin_hoc_Khối_8" && (decuongKey === "GK1" || decuongKey === "GKI")) {
             targetFile = "Tin_GKI8.json";
           } else if (subKey === "Tin_hoc_Khối_8" && (decuongKey === "CK1" || decuongKey === "CKI")) {

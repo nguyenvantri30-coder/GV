@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:00:00+07:00",
+  "updated_at": "2026-12-16T20:16:00+07:00",
   "registry": [
     {
       "subject_key": "Toan_hoc_Khối_6",
@@ -45,6 +45,15 @@
       "filename": "Toan_CKI7.json",
       "total_questions": 50,
       "title": "Đề cương Ôn tập Cuối Kì I (CK1) - Toán học 7"
+    },
+    {
+      "subject_key": "Toán_hoc_Khối_8",
+      "subject_name": "Toán học",
+      "grade": 8,
+      "semester": "CK1",
+      "filename": "Toan_CKI8.json",
+      "total_questions": 50,
+      "title": "Đề cương Ôn tập Cuối Kì I (CK1) - Toán học 8"
     },
     {
       "subject_key": "Tin_hoc_Khối_8",

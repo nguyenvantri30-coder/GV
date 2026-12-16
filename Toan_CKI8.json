@@ -1,0 +1,1393 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH1_DON_THUC",
+    "questiontext": "Đơn thức nào sau đây là đơn thức thu gọn?",
+    "generalfeedback": "Đơn thức thu gọn là đơn thức chỉ gồm một số (hệ số), hoặc một biến, hoặc tích giữa một số với các biến mà mỗi biến chỉ xuất hiện một lần dưới dạng luỹ thừa với số mũ nguyên dương. Đơn thức \\(-5x^2y\\) đã thu gọn. Các phương án còn lại đều có biến lặp lại (\\(x^2yx\\), \\(xy^2z^3x\\)) hoặc còn phép nhân hai hệ số (\\(3x \\cdot (-2y^2)\\)).",
+    "answers": [
+      {
+        "text": "\\(-5x^2y\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(4x^2yx\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-3xy^2z^3x\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(3x \\cdot (-2y^2)\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH1_DON_THUC",
+    "questiontext": "Bậc của đơn thức \\(-7x^4y^3z\\) là",
+    "generalfeedback": "Bậc của đơn thức có hệ số khác \\(0\\) là tổng số mũ của tất cả các biến có trong đơn thức đó. Biến \\(z\\) không ghi số mũ được hiểu là \\(z^1\\), nên bậc của đơn thức \\(-7x^4y^3z\\) là \\(4 + 3 + 1 = 8\\). Lỗi thường gặp là quên cộng số mũ \\(1\\) của biến \\(z\\) (ra nhầm \\(7\\)).",
+    "answers": [
+      {
+        "text": "\\(4\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(7\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(8\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(9\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH2_HANG_DANG_THUC",
+    "questiontext": "Theo hằng đẳng thức hiệu hai lập phương, biểu thức \\(x^3 - y^3\\) bằng biểu thức nào sau đây?",
+    "generalfeedback": "Hằng đẳng thức hiệu hai lập phương là \\(A^3 - B^3 = (A - B)(A^2 + AB + B^2)\\), do đó \\(x^3 - y^3 = (x - y)(x^2 + xy + y^2)\\). Lưu ý trong ngoặc thứ hai là dấu \\(+xy\\) (bình phương thiếu của một tổng), tránh nhầm với dấu \\(-xy\\) của hằng đẳng thức \\(A^3 + B^3\\).",
+    "answers": [
+      {
+        "text": "\\((x - y)(x^2 - xy + y^2)\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\((x - y)(x^2 + xy + y^2)\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\((x + y)(x^2 - xy + y^2)\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\((x + y)(x^2 + xy + y^2)\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH2_HANG_DANG_THUC",
+    "questiontext": "Khai triển biểu thức \\((3x + 2y)^2\\) ta được",
+    "generalfeedback": "Áp dụng hằng đẳng thức bình phương của một tổng \\((A + B)^2 = A^2 + 2AB + B^2\\) với \\(A = 3x\\), \\(B = 2y\\): \\((3x + 2y)^2 = (3x)^2 + 2 \\cdot 3x \\cdot 2y + (2y)^2 = 9x^2 + 12xy + 4y^2\\). Lỗi hay gặp là quên bình phương hệ số (ra \\(3x^2\\) hay \\(2y^2\\)) hoặc quên nhân \\(2\\) ở hạng tử giữa (ra \\(6xy\\)).",
+    "answers": [
+      {
+        "text": "\\(3x^2 + 6xy + 2y^2\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(9x^2 + 6xy + 4y^2\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(9x^2 + 12xy + 4y^2\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(9x^2 + 12xy + 2y^2\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH3_TU_GIAC",
+    "questiontext": "Tổng số đo bốn góc trong của một tứ giác lồi bất kì bằng",
+    "generalfeedback": "Theo định lí về tổng các góc của một tứ giác (Toán 8), tổng số đo bốn góc của một tứ giác luôn bằng \\(360^{\\circ}\\). Lưu ý không nhầm với tổng ba góc của một tam giác là \\(180^{\\circ}\\).",
+    "answers": [
+      {
+        "text": "\\(90^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(180^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(270^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(360^{\\circ}\\)",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH3_HINH_CHU_NHAT",
+    "questiontext": "Khẳng định nào sau đây mô tả đúng định nghĩa về hình chữ nhật?",
+    "generalfeedback": "Hình chữ nhật là tứ giác có bốn góc vuông. Tứ giác có bốn cạnh bằng nhau là hình thoi; tứ giác chỉ có hai cạnh đối song song là hình thang; tứ giác có hai đường chéo vuông góc chưa chắc là hình chữ nhật.",
+    "answers": [
+      {
+        "text": "Tứ giác có bốn cạnh bằng nhau.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tứ giác có hai cạnh đối song song.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tứ giác có bốn góc vuông.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tứ giác có hai đường chéo vuông góc với nhau.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH4_DINH_LI_THALES",
+    "questiontext": "Cho \\(\\triangle ABC\\), đường thẳng \\(EF\\) song song với \\(BC\\) (\\(E \\in AB\\), \\(F \\in AC\\)). Theo định lí Thalès, tỉ số nào sau đây bằng \\(\\frac{AE}{AB}\\)?",
+    "generalfeedback": "Theo định lí Thalès trong tam giác: nếu một đường thẳng song song với một cạnh của tam giác và cắt hai cạnh còn lại thì nó định ra trên hai cạnh đó những đoạn thẳng tương ứng tỉ lệ. Vì \\(EF \\parallel BC\\) (\\(E \\in AB, F \\in AC\\)) nên \\(\\frac{AE}{AB} = \\frac{AF}{AC}\\).",
+    "answers": [
+      {
+        "text": "\\(\\frac{AF}{BC}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{AF}{AC}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{FC}{AC}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(\\frac{EF}{AC}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH4_DUONG_TRUNG_BINH",
+    "questiontext": "Cho \\(\\triangle MNP\\) có \\(I, K\\) lần lượt là trung điểm của hai cạnh \\(MN\\) và \\(MP\\). Đoạn thẳng \\(IK\\) được gọi là gì của \\(\\triangle MNP\\)?",
+    "generalfeedback": "Đoạn thẳng nối trung điểm hai cạnh của một tam giác được gọi là đường trung bình của tam giác đó. Vì \\(I, K\\) lần lượt là trung điểm của \\(MN\\) và \\(MP\\) nên \\(IK\\) là đường trung bình của \\(\\triangle MNP\\).",
+    "answers": [
+      {
+        "text": "Đường cao.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đường trung tuyến.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đường trung bình.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Đường phân giác.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH5_THU_THAP_PHAN_LOAI_DU_LIEU",
+    "questiontext": "Để thu thập dữ liệu về dân số các tỉnh Tây Nguyên từ trang thông tin điện tử chính thức của Tổng cục Thống kê trên Internet, ta sử dụng phương pháp thu thập dữ liệu nào?",
+    "generalfeedback": "Thu thập dữ liệu từ các nguồn có sẵn như sách, báo, trang thông tin điện tử trên Internet được gọi là thu thập dữ liệu gián tiếp. Còn quan sát, đo đạc, làm thí nghiệm hay lập bảng hỏi/phỏng vấn là thu thập dữ liệu trực tiếp.",
+    "answers": [
+      {
+        "text": "Thu thập dữ liệu trực tiếp.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thu thập dữ liệu gián tiếp.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Làm thí nghiệm.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Phỏng vấn trực tiếp.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH5_THU_THAP_PHAN_LOAI_DU_LIEU",
+    "questiontext": "Trong các dữ liệu thống kê sau đây, dữ liệu nào là số liệu rời rạc?",
+    "generalfeedback": "Số liệu rời rạc là số liệu chỉ nhận hữu hạn giá trị hoặc các giá trị đếm được (thường là số tự nhiên như số quyển vở, số học sinh vắng mặt, số trận thắng). Chiều cao, cân nặng và nhiệt độ đều là số liệu liên tục vì nhận mọi giá trị trong một khoảng.",
+    "answers": [
+      {
+        "text": "Chiều cao (tính theo cm) của các học sinh lớp 8B.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Cân nặng (tính theo kg) của một số quả xoài thu hoạch được.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Số quyển vở của mỗi học sinh trong tổ 1.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Nhiệt độ trung bình các ngày trong tháng 12 tại địa phương.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH5_THU_THAP_PHAN_LOAI_DU_LIEU",
+    "questiontext": "Khi thống kê số con trong gia đình của \\(5\\) hộ dân, bạn Lan ghi lại dãy số liệu: \\(2;\\; 1;\\; 0;\\; 3;\\; -1\\). Giá trị nào trong dãy số liệu trên không hợp lí?",
+    "generalfeedback": "Số con trong mỗi gia đình phải là một số tự nhiên (\\(\\ge 0\\)). Do đó giá trị âm \\(-1\\) là dữ liệu không hợp lí.",
+    "answers": [
+      {
+        "text": "\\(0\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(1\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(2\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-1\\)",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH5_LUA_CHON_BIEU_DO",
+    "questiontext": "Để biểu diễn tỉ lệ phần trăm các loại học lực (Tốt, Khá, Đạt, Chưa đạt) của học sinh khối 8 so với tổng số học sinh cả khối, loại biểu đồ nào thích hợp nhất?",
+    "generalfeedback": "Biểu đồ hình quạt tròn là loại biểu đồ thích hợp nhất khi muốn biểu diễn và so sánh tỉ lệ phần trăm của từng thành phần so với tổng thể (\\(100\\%\\)). Biểu đồ đoạn thẳng dùng cho xu hướng theo thời gian; biểu đồ cột kép dùng để so sánh hai nhóm dữ liệu.",
+    "answers": [
+      {
+        "text": "Biểu đồ đoạn thẳng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ hình quạt tròn.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ tranh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Biểu đồ cột kép.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH1_DA_THUC",
+    "questiontext": "Cho đa thức \\(B = 4x^2y - 3xy^2 + 2x^2y - 5\\). Xét khẳng định sau: Đa thức \\(B\\) sau khi thu gọn là \\(6x^2y - 3xy^2 - 5\\).",
+    "generalfeedback": "Đúng. Nhóm hai hạng tử đồng dạng \\(4x^2y\\) và \\(2x^2y\\) ta có: \\(B = (4x^2y + 2x^2y) - 3xy^2 - 5 = 6x^2y - 3xy^2 - 5\\).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH1_DA_THUC",
+    "questiontext": "Cho đa thức \\(B = 4x^2y - 3xy^2 + 2x^2y - 5\\). Xét khẳng định sau: Đa thức thu gọn của \\(B\\) có \\(3\\) hạng tử.",
+    "generalfeedback": "Đúng. Sau khi thu gọn, \\(B = 6x^2y - 3xy^2 - 5\\) gồm đúng \\(3\\) hạng tử là \\(6x^2y\\), \\(-3xy^2\\) và \\(-5\\).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH1_DA_THUC",
+    "questiontext": "Cho đa thức \\(B = 4x^2y - 3xy^2 + 2x^2y - 5\\). Xét khẳng định sau: Bậc của đa thức \\(B\\) là \\(2\\).",
+    "generalfeedback": "Sai. Bậc của đa thức là bậc của hạng tử có bậc cao nhất trong dạng thu gọn của đa thức đó. Trong \\(B = 6x^2y - 3xy^2 - 5\\), hai hạng tử \\(6x^2y\\) và \\(-3xy^2\\) đều có bậc \\(2 + 1 = 3\\), còn \\(-5\\) có bậc \\(0\\). Vậy bậc của đa thức \\(B\\) là \\(3\\) (không phải \\(2\\)).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH1_DA_THUC",
+    "questiontext": "Cho đa thức \\(B = 4x^2y - 3xy^2 + 2x^2y - 5\\). Xét khẳng định sau: Giá trị của đa thức \\(B\\) tại \\(x = 1;\\; y = -1\\) bằng \\(-8\\).",
+    "generalfeedback": "Sai. Thay \\(x = 1\\) và \\(y = -1\\) vào dạng thu gọn \\(B = 6x^2y - 3xy^2 - 5\\), ta được: \\(B = 6 \\cdot 1^2 \\cdot (-1) - 3 \\cdot 1 \\cdot (-1)^2 - 5 = -6 - 3 - 5 = -14\\) (không phải \\(-8\\)). Lỗi hay gặp là tính nhầm \\((-1)^2 = -1\\) khiến \\(-3 \\cdot 1 \\cdot (-1)^2\\) bị đổi dấu thành \\(+3\\).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH4_DINH_LI_THALES",
+    "questiontext": "Cho \\(\\triangle ABC\\) có \\(MN \\parallel BC\\) (\\(M \\in AB\\), \\(N \\in AC\\)), biết \\(AM = 6\\text{ cm}\\), \\(MB = 9\\text{ cm}\\), \\(AN = 8\\text{ cm}\\). Xét khẳng định sau: \\(\\frac{AM}{AB} = \\frac{AN}{AC}\\). [img:ck1_toan8_image1.png]",
+    "generalfeedback": "Đúng. Vì \\(MN \\parallel BC\\) với \\(M \\in AB\\), \\(N \\in AC\\) nên theo định lí Thalès ta có \\(\\frac{AM}{AB} = \\frac{AN}{AC}\\).",
+    "imgs": [
+      "ck1_toan8_image1.png"
+    ],
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH4_DINH_LI_THALES",
+    "questiontext": "Cho \\(\\triangle ABC\\) có \\(MN \\parallel BC\\) (\\(M \\in AB\\), \\(N \\in AC\\)), biết \\(AM = 6\\text{ cm}\\), \\(MB = 9\\text{ cm}\\), \\(AN = 8\\text{ cm}\\). Xét khẳng định sau: \\(\\frac{AM}{MB} = \\frac{AN}{NC}\\). [img:ck1_toan8_image1.png]",
+    "generalfeedback": "Đúng. Theo định lí Thalès trong \\(\\triangle ABC\\) với \\(MN \\parallel BC\\) (\\(M \\in AB, N \\in AC\\)), hai cặp đoạn thẳng tương ứng trên hai cạnh \\(AB, AC\\) tỉ lệ với nhau: \\(\\frac{AM}{MB} = \\frac{AN}{NC}\\).",
+    "imgs": [
+      "ck1_toan8_image1.png"
+    ],
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH4_DINH_LI_THALES",
+    "questiontext": "Cho \\(\\triangle ABC\\) có \\(MN \\parallel BC\\) (\\(M \\in AB\\), \\(N \\in AC\\)), biết \\(AM = 6\\text{ cm}\\), \\(MB = 9\\text{ cm}\\), \\(AN = 8\\text{ cm}\\). Xét khẳng định sau: Độ dài đoạn thẳng \\(NC = 10\\text{ cm}\\). [img:ck1_toan8_image1.png]",
+    "generalfeedback": "Sai. Áp dụng định lí Thalès \\(\\frac{AM}{MB} = \\frac{AN}{NC}\\), thay số ta có \\(\\frac{6}{9} = \\frac{8}{NC} \\Rightarrow NC = \\frac{8 \\cdot 9}{6} = 12\\text{ cm}\\) (không phải \\(10\\text{ cm}\\)).",
+    "imgs": [
+      "ck1_toan8_image1.png"
+    ],
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "van_dung",
+    "metadata_code": "TOAN8_CH4_DINH_LI_THALES",
+    "questiontext": "Cho \\(\\triangle ABC\\) có \\(MN \\parallel BC\\) (\\(M \\in AB\\), \\(N \\in AC\\)), biết \\(AM = 6\\text{ cm}\\), \\(MB = 9\\text{ cm}\\), \\(AN = 8\\text{ cm}\\). Xét khẳng định sau: Nếu trên cạnh \\(AB\\) lấy điểm \\(D\\) sao cho \\(AD = 3\\text{ cm}\\) và trên cạnh \\(AC\\) lấy điểm \\(E\\) sao cho \\(AE = 4\\text{ cm}\\) thì \\(DE \\parallel BC\\). [img:ck1_toan8_image1.png]",
+    "generalfeedback": "Đúng. Ta có \\(AB = AM + MB = 6 + 9 = 15\\text{ cm}\\); từ \\(NC = 12\\text{ cm}\\) suy ra \\(AC = AN + NC = 8 + 12 = 20\\text{ cm}\\). Xét hai tỉ số: \\(\\frac{AD}{AB} = \\frac{3}{15} = \\frac{1}{5}\\) và \\(\\frac{AE}{AC} = \\frac{4}{20} = \\frac{1}{5}\\). Vì \\(\\frac{AD}{AB} = \\frac{AE}{AC}\\) nên theo định lí Thalès đảo ta có \\(DE \\parallel BC\\).",
+    "imgs": [
+      "ck1_toan8_image1.png"
+    ],
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH2_HANG_DANG_THUC",
+    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 15] Viết biểu thức \\(x^2 - 8x + 16\\) dưới dạng bình phương của một hiệu \\((x - a)^2\\). Giá trị của \\(a\\) là bao nhiêu?",
+    "generalfeedback": "Ta phân tích \\(x^2 - 8x + 16 = x^2 - 2 \\cdot x \\cdot 4 + 4^2 = (x - 4)^2\\). Đối chiếu với dạng \\((x - a)^2\\) ta được \\(a = 4\\). Lưu ý không nhầm sang dấu âm \\(-4\\) vì dấu trừ đã có sẵn trong \\((x - a)^2\\).",
+    "answers": [
+      {
+        "text": "\\(a = 4\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(a = -4\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(a = 8\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(a = 16\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN8_CH2_PHAN_TICH_DA_THUC",
+    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 16] Có bao nhiêu giá trị của \\(x\\) thoả mãn đẳng thức \\(x^3 - 16x = 0\\)?",
+    "generalfeedback": "Phân tích vế trái thành nhân tử: \\(x^3 - 16x = x(x^2 - 16) = x(x - 4)(x + 4) = 0\\). Tích bằng \\(0\\) khi \\(x = 0\\) hoặc \\(x - 4 = 0 \\Rightarrow x = 4\\) hoặc \\(x + 4 = 0 \\Rightarrow x = -4\\). Vậy có tất cả \\(3\\) giá trị của \\(x\\) thoả mãn. Lỗi thường gặp là chia cả hai vế cho \\(x\\) làm mất nghiệm \\(x = 0\\) hoặc quên nghiệm âm \\(-4\\).",
+    "answers": [
+      {
+        "text": "\\(1\\) giá trị.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(2\\) giá trị.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(3\\) giá trị.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(4\\) giá trị.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH3_TU_GIAC",
+    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 17] Cho tứ giác \\(ABCD\\) có \\(\\widehat{A} = 105^{\\circ}\\), \\(\\widehat{B} = 95^{\\circ}\\), \\(\\widehat{C} = 85^{\\circ}\\). Số đo góc \\(\\widehat{D}\\) bằng bao nhiêu độ?",
+    "generalfeedback": "Vì tổng bốn góc trong tứ giác \\(ABCD\\) bằng \\(360^{\\circ}\\) nên \\(\\widehat{D} = 360^{\\circ} - (105^{\\circ} + 95^{\\circ} + 85^{\\circ}) = 360^{\\circ} - 285^{\\circ} = 75^{\\circ}\\).",
+    "answers": [
+      {
+        "text": "\\(65^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(70^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(75^{\\circ}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(85^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN8_CH4_TINH_CHAT_DUONG_PHAN_GIAC",
+    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 18] Cho \\(\\triangle ABC\\) có \\(AD\\) là đường phân giác của \\(\\widehat{BAC}\\) (\\(D \\in BC\\)). Biết \\(AB = 8\\text{ cm}\\), \\(AC = 12\\text{ cm}\\), \\(BD = 6\\text{ cm}\\). Độ dài đoạn thẳng \\(DC\\) bằng bao nhiêu xentimét?",
+    "generalfeedback": "Áp dụng tính chất đường phân giác trong \\(\\triangle ABC\\): \\(\\frac{DB}{DC} = \\frac{AB}{AC}\\). Thay số ta có \\(\\frac{6}{DC} = \\frac{8}{12} \\Rightarrow DC = \\frac{6 \\cdot 12}{8} = 9\\text{ cm}\\). Lưu ý ghép đúng đoạn thẳng kề với từng cạnh (\\(BD\\) ứng với \\(AB\\), \\(DC\\) ứng với \\(AC\\)).",
+    "answers": [
+      {
+        "text": "\\(4\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(8\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(9\\text{ cm}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(10\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH5_BIEU_DO_COT",
+    "questiontext": "[Ôn tập Tự luận – Bài 1a, Bước 1] Quan sát biểu đồ cột thể hiện khối lượng giấy vụn (đơn vị: kg) lớp 8A thu gom được trong 4 tháng học kì I (Tháng 9, Tháng 10, Tháng 11, Tháng 12). Bảng thống kê nào sau đây ghi đúng số liệu từng tháng từ biểu đồ? [img:ck1_toan8_image4.png]",
+    "generalfeedback": "Đọc chính xác giá trị ghi trên đỉnh từng cột trong biểu đồ image4.png: Tháng 9 là \\(75\\text{ kg}\\), Tháng 10 là \\(95\\text{ kg}\\), Tháng 11 là \\(110\\text{ kg}\\), Tháng 12 là \\(140\\text{ kg}\\). Khi làm bài tự luận câu a), học sinh cần kẻ bảng gồm 2 dòng (Tháng và Khối lượng (kg)) và ghi đầy đủ đơn vị.",
+    "imgs": [
+      "ck1_toan8_image4.png"
+    ],
+    "answers": [
+      {
+        "text": "Tháng 9: \\(75\\text{ kg}\\); Tháng 10: \\(95\\text{ kg}\\); Tháng 11: \\(110\\text{ kg}\\); Tháng 12: \\(140\\text{ kg}\\).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tháng 9: \\(70\\text{ kg}\\); Tháng 10: \\(90\\text{ kg}\\); Tháng 11: \\(110\\text{ kg}\\); Tháng 12: \\(140\\text{ kg}\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tháng 9: \\(75\\text{ kg}\\); Tháng 10: \\(100\\text{ kg}\\); Tháng 11: \\(115\\text{ kg}\\); Tháng 12: \\(140\\text{ kg}\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tháng 9: \\(75\\text{ kg}\\); Tháng 10: \\(95\\text{ kg}\\); Tháng 11: \\(120\\text{ kg}\\); Tháng 12: \\(150\\text{ kg}\\).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH5_BIEU_DO_COT",
+    "questiontext": "[Ôn tập Tự luận – Bài 1b, Bước 2] Dựa vào biểu đồ cột khối lượng giấy vụn lớp 8A thu gom được trong học kì I (Tháng 9: \\(75\\text{ kg}\\); Tháng 10: \\(95\\text{ kg}\\); Tháng 11: \\(110\\text{ kg}\\); Tháng 12: \\(140\\text{ kg}\\)), tổng khối lượng giấy vụn lớp 8A thu gom được trong cả \\(4\\) tháng bằng bao nhiêu? [img:ck1_toan8_image4.png]",
+    "generalfeedback": "Tổng khối lượng giấy vụn lớp 8A thu gom trong cả 4 tháng là: \\(75 + 95 + 110 + 140 = 420\\text{ (kg)}\\). Nên ghép cộng nhanh \\((75 + 95) + (110 + 140) = 170 + 250 = 420\\text{ kg}\\) để tránh sai sót cộng nhầm.",
+    "imgs": [
+      "ck1_toan8_image4.png"
+    ],
+    "answers": [
+      {
+        "text": "\\(400\\text{ kg}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(410\\text{ kg}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(420\\text{ kg}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(430\\text{ kg}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN8_CH5_BIEU_DO_COT",
+    "questiontext": "[Ôn tập Tự luận – Bài 1c, Bước 3] Dựa vào biểu đồ cột khối lượng giấy vụn lớp 8A thu gom được trong 4 tháng học kì I (tổng cộng \\(420\\text{ kg}\\)). Giả sử giá bán \\(1\\text{ kg}\\) giấy vụn là \\(5\\,000\\) đồng và lớp dự định mua \\(9\\) suất quà Tết, mỗi suất trị giá \\(250\\,000\\) đồng. Kết luận và giải thích nào sau đây là chính xác? [img:ck1_toan8_image4.png]",
+    "generalfeedback": "Các bước trình bày câu tự luận thực tế dạng này: (1) Tính tổng tiền bán giấy: \\(420 \\cdot 5\\,000 = 2\\,100\\,000\\) (đồng); (2) Tính tổng tiền mua 9 suất quà: \\(9 \\cdot 250\\,000 = 2\\,250\\,000\\) (đồng); (3) So sánh: vì \\(2\\,100\\,000 < 2\\,250\\,000\\) nên số tiền thu được không đủ mua 9 suất quà (còn thiếu \\(150\\,000\\) đồng).",
+    "imgs": [
+      "ck1_toan8_image4.png"
+    ],
+    "answers": [
+      {
+        "text": "Tổng tiền bán giấy là \\(2\\,100\\,000\\) đồng, tổng tiền 9 suất quà là \\(2\\,250\\,000\\) đồng nên không đủ (còn thiếu \\(150\\,000\\) đồng).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tổng tiền bán giấy là \\(2\\,100\\,000\\) đồng, tổng tiền 9 suất quà là \\(2\\,000\\,000\\) đồng nên đủ mua và dư \\(100\\,000\\) đồng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tổng tiền bán giấy là \\(2\\,250\\,000\\) đồng, tổng tiền 9 suất quà là \\(2\\,250\\,000\\) đồng nên vừa đủ mua.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tổng tiền bán giấy là \\(2\\,150\\,000\\) đồng, tổng tiền 9 suất quà là \\(2\\,250\\,000\\) đồng nên không đủ (còn thiếu \\(100\\,000\\) đồng).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH3_HINH_CHU_NHAT",
+    "questiontext": "[Ôn tập Tự luận – Bài 2a, Bước 1] Cho \\(\\triangle MNP\\) vuông tại \\(M\\) (\\(MN < MP\\)). Gọi \\(I\\) là trung điểm của cạnh \\(NP\\). Kẻ \\(IE \\perp MN\\) tại \\(E\\) và \\(IF \\perp MP\\) tại \\(F\\). Để chứng minh tứ giác \\(MEIF\\) là hình chữ nhật, dấu hiệu nhận biết trực tiếp và ngắn gọn nhất cần sử dụng là gì?",
+    "generalfeedback": "Ta có: \\(\\widehat{EMF} = 90^{\\circ}\\) (vì \\(\\triangle MNP\\) vuông tại \\(M\\)), \\(\\widehat{MEI} = 90^{\\circ}\\) (vì \\(IE \\perp MN\\) tại \\(E\\)) và \\(\\widehat{MFI} = 90^{\\circ}\\) (vì \\(IF \\perp MP\\) tại \\(F\\)). Tứ giác có ba góc vuông là hình chữ nhật, do đó \\(MEIF\\) là hình chữ nhật.",
+    "answers": [
+      {
+        "text": "Tứ giác \\(MEIF\\) có ba góc vuông \\(\\widehat{EMF} = \\widehat{MEI} = \\widehat{MFI} = 90^{\\circ}\\) nên là hình chữ nhật.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tứ giác \\(MEIF\\) có bốn cạnh bằng nhau nên là hình chữ nhật.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tứ giác \\(MEIF\\) có hai đường chéo vuông góc với nhau tại trung điểm mỗi đường nên là hình chữ nhật.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tứ giác \\(MEIF\\) có hai cạnh đối \\(ME = IF\\) nên lập tức suy ra là hình chữ nhật.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH3_HINH_THOI",
+    "questiontext": "[Ôn tập Tự luận – Bài 2b, Bước 2] Cho \\(\\triangle MNP\\) vuông tại \\(M\\) (\\(MN < MP\\)), \\(I\\) là trung điểm của cạnh \\(NP\\); kẻ \\(IE \\perp MN\\) tại \\(E\\), \\(IF \\perp MP\\) tại \\(F\\); trên tia đối của tia \\(FI\\) lấy điểm \\(K\\) sao cho \\(FK = FI\\). Khi xét \\(\\triangle MNP\\) vuông tại \\(M\\) có trung tuyến \\(MI\\) ứng với cạnh huyền \\(NP\\), ta suy ra tính chất quan trọng nào cho \\(\\triangle IMP\\)?",
+    "generalfeedback": "Trong tam giác vuông, đường trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền. Vì \\(\\triangle MNP\\) vuông tại \\(M\\) và \\(I\\) là trung điểm \\(NP\\) nên \\(IM = IN = IP = \\frac{1}{2}NP\\). Từ \\(IM = IP\\) suy ra \\(\\triangle IMP\\) cân tại \\(I\\).",
+    "answers": [
+      {
+        "text": "\\(IM = IP = \\frac{1}{2}NP\\) nên \\(\\triangle IMP\\) là tam giác cân tại \\(I\\).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(IM = MP = NP\\) nên \\(\\triangle IMP\\) là tam giác đều.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(IM \\perp NP\\) nên \\(\\triangle IMP\\) là tam giác vuông tại \\(I\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(IM = MN\\) nên \\(\\triangle IMP\\) là tam giác cân tại \\(M\\).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH3_HINH_THOI",
+    "questiontext": "[Ôn tập Tự luận – Bài 2b, Bước 3] Cho \\(\\triangle MNP\\) vuông tại \\(M\\) (\\(MN < MP\\)), \\(I\\) là trung điểm của \\(NP\\), \\(IF \\perp MP\\) tại \\(F\\), lấy \\(K\\) trên tia đối tia \\(FI\\) sao cho \\(FK = FI\\). Biết \\(\\triangle IMP\\) cân tại \\(I\\) và \\(IF \\perp MP\\) tại \\(F\\), khẳng định nào sau đây về điểm \\(F\\) là đúng?",
+    "generalfeedback": "Trong tam giác cân \\(\\triangle IMP\\) (cân tại \\(I\\)), đường cao \\(IF\\) ứng với cạnh đáy \\(MP\\) đồng thời là đường trung tuyến. Do đó \\(F\\) là trung điểm của đoạn thẳng \\(MP\\) (tức \\(FM = FP\\)).",
+    "answers": [
+      {
+        "text": "\\(F\\) là trung điểm của đoạn thẳng \\(MP\\) (\\(FM = FP\\)) vì trong \\(\\triangle IMP\\) cân tại \\(I\\), đường cao \\(IF\\) đồng thời là đường trung tuyến.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(F\\) là trung điểm của đoạn thẳng \\(NP\\) vì \\(IF \\perp MP\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(FM = 2FP\\) vì \\(I\\) là trung điểm của cạnh huyền \\(NP\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(F\\) là trung điểm của đoạn thẳng \\(MN\\) vì \\(MEIF\\) là hình chữ nhật.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN8_CH3_HINH_THOI",
+    "questiontext": "[Ôn tập Tự luận – Bài 2b, Bước 4] Cho \\(\\triangle MNP\\) vuông tại \\(M\\) (\\(MN < MP\\)), \\(I\\) là trung điểm \\(NP\\), \\(IF \\perp MP\\) tại \\(F\\), lấy \\(K\\) trên tia đối tia \\(FI\\) sao cho \\(FK = FI\\). Biết \\(F\\) là trung điểm của \\(MP\\), lập luận hoàn chỉnh nào sau đây chứng minh được tứ giác \\(MIPK\\) là hình thoi?",
+    "generalfeedback": "Xét tứ giác \\(MIPK\\) có hai đường chéo \\(IK\\) và \\(MP\\) cắt nhau tại \\(F\\). Ta có \\(F\\) là trung điểm của \\(MP\\) (chứng minh ở bước trước) và \\(F\\) là trung điểm của \\(IK\\) (vì \\(FK = FI\\) và \\(K\\) thuộc tia đối của tia \\(FI\\)), suy ra \\(MIPK\\) là hình bình hành. Lại có \\(IK \\perp MP\\) tại \\(F\\) (do \\(IF \\perp MP\\) và \\(K, F, I\\) thẳng hàng) nên hình bình hành \\(MIPK\\) là hình thoi.",
+    "answers": [
+      {
+        "text": "Tứ giác \\(MIPK\\) có hai đường chéo \\(IK\\) và \\(MP\\) cắt nhau tại trung điểm \\(F\\) của mỗi đường nên là hình bình hành; lại có \\(IK \\perp MP\\) tại \\(F\\) nên \\(MIPK\\) là hình thoi.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tứ giác \\(MIPK\\) có hai đường chéo \\(IK\\) và \\(MP\\) bằng nhau nên \\(MIPK\\) là hình thoi.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tứ giác \\(MIPK\\) có góc \\(\\widehat{MIP} = 90^{\\circ}\\) nên \\(MIPK\\) là hình thoi.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tứ giác \\(MIPK\\) có hai cạnh \\(MI \\parallel PK\\) và \\(IK = MP\\) nên \\(MIPK\\) là hình thoi.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH4_TINH_CHAT_DUONG_PHAN_GIAC",
+    "questiontext": "[Ôn tập Tự luận – Bài 3, Bước 1] Bạn Nam đi xe đạp từ nhà tại điểm \\(A\\) đến trường tại điểm \\(B\\) phải leo lên và xuống một con dốc với đỉnh dốc tại điểm \\(C\\) (tạo thành \\(\\triangle ABC\\)). Điểm \\(H\\) thuộc đoạn thẳng \\(AB\\) sao cho \\(CH\\) là đường phân giác của \\(\\widehat{ACB}\\), biết \\(AH = 0{,}36\\text{ km}\\) và \\(BH = 0{,}48\\text{ km}\\). Biết bạn Nam đạp xe lên dốc từ \\(A\\) đến \\(C\\) hết \\(0{,}5\\text{ giờ}\\) với tốc độ trung bình \\(6\\text{ km/h}\\). Quãng đường lên dốc \\(AC\\) dài bao nhiêu km?",
+    "generalfeedback": "Bước 1 của bài toán thực tế chuyển động: áp dụng công thức tính quãng đường \\(s = v \\cdot t\\). Quãng đường lên dốc \\(AC = v_{AC} \\cdot t_{AC} = 6 \\cdot 0{,}5 = 3\\text{ (km)}\\).",
+    "answers": [
+      {
+        "text": "\\(1{,}2\\text{ km}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(3\\text{ km}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(6{,}5\\text{ km}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(12\\text{ km}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN8_CH4_TINH_CHAT_DUONG_PHAN_GIAC",
+    "questiontext": "[Ôn tập Tự luận – Bài 3, Bước 2] Trong bài toán con dốc tạo thành \\(\\triangle ABC\\) (\\(A\\) là nhà, \\(C\\) là đỉnh dốc, \\(B\\) là trường), điểm \\(H \\in AB\\) sao cho \\(CH\\) là đường phân giác của \\(\\widehat{ACB}\\), biết \\(AH = 0{,}36\\text{ km}\\), \\(BH = 0{,}48\\text{ km}\\) và đã tính được quãng đường lên dốc \\(AC = 3\\text{ km}\\). Áp dụng tính chất đường phân giác trong \\(\\triangle ABC\\), độ dài quãng đường xuống dốc \\(BC\\) bằng bao nhiêu km?",
+    "generalfeedback": "Trong \\(\\triangle ABC\\) có \\(CH\\) là đường phân giác của \\(\\widehat{ACB}\\) (\\(H \\in AB\\)). Áp dụng tính chất đường phân giác ta có: \\(\\frac{AC}{BC} = \\frac{AH}{BH} \\Rightarrow \\frac{3}{BC} = \\frac{0{,}36}{0{,}48} = \\frac{3}{4} \\Rightarrow BC = \\frac{3 \\cdot 0{,}48}{0{,}36} = 4\\text{ (km)}\\).",
+    "answers": [
+      {
+        "text": "\\(2{,}25\\text{ km}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(3{,}6\\text{ km}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(4\\text{ km}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(4{,}8\\text{ km}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN8_CH4_TINH_CHAT_DUONG_PHAN_GIAC",
+    "questiontext": "[Ôn tập Tự luận – Bài 3, Bước 3] Tiếp tục bài toán con dốc \\(\\triangle ABC\\) (\\(A\\) là nhà, \\(C\\) là đỉnh dốc, \\(B\\) là trường; \\(CH\\) là phân giác \\(\\widehat{ACB}\\) với \\(AH = 0{,}36\\text{ km}\\), \\(BH = 0{,}48\\text{ km}\\); lên dốc \\(AC\\) hết \\(0{,}5\\text{ giờ}\\) với vận tốc \\(6\\text{ km/h}\\) nên \\(AC = 3\\text{ km}\\) và \\(BC = 4\\text{ km}\\)). Hỏi thời gian bạn Nam đi xuống dốc từ \\(C\\) đến trường tại \\(B\\) hết bao nhiêu giờ nếu tốc độ trung bình xuống dốc là \\(16\\text{ km/h}\\)?",
+    "generalfeedback": "Áp dụng công thức tính thời gian \\(t = \\frac{s}{v}\\): thời gian bạn Nam đi xuống dốc từ \\(C\\) đến \\(B\\) là \\(t_{CB} = \\frac{BC}{v_{CB}} = \\frac{4}{16} = 0{,}25\\text{ (giờ)}\\). Lỗi hay gặp là lấy nhầm vận tốc chia quãng đường (ra \\(4\\text{ giờ}\\)) hoặc dùng nhầm độ dài \\(AC\\) thay vì \\(BC\\).",
+    "answers": [
+      {
+        "text": "\\(0{,}25\\text{ giờ}.\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(0{,}4\\text{ giờ}.\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(0{,}5\\text{ giờ}.\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(4\\text{ giờ}.\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH1_DON_THUC",
+    "questiontext": "Thu gọn đơn thức \\(M = 2x^2y \\cdot (-3xy^3)\\) và xác định bậc của đơn thức \\(M\\).",
+    "generalfeedback": "Ta có \\(M = 2 \\cdot (-3) \\cdot (x^2 \\cdot x) \\cdot (y \\cdot y^3) = -6x^3y^4\\). Bậc của \\(M\\) là \\(3 + 4 = 7\\).",
+    "answers": [
+      {
+        "text": "\\(M = -6x^3y^4\\), bậc là \\(7\\).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(M = -6x^2y^3\\), bậc là \\(5\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(M = 6x^3y^4\\), bậc là \\(7\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(M = -6x^3y^4\\), bậc là \\(4\\).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH1_DA_THUC",
+    "questiontext": "Cho đa thức \\(P = 5x^2y - 3xy^2 + 2x^2y - 7\\). Sau khi thu gọn, đa thức \\(P\\) và bậc của nó là",
+    "generalfeedback": "Nhóm các hạng tử đồng dạng: \\(P = (5x^2y + 2x^2y) - 3xy^2 - 7 = 7x^2y - 3xy^2 - 7\\). Hạng tử \\(7x^2y\\) và \\(-3xy^2\\) đều có bậc \\(2 + 1 = 3\\) nên bậc của \\(P\\) là \\(3\\).",
+    "answers": [
+      {
+        "text": "\\(P = 7x^2y - 3xy^2 - 7\\), bậc của đa thức là \\(3\\).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(P = 7x^2y - 3xy^2 - 7\\), bậc của đa thức là \\(2\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(P = 4x^2y - 7\\), bậc của đa thức là \\(3\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(P = 7x^2y + 3xy^2 - 7\\), bậc của đa thức là \\(6\\).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH1_DA_THUC",
+    "questiontext": "Giá trị của đa thức \\(Q = 4x^2y - 2xy^2 + 3\\) tại \\(x = -1;\\; y = 2\\) bằng",
+    "generalfeedback": "Thay \\(x = -1,\\; y = 2\\) vào \\(Q\\): \\(Q = 4(-1)^2(2) - 2(-1)(2)^2 + 3 = 4 \\cdot 1 \\cdot 2 - 2(-1)(4) + 3 = 8 + 8 + 3 = 19\\).",
+    "answers": [
+      {
+        "text": "\\(19\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(3\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-13\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(11\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH2_HANG_DANG_THUC",
+    "questiontext": "Theo hằng đẳng thức tổng hai lập phương, biểu thức \\(A^3 + B^3\\) bằng biểu thức nào sau đây?",
+    "generalfeedback": "Hằng đẳng thức tổng hai lập phương: \\(A^3 + B^3 = (A + B)(A^2 - AB + B^2)\\).",
+    "answers": [
+      {
+        "text": "\\((A + B)(A^2 - AB + B^2)\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\((A + B)(A^2 + AB + B^2)\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\((A - B)(A^2 + AB + B^2)\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\((A - B)(A^2 - AB + B^2)\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH2_HANG_DANG_THUC",
+    "questiontext": "Khai triển biểu thức \\((2x - 5y)^2\\) ta được kết quả là",
+    "generalfeedback": "Áp dụng \\((A - B)^2 = A^2 - 2AB + B^2\\): \\((2x - 5y)^2 = (2x)^2 - 2(2x)(5y) + (5y)^2 = 4x^2 - 20xy + 25y^2\\).",
+    "answers": [
+      {
+        "text": "\\(4x^2 - 20xy + 25y^2\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(4x^2 - 10xy + 25y^2\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(2x^2 - 20xy + 5y^2\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(4x^2 + 20xy + 25y^2\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH2_HANG_DANG_THUC",
+    "questiontext": "Viết biểu thức \\(x^2 - 10x + 25\\) dưới dạng bình phương của một hiệu \\((x - a)^2\\). Giá trị của \\(a\\) bằng bao nhiêu?",
+    "generalfeedback": "Ta có \\(x^2 - 10x + 25 = x^2 - 2 \\cdot x \\cdot 5 + 5^2 = (x - 5)^2\\). Vậy \\(a = 5\\).",
+    "answers": [
+      {
+        "text": "\\(5\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(10\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(25\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(-5\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN8_CH2_PHAN_TICH_DA_THUC",
+    "questiontext": "Có bao nhiêu giá trị của \\(x\\) thoả mãn đẳng thức \\(x^3 - 25x = 0\\)?",
+    "generalfeedback": "Phân tích thành nhân tử: \\(x^3 - 25x = x(x^2 - 25) = x(x - 5)(x + 5) = 0\\). Suy ra \\(x \\in \\{0;\\; 5;\\; -5\\}\\), có đúng \\(3\\) giá trị của \\(x\\).",
+    "answers": [
+      {
+        "text": "\\(3\\) giá trị (\\(x \\in \\{0;\\; 5;\\; -5\\}\\)).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(1\\) giá trị (\\(x = 0\\)).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(2\\) giá trị (\\(x \\in \\{0;\\; 5\\}\\)).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(4\\) giá trị.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH3_TU_GIAC",
+    "questiontext": "Cho tứ giác \\(MNPQ\\) có \\(\\widehat{M} = 115^{\\circ}\\), \\(\\widehat{N} = 85^{\\circ}\\), \\(\\widehat{P} = 90^{\\circ}\\). Số đo của \\(\\widehat{Q}\\) bằng",
+    "generalfeedback": "Tổng bốn góc trong tứ giác bằng \\(360^{\\circ}\\), nên \\(\\widehat{Q} = 360^{\\circ} - (115^{\\circ} + 85^{\\circ} + 90^{\\circ}) = 360^{\\circ} - 290^{\\circ} = 70^{\\circ}\\).",
+    "answers": [
+      {
+        "text": "\\(70^{\\circ}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(80^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(90^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(60^{\\circ}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH3_HINH_CHU_NHAT",
+    "questiontext": "Cho \\(\\triangle ABC\\) vuông tại \\(A\\) có cạnh huyền \\(BC = 10\\text{ cm}\\), gọi \\(M\\) là trung điểm của \\(BC\\). Độ dài đoạn thẳng \\(AM\\) bằng bao nhiêu và tứ giác có ba góc vuông là hình gì?",
+    "generalfeedback": "Trong tam giác vuông, đường trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền nên \\(AM = \\frac{1}{2}BC = 5\\text{ cm}\\). Tứ giác có ba góc vuông là hình chữ nhật.",
+    "answers": [
+      {
+        "text": "\\(AM = 5\\text{ cm}\\) và tứ giác có ba góc vuông là hình chữ nhật.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(AM = 10\\text{ cm}\\) và tứ giác có ba góc vuông là hình thoi.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(AM = 5\\text{ cm}\\) và tứ giác có ba góc vuông là hình thang cân.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(AM = 20\\text{ cm}\\) và tứ giác có ba góc vuông là hình chữ nhật.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH3_HINH_THOI",
+    "questiontext": "Dấu hiệu nhận biết nào sau đây đủ để khẳng định một <b>hình bình hành</b> là <b>hình thoi</b>?",
+    "generalfeedback": "Theo dấu hiệu nhận biết hình thoi: Hình bình hành có hai đường chéo vuông góc với nhau (hoặc có hai cạnh kề bằng nhau, hoặc có một đường chéo là đường phân giác của một góc) là hình thoi.",
+    "answers": [
+      {
+        "text": "Hình bình hành có hai đường chéo vuông góc với nhau.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Hình bình hành có hai đường chéo bằng nhau.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Hình bình hành có một góc vuông.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Hình bình hành có hai cạnh đối bằng nhau.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH4_DINH_LI_THALES",
+    "questiontext": "Cho \\(\\triangle ABC\\) có \\(MN \\parallel BC\\) (\\(M \\in AB,\\; N \\in AC\\)). Biết \\(AM = 3\\text{ cm}\\), \\(MB = 6\\text{ cm}\\) và \\(AN = 4\\text{ cm}\\). Độ dài đoạn thẳng \\(NC\\) bằng",
+    "generalfeedback": "Theo định lí Thalès: \\(\\frac{AM}{MB} = \\frac{AN}{NC} \\Rightarrow \\frac{3}{6} = \\frac{4}{NC} \\Rightarrow NC = \\frac{6 \\cdot 4}{3} = 8\\text{ cm}\\).",
+    "answers": [
+      {
+        "text": "\\(8\\text{ cm}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(6\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(12\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(2\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TOAN8_CH4_DINH_LI_THALES",
+    "questiontext": "Cho \\(\\triangle ABC\\) có \\(AB = 12\\text{ cm}\\), \\(AC = 18\\text{ cm}\\). Trên cạnh \\(AB\\) lấy điểm \\(D\\) sao cho \\(AD = 4\\text{ cm}\\), trên cạnh \\(AC\\) lấy điểm \\(E\\) sao cho \\(AE = 6\\text{ cm}\\). Theo định lí Thalès đảo, khẳng định nào sau đây là đúng?",
+    "generalfeedback": "Ta có \\(\\frac{AD}{AB} = \\frac{4}{12} = \\frac{1}{3}\\) và \\(\\frac{AE}{AC} = \\frac{6}{18} = \\frac{1}{3}\\). Vì \\(\\frac{AD}{AB} = \\frac{AE}{AC}\\) nên theo định lí Thalès đảo, \\(DE \\parallel BC\\).",
+    "answers": [
+      {
+        "text": "\\(DE \\parallel BC\\) vì \\(\\frac{AD}{AB} = \\frac{AE}{AC} = \\frac{1}{3}\\).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(DE \\perp BC\\) vì \\(AD + AE < AB\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(DE\\) không song song với \\(BC\\) vì \\(AD \\ne AE\\).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(DE = BC\\) vì \\(\\frac{AD}{AB} = \\frac{AE}{AC}\\).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH4_DUONG_TRUNG_BINH",
+    "questiontext": "Cho \\(\\triangle ABC\\) có \\(D, E\\) lần lượt là trung điểm của hai cạnh \\(AB\\) và \\(AC\\). Biết độ dài cạnh \\(BC = 14\\text{ cm}\\), độ dài đường trung bình \\(DE\\) bằng",
+    "generalfeedback": "Đường trung bình của tam giác song song với cạnh thứ ba và bằng nửa cạnh ấy: \\(DE = \\frac{1}{2}BC = \\frac{14}{2} = 7\\text{ cm}\\).",
+    "answers": [
+      {
+        "text": "\\(7\\text{ cm}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(28\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(14\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(3{,}5\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN8_CH4_TINH_CHAT_DUONG_PHAN_GIAC",
+    "questiontext": "Cho \\(\\triangle ABC\\) có \\(AD\\) là đường phân giác của \\(\\widehat{BAC}\\) (\\(D \\in BC\\)). Biết \\(AB = 8\\text{ cm}\\), \\(AC = 12\\text{ cm}\\) và \\(BD = 6\\text{ cm}\\). Độ dài đoạn thẳng \\(DC\\) bằng",
+    "generalfeedback": "Theo tính chất đường phân giác trong tam giác: \\(\\frac{BD}{DC} = \\frac{AB}{AC} \\Rightarrow \\frac{6}{DC} = \\frac{8}{12} = \\frac{2}{3} \\Rightarrow DC = \\frac{6 \\cdot 3}{2} = 9\\text{ cm}\\).",
+    "answers": [
+      {
+        "text": "\\(9\\text{ cm}\\)",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(4\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(8\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(10\\text{ cm}\\)",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TOAN8_CH5_THU_THAP_PHAN_LOAI_DU_LIEU",
+    "questiontext": "Trong các dữ liệu thống kê sau, dữ liệu nào là <b>số liệu liên tục</b>?",
+    "generalfeedback": "Chiều cao (tính bằng cm) có thể nhận mọi giá trị thực trong một khoảng nên là số liệu liên tục; số bàn học, số học sinh đạt điểm Giỏi, số quyển sách đều là số nguyên đếm được (số liệu rời rạc).",
+    "answers": [
+      {
+        "text": "Chiều cao (tính theo cm) của các học sinh lớp 8B.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Số bàn học có trong mỗi phòng học của trường.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Số học sinh đạt điểm Tốt trong bài kiểm tra học kì.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Số quyển vở mỗi bạn quyên góp cho phong trào thiện nguyện.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TOAN8_CH5_BIEU_DO_COT",
+    "questiontext": "Chi đội lớp 8B thu gom giấy vụn trong 4 tháng được lần lượt: \\(60\\text{ kg},\\; 80\\text{ kg},\\; 100\\text{ kg},\\; 120\\text{ kg}\\). Biết giá bán \\(1\\text{ kg}\\) giấy vụn là \\(5\\,000\\) đồng và mỗi suất quà Tết trị giá \\(200\\,000\\) đồng. Số tiền bán giấy vụn thu được mua được tối đa bao nhiêu suất quà Tết?",
+    "generalfeedback": "Tổng khối lượng giấy vụn: \\(60 + 80 + 100 + 120 = 360\\text{ kg}\\). Tổng số tiền: \\(360 \\cdot 5\\,000 = 1\\,800\\,000\\) đồng. Số suất quà mua được: \\(1\\,800\\,000 : 200\\,000 = 9\\) suất quà.",
+    "answers": [
+      {
+        "text": "\\(9\\) suất quà (tổng tiền thu được là \\(1\\,800\\,000\\) đồng).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\\(8\\) suất quà (tổng tiền thu được là \\(1\\,600\\,000\\) đồng).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(10\\) suất quà (tổng tiền thu được là \\(2\\,000\\,000\\) đồng).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\\(7\\) suất quà (tổng tiền thu được là \\(1\\,400\\,000\\) đồng).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  }
+]
