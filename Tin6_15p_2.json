@@ -347,25 +347,25 @@
     "_ppct": "008",
     "lesson": "Bài 8. Thư điện tử",
     "questiontext": "Địa chỉ thư điện tử (email) hợp lệ luôn có cấu trúc chung như thế nào?",
-    "generalfeedback": "Địa chỉ thư điện tử có dạng: <tên đăng nhập>@<địa chỉ máy chủ thư điện tử>, trong đó kí tự @ là kí tự bắt buộc.",
+    "generalfeedback": "Địa chỉ thư điện tử có dạng: &lt;tên đăng nhập&gt;@&lt;địa chỉ máy chủ thư điện tử&gt;, trong đó kí tự @ là kí tự bắt buộc.",
     "answers": [
       {
-        "text": "<Tên đăng nhập>@<Địa chỉ máy chủ thư điện tử> (bắt buộc có kí tự @ ở giữa).",
+        "text": "&lt;Tên đăng nhập&gt;@&lt;Địa chỉ máy chủ thư điện tử&gt; (bắt buộc có kí tự @ ở giữa).",
         "fraction": 100,
         "feedback": ""
       },
       {
-        "text": "<Tên đăng nhập>.<Mật khẩu>#<Tên trang web> (không có kí tự @).",
+        "text": "&lt;Tên đăng nhập&gt;.&lt;Mật khẩu&gt;#&lt;Tên trang web&gt; (không có kí tự @).",
         "fraction": 0,
         "feedback": ""
       },
       {
-        "text": "http://<Họ và tên khoảng trắng>/<Số điện thoại>.",
+        "text": "http://&lt;Họ và tên khoảng trắng&gt;/&lt;Số điện thoại&gt;.",
         "fraction": 0,
         "feedback": ""
       },
       {
-        "text": "<Địa chỉ nhà riêng>&<Ngày tháng năm sinh>.",
+        "text": "&lt;Địa chỉ nhà riêng&gt;&&lt;Ngày tháng năm sinh&gt;.",
         "fraction": 0,
         "feedback": ""
       }

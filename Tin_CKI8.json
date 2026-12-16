@@ -91,7 +91,7 @@
     "level": "thong_hieu",
     "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
     "questiontext": "Trong Microsoft Excel, khi sao chép một công thức có chứa địa chỉ tương đối (ví dụ sao chép công thức =C4*D4 ở ô E4 sang ô E5), địa chỉ ô trong công thức sẽ thay đổi như thế nào?",
-    "generalfeedback": "Theo SGK Tin học 8 (Bài 5), địa chỉ tương đối tự động thay đổi khi sao chép công thức nhưng vẫn giữ nguyên vị trí tương đối giữa ô chứa công thức và ô có địa chỉ trong công thức (ví dụ =C4*D4 ở E4 khi sao chép sang E5 trở thành =C5*D5). Chỉ địa chỉ tuyệt đối (có dấu $) mới giữ nguyên không đổi.",
+    "generalfeedback": "Theo SGK Tin học 8 (Bài 5), địa chỉ tương đối tự động thay đổi khi sao chép công thức nhưng vẫn giữ nguyên vị trí tương đối giữa ô chứa công thức và ô có địa chỉ trong công thức (ví dụ =C4*D4 ở E4 khi sao chép sang E5 trở thành =C5*D5). Chỉ địa chỉ tuyệt đối (có dấu <code>$</code>) mới giữ nguyên không đổi.",
     "answers": [
       {
         "text": "Giữ nguyên hoàn toàn tên cột và tên hàng, không thay đổi.",
@@ -104,7 +104,7 @@
         "feedback": ""
       },
       {
-        "text": "Tự động thêm kí hiệu $ vào trước tên cột và tên hàng.",
+        "text": "Tự động thêm kí hiệu <code>$</code> vào trước tên cột và tên hàng.",
         "fraction": 0,
         "feedback": ""
       },
@@ -427,8 +427,8 @@
     "type": "truefalse",
     "level": "nhan_biet",
     "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
-    "questiontext": "Về địa chỉ ô tính trong Microsoft Excel: Địa chỉ tuyệt đối được nhận biết bằng kí hiệu $ đặt trước cả tên cột và tên hàng (ví dụ: $D$2 hoặc $F$2).",
-    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 5), phần mềm bảng tính quy định địa chỉ tuyệt đối có kí hiệu $ trước tên cột và trước tên hàng, ví dụ $F$2.",
+    "questiontext": "Về địa chỉ ô tính trong Microsoft Excel: Địa chỉ tuyệt đối được nhận biết bằng kí hiệu <code>$</code> đặt trước cả tên cột và tên hàng (ví dụ: <code>$D$2</code> hoặc <code>$F$2</code>).",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 5), phần mềm bảng tính quy định địa chỉ tuyệt đối có kí hiệu <code>$</code> trước tên cột và trước tên hàng, ví dụ <code>$F$2</code>.",
     "answers": [
       {
         "text": "Đúng",
@@ -446,8 +446,8 @@
     "type": "truefalse",
     "level": "nhan_biet",
     "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
-    "questiontext": "Trong Microsoft Excel, khi con trỏ đang đặt tại địa chỉ ô tương đối trên thanh công thức, ta có thể bấm phím tắt F4 để chuyển nhanh địa chỉ đó sang dạng tuyệt đối có kí hiệu $.",
-    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 5), có 2 cách nhập địa chỉ tuyệt đối: gõ trực tiếp kí hiệu $ từ bàn phím hoặc nhấn phím F4 ngay sau khi nhập địa chỉ tương đối.",
+    "questiontext": "Trong Microsoft Excel, khi con trỏ đang đặt tại địa chỉ ô tương đối trên thanh công thức, ta có thể bấm phím tắt F4 để chuyển nhanh địa chỉ đó sang dạng tuyệt đối có kí hiệu <code>$</code>.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 5), có 2 cách nhập địa chỉ tuyệt đối: gõ trực tiếp kí hiệu <code>$</code> từ bàn phím hoặc nhấn phím F4 ngay sau khi nhập địa chỉ tương đối.",
     "answers": [
       {
         "text": "Đúng",
@@ -465,7 +465,7 @@
     "type": "truefalse",
     "level": "nhan_biet",
     "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
-    "questiontext": "Trong bảng tính Excel, nếu thực hiện sao chép một công thức có dùng địa chỉ tuyệt đối (ví dụ $B$3) từ ô này sang ô khác thì cả tên cột và tên hàng của ô đó vẫn tự động thay đổi theo vị trí mới.",
+    "questiontext": "Trong bảng tính Excel, nếu thực hiện sao chép một công thức có dùng địa chỉ tuyệt đối (ví dụ <code>$B$3</code>) từ ô này sang ô khác thì cả tên cột và tên hàng của ô đó vẫn tự động thay đổi theo vị trí mới.",
     "generalfeedback": "Sai. Đặc điểm cốt lõi của địa chỉ tuyệt đối là KHÔNG thay đổi khi sao chép công thức sang bất kì ô nào khác. Chỉ địa chỉ tương đối mới tự động thay đổi.",
     "answers": [
       {
@@ -1132,7 +1132,7 @@
     "level": "van_dung",
     "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
     "questiontext": "Trong Microsoft Excel, ô <code>E4</code> chứa công thức tính thành tiền <code>=C4*$F$2</code> (trong đó <code>$F$2</code> là ô chứa đơn giá cố định). Khi sao chép công thức từ ô <code>E4</code> xuống ô <code>E6</code>, công thức tại ô <code>E6</code> sẽ là gì?",
-    "generalfeedback": "Địa chỉ tương đối C4 tự động đổi theo hàng xuống 2 dòng thành C6; địa chỉ tuyệt đối $F$2 giữ nguyên không thay đổi. Vậy công thức tại E6 là =C6*$F$2.",
+    "generalfeedback": "Địa chỉ tương đối C4 tự động đổi theo hàng xuống 2 dòng thành C6; địa chỉ tuyệt đối <code>$F$2</code> giữ nguyên không thay đổi. Vậy công thức tại E6 là <code>=C6*$F$2</code>.",
     "answers": [
       {
         "text": "<code>=C6*$F$2</code>",
@@ -1161,7 +1161,7 @@
     "level": "thong_hieu",
     "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
     "questiontext": "Trong công thức Excel, nếu muốn cố định cả cột và hàng của ô <code>B2</code> để khi sao chép sang các ô khác địa chỉ không bị thay đổi, ta viết như thế nào và có thể dùng phím tắt nào để chuyển nhanh?",
-    "generalfeedback": "Địa chỉ tuyệt đối của ô B2 được viết là $B$2 (có kí hiệu $ trước tên cột B và tên hàng 2). Sau khi nhập B2 trong công thức, nhấn phím F4 để chuyển nhanh sang $B$2.",
+    "generalfeedback": "Địa chỉ tuyệt đối của ô B2 được viết là <code>$B$2</code> (có kí hiệu <code>$</code> trước tên cột B và tên hàng 2). Sau khi nhập B2 trong công thức, nhấn phím F4 để chuyển nhanh sang <code>$B$2</code>.",
     "answers": [
       {
         "text": "Viết là <code>$B$2</code> và có thể nhấn phím <code>F4</code> để chuyển nhanh từ địa chỉ tương đối sang tuyệt đối.",

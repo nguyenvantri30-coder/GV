@@ -669,7 +669,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TOAN7_CH1_PHEP_TINH_SO_HUU_TI",
-    "questiontext": "Tiếp tục thực hiện phép tính cho biểu thức \\(A = \\frac{11}{17} \\cdot \\frac{27}{16} - \\frac{11}{17} \\cdot \\frac{11}{16}\\), giá trị cuối cùng của \\(A\\) bằng bao nhiêu?",
+    "questiontext": "Tính giá trị của biểu thức \\(A = \\frac{11}{17} \\cdot \\frac{27}{16} - \\frac{11}{17} \\cdot \\frac{11}{16}\\). Kết quả cuối cùng của \\(A\\) bằng bao nhiêu?",
     "generalfeedback": "Ta có: \\(A = \\frac{11}{17} \\cdot \\left(\\frac{27}{16} - \\frac{11}{16}\\right) = \\frac{11}{17} \\cdot \\frac{16}{16} = \\frac{11}{17} \\cdot 1 = \\frac{11}{17}\\).",
     "answers": [
       {
@@ -727,7 +727,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_SO_HOC",
-    "questiontext": "Quy đồng và hoàn tất phép tính cho biểu thức \\(B = \\sqrt{9} - \\sqrt{49} + 0{,}25\\), kết quả cuối cùng của \\(B\\) là",
+    "questiontext": "Tính giá trị của biểu thức \\(B = \\sqrt{9} - \\sqrt{49} + 0{,}25\\). Kết quả cuối cùng của \\(B\\) là",
     "generalfeedback": "Ta có: \\(B = 3 - 7 + \\frac{1}{4} = -4 + \\frac{1}{4} = \\frac{-16}{4} + \\frac{1}{4} = -\\frac{15}{4}\\). Cẩn thận tránh nhầm dấu thành \\(-\\frac{17}{4}\\) (nếu làm \\(-4 - \\frac{1}{4}\\)) hoặc \\(\\frac{17}{4}\\).",
     "answers": [
       {
@@ -814,7 +814,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TOAN7_CH4_TAM_GIAC_CAN",
-    "questiontext": "Trong bài toán \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)), \\(NE \\perp MP\\) tại \\(E\\), \\(PF \\perp MN\\) tại \\(F\\), \\(NE\\) cắt \\(PF\\) tại \\(O\\). Từ kết quả \\(\\widehat{ONP} = \\widehat{OPN}\\) đã suy ra ở bước trước, lập luận nào giúp kết luận \\(ON = OP\\)?",
+    "questiontext": "Cho \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)), kẻ \\(NE \\perp MP\\) tại \\(E\\), \\(PF \\perp MN\\) tại \\(F\\), biết \\(NE\\) cắt \\(PF\\) tại \\(O\\) và ta đã có \\(\\widehat{ONP} = \\widehat{OPN}\\). Lập luận nào sau đây giúp kết luận \\(ON = OP\\)?",
     "generalfeedback": "Theo dấu hiệu nhận biết tam giác cân (SGK Toán 7 Tập 1, Bài 16): một tam giác có hai góc bằng nhau thì tam giác đó là tam giác cân. Trong \\(\\triangle ONP\\) có \\(\\widehat{ONP} = \\widehat{OPN}\\) nên \\(\\triangle ONP\\) cân tại \\(O\\), suy ra hai cạnh bên \\(ON = OP\\).",
     "answers": [
       {
@@ -901,7 +901,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_GIA_TRI_TUYET_DOI",
-    "questiontext": "Tiếp tục giải bài toán tìm các số thực \\(x, y, z\\) thoả mãn \\(\\sqrt{(x-4)^2} + \\sqrt{(y+2)^2} + |x + y + z| = 0\\). Từ hai điều kiện \\(\\sqrt{(x-4)^2} = 0\\) và \\(\\sqrt{(y+2)^2} = 0\\), ta tìm được giá trị của \\(x\\) và \\(y\\) là",
+    "questiontext": "Cho bài toán tìm các số thực \\(x, y, z\\) thoả mãn \\(\\sqrt{(x-4)^2} + \\sqrt{(y+2)^2} + |x + y + z| = 0\\). Từ hai điều kiện \\(\\sqrt{(x-4)^2} = 0\\) và \\(\\sqrt{(y+2)^2} = 0\\), ta tìm được giá trị của \\(x\\) và \\(y\\) là",
     "generalfeedback": "Giải \\(\\sqrt{(x-4)^2} = 0 \\Rightarrow (x-4)^2 = 0 \\Rightarrow x - 4 = 0 \\Rightarrow x = 4\\). Giải \\(\\sqrt{(y+2)^2} = 0 \\Rightarrow (y+2)^2 = 0 \\Rightarrow y + 2 = 0 \\Rightarrow y = -2\\). Chú ý đổi dấu đúng khi chuyển vế.",
     "answers": [
       {

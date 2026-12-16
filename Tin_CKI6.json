@@ -268,10 +268,10 @@
     "level": "nhan_biet",
     "metadata_code": "TIN6_C1_THU_DIEN_TU",
     "questiontext": "Trong cấu trúc của một địa chỉ thư điện tử (email), kí tự nào sau đây bắt buộc phải có để ngăn cách tên đăng nhập và địa chỉ máy chủ thư điện tử?",
-    "generalfeedback": "Theo SGK Tin học 6 (Bài 8), địa chỉ thư điện tử có dạng <tên đăng nhập>@<địa chỉ máy chủ thư điện tử>, trong đó kí tự @ là kí tự bắt buộc.",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 8), địa chỉ thư điện tử có dạng &lt;tên đăng nhập&gt;@&lt;địa chỉ máy chủ thư điện tử&gt;, trong đó kí tự @ là kí tự bắt buộc.",
     "answers": [
       {
-        "text": "Kí tự $.",
+        "text": "Kí tự <code>$</code>.",
         "fraction": 0,
         "feedback": ""
       },
@@ -587,7 +587,7 @@
     "level": "nhan_biet",
     "metadata_code": "TIN6_C1_THU_DIEN_TU",
     "questiontext": "Địa chỉ thư điện tử nào sau đây được viết đúng cấu trúc quy định?",
-    "generalfeedback": "Địa chỉ thư điện tử có dạng <tên đăng nhập>@<địa chỉ máy chủ thư điện tử>, ví dụ minhan6a@gmail.com. Các dạng thiếu kí tự @ (minhan6a.vn, www.minhan6a.com) hoặc đảo ngược vị trí máy chủ và tên đăng nhập (gmail.com@minhan6a) đều sai.",
+    "generalfeedback": "Địa chỉ thư điện tử có dạng &lt;tên đăng nhập&gt;@&lt;địa chỉ máy chủ thư điện tử&gt;, ví dụ minhan6a@gmail.com. Các dạng thiếu kí tự @ (minhan6a.vn, www.minhan6a.com) hoặc đảo ngược vị trí máy chủ và tên đăng nhập (gmail.com@minhan6a) đều sai.",
     "answers": [
       {
         "text": "minhan6a.vn",
@@ -1007,7 +1007,7 @@
     "level": "nhan_biet",
     "metadata_code": "TIN6_C1_THU_DIEN_TU",
     "questiontext": "Trong giờ Tin học, học sinh sử dụng thư điện tử để nộp bài tập nhóm cho giáo viên: Mọi địa chỉ thư điện tử (email) đều bắt buộc phải bắt đầu bằng cụm chữ \"www\".",
-    "generalfeedback": "Sai. Cụm chữ \"www\" thường dùng ở đầu tên miền của địa chỉ website, còn địa chỉ thư điện tử có dạng <tên đăng nhập>@<địa chỉ máy chủ thư điện tử> (ví dụ: minh6a@gmail.com) và không bắt đầu bằng \"www\".",
+    "generalfeedback": "Sai. Cụm chữ \"www\" thường dùng ở đầu tên miền của địa chỉ website, còn địa chỉ thư điện tử có dạng &lt;tên đăng nhập&gt;@&lt;địa chỉ máy chủ thư điện tử&gt; (ví dụ: minh6a@gmail.com) và không bắt đầu bằng \"www\".",
     "answers": [
       {
         "text": "Đúng",

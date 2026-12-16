@@ -417,11 +417,16 @@
       line-height: 1.6;
     }
     .q-img {
-      max-width: 100%;
+      display: block;
+      max-width: min(100%, 460px);
+      max-height: 240px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
       border-radius: 8px;
-      margin: 10px 0;
+      margin: 10px auto;
       border: 1px solid var(--gray-300);
-      cursor: pointer;
+      cursor: zoom-in;
     }
 
     /* Option Cards */
@@ -2760,6 +2765,12 @@
         }).join(" ");
       });
 
+      // Bảo vệ địa chỉ tuyệt đối Excel ($D$2, $A$1...) ngoài <code> và công thức LaTeX khỏi bị KaTeX hiểu nhầm là $...$
+      text = text.split(/(<code\b[^>]*>.*?<\/code>|\\\(.*?\\\)|\\\[.*?\\\]|\$\$.*?\$\$)/s).map((part, i) => {
+        if (i % 2 === 1 || !part) return part;
+        return part.replace(/(^|[^\\A-Za-z0-9_])(\$[A-Z]{1,3}\$\d+)/g, "$1<code>$2</code>");
+      }).join("");
+
       return text;
     }
 
@@ -3785,6 +3796,12 @@
       opts.forEach((txt, oIdx) => {
         const isSelected = currentAns === oIdx;
         let extraClass = isSelected ? "selected" : "";
+        if (isSubmitted && !studentInfo?.isKt15p && Array.isArray(q.answers)) {
+          const match = q.answers.find(a => (a.text || "").trim().toLowerCase() === txt.toLowerCase());
+          const isCorrectOpt = !!(match && (match.fraction > 0 || (q.type === "shortanswer" && match.fraction === undefined)));
+          if (isCorrectOpt) extraClass += " correct";
+          else if (isSelected) extraClass += " wrong";
+        }
         out += `
           <div class="opt-card ${extraClass}" style="justify-content:center;text-align:center;font-size:18px;" onclick="selectTrueFalse(${idx}, ${oIdx})">
             <span style="font-size:22px;margin-right:4px;">${oIdx === 0 ? '👍' : '👎'}</span>

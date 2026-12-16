@@ -872,7 +872,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN8_CH4_TINH_CHAT_DUONG_PHAN_GIAC",
-    "questiontext": "Trong bài toán con dốc tạo thành \\(\\triangle ABC\\) (\\(A\\) là nhà, \\(C\\) là đỉnh dốc, \\(B\\) là trường), điểm \\(H \\in AB\\) sao cho \\(CH\\) là đường phân giác của \\(\\widehat{ACB}\\), biết \\(AH = 0{,}36\\text{ km}\\), \\(BH = 0{,}48\\text{ km}\\) và đã tính được quãng đường lên dốc \\(AC = 3\\text{ km}\\). Áp dụng tính chất đường phân giác trong \\(\\triangle ABC\\), độ dài quãng đường xuống dốc \\(BC\\) bằng bao nhiêu km?",
+    "questiontext": "Một con dốc từ nhà tại \\(A\\) lên đỉnh dốc \\(C\\) rồi xuống trường tại \\(B\\) tạo thành \\(\\triangle ABC\\). Điểm \\(H \\in AB\\) sao cho \\(CH\\) là đường phân giác của \\(\\widehat{ACB}\\), biết \\(AH = 0{,}36\\text{ km}\\), \\(BH = 0{,}48\\text{ km}\\) và quãng đường lên dốc \\(AC = 3\\text{ km}\\). Áp dụng tính chất đường phân giác trong \\(\\triangle ABC\\), độ dài quãng đường xuống dốc \\(BC\\) bằng bao nhiêu km?",
     "generalfeedback": "Trong \\(\\triangle ABC\\) có \\(CH\\) là đường phân giác của \\(\\widehat{ACB}\\) (\\(H \\in AB\\)). Áp dụng tính chất đường phân giác ta có: \\(\\frac{AC}{BC} = \\frac{AH}{BH} \\Rightarrow \\frac{3}{BC} = \\frac{0{,}36}{0{,}48} = \\frac{3}{4} \\Rightarrow BC = \\frac{3 \\cdot 0{,}48}{0{,}36} = 4\\text{ (km)}\\).",
     "answers": [
       {
@@ -901,7 +901,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN8_CH4_TINH_CHAT_DUONG_PHAN_GIAC",
-    "questiontext": "Tiếp tục bài toán con dốc \\(\\triangle ABC\\) (\\(A\\) là nhà, \\(C\\) là đỉnh dốc, \\(B\\) là trường; \\(CH\\) là phân giác \\(\\widehat{ACB}\\) với \\(AH = 0{,}36\\text{ km}\\), \\(BH = 0{,}48\\text{ km}\\); lên dốc \\(AC\\) hết \\(0{,}5\\text{ giờ}\\) với vận tốc \\(6\\text{ km/h}\\) nên \\(AC = 3\\text{ km}\\) và \\(BC = 4\\text{ km}\\)). Hỏi thời gian bạn Nam đi xuống dốc từ \\(C\\) đến trường tại \\(B\\) hết bao nhiêu giờ nếu tốc độ trung bình xuống dốc là \\(16\\text{ km/h}\\)?",
+    "questiontext": "Một con dốc tạo thành \\(\\triangle ABC\\) (\\(A\\) là nhà, \\(C\\) là đỉnh dốc, \\(B\\) là trường) có \\(CH\\) là đường phân giác của \\(\\widehat{ACB}\\) với \\(AH = 0{,}36\\text{ km}\\), \\(BH = 0{,}48\\text{ km}\\); bạn Nam đạp xe lên dốc \\(AC\\) hết \\(0{,}5\\text{ giờ}\\) với tốc độ \\(6\\text{ km/h}\\) (tính được \\(AC = 3\\text{ km}\\) và \\(BC = 4\\text{ km}\\)). Hỏi thời gian bạn Nam đi xuống dốc từ \\(C\\) đến \\(B\\) hết bao nhiêu giờ nếu tốc độ trung bình xuống dốc là \\(16\\text{ km/h}\\)?",
     "generalfeedback": "Áp dụng công thức tính thời gian \\(t = \\frac{s}{v}\\): thời gian bạn Nam đi xuống dốc từ \\(C\\) đến \\(B\\) là \\(t_{CB} = \\frac{BC}{v_{CB}} = \\frac{4}{16} = 0{,}25\\text{ (giờ)}\\). Lỗi hay gặp là lấy nhầm vận tốc chia quãng đường (ra \\(4\\text{ giờ}\\)) hoặc dùng nhầm độ dài \\(AC\\) thay vì \\(BC\\).",
     "answers": [
       {
