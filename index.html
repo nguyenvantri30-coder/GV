@@ -275,6 +275,12 @@
       border-radius: 8px;
       background: #fff;
       transition: border-color 0.2s;
+      user-select: text !important;
+      -webkit-user-select: text !important;
+    }
+    input, textarea, select {
+      user-select: text !important;
+      -webkit-user-select: text !important;
     }
     .form-control:focus {
       outline: none;
@@ -981,8 +987,11 @@
       </div>
 
       <div class="form-group">
-        <label>Họ và tên học sinh (nhập đúng có dấu để kiểm tra danh sách):</label>
-        <input type="text" id="hotenInput" class="form-control" placeholder="Ví dụ: Nguyễn Văn An">
+        <label>Họ và tên học sinh (chọn nhanh trong danh sách lớp hoặc nhập đúng họ tên):</label>
+        <select id="quickStudentSelect" class="form-control" style="display:none;margin-bottom:8px;background:#f0fdf4;border-color:#86efac;font-weight:600;" onchange="onQuickStudentSelected()">
+          <option value="">-- 👆 Chạm để chọn nhanh tên của em trong lớp --</option>
+        </select>
+        <input type="text" id="hotenInput" class="form-control" autocomplete="name" placeholder="Hoặc gõ họ tên (Ví dụ: Nguyễn Văn An)">
         <div id="studentValidateMsg" style="font-size:13px;margin-top:6px;font-weight:600;"></div>
       </div>
 
@@ -1162,6 +1171,22 @@
     </div>
   </div>
 
+  <!-- MODAL XÁC NHẬN NỘP BÀI IN-PAGE (Tương thích 100% Zalo / Messenger / Mobile WebView) -->
+  <div class="result-overlay" id="submitConfirmModal" style="display:none;z-index:1200;">
+    <div class="result-card" style="max-width:390px;">
+      <h2 style="font-size:20px;margin-bottom:10px;color:var(--primary);">📋 XÁC NHẬN NỘP BÀI</h2>
+      <p id="submitConfirmMsg" style="font-size:15px;color:var(--gray-900);margin-bottom:18px;line-height:1.5;">Em có chắc chắn muốn nộp bài không?</p>
+      <div style="display:flex;gap:10px;">
+        <button type="button" class="btn-main" style="flex:1;background:var(--gray-700);margin-top:0;font-size:15px;padding:12px;" onclick="closeSubmitConfirm()">
+          ↩️ Làm tiếp
+        </button>
+        <button type="button" class="btn-main" style="flex:1.3;background:var(--success);margin-top:0;font-size:15px;padding:12px;" onclick="executeConfirmedSubmit()">
+          ✅ NỘP BÀI NGAY
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- Modal Zoom Hình Ảnh SGK In-Page (Không mở tab mới để không vi phạm giám sát) -->
   <div id="imgZoomOverlay" onclick="closeZoomImage()">
     <button id="imgZoomCloseBtn" onclick="closeZoomImage()" title="Đóng">✕</button>
@@ -1184,6 +1209,35 @@
     const FOLDER_ID = "1blXhHW57rTEZXuzS2ArNjgDF5xvLB-PD";
     const MODEL_URL = "https://justadudewhohacks.github.io/face-api.js/models";
     const MAX_KT15P_ATTEMPTS = 5;
+    const _memStorage = {};
+    function safeGetItem(key) {
+      try {
+        const val = localStorage.getItem(key);
+        return val !== null ? val : (_memStorage[key] !== undefined ? _memStorage[key] : null);
+      } catch (e) {
+        return _memStorage[key] !== undefined ? _memStorage[key] : null;
+      }
+    }
+    function safeSetItem(key, val) {
+      _memStorage[key] = String(val);
+      try { localStorage.setItem(key, String(val)); } catch (e) {}
+    }
+
+    const DEFAULT_CATALOG_SUBJECTS = {
+      "Toán_hoc_Khối_6": { lessons: [] },
+      "Toán_hoc_Khối_7": { lessons: [] },
+      "Toán_hoc_Khối_8": { lessons: [] },
+      "Tin_hoc_Khối_6":  { lessons: [] },
+      "Tin_hoc_Khối_8":  { lessons: [] },
+      "Toán_hoc_Khối_9": { lessons: [] }
+    };
+    const DEFAULT_SCHOOL_CLASSES = [
+      "6A1","6A2","6A3","6A4","6A5","6A6","6A7","6A8","6A9","6A10","6A11",
+      "7A1","7A2","7A3","7A4","7A5","7A6","7A7","7A8","7A9","7A10",
+      "8A1","8A2","8A3","8A4","8A5","8A6","8A7","8A8","8A9","8A10",
+      "9A1","9A2","9A3","9A4","9A5","9A6","9A7","9A8","9A9","9A10","9A11","9A12"
+    ].map(l => ({ TenLop: l, Khoi: l.charAt(0) }));
+
     const KT15P_CATALOG = {
       "Toan6": [
         { key: "15P_1", filename: "Toan6_15p_1.json", title: "Bài kiểm tra 15 phút số 1 (Bài 1 → Bài 7)" },
@@ -1321,7 +1375,7 @@
     }
 
     let studentMaster = null;
-    let schoolClasses = [];
+    let schoolClasses = DEFAULT_SCHOOL_CLASSES.slice();
     let isStudentVerified = false;
     let isAdminMode = false;
     let cachedRawQuestions = [];
@@ -1334,7 +1388,7 @@
     let siblingStatusTag = "";
 
     function verifySiblingSecret() {
-      const lastStuStr = localStorage.getItem("quiz_last_student_obj");
+      const lastStuStr = safeGetItem("quiz_last_student_obj");
       let lastStu = null;
       try { if (lastStuStr) lastStu = JSON.parse(lastStuStr); } catch (e) {}
       const resMsg = document.getElementById("challengeResultMsg");
@@ -1381,7 +1435,7 @@
     }
 
     function enableSoftAuditPass() {
-      const lastStuStr = localStorage.getItem("quiz_last_student_obj");
+      const lastStuStr = safeGetItem("quiz_last_student_obj");
       let lastStu = null;
       try { if (lastStuStr) lastStu = JSON.parse(lastStuStr); } catch (e) {}
 
@@ -1731,27 +1785,21 @@
       onModeChanged();
       initServerBanner();
 
-      if (!isKt15pActive()) {
-        await ensureCameraInitialized();
-      }
-      await loadCatalog();
-      await loadClassesAndStudents();
+      // Nạp ngay danh mục môn & lớp mặc định để học sinh trên mạng 4G chậm chọn được liền
+      renderSubjectOptions({ subjects: DEFAULT_CATALOG_SUBJECTS });
 
-      // Phục hồi lựa chọn trước đó nếu hợp lệ
-      const savedSubKey = localStorage.getItem("quiz_subkey");
-      const savedName = localStorage.getItem("quiz_hoten");
-      const savedLop = localStorage.getItem("quiz_lop");
+      const savedSubKey = safeGetItem("quiz_subkey");
+      const savedName = safeGetItem("quiz_hoten");
+      const savedLop = safeGetItem("quiz_lop");
 
       if (savedSubKey && document.getElementById("subjectSelect").querySelector(`option[value="${savedSubKey}"]`)) {
         document.getElementById("subjectSelect").value = savedSubKey;
       }
-      // Kích hoạt cập nhật combo lớp và bài 15p theo môn đã chọn
       onSubjectChanged();
-
       if (savedLop && document.getElementById("lopSelect").querySelector(`option[value="${savedLop}"]`)) {
         document.getElementById("lopSelect").value = savedLop;
       }
-      // Hỗ trợ đăng nhập Admin qua URL param (vd: ?admin=1 hoặc ?role=admin)
+
       const urlParams = new URLSearchParams(window.location.search);
       if (urlParams.get("admin") === "1" || urlParams.get("role") === "admin" || urlParams.get("mode") === "admin") {
         document.getElementById("hotenInput").value = "Admin";
@@ -1760,6 +1808,28 @@
         document.getElementById("hotenInput").value = savedName;
         validateStudentName();
       }
+
+      if (!isKt15pActive()) {
+        await ensureCameraInitialized();
+      }
+
+      // Tải song song danh mục bài học và danh sách lớp/học sinh để tăng tốc trên điện thoại
+      await Promise.allSettled([loadCatalog(), loadClassesAndStudents()]);
+
+      // Đồng bộ lại sau khi nạp xong dữ liệu từ máy chủ
+      const curSub = document.getElementById("subjectSelect").value || savedSubKey;
+      if (curSub && document.getElementById("subjectSelect").querySelector(`option[value="${curSub}"]`)) {
+        document.getElementById("subjectSelect").value = curSub;
+      }
+      onSubjectChanged();
+      const curLop = document.getElementById("lopSelect").value || savedLop;
+      if (curLop && document.getElementById("lopSelect").querySelector(`option[value="${curLop}"]`)) {
+        document.getElementById("lopSelect").value = curLop;
+      }
+      populateClassStudentDropdown();
+      validateStudentName();
+      updateMasteryDashboard();
+      checkCanStart();
 
       if (!isKt15pActive()) {
         await loadFaceModels();
@@ -1836,26 +1906,81 @@
         isStudentVerified = false;
         document.getElementById("studentValidateMsg").textContent = "";
       }
+      populateClassStudentDropdown();
       checkCanStart();
+    }
+
+    function populateClassStudentDropdown() {
+      const lop = document.getElementById("lopSelect")?.value || "";
+      const qSel = document.getElementById("quickStudentSelect");
+      if (!qSel) return;
+      if (!lop || !studentMaster || !Array.isArray(studentMaster[lop]) || studentMaster[lop].length === 0) {
+        qSel.style.display = "none";
+        qSel.innerHTML = '<option value="">-- 👆 Chạm để chọn nhanh tên của em trong lớp --</option>';
+        return;
+      }
+      const list = studentMaster[lop];
+      const curNameNorm = normalizeVietnamese(document.getElementById("hotenInput")?.value || "");
+      qSel.innerHTML = `<option value="">-- 👆 Chạm chọn nhanh tên em (Lớp ${lop} - ${list.length} HS) --</option>`;
+      list.forEach((st, idx) => {
+        const opt = document.createElement("option");
+        opt.value = st.HoTen;
+        opt.textContent = `${idx + 1}. ${st.HoTen}`;
+        if (curNameNorm && normalizeVietnamese(st.HoTen) === curNameNorm) {
+          opt.selected = true;
+        }
+        qSel.appendChild(opt);
+      });
+      qSel.style.display = "block";
+    }
+
+    function onQuickStudentSelected() {
+      const qSel = document.getElementById("quickStudentSelect");
+      const nameInput = document.getElementById("hotenInput");
+      if (qSel && nameInput && qSel.value) {
+        nameInput.value = qSel.value;
+        validateStudentName();
+        updateMasteryDashboard();
+        checkCanStart();
+      }
+    }
+
+    async function fetchLocalOrGvRaw(filename) {
+      try {
+        const r1 = await fetch(`${filename}?v=` + Date.now());
+        if (r1.ok) return r1;
+      } catch (e) {}
+      return await fetch(`${GV_RAW}/${filename}?v=` + Date.now());
     }
 
     async function loadClassesAndStudents() {
       try {
-        // 1. Tải danh sách lớp toàn trường
-        const resCls = await fetch(`${GV_RAW}/dslop.json?v=` + Date.now());
-        if (resCls.ok) {
-          schoolClasses = await resCls.json();
-          updateClassOptionsForGrade();
-        }
-
-        // 2. Tải master danh sách học sinh toàn trường
-        const resStus = await fetch(`${GV_RAW}/dshs_master.json?v=` + Date.now());
-        if (resStus.ok) {
-          studentMaster = await resStus.json();
-          console.log("Đã tải xong dshs_master.json toàn trường");
+        // 1. Tải danh sách lớp toàn trường (ưu tiên cùng tên miền cho mạng 4G di động)
+        const resCls = await fetchLocalOrGvRaw("dslop.json");
+        if (resCls && resCls.ok) {
+          const parsedCls = await resCls.json();
+          if (Array.isArray(parsedCls) && parsedCls.length > 0) {
+            schoolClasses = parsedCls;
+            updateClassOptionsForGrade();
+          }
         }
       } catch (e) {
-        console.warn("Lỗi nạp dslop/dshs:", e);
+        console.warn("Lỗi nạp dslop (dùng danh sách lớp mặc định):", e);
+      }
+
+      try {
+        // 2. Tải master danh sách học sinh toàn trường (ưu tiên cùng tên miền)
+        const resStus = await fetchLocalOrGvRaw("dshs_master.json");
+        if (resStus && resStus.ok) {
+          studentMaster = await resStus.json();
+          console.log("Đã tải xong dshs_master.json toàn trường");
+          populateClassStudentDropdown();
+          validateStudentName();
+          updateMasteryDashboard();
+          checkCanStart();
+        }
+      } catch (e) {
+        console.warn("Lỗi nạp dshs_master:", e);
       }
     }
 
@@ -1866,10 +1991,14 @@
       const numGroup = document.getElementById("groupNumQuestions");
       const numSel = document.getElementById("numQuestionsSelect");
       const timerTxt = document.getElementById("timerTxt");
+      const dlBtn = document.getElementById("downloadBankBtn");
+      const sibCard = document.getElementById("siblingChallengeCard");
 
       if (camGroup) camGroup.style.display = ktActive ? "none" : "block";
       if (camBanner) camBanner.style.display = ktActive ? "block" : "none";
       if (numGroup) numGroup.style.display = ktActive ? "none" : "block";
+      if (dlBtn) dlBtn.style.display = (ktActive && !isAdminMode) ? "none" : "flex";
+      if (ktActive && sibCard) sibCard.style.display = "none";
       if (ktActive && numSel) numSel.value = "15";
 
       if (document.getElementById("startScreen")?.style?.display !== "none" && timerTxt) {
@@ -1916,6 +2045,7 @@
     }
 
     function onClassChanged() {
+      populateClassStudentDropdown();
       validateStudentName();
       checkCanStart();
     }
@@ -1923,9 +2053,11 @@
     function normalizeVietnamese(str) {
       if (!str) return "";
       return str.toLowerCase()
+        .replace(/[\u200B-\u200D\uFEFF\u00A0]/g, " ")
         .normalize("NFD")
         .replace(/[\u0300-\u036f]/g, "")
         .replace(/đ/g, "d")
+        .replace(/[.,;!?'"`’‘“”\-_]+/g, " ")
         .replace(/\s+/g, " ")
         .trim();
     }
@@ -1977,6 +2109,7 @@
           camBadge.style.background = "rgba(124,58,237,0.85)";
         }
 
+        updateKt15pUiState();
         checkCanStart();
         return true;
       }
@@ -2021,15 +2154,29 @@
         msgEl.textContent = `✅ Xác thực thành công: ${found.HoTen} (Mã HS: ${found.MaHs || found.HsId || 'OK'})`;
         msgEl.style.color = "var(--success)";
 
+        const qSel = document.getElementById("quickStudentSelect");
+        if (qSel && qSel.value !== found.HoTen) {
+          qSel.value = found.HoTen;
+        }
+
         // Kiểm tra xem thiết bị này trước đó đã có học sinh khác làm không (Thử thách bảo mật bí mật)
-        const lastStuStr = localStorage.getItem("quiz_last_student_obj");
+        const lastStuStr = safeGetItem("quiz_last_student_obj");
         let lastStu = null;
         try { if (lastStuStr) lastStu = JSON.parse(lastStuStr); } catch (e) {}
 
         const card = document.getElementById("siblingChallengeCard");
+        const ktActive = isKt15pActive();
         if (lastStu && normalizeVietnamese(lastStu.hoten) !== normalizeVietnamese(found.HoTen)) {
-          if (card) card.style.display = "block";
-          siblingChallengePending = true;
+          if (ktActive) {
+            // Bài kiểm tra 15p không dùng camera & cho phép dùng chung điện thoại gia đình, chỉ ghi chú vào báo cáo
+            if (card) card.style.display = "none";
+            siblingChallengePending = false;
+            siblingChallengeResolved = true;
+            siblingStatusTag = `Chung thiết bị với ${lastStu.hoten} (${lastStu.lop})`;
+          } else {
+            if (card) card.style.display = "block";
+            siblingChallengePending = true;
+          }
         } else {
           if (card) card.style.display = "none";
           siblingChallengePending = false;
@@ -2037,6 +2184,7 @@
           siblingStatusTag = "";
         }
 
+        updateKt15pUiState();
         updateMasteryDashboard();
         checkCanStart();
         return true;
@@ -2055,40 +2203,58 @@
       }
     }
 
+    function renderSubjectOptions(catObj) {
+      const sel = document.getElementById("subjectSelect");
+      if (!sel) return;
+      const prevVal = sel.value;
+      sel.innerHTML = '<option value="">-- Chọn Môn & Khối --</option>';
+
+      const subjectLabels = {
+        "Tin_hoc_Khối_6": "Tin học - Khối 6 (GDPT 2018)",
+        "Tin_hoc_Khối_8": "Tin học - Khối 8 (GDPT 2018)",
+        "Toán_hoc_Khối_6": "Toán học - Khối 6 (GDPT 2018)",
+        "Toán_hoc_Khối_7": "Toán học - Khối 7 (GDPT 2018)",
+        "Toán_hoc_Khối_8": "Toán học - Khối 8 (GDPT 2018)",
+        "Toán_hoc_Khối_9": "Toán học - Khối 9 (GDPT 2018)",
+        "Toan_hoc_Khối_6": "Toán học - Khối 6 (GDPT 2018)",
+        "Toan_hoc_Khối_7": "Toán học - Khối 7 (GDPT 2018)",
+        "Toan_hoc_Khối_8": "Toán học - Khối 8 (GDPT 2018)",
+        "Toan_hoc_Khối_9": "Toán học - Khối 9 (GDPT 2018)"
+      };
+
+      const subjects = (catObj && catObj.subjects) ? catObj.subjects : DEFAULT_CATALOG_SUBJECTS;
+      if (!subjects["Tin_hoc_Khối_6"]) {
+        subjects["Tin_hoc_Khối_6"] = { lessons: [] };
+      }
+
+      for (const key in subjects) {
+        const opt = document.createElement("option");
+        opt.value = key;
+        opt.textContent = subjectLabels[key] || key;
+        sel.appendChild(opt);
+      }
+
+      if (prevVal && sel.querySelector(`option[value="${prevVal}"]`)) {
+        sel.value = prevVal;
+      }
+    }
+
     async function loadCatalog() {
       try {
         const res = await fetch(`${GITHUB_RAW}/catalog.json?v=` + Date.now());
+        if (!res.ok) throw new Error("HTTP " + res.status);
         catalog = await res.json();
-        const sel = document.getElementById("subjectSelect");
-        sel.innerHTML = '<option value="">-- Chọn Môn & Khối --</option>';
-
-        const subjectLabels = {
-          "Tin_hoc_Khối_6": "Tin học - Khối 6 (GDPT 2018)",
-          "Tin_hoc_Khối_8": "Tin học - Khối 8 (GDPT 2018)",
-          "Toán_hoc_Khối_6": "Toán học - Khối 6 (GDPT 2018)",
-          "Toán_hoc_Khối_7": "Toán học - Khối 7 (GDPT 2018)",
-          "Toán_hoc_Khối_8": "Toán học - Khối 8 (GDPT 2018)",
-          "Toán_hoc_Khối_9": "Toán học - Khối 9 (GDPT 2018)",
-          "Toan_hoc_Khối_6": "Toán học - Khối 6 (GDPT 2018)",
-          "Toan_hoc_Khối_7": "Toán học - Khối 7 (GDPT 2018)",
-          "Toan_hoc_Khối_8": "Toán học - Khối 8 (GDPT 2018)",
-          "Toan_hoc_Khối_9": "Toán học - Khối 9 (GDPT 2018)"
-        };
-
         if (!catalog.subjects) catalog.subjects = {};
         if (!catalog.subjects["Tin_hoc_Khối_6"]) {
           catalog.subjects["Tin_hoc_Khối_6"] = { lessons: [] };
         }
-
-        for (const key in catalog.subjects) {
-          const opt = document.createElement("option");
-          opt.value = key;
-          opt.textContent = subjectLabels[key] || key;
-          sel.appendChild(opt);
-        }
+        renderSubjectOptions(catalog);
       } catch (err) {
-        console.error("Lỗi nạp catalog:", err);
-        alert("Không tải được danh mục môn học từ GitHub. Kiểm tra kết nối mạng!");
+        console.warn("Lỗi nạp catalog từ ALSM-QuizBank (dùng danh mục mặc định cho bài 15p):", err);
+        if (!catalog) {
+          catalog = { subjects: JSON.parse(JSON.stringify(DEFAULT_CATALOG_SUBJECTS)) };
+        }
+        renderSubjectOptions(catalog);
       }
     }
 
@@ -2148,7 +2314,7 @@
       lessonSel.innerHTML = "";
 
       // Lưu lại môn đã chọn
-      if (subKey) localStorage.setItem("quiz_subkey", subKey);
+      if (subKey) safeSetItem("quiz_subkey", subKey);
 
       // CẬP NHẬT DANH SÁCH LỚP & ĐỀ 15P THEO ĐÚNG MÔN VÀ KHỐI ĐƯỢC CHỌN
       updateClassOptionsForGrade();
@@ -2243,13 +2409,20 @@
         }
       }
 
-      btn.textContent = "BẮT ĐẦU LÀM BÀI";
-      const siblingOk = (!siblingChallengePending || siblingChallengeResolved);
+      const siblingOk = ktActive ? true : (!siblingChallengePending || siblingChallengeResolved);
       const camOk = ktActive ? true : cameraReady;
       if (contentReady && lop && isStudentVerified && camOk && siblingOk) {
+        btn.textContent = "BẮT ĐẦU LÀM BÀI";
         btn.disabled = false;
       } else {
         btn.disabled = true;
+        if (!s) btn.textContent = "👆 VUI LÒNG CHỌN MÔN & KHỐI";
+        else if (!contentReady) btn.textContent = "👆 VUI LÒNG CHỌN BÀI KIỂM TRA / BÀI HỌC";
+        else if (!lop) btn.textContent = "👆 VUI LÒNG CHỌN LỚP HỌC CỦA EM";
+        else if (!isStudentVerified) btn.textContent = "👆 VUI LÒNG CHỌN HOẶC NHẬP ĐÚNG HỌ TÊN";
+        else if (!camOk) btn.textContent = "📷 VUI LÒNG BẬT CAMERA ĐỂ BẮT ĐẦU";
+        else if (!siblingOk) btn.textContent = "🔐 VUI LÒNG XÁC THỰC THIẾT BỊ DÙNG CHUNG";
+        else btn.textContent = "BẮT ĐẦU LÀM BÀI";
       }
     }
 
@@ -2470,9 +2643,9 @@
       }
     });
 
-    // Anti-cheat: tab switch detection (Mobile & Desktop) - VÔ HIỆU HÓA KHI LÀ ADMIN
+    // Anti-cheat: tab switch detection (Mobile & Desktop) - VÔ HIỆU HÓA KHI LÀ ADMIN HOẶC BÀI KIỂM TRA 15P (TRÁNH HỦY BÀI DO CUỘC GỌI / TẮT MÀN HÌNH ĐIỆN THOẠI)
     document.addEventListener("visibilitychange", () => {
-      if (isAdminMode) return; // Admin được phép chuyển tab, chia sẻ màn hình thoải mái
+      if (isAdminMode || studentInfo?.isKt15p) return;
       if (document.hidden && !isSubmitted && currentQuestions.length > 0) {
         tabWarnings++;
         if (tabWarnings < 2) {
@@ -2946,6 +3119,10 @@
     }
 
     async function downloadExamDoc() {
+      if (isKt15pActive() && !isAdminMode) {
+        alert("🔒 Bài kiểm tra 15 phút không hỗ trợ tải bộ đề Word!");
+        return;
+      }
       const btn = document.getElementById("downloadBankBtn");
       const origText = btn ? btn.innerHTML : "📥 TẢI BỘ ĐỀ (WORD)";
       if (btn) {
@@ -3174,9 +3351,8 @@
       try {
         if (ktActive && ktItem) {
           lessonTitle = `${ktItem.title} (${subKey.replace(/_/g, " ")})`;
-          let rKt = await fetch(`${GV_RAW}/${ktItem.filename}?v=` + Date.now());
-          if (!rKt.ok) rKt = await fetch(`${ktItem.filename}?v=` + Date.now());
-          if (!rKt.ok) throw new Error("Không tải được đề kiểm tra 15 phút (" + ktItem.filename + ")");
+          let rKt = await fetchLocalOrGvRaw(ktItem.filename);
+          if (!rKt || !rKt.ok) throw new Error("Không tải được đề kiểm tra 15 phút (" + ktItem.filename + ")");
           let ktData = await rKt.json();
           let rawList = Array.isArray(ktData) ? ktData : (ktData && Array.isArray(ktData.questions) ? ktData.questions : []);
           questionsToLoad = rawList;
@@ -3319,8 +3495,8 @@
 
         timeLeft = ktActive ? (15 * 60) : (45 * 60);
         quizStartTime = Date.now();
-        localStorage.setItem("quiz_hoten", hoten);
-        localStorage.setItem("quiz_lop", lop);
+        safeSetItem("quiz_hoten", hoten);
+        safeSetItem("quiz_lop", lop);
 
         // Lưu ngân hàng đề vào bộ nhớ cache để phục vụ sinh đề mới khi vi phạm
         cachedRawQuestions = questionsToLoad;
@@ -3409,7 +3585,7 @@
           return imgFile;
         }
         if (imgFile.startsWith("kt15p_")) {
-          return `${GV_RAW}/images/${imgFile}`;
+          return `images/${imgFile}`;
         }
         if (imgFile.startsWith("de_thi_") || imgFile.startsWith("hinh_")) {
           let g = "";
@@ -3432,7 +3608,8 @@
         const qbFallback = (imgFile.startsWith("kt15p_") && origName && q._imgBase) ? `${q._imgBase}${origName}` : "";
         const br = extraBreak ? "<br>" : "";
         if (imgFile.startsWith("kt15p_")) {
-          return `${br}<img src="${pUrl}" class="q-img" alt="Hình minh họa" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${relUrl}';}else if(this.dataset.fb==='1'&&'${qbFallback}'){this.dataset.fb='2';this.src='${qbFallback}';}else{this.style.display='none';}" onclick="zoomImage(this.src)">`;
+          const gvFallback = `${GV_RAW}/images/${imgFile}`;
+          return `${br}<img src="${pUrl}" class="q-img" alt="Hình minh họa" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${gvFallback}';}else if(this.dataset.fb==='1'&&'${qbFallback}'){this.dataset.fb='2';this.src='${qbFallback}';}else{this.style.display='none';}" onclick="zoomImage(this.src)">`;
         }
         const fbUrl = `${GV_RAW}/images/${imgFile}`;
         return `${br}<img src="${pUrl}" class="q-img" alt="Hình minh họa" onerror="if(this.src!=='${fbUrl}'){this.src='${fbUrl}';}else{this.style.display='none';}" onclick="zoomImage(this.src)">`;
@@ -3863,6 +4040,7 @@
        ========================================================================= */
     function startTimer() {
       if (timer) clearInterval(timer);
+      const totalDurationSec = timeLeft;
       const display = document.getElementById("timerTxt");
       const updateDisplay = () => {
         const m = Math.floor(timeLeft / 60);
@@ -3871,12 +4049,16 @@
       };
       updateDisplay();
       timer = setInterval(() => {
-        timeLeft--;
+        if (quizStartTime > 0) {
+          const elapsed = Math.floor((Date.now() - quizStartTime) / 1000);
+          timeLeft = Math.max(0, totalDurationSec - elapsed);
+        } else {
+          timeLeft = Math.max(0, timeLeft - 1);
+        }
         updateDisplay();
 
         if (timeLeft <= 0) {
           clearInterval(timer);
-          alert("Hết giờ làm bài! Hệ thống tự động nộp bài.");
           submitQuiz();
         }
       }, 1000);
@@ -3891,15 +4073,31 @@
         return ans === null || ans === undefined || ans === "" || (typeof ans === "object" && Object.keys(ans).length === 0);
       }).length;
 
-      let msg = "Bạn có chắc chắn muốn nộp bài?";
+      let msg = "Em có chắc chắn muốn nộp bài không?";
       if (unanswered > 0) {
-        msg = `Bạn còn ${unanswered} câu chưa làm! ${msg}`;
+        msg = `Em còn ${unanswered} câu chưa làm! ${msg}`;
       }
 
-      if (confirm(msg)) {
+      const modal = document.getElementById("submitConfirmModal");
+      const msgEl = document.getElementById("submitConfirmMsg");
+      if (modal && msgEl) {
+        msgEl.textContent = msg;
+        modal.style.display = "flex";
+      } else if (confirm(msg)) {
         closeDrawer();
         submitQuiz();
       }
+    }
+
+    function closeSubmitConfirm() {
+      const modal = document.getElementById("submitConfirmModal");
+      if (modal) modal.style.display = "none";
+    }
+
+    function executeConfirmedSubmit() {
+      closeSubmitConfirm();
+      closeDrawer();
+      submitQuiz();
     }
 
     async function submitQuiz() {
@@ -4138,8 +4336,8 @@
           if (retryBtn) retryBtn.style.display = "none";
 
           // Lưu lại học sinh cuối cùng dùng thiết bị này (phục vụ xác nhận anh em)
-          localStorage.setItem("quiz_last_hoten", studentInfo.hoten);
-          localStorage.setItem("quiz_last_lop", studentInfo.lop);
+          safeSetItem("quiz_last_hoten", studentInfo.hoten);
+          safeSetItem("quiz_last_lop", studentInfo.lop);
         } else {
           statusTxt.textContent = "⚠️ Máy chủ phản hồi: " + resText + ". Bạn có thể bấm nút thử lại!";
           statusTxt.style.color = "#c53030";
@@ -4210,7 +4408,7 @@
 
         // Generate / retrieve device fingerprint (chống làm hộ)
         function getDeviceID() {
-          let id = localStorage.getItem("quiz_device_id");
+          let id = safeGetItem("quiz_device_id");
           if (id) return id;
           let canvas = document.createElement("canvas");
           let ctx = canvas.getContext("2d");
@@ -4224,7 +4422,7 @@
             hash |= 0;
           }
           id = "DEV" + Math.abs(hash);
-          localStorage.setItem("quiz_device_id", id);
+          safeSetItem("quiz_device_id", id);
           return id;
         }
 
@@ -4236,7 +4434,7 @@
         }
 
         // Lưu đối tượng học sinh hiện tại làm người dùng gần nhất trên máy này
-        localStorage.setItem("quiz_last_student_obj", JSON.stringify({
+        safeSetItem("quiz_last_student_obj", JSON.stringify({
           hoten: studentInfo.hoten,
           lop: studentInfo.lop,
           dob_dmy: (currentStudentData && currentStudentData.dob_dmy) ? currentStudentData.dob_dmy : "",
