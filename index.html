@@ -1229,7 +1229,8 @@
       "Toán_hoc_Khối_8": { lessons: [] },
       "Tin_hoc_Khối_6":  { lessons: [] },
       "Tin_hoc_Khối_8":  { lessons: [] },
-      "Toán_hoc_Khối_9": { lessons: [] }
+      "Toán_hoc_Khối_9": { lessons: [] },
+      "GDDP_Khối_9":     { lessons: [] }
     };
     const DEFAULT_SCHOOL_CLASSES = [
       "6A1","6A2","6A3","6A4","6A5","6A6","6A7","6A8","6A9","6A10","6A11",
@@ -1260,6 +1261,9 @@
       "Tin8": [
         { key: "15P_1", filename: "Tin8_15p_1.json", title: "Bài kiểm tra 15 phút số 1 (Bài 1 → Bài 4)" },
         { key: "15P_2", filename: "Tin8_15p_2.json", title: "Bài kiểm tra 15 phút số 2 (Bài 5 → Bài 8a)" }
+      ],
+      "GDDP9": [
+        { key: "15P_1", filename: "GDDP9_15p_1.json", title: "Bài kiểm tra 15 phút - Chủ đề Văn xuôi Lâm Đồng" }
       ]
     };
 
@@ -1285,10 +1289,13 @@
 
     function getSubjectGradeCode(subKey) {
       if (!subKey) return "";
-      const isTin = subKey.toLowerCase().includes("tin");
+      const low = subKey.toLowerCase();
+      const isGddp = low.includes("gddp") || low.includes("gdđp");
+      const isTin = low.includes("tin");
       const m = subKey.match(/(\d+)/);
       const grade = m ? m[1] : "";
       if (!grade) return "";
+      if (isGddp) return "GDDP" + grade;
       return (isTin ? "Tin" : "Toan") + grade;
     }
 
@@ -2219,12 +2226,16 @@
         "Toan_hoc_Khối_6": "Toán học - Khối 6 (GDPT 2018)",
         "Toan_hoc_Khối_7": "Toán học - Khối 7 (GDPT 2018)",
         "Toan_hoc_Khối_8": "Toán học - Khối 8 (GDPT 2018)",
-        "Toan_hoc_Khối_9": "Toán học - Khối 9 (GDPT 2018)"
+        "Toan_hoc_Khối_9": "Toán học - Khối 9 (GDPT 2018)",
+        "GDDP_Khối_9": "Giáo dục địa phương - Khối 9 (GDPT 2018)"
       };
 
       const subjects = (catObj && catObj.subjects) ? catObj.subjects : DEFAULT_CATALOG_SUBJECTS;
       if (!subjects["Tin_hoc_Khối_6"]) {
         subjects["Tin_hoc_Khối_6"] = { lessons: [] };
+      }
+      if (!subjects["GDDP_Khối_9"]) {
+        subjects["GDDP_Khối_9"] = { lessons: [] };
       }
 
       for (const key in subjects) {
@@ -2247,6 +2258,9 @@
         if (!catalog.subjects) catalog.subjects = {};
         if (!catalog.subjects["Tin_hoc_Khối_6"]) {
           catalog.subjects["Tin_hoc_Khối_6"] = { lessons: [] };
+        }
+        if (!catalog.subjects["GDDP_Khối_9"]) {
+          catalog.subjects["GDDP_Khối_9"] = { lessons: [] };
         }
         renderSubjectOptions(catalog);
       } catch (err) {
@@ -2294,17 +2308,19 @@
         }
       }
 
-      // Cập nhật trạng thái tùy chọn 15P_3 trong decuongSelect
+      // Cập nhật trạng thái tùy chọn 15P_2, 15P_3 trong decuongSelect
       const dcSel = document.getElementById("decuongSelect");
       if (dcSel) {
-        const opt3 = dcSel.querySelector('option[value="15P_3"]');
-        if (opt3) {
-          const has3 = list.some(x => x.key === "15P_3");
-          opt3.disabled = subKey ? !has3 : false;
-          if (opt3.disabled && dcSel.value === "15P_3") {
-            dcSel.value = "15P_1";
+        ["15P_2", "15P_3"].forEach(k => {
+          const optK = dcSel.querySelector(`option[value="${k}"]`);
+          if (optK) {
+            const hasK = list.some(x => x.key === k);
+            optK.disabled = subKey ? !hasK : false;
+            if (optK.disabled && dcSel.value === k) {
+              dcSel.value = "15P_1";
+            }
           }
-        }
+        });
       }
     }
 
@@ -3483,7 +3499,9 @@
         studentInfo = {
           hoten: hoten,
           lop: lop || (isAdminMode ? "GV_TEST" : lop),
-          mon: subKey.toLowerCase().includes("tin") ? "Tin học" : "Toán học",
+          mon: (subKey.toLowerCase().includes("gddp") || subKey.toLowerCase().includes("gdđp"))
+            ? "GDĐP"
+            : (subKey.toLowerCase().includes("tin") ? "Tin học" : "Toán học"),
           subKey: subKey,
           lessonTitle: lessonTitle,
           mode: ktActive ? "KT15P" : mode,

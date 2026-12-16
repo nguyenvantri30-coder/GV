@@ -1,0 +1,467 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_VX_NB_01",
+    "_ppct": "001",
+    "lesson": "Văn bản 1: Chuyện ở Bon U2 (Phạm Thị Viết)",
+    "questiontext": "Văn bản <i>Chuyện ở Bon U2</i> thuộc thể loại nào và do tác giả nào sáng tác?",
+    "generalfeedback": "Theo Tài liệu GDĐP lớp 9 tỉnh Lâm Đồng (trang 29–30), Chuyện ở Bon U2 là truyện ngắn của tác giả Phạm Thị Viết, viết năm 2018 và đăng trên Tạp chí Nâm Nung số 144.",
+    "answers": [
+      {
+        "text": "Truyện ngắn của tác giả Phạm Thị Viết (đăng trên Tạp chí Nâm Nung năm 2018).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Bút kí của tác giả Trịnh Chu (đăng trên Tạp chí Lang Biang).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Truyện ngắn của tác giả Hồ Việt Khuê (in tại NXB Kim Đồng năm 1999).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Truyện truyền thuyết dân gian khuyết danh của đồng bào Cơ Ho.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_VX_NB_02",
+    "_ppct": "001",
+    "lesson": "Văn bản 1: Chuyện ở Bon U2 (Phạm Thị Viết)",
+    "questiontext": "Trong văn bản <i>Chuyện ở Bon U2</i>, từ <b>\"Bon\"</b> và cách gọi <b>\"ma Yuni\"</b>, <b>\"a mí\"</b> được chú thích có ý nghĩa như thế nào?",
+    "generalfeedback": "Theo chú thích trang 23–25: Bon là đơn vị cư trú tương đương buôn, bản, làng (in đậm dấu vết chế độ mẫu hệ); \"ma\" là cha và \"ma Yuni\" thể hiện sự tôn trọng người lớn tuổi; \"a mí\" nghĩa là mẹ.",
+    "answers": [
+      {
+        "text": "\"Bon\" là đơn vị cư trú tương đương buôn, bản, làng (in đậm dấu vết chế độ mẫu hệ); \"ma\" là cha (cách gọi tôn trọng người lớn tuổi); \"a mí\" là mẹ.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "\"Bon\" là tên một lễ hội cồng chiêng; \"ma\" là người đứng đầu ngân hàng; \"a mí\" là tên con suối.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\"Bon\" là chiếc gùi đan bằng mây tre; \"ma\" là chị gái; \"a mí\" là trưởng thôn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "\"Bon\" là khu chợ phiên vùng cao; \"ma\" là khách phương xa; \"a mí\" là người em út.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_VX_NB_03",
+    "_ppct": "001",
+    "lesson": "Văn bản 1: Chuyện ở Bon U2 (Phạm Thị Viết)",
+    "questiontext": "Trong truyện ngắn <i>Chuyện ở Bon U2</i>, hành vi nào của nhân vật Y Roát đã đẩy gia đình H Yoan vào bế tắc và làm liên lụy đến cả cộng đồng 22 hộ trong bon?",
+    "generalfeedback": "Y Roát ham rượu chè, không chịu làm ăn, tự ý mổ thịt bán con bò Nhà nước hỗ trợ nuôi luân phiên cho cả bon và lấy hết tiền vay ngân hàng chính sách đi tiêu xài, khiến 21 hộ đã trả đủ nợ vẫn chưa rút được sổ đỏ về.",
+    "answers": [
+      {
+        "text": "Tự ý mổ thịt bán con bò Nhà nước hỗ trợ nuôi luân phiên của cả bon và lấy tiền vay ngân hàng chính sách đi uống rượu, tiêu xài khiến 21 hộ đã trả nợ vẫn chưa rút được sổ đỏ.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Bỏ rẫy cà phê để đi học nghề xa nhà mà không báo cho Hội Phụ nữ bon biết.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Mang toàn bộ số lúa rẫy của gia đình đi trao đổi lấy cồng chiêng và cây nêu để mở hội.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tự ý chuyển nhà sang bon khác sinh sống nên không tham gia buổi họp tổng kết cuối năm.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_VX_TH_01",
+    "_ppct": "001",
+    "lesson": "Văn bản 1: Chuyện ở Bon U2 (Phạm Thị Viết)",
+    "questiontext": "Bước ngoặt quan trọng nhất trong diễn biến tâm lí và hành động của nhân vật <b>H Yoan</b> ở phần cuối truyện <i>Chuyện ở Bon U2</i> là gì?",
+    "generalfeedback": "Khi nhìn hai đứa con ngủ ngon lành, H Yoan tỉnh ngộ rằng sự nhẫn nhịn, bao che của mình chính là dung túng, tiếp tay cho cái xấu; chị đã dũng cảm đến gặp H Nét nói ra sự thật và quyết tâm tự làm chủ cuộc sống.",
+    "answers": [
+      {
+        "text": "Chị nhận ra sự nhẫn nhịn bao che cho chồng là tiếp tay cho cái xấu nên đã dũng cảm nói ra sự thật với H Nét, không thỏa hiệp với cái lạc hậu và quyết tâm tự làm chủ cuộc sống.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chị tiếp tục giấu kín chuyện mất bò và vay nợ nặng lãi bên ngoài để che đậy lỗi lầm cho Y Roát.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chị quyết định rời bỏ bon làng và để lại hai đứa con nhỏ cho ma Yuni chăm sóc.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chị đổ lỗi cho chương trình vay tập thể của ngân hàng chính sách và từ chối gặp gỡ H Nét.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_VX_TH_02",
+    "_ppct": "001",
+    "lesson": "Văn bản 1: Chuyện ở Bon U2 (Phạm Thị Viết)",
+    "questiontext": "Qua nhân vật H Nét, sự chuyển biến của H Yoan và chính sách giãn nợ, cho vay thêm 10 triệu đồng mua bò, tác giả Phạm Thị Viết muốn gửi gắm thông điệp chính nào?",
+    "generalfeedback": "Truyện thể hiện niềm tin vào nỗ lực tự vươn lên xóa đói giảm nghèo, đề cao tinh thần đoàn kết, trách nhiệm cộng đồng, đấu tranh chống lại thói hư tật xấu và khẳng định sự quan tâm, đồng hành của Đảng và Nhà nước.",
+    "answers": [
+      {
+        "text": "Đề cao tinh thần đoàn kết cộng đồng, sự quan tâm của Đảng và Nhà nước cùng niềm tin vào ý chí tự vươn lên xóa đói giảm nghèo, không dung túng cho cái xấu, cái lạc hậu.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Phụ nữ ở bon làng nên tuyệt đối nhẫn nhịn, chịu đựng mọi thói hư của chồng để giữ yên ấm bề ngoài.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Các chính sách hỗ trợ vay vốn tập thể không phù hợp với đời sống của đồng bào vùng cao.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ cần trông chờ, ỷ lại hoàn toàn vào tiền hỗ trợ của Nhà nước thì đời sống gia đình sẽ tự đổi thay.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_VX_NB_04",
+    "_ppct": "002",
+    "lesson": "Văn bản 2: Chim núi bay về cội (Trịnh Chu)",
+    "questiontext": "Văn bản <i>Chim núi bay về cội</i> của tác giả <b>Trịnh Chu</b> thuộc thể loại gì và viết về nét văn hoá đặc sắc của dân tộc nào?",
+    "generalfeedback": "Chim núi bay về cội là bài bút kí của Trịnh Chu (tên thật Nguyễn Thành Đồng), ghi lại trải nghiệm về điệu múa xoang và đời sống văn hoá của cộng đồng người Cơ Ho ở làng Bộ Bê, xã Gia Bắc (nay là xã Sơn Điền, tỉnh Lâm Đồng).",
+    "answers": [
+      {
+        "text": "Thể loại bút kí; viết về nghệ thuật múa xoang và đời sống văn hoá của người Cơ Ho ở làng Bộ Bê (tỉnh Lâm Đồng).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Thể loại truyện ngắn; viết về cuộc sống của ngư dân làng biển Chùa Hang.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thể loại kịch bản sân khấu; viết về lễ hội cầu ngư ở ven biển Nam Trung Bộ.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thể loại thơ tự do; viết về kiến trúc nhà dài hiện đại ở trung tâm thành phố Đà Lạt.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_VX_NB_05",
+    "_ppct": "002",
+    "lesson": "Văn bản 2: Chim núi bay về cội (Trịnh Chu)",
+    "questiontext": "Trong mùa lễ hội múa xoang nguyên bản của người Cơ Ho (diễn ra sau khi thu hoạch lúa rẫy, rước mẹ lúa về kho), yếu tố nào được tác giả khẳng định là <b>quan trọng nhất, không thể thiếu</b>?",
+    "generalfeedback": "Theo trang 32, dù lễ to hay nhỏ đều phải có vật hiến sinh, rượu cần, tấu chiêng, múa xoang và \"cái quan trọng nhất, không thể thiếu, đó là cây nêu\".",
+    "answers": [
+      {
+        "text": "Cây nêu (cùng với vật hiến sinh, rượu cần, tấu chiêng và múa xoang).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Hệ thống đèn sân khấu hiện đại và loa phát thanh công suất lớn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Các diễn viên múa chuyên nghiệp được mời từ thành phố về biểu diễn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bản nhạc ghi âm sẵn để mọi người đồng loạt làm theo một động tác cố định.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_VX_NB_06",
+    "_ppct": "002",
+    "lesson": "Văn bản 2: Chim núi bay về cội (Trịnh Chu)",
+    "questiontext": "Theo tín lí của người Cơ Ho được tác giả Trịnh Chu miêu tả trong <i>Chim núi bay về cội</i>, <b>rừng</b> và <b>ngọn lửa</b> có ý nghĩa như thế nào đối với đời sống của họ?",
+    "generalfeedback": "Trang 31 nêu rõ: Rừng là một trạng thái lưỡng thể (vừa bảo bọc, nuôi dưỡng vừa uy hiếp, đe dọa); ngọn lửa không chỉ để nấu nướng mà còn thực thi quyền năng chia tách con người với tự nhiên và sống mãi suốt ngày đêm.",
+    "answers": [
+      {
+        "text": "Rừng là trạng thái lưỡng thể vừa bảo bọc, nuôi dưỡng vừa uy hiếp, đe dọa; ngọn lửa không chỉ để nấu nướng mà còn thực thi quyền năng chia tách con người với tự nhiên.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Rừng chỉ là nơi khai thác gỗ mang lại lợi ích kinh tế; ngọn lửa chỉ được thắp lên duy nhất vào đêm giao thừa.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Rừng hoàn toàn tách biệt với đời sống tinh thần người Cơ Ho; ngọn lửa chỉ dùng để chiếu sáng khi săn bắn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Rừng là nơi con người không bao giờ lui tới; ngọn lửa là biểu tượng cho sự giàu có của riêng từng cá nhân.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_VX_TH_03",
+    "_ppct": "002",
+    "lesson": "Văn bản 2: Chim núi bay về cội (Trịnh Chu)",
+    "questiontext": "Theo tác giả Trịnh Chu, điểm khác biệt cốt lõi giữa <b>múa xoang thô mộc, nguyên bản</b> ở làng Bộ Bê so với <b>múa xoang diễn trên sân khấu</b> là gì?",
+    "generalfeedback": "Xoang mộc ở Bộ Bê là thứ nghệ thuật tùy hứng, độc bản, độc sáng; \"người Cơ Ho không làm nghệ thuật mà sống nghệ thuật\", tác phẩm và tác giả hòa lẫn vào nhau, tự do mà gắn kết, khác với xoang diễn chuyên nghiệp, sắm vai.",
+    "answers": [
+      {
+        "text": "Xoang mộc mang tính tùy hứng, độc bản, độc sáng, tự do bộc lộ cảm xúc cá nhân trong gắn kết cộng đồng — \"người Cơ Ho không làm nghệ thuật mà sống nghệ thuật\", không sắm vai rập khuôn.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Xoang mộc bắt buộc phải tập luyện theo kịch bản cố định nhiều tháng và có biên đạo chuyên nghiệp chấm điểm.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Xoang mộc chỉ dành cho một nghệ sĩ nổi tiếng biểu diễn riêng lẻ, còn người dân trong làng chỉ ngồi xem.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Xoang mộc không sử dụng âm thanh cồng chiêng hay rượu cần mà chỉ múa trong im lặng hoàn toàn.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_VX_TH_04",
+    "_ppct": "002",
+    "lesson": "Văn bản 2: Chim núi bay về cội (Trịnh Chu)",
+    "questiontext": "Điệu múa xoang mang ý nghĩa sâu xa gì trong đời sống văn hoá, tâm linh của cộng đồng người Cơ Ho?",
+    "generalfeedback": "Múa xoang là tiếng nói đặc biệt giúp người Cơ Ho thông linh với các thế lực siêu nhiên, giao hòa với đất trời, giao đãi trong cộng đồng và là nhu cầu tự giải phóng năng lực sáng tạo.",
+    "answers": [
+      {
+        "text": "Là tiếng nói đặc biệt để giao tiếp (thông linh) với các thế lực siêu nhiên, giao hòa với đất trời, gắn kết cộng đồng và tự giải phóng năng lực sáng tạo.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ là một trò chơi giải trí đơn thuần mang tính thương mại để bán vé cho khách du lịch.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là hình thức rèn luyện thể lực bắt buộc nhằm phân chia thứ bậc giàu nghèo giữa các gia đình.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là nghi thức nhằm thay thế hoàn toàn hoạt động sản xuất nông nghiệp lúa rẫy hằng năm.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_VX_NB_07",
+    "_ppct": "003",
+    "lesson": "Văn bản 3: Lá thư trong vỏ ốc (Hồ Việt Khuê)",
+    "questiontext": "Cuộc gặp gỡ giữa hai nhân vật <b>Nguyệt Hằng</b> và <b>Nguyễn Thị Vân</b> trong truyện ngắn <i>Lá thư trong vỏ ốc</i> (Hồ Việt Khuê) diễn ra tại địa điểm nào?",
+    "generalfeedback": "Truyện mở đầu tại Chùa Hang (gồm nhiều hang động đá thiên nhiên, có tượng Phật Bà Quan Âm hướng ra Biển Đông) và tiếp nối ở nhà Vân cùng khu vực đình làng, bãi biển gần đó.",
+    "answers": [
+      {
+        "text": "Tại Chùa Hang (với những hang động đá thiên nhiên, tượng Phật Bà Quan Âm hướng ra Biển Đông) và vùng đình làng ven biển.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tại làng Bộ Bê nằm sâu trong rừng núi bên bờ suối K'Ròng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tại phòng giao dịch ngân hàng chính sách ở xã Cư Jút.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tại khuôn viên Trường Đại học Đà Lạt vào dịp khai giảng năm học mới.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_VX_NB_08",
+    "_ppct": "003",
+    "lesson": "Văn bản 3: Lá thư trong vỏ ốc (Hồ Việt Khuê)",
+    "questiontext": "Trong truyện ngắn <i>Lá thư trong vỏ ốc</i>, vì sao buổi trưa khi mua quà lưu niệm ở Chùa Hang, Nguyệt Hằng không nhận ra Vân có một chân không bình thường?",
+    "generalfeedback": "Trang 37 kể rõ: \"Trưa nay Vân ngồi bán hàng trên chiếc ghế thấp, giấu đôi chân mình sau hai cái nong nên Hằng không biết em có một chân không bình thường\"; đến tối khi tới nhà, thấy Vân quờ cây nạng Hằng mới sững sờ.",
+    "answers": [
+      {
+        "text": "Vì buổi trưa Vân ngồi bán hàng trên chiếc ghế thấp, giấu đôi chân mình sau hai cái nong đựng đồ lưu niệm vỏ ốc.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Vì buổi trưa Vân nhờ một cậu bé trong làng bán hàng thay mình còn Vân ở nhà.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì Hằng chỉ nhìn thấy Vân đứng từ xa trên sân khấu biểu diễn văn nghệ buổi tối.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì trời mưa to và tối sầm khiến Hằng không kịp trò chuyện hay nhìn rõ Vân.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_VX_TH_05",
+    "_ppct": "003",
+    "lesson": "Văn bản 3: Lá thư trong vỏ ốc (Hồ Việt Khuê)",
+    "questiontext": "Chi tiết <b>cái vỏ ốc nhỏ xù xì đặt trên chiếc đĩa dưới tấm ảnh thờ ba Vân</b> có ý nghĩa gì trong câu chuyện?",
+    "generalfeedback": "Đó là \"hộp thư\" kỉ vật tình yêu thiêng liêng của ba má Vân thời trước (viết thư nhét vào vỏ ốc trao cho nhau) trước khi ba Vân hi sinh ở biên giới Tây Nam, gợi lên tình cảm gia đình sâu nặng và niềm tự hào, trân trọng kí ức của Vân.",
+    "answers": [
+      {
+        "text": "Là \"hộp thư\" kỉ vật tình yêu thiêng liêng của ba má Vân trước khi ba hi sinh ở biên giới Tây Nam, thể hiện tình cảm gia đình sâu nặng và sự nâng niu quá khứ của Vân.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Là món đồ lưu niệm đắt tiền nhất mà Vân giữ lại để bán cho khách du lịch từ Vĩnh Long.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là phần thưởng mà Nhà Văn hoá Thiếu nhi tỉnh Vĩnh Long trao tặng cho má Vân.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là vật dụng ngẫu nhiên Vân nhặt được ngoài bãi biển tối hôm trước để trang trí bàn học.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_VX_TH_06",
+    "_ppct": "003",
+    "lesson": "Văn bản 3: Lá thư trong vỏ ốc (Hồ Việt Khuê)",
+    "questiontext": "Việc Vân bí mật gửi tặng một vỏ ốc có mảnh giấy viết tay bên trong cho Nguyệt Hằng trước lúc đoàn tham quan ra về cho thấy vẻ đẹp tâm hồn nào của cô bé Vân?",
+    "generalfeedback": "Lá thư trong vỏ ốc (bắt chước cách ba má gửi thư xưa) cho thấy tâm hồn hồn nhiên, giàu tình cảm, nghị lực vượt lên bất hạnh, trân trọng tình bạn và khát vọng được hiểu biết nhiều vùng đất tươi đẹp của Tổ quốc.",
+    "answers": [
+      {
+        "text": "Tâm hồn hồn nhiên, giàu tình cảm, nghị lực vượt lên nghịch cảnh, trân trọng tình bạn trong sáng và khát khao được biết thêm nhiều vùng đất đẹp trên đất nước.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sự tự ti, khép kín, không muốn giao lưu hay kết bạn với các bạn thiếu nhi từ nơi khác đến.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Mong muốn được chuyển hẳn về Vĩnh Long sinh sống để không phải đi học bằng xe đạp nữa.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Ý định nhờ Nguyệt Hằng giới thiệu thêm thật nhiều khách hàng mua mặt dây chuyền vỏ ốc.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "GDDP9_VX_VD_01",
+    "_ppct": "003",
+    "lesson": "Tổng hợp chủ đề Văn xuôi Lâm Đồng (3 văn bản)",
+    "questiontext": "Đặt cả ba văn bản <i>Chuyện ở Bon U2</i> (Phạm Thị Viết), <i>Chim núi bay về cội</i> (Trịnh Chu) và <i>Lá thư trong vỏ ốc</i> (Hồ Việt Khuê) trong chỉnh thể chủ đề <b>Văn xuôi Lâm Đồng</b>, nhận định nào sau đây khái quát đúng nhất điểm gặp gỡ về giá trị và trách nhiệm của học sinh hôm nay?",
+    "generalfeedback": "Cả ba văn bản đều khắc họa chân thực vẻ đẹp con người giàu nghị lực, nghĩa tình, đoàn kết cùng bản sắc văn hoá đặc sắc từ núi rừng đến miền biển; qua đó bồi đắp tình yêu quê hương và ý thức giữ gìn di sản văn hoá, sống trung thực, nhân ái, vươn lên trong học tập và cuộc sống.",
+    "answers": [
+      {
+        "text": "Cả ba tác phẩm đều tôn vinh vẻ đẹp con người chân chất, giàu nghị lực, nghĩa tình và bản sắc văn hoá phong phú từ núi rừng đến biển cả; học sinh cần trân trọng, bảo tồn văn hoá địa phương, sống trung thực, nhân ái và nỗ lực vươn lên để lan tỏa vẻ đẹp quê hương Lâm Đồng.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Cả ba tác phẩm chỉ tập trung miêu tả phong cảnh thiên nhiên hoang sơ mà không đề cập đến số phận hay đời sống tinh thần của con người địa phương.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Cả ba tác phẩm cho thấy các giá trị văn hoá truyền thống như múa xoang hay tình làng nghĩa xóm đã hoàn toàn lỗi thời và cần xóa bỏ trong đời sống hiện đại.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Học sinh chỉ cần ghi nhớ tên nhân vật trong sách giáo khoa mà không cần tìm hiểu, bảo tồn hay giới thiệu nét đẹp văn hoá quê hương Lâm Đồng.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  }
+]
