@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:16:00+07:00",
+  "updated_at": "2026-12-16T20:33:00+07:00",
   "registry": [
     {
       "subject_key": "Toan_hoc_Khối_6",
@@ -63,6 +63,15 @@
       "filename": "Tin_CKI8.json",
       "total_questions": 50,
       "title": "Đề cương Ôn tập Cuối Kì I (CK1) - Tin học 8"
+    },
+    {
+      "subject_key": "Tin_hoc_Khối_6",
+      "subject_name": "Tin học",
+      "grade": 6,
+      "semester": "CK1",
+      "filename": "Tin_CKI6.json",
+      "total_questions": 54,
+      "title": "Đề cương Ôn tập Cuối Kì I (CK1) - Tin học 6"
     },
     {
       "subject_key": "Toán_hoc_Khối_6",

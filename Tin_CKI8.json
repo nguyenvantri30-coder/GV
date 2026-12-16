@@ -446,7 +446,7 @@
     "type": "truefalse",
     "level": "nhan_biet",
     "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
-    "questiontext": "Về cách nhập địa chỉ ô trong Microsoft Excel: Sau khi nhập một địa chỉ tương đối vào công thức, em có thể nhấn phím F4 trên bàn phím để chuyển nhanh địa chỉ đó thành địa chỉ tuyệt đối.",
+    "questiontext": "Trong Microsoft Excel, khi con trỏ đang đặt tại địa chỉ ô tương đối trên thanh công thức, ta có thể bấm phím tắt F4 để chuyển nhanh địa chỉ đó sang dạng tuyệt đối có kí hiệu $.",
     "generalfeedback": "Đúng. Theo SGK Tin học 8 (Bài 5), có 2 cách nhập địa chỉ tuyệt đối: gõ trực tiếp kí hiệu $ từ bàn phím hoặc nhấn phím F4 ngay sau khi nhập địa chỉ tương đối.",
     "answers": [
       {
@@ -465,7 +465,7 @@
     "type": "truefalse",
     "level": "nhan_biet",
     "metadata_code": "TIN8_BAI5_BANG_TINH_GIAI_QUYET_BAI_TOAN",
-    "questiontext": "Về sao chép công thức trong Microsoft Excel: Khi sao chép công thức có chứa địa chỉ tuyệt đối sang một ô tính khác, cả tên cột và tên hàng của địa chỉ tuyệt đối đó sẽ tự động thay đổi theo vị trí mới.",
+    "questiontext": "Trong bảng tính Excel, nếu thực hiện sao chép một công thức có dùng địa chỉ tuyệt đối (ví dụ $B$3) từ ô này sang ô khác thì cả tên cột và tên hàng của ô đó vẫn tự động thay đổi theo vị trí mới.",
     "generalfeedback": "Sai. Đặc điểm cốt lõi của địa chỉ tuyệt đối là KHÔNG thay đổi khi sao chép công thức sang bất kì ô nào khác. Chỉ địa chỉ tương đối mới tự động thay đổi.",
     "answers": [
       {
@@ -655,7 +655,7 @@
     "type": "multichoice",
     "level": "nhan_biet",
     "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
-    "questiontext": "[Ôn tập dạng Tự luận – Bài 8a, Bước 1] Trong phần mềm soạn thảo văn bản Microsoft Word, hai kiểu danh sách dạng liệt kê cơ bản được cung cấp sẵn là những kiểu nào?",
+    "questiontext": "Trong phần mềm soạn thảo văn bản Microsoft Word, hai kiểu danh sách dạng liệt kê cơ bản được cung cấp sẵn là những kiểu nào?",
     "generalfeedback": "Khi làm câu tự luận về danh sách liệt kê (Bài 8a), ý đầu tiên cần nêu chính xác tên 2 kiểu danh sách: danh sách dấu đầu dòng (Bullets) và danh sách có thứ tự (Numbering). Lưu ý không nhầm sang định dạng đầu trang/chân trang (Header/Footer) hay bảng biểu (Table).",
     "answers": [
       {
@@ -684,7 +684,7 @@
     "type": "multichoice",
     "level": "nhan_biet",
     "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
-    "questiontext": "[Ôn tập dạng Tự luận – Bài 8a, Bước 2] Phương án nào sau đây nêu đúng và đầy đủ các lợi ích chính khi sử dụng danh sách dạng liệt kê (Bullets/Numbering) trong Microsoft Word?",
+    "questiontext": "Phương án nào sau đây nêu đúng và đầy đủ các lợi ích chính khi sử dụng danh sách dạng liệt kê (Bullets/Numbering) trong Microsoft Word?",
     "generalfeedback": "Theo SGK Tin học 8 (Bài 8a) và yêu cầu chấm tự luận, lợi ích của danh sách dạng liệt kê gồm: (1) giúp trình bày văn bản rõ ràng, có tính thẩm mĩ hơn; (2) dấu đầu dòng và số thứ tự được tự động tạo và cập nhật khi thêm hoặc bớt đoạn văn bản; (3) chia nhỏ đoạn văn bản dài giúp người đọc dễ theo dõi, tra cứu thông tin nhanh chóng.",
     "answers": [
       {
@@ -713,7 +713,7 @@
     "type": "multichoice",
     "level": "nhan_biet",
     "metadata_code": "TIN8_BAI8A_DANH_SACH_HINH_ANH_VAN_BAN",
-    "questiontext": "[Ôn tập dạng Tự luận – Bài 8a, Bước 3] Phương án nào sau đây liệt kê đúng 4 thao tác cơ bản có thể thực hiện với hình ảnh hoặc hình đồ hoạ (Shapes) trong Microsoft Word?",
+    "questiontext": "Phương án nào sau đây liệt kê đúng 4 thao tác cơ bản có thể thực hiện với hình ảnh hoặc hình đồ hoạ (Shapes) trong Microsoft Word?",
     "generalfeedback": "Trong bài tự luận Bài 8a, học sinh cần kể được tối thiểu 4 thao tác cơ bản với hình ảnh/hình đồ hoạ trong Word như: chèn thêm hình ảnh, xoá bỏ hình ảnh, co dãn/thay đổi kích thước, thay đổi vị trí/lớp hiển thị (Wrap Text), vẽ hình đồ hoạ (Shapes), đổi màu nền (Shape Fill). Các thao tác như lọc dữ liệu (Filter), sắp xếp (Sort), địa chỉ tuyệt đối thuộc Excel chứ không phải xử lí ảnh trong Word.",
     "answers": [
       {
@@ -742,7 +742,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
-    "questiontext": "[Ôn tập dạng Tự luận – Bài 7, Bước 1] Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Vì sao trình bày dữ liệu trên bằng biểu đồ lại trực quan và hiệu quả hơn so với chỉ xem bảng số liệu?",
+    "questiontext": "Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Vì sao trình bày dữ liệu trên bằng biểu đồ lại trực quan và hiệu quả hơn so với chỉ xem bảng số liệu?",
     "generalfeedback": "Theo SGK Tin học 8 (Bài 7), biểu đồ minh hoạ dữ liệu trực quan bằng hình ảnh/đồ thị, giúp người xem dễ dàng, nhanh chóng so sánh các giá trị hoặc nhận định xu hướng tăng, giảm của dữ liệu mà không cần đọc và đối chiếu thủ công từng con số trong bảng.",
     "answers": [
       {
@@ -771,7 +771,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
-    "questiontext": "[Ôn tập dạng Tự luận – Bài 7, Bước 2] Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Để quan sát rõ nhất XU HƯỚNG tăng hoặc giảm số sách mượn qua từng tháng, em nên chọn loại biểu đồ nào?",
+    "questiontext": "Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Để quan sát rõ nhất XU HƯỚNG tăng hoặc giảm số sách mượn qua từng tháng, em nên chọn loại biểu đồ nào?",
     "generalfeedback": "Để quan sát xu hướng tăng hay giảm của dữ liệu theo tiến trình thời gian (Tháng 9 → Tháng 10 → Tháng 11 → Tháng 12), loại biểu đồ phù hợp nhất là biểu đồ đoạn thẳng (Line Chart).",
     "answers": [
       {
@@ -800,7 +800,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
-    "questiontext": "[Ôn tập dạng Tự luận – Bài 7, Bước 3] Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Để SO SÁNH TRỰC TIẾP số lượng sách mượn giữa các tháng (thấy ngay tháng nào nhiều nhất, tháng nào ít nhất), em nên chọn loại biểu đồ nào khác với biểu đồ đoạn thẳng?",
+    "questiontext": "Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Để SO SÁNH TRỰC TIẾP số lượng sách mượn giữa các tháng (thấy ngay tháng nào nhiều nhất, tháng nào ít nhất), em nên chọn loại biểu đồ nào khác với biểu đồ đoạn thẳng?",
     "generalfeedback": "Theo SGK Tin học 8 (Bài 7), biểu đồ cột (Column Chart) thường được sử dụng để so sánh trực tiếp độ lớn dữ liệu giữa các đối tượng/thời điểm nhờ chiều cao của các cột.",
     "answers": [
       {
@@ -829,7 +829,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TIN8_BAI7_TRINH_BAY_DU_LIEU_BIEU_DO",
-    "questiontext": "[Ôn tập dạng Tự luận – Bài 7, Bước 4] Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Nhận xét nào sau đây đúng nhất về xu hướng mượn sách trong 4 tháng trên?",
+    "questiontext": "Cho bảng thống kê số lượt học sinh mượn sách tại thư viện trường trong 4 tháng học kì I: Tháng 9: 280 quyển | Tháng 10: 360 quyển | Tháng 11: 445 quyển | Tháng 12: 510 quyển. Nhận xét nào sau đây đúng nhất về xu hướng mượn sách trong 4 tháng trên?",
     "generalfeedback": "So sánh số liệu qua 4 tháng: 280 < 360 < 445 < 510. Như vậy số lượng sách mượn tại thư viện có xu hướng tăng dần liên tục qua các tháng trong học kì I (tăng từ 280 quyển ở tháng 9 lên 510 quyển ở tháng 12). Khi làm bài tự luận, cần nêu rõ xu hướng (tăng dần liên tục) kèm dẫn chứng số liệu mốc đầu và mốc cuối.",
     "answers": [
       {
@@ -858,7 +858,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
-    "questiontext": "[Ôn tập dạng Tự luận – Bài 6, Bước 1] Quan sát hình ảnh bảng khảo sát CLB Tin học 8A trong Excel (vùng A1:E4, hàng 1 là tiêu đề gồm 5 cột: A - TT, B - Họ đệm, C - Tên, D - Tổ, E - Nội dung; hàng 2: 1 | Trần Minh | Anh | 1 | Lập trình; hàng 3: 2 | Nguyễn Hoàng | Anh | 2 | Thiết kế đồ họa; hàng 4: 3 | Lê Văn | Bình | 1 | Tin học văn phòng). Để bật các nút mũi tên lọc dữ liệu tại dòng tiêu đề (hàng 1), em cần thực hiện thao tác khởi đầu nào sau đây? [img:ck1_tin8_image1.png]",
+    "questiontext": "Quan sát hình ảnh bảng khảo sát CLB Tin học 8A trong Excel (vùng A1:E4, hàng 1 là tiêu đề gồm 5 cột: A - TT, B - Họ đệm, C - Tên, D - Tổ, E - Nội dung; hàng 2: 1 | Trần Minh | Anh | 1 | Lập trình; hàng 3: 2 | Nguyễn Hoàng | Anh | 2 | Thiết kế đồ họa; hàng 4: 3 | Lê Văn | Bình | 1 | Tin học văn phòng). Để bật các nút mũi tên lọc dữ liệu tại dòng tiêu đề (hàng 1), em cần thực hiện thao tác khởi đầu nào sau đây? [img:ck1_tin8_image1.png]",
     "generalfeedback": "Bước đầu tiên khi trình bày câu tự luận lọc dữ liệu trong Excel: chọn vùng dữ liệu của bảng (bao gồm dòng tiêu đề, ví dụ A1:E4 trong hình minh hoạ), vào thẻ Data → nhóm lệnh Sort & Filter → chọn lệnh Filter để hiển thị các nút mũi tên lọc ở dòng tiêu đề.",
     "imgs": [
       "ck1_tin8_image1.png"
@@ -890,7 +890,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
-    "questiontext": "[Ôn tập dạng Tự luận – Bài 6, Bước 2] Quan sát hình ảnh bảng khảo sát CLB Tin học 8A trong Excel (vùng A1:E4, hàng 1 là tiêu đề: TT, Họ đệm, Tên, Tổ, Nội dung; hàng 2: 1 | Trần Minh | Anh | 1 | Lập trình; hàng 3: 2 | Nguyễn Hoàng | Anh | 2 | Thiết kế đồ họa; hàng 4: 3 | Lê Văn | Bình | 1 | Tin học văn phòng). Sau khi đã bật Filter, để lọc ra danh sách học sinh Tổ 1 chọn nội dung Tin học văn phòng (lọc theo 2 tiêu chí), bước thực hiện tiếp theo nào là đúng? [img:ck1_tin8_image1.png]",
+    "questiontext": "Quan sát hình ảnh bảng khảo sát CLB Tin học 8A trong Excel (vùng A1:E4, hàng 1 là tiêu đề: TT, Họ đệm, Tên, Tổ, Nội dung; hàng 2: 1 | Trần Minh | Anh | 1 | Lập trình; hàng 3: 2 | Nguyễn Hoàng | Anh | 2 | Thiết kế đồ họa; hàng 4: 3 | Lê Văn | Bình | 1 | Tin học văn phòng). Sau khi đã bật Filter, để lọc ra danh sách học sinh Tổ 1 chọn nội dung Tin học văn phòng (lọc theo 2 tiêu chí), bước thực hiện tiếp theo nào là đúng? [img:ck1_tin8_image1.png]",
     "generalfeedback": "Để lọc đồng thời theo 2 tiêu chí (cột Tổ và cột Nội dung): lần lượt mở nút mũi tên lọc ở cột Tổ → bỏ chọn (Select All), tích chọn 1 → nhấn OK; tiếp tục mở nút mũi tên lọc ở cột Nội dung → bỏ chọn (Select All), tích chọn Tin học văn phòng → nhấn OK. Quy trình này áp dụng tương tự khi đề yêu cầu lọc Tổ 1 chọn nội dung Lập trình.",
     "imgs": [
       "ck1_tin8_image1.png"
@@ -922,7 +922,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
-    "questiontext": "[Ôn tập dạng Tự luận – Bài 6, Bước 3] Quan sát hình ảnh bảng khảo sát CLB Tin học 8A trong Excel (vùng A1:E4, hàng 1 là tiêu đề: TT, Họ đệm, Tên, Tổ, Nội dung; hàng 2: 1 | Trần Minh | Anh | 1 | Lập trình; hàng 3: 2 | Nguyễn Hoàng | Anh | 2 | Thiết kế đồ họa; hàng 4: 3 | Lê Văn | Bình | 1 | Tin học văn phòng). Sau khi bỏ lọc, để sắp xếp bảng tăng dần theo Tên (A→Z), nếu trùng tên thì xếp tăng dần theo Họ đệm (A→Z) mà không làm xáo trộn dòng tiêu đề, thiết lập hộp thoại Sort nào sau đây là chính xác? [img:ck1_tin8_image1.png]",
+    "questiontext": "Quan sát hình ảnh bảng khảo sát CLB Tin học 8A trong Excel (vùng A1:E4, hàng 1 là tiêu đề: TT, Họ đệm, Tên, Tổ, Nội dung; hàng 2: 1 | Trần Minh | Anh | 1 | Lập trình; hàng 3: 2 | Nguyễn Hoàng | Anh | 2 | Thiết kế đồ họa; hàng 4: 3 | Lê Văn | Bình | 1 | Tin học văn phòng). Sau khi bỏ lọc, để sắp xếp bảng tăng dần theo Tên (A→Z), nếu trùng tên thì xếp tăng dần theo Họ đệm (A→Z) mà không làm xáo trộn dòng tiêu đề, thiết lập hộp thoại Sort nào sau đây là chính xác? [img:ck1_tin8_image1.png]",
     "generalfeedback": "Khi viết câu tự luận về hộp thoại Sort cho 2 tiêu chí: (1) Chọn vùng A1:E4 → thẻ Data → Sort; (2) Đánh dấu chọn ô My data has headers để giữ nguyên dòng tiêu đề; (3) Tại Sort by chọn Tên, Order chọn A to Z; (4) Nhấn Add Level để thêm mức Then by chọn Họ đệm, Order chọn A to Z → nhấn OK.",
     "imgs": [
       "ck1_tin8_image1.png"
@@ -954,7 +954,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TIN8_BAI6_SAP_XEP_LOC_DU_LIEU",
-    "questiontext": "[Ôn tập dạng Tự luận – Bài 6, Bước 4] Quan sát 3 học sinh minh hoạ trong hình ảnh bảng khảo sát CLB Tin học 8A (hàng 2: Trần Minh | Anh; hàng 3: Nguyễn Hoàng | Anh; hàng 4: Lê Văn | Bình). Sau khi thực hiện đúng lệnh Sort tăng dần theo cột Tên (A→Z), nếu trùng tên xếp tăng dần theo cột Họ đệm (A→Z), thứ tự các học sinh từ hàng 2 đến hàng 4 sẽ là gì? [img:ck1_tin8_image1.png]",
+    "questiontext": "Quan sát 3 học sinh minh hoạ trong hình ảnh bảng khảo sát CLB Tin học 8A (hàng 2: Trần Minh | Anh; hàng 3: Nguyễn Hoàng | Anh; hàng 4: Lê Văn | Bình). Sau khi thực hiện đúng lệnh Sort tăng dần theo cột Tên (A→Z), nếu trùng tên xếp tăng dần theo cột Họ đệm (A→Z), thứ tự các học sinh từ hàng 2 đến hàng 4 sẽ là gì? [img:ck1_tin8_image1.png]",
     "generalfeedback": "Xét cột Tên trước theo thứ tự A→Z: hai bạn tên \"Anh\" đứng trước bạn tên \"Bình\". Tiếp tục xét cột Họ đệm cho hai bạn trùng tên \"Anh\" theo thứ tự A→Z: \"Nguyễn Hoàng\" (bắt đầu bằng chữ N) đứng trước \"Trần Minh\" (bắt đầu bằng chữ T). Do đó thứ tự đúng là: (1) Nguyễn Hoàng Anh → (2) Trần Minh Anh → (3) Lê Văn Bình.",
     "imgs": [
       "ck1_tin8_image1.png"

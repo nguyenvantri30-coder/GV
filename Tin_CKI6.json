@@ -1,0 +1,1371 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_A1_THONG_TIN_DU_LIEU",
+    "questiontext": "Quan sát hình ảnh tấm bảng có tờ giấy ghi nội dung: \"Đảo Cò / Xuồng máy / 40.000đ / 35 phút\". Dựa vào hình ảnh đó, phương án nào sau đây là THÔNG TIN mà khách du lịch thu nhận được? [img:ck1_tin6_image1.png]",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 1, tr. 6): tấm bảng là vật mang tin; các con số và dòng chữ viết trên bảng là dữ liệu; còn điều khách du lịch hiểu được (\"Đi Đảo Cò bằng xuồng máy có giá vé 40 000 đồng và mất thời gian 35 phút\") chính là thông tin.",
+    "imgs": [
+      "ck1_tin6_image1.png"
+    ],
+    "answers": [
+      {
+        "text": "Các con số và dòng chữ viết trên tờ giấy.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tấm bảng gỗ gắn tờ giấy thông báo.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Số lượng khách du lịch đang chờ lên xuồng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đi ra Đảo Cò bằng xuồng máy mất 40 000 đồng và thời gian di chuyển là 35 phút.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_A2_DON_VI_DO_THONG_TIN",
+    "questiontext": "Trong hệ thống đơn vị đo dung lượng thông tin, 1 Gigabyte (1 GB) xấp xỉ bằng bao nhiêu byte?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 3, Bảng 1.3): 1 KB xấp xỉ 1 nghìn byte; 1 MB xấp xỉ 1 triệu byte; 1 GB xấp xỉ 1 tỉ byte; 1 TB xấp xỉ 1 nghìn tỉ byte.",
+    "answers": [
+      {
+        "text": "Một nghìn byte.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Một triệu byte.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Một tỉ byte.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Một nghìn tỉ byte.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_A2_DON_VI_DO_THONG_TIN",
+    "questiontext": "Đơn vị nhỏ nhất dùng để đo dung lượng lưu trữ thông tin trong máy tính là gì?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 3), bit (mỗi kí hiệu 0 hoặc 1 trong dãy bit) là đơn vị nhỏ nhất trong lưu trữ thông tin. Các đơn vị lớn hơn là Byte (1 Byte = 8 bit), KB, MB, GB, TB.",
+    "answers": [
+      {
+        "text": "Bit.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Byte.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Kilobyte (KB).",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Gigabyte (GB).",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B1_MANG_MAY_TINH",
+    "questiontext": "Phát biểu nào sau đây nêu đúng khái niệm về mạng máy tính?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 4), chỉ cần hai hay nhiều máy tính và các thiết bị được kết nối với nhau để truyền thông tin cho nhau là tạo thành một mạng máy tính (không yêu cầu tối thiểu 5 máy và không chỉ đặt cạnh nhau trong cùng một phòng mà không kết nối).",
+    "answers": [
+      {
+        "text": "Là tập hợp tối thiểu năm máy tính đặt trong cùng một phòng học.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là một số máy tính để bàn đặt cạnh nhau nhưng không có kết nối.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là hai hay nhiều máy tính và các thiết bị được kết nối với nhau để truyền thông tin cho nhau.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Là tất cả các thiết bị điện tử có mặt trong một ngôi nhà.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B1_MANG_MAY_TINH",
+    "questiontext": "Trong tình huống nào dưới đây, sử dụng mạng không dây (Wi-Fi, Bluetooth,...) tiện dụng hơn rõ rệt so với mạng có dây?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 4), ưu điểm nổi bật của mạng không dây là các thiết bị có thể linh hoạt thay đổi vị trí, trao đổi thông tin khi đang di chuyển (như trên xe khách, sân bay, nhà ga...) và dễ lắp đặt mà không cần kéo dây cáp.",
+    "answers": [
+      {
+        "text": "Khi người dùng cần truy cập và trao đổi thông tin trong lúc đang di chuyển.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Khi cần truyền dữ liệu với yêu cầu tính bảo mật tuyệt đối.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Khi cần đường truyền cố định có tốc độ cao nhất.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Khi cần đường truyền có độ ổn định cao, không bị nhiễu sóng.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B1_MANG_MAY_TINH",
+    "questiontext": "Phát biểu nào sau đây là SAI khi nói về mạng không dây?",
+    "generalfeedback": "Mạng không dây thuận tiện cho việc di chuyển, dễ lắp đặt và phổ biến trên điện thoại, máy tính bảng, laptop; tuy nhiên về tốc độ và độ ổn định thì mạng có dây thường nhanh và ổn định hơn mạng không dây. Do đó khẳng định mạng không dây nhanh và ổn định hơn mạng có dây là sai.",
+    "answers": [
+      {
+        "text": "Mạng không dây thuận tiện cho người thường xuyên di chuyển.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Mạng không dây dễ lắp đặt và mở rộng hơn mạng có dây vì không cần đi dây cáp.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Mạng không dây thường được dùng cho thiết bị di động như điện thoại thông minh, máy tính bảng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Mạng không dây luôn có tốc độ truyền nhanh hơn và ổn định hơn mạng có dây.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_WWW_TRINH_DUYET",
+    "questiontext": "Trong các địa chỉ dưới đây, địa chỉ nào được viết đúng quy tắc của một địa chỉ website?",
+    "generalfeedback": "Địa chỉ website hợp lệ có dạng giao thức (http:// hoặc https://) theo sau bởi tên miền hợp lệ phân cách bằng dấu chấm, ví dụ https://thcslequydon.edu.vn. Địa chỉ website không chứa kí tự @ hay # thay cho dấu chấm trong tên miền.",
+    "answers": [
+      {
+        "text": "https://vietnamnet@vn",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "https://thcslequydon.edu.vn",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "https://thieunien.vn@",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "https://hoahoctro#vn",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_WWW_TRINH_DUYET",
+    "questiontext": "Phần mềm nào sau đây là một trình duyệt web phổ biến?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 6), một số trình duyệt web phổ biến gồm Google Chrome, Mozilla Firefox, Microsoft Edge, Safari, Cốc Cốc. Unikey là bộ gõ tiếng Việt, Paint là phần mềm vẽ, còn Word là phần mềm soạn thảo văn bản.",
+    "answers": [
+      {
+        "text": "Unikey.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Google Chrome.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Microsoft Paint.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Microsoft Word.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_MAY_TIM_KIEM",
+    "questiontext": "Phát biểu nào sau đây định nghĩa đúng về máy tìm kiếm (search engine)?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 7), máy tìm kiếm là một website đặc biệt giúp người sử dụng tìm kiếm thông tin trên Internet một cách nhanh chóng, hiệu quả dựa vào các từ khoá.",
+    "answers": [
+      {
+        "text": "Là một phần mềm diệt virus bảo vệ máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là một website đặc biệt giúp người dùng tìm kiếm thông tin trên Internet thông qua từ khoá.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Là một thiết bị phần cứng cấp nguồn điện cho đường truyền Internet.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là một chương trình chỉ dùng để sắp xếp các tệp trên ổ đĩa máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Trong cấu trúc của một địa chỉ thư điện tử (email), kí tự nào sau đây bắt buộc phải có để ngăn cách tên đăng nhập và địa chỉ máy chủ thư điện tử?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 8), địa chỉ thư điện tử có dạng <tên đăng nhập>@<địa chỉ máy chủ thư điện tử>, trong đó kí tự @ là kí tự bắt buộc.",
+    "answers": [
+      {
+        "text": "Kí tự $.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Kí tự &.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Kí tự @.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Kí tự #.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Đặc điểm nào sau đây là một ƯU ĐIỂM của dịch vụ thư điện tử (email) so với gửi thư giấy truyền thống?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 8), ưu điểm của thư điện tử gồm: gửi/nhận nhanh, chi phí thấp, gửi cùng lúc cho nhiều người, đính kèm được tệp, dễ lưu trữ và tìm kiếm. Các phương án còn lại (phải có mạng, thư rác, nguy cơ virus) đều là nhược điểm.",
+    "answers": [
+      {
+        "text": "Bắt buộc phải có thiết bị kết nối mạng Internet mới sử dụng được.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Có thể bị làm phiền bởi các thư rác (spam) quảng cáo.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Có nguy cơ chứa virus máy tính trong tệp đính kèm lạ.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Có thể gửi một bức thư cùng lúc cho nhiều người nhận nhanh chóng.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_C1_MAY_TIM_KIEM",
+    "questiontext": "Để tìm kiếm thông tin giới thiệu về di tích Văn Miếu – Quốc Tử Giám trên Internet, em nên nhập từ khoá nào sau đây là phù hợp nhất?",
+    "generalfeedback": "Từ khoá tìm kiếm cần liên quan trực tiếp và đúng trọng tâm với nội dung cần tìm. Muốn tìm về Văn Miếu – Quốc Tử Giám thì chọn đúng từ khoá \"Văn Miếu – Quốc Tử Giám\" (tương tự khi tìm về Hồ Gươm thì nhập từ khoá \"Hồ Gươm\").",
+    "answers": [
+      {
+        "text": "Hồ Xuân Hương.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vịnh Hạ Long.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chùa Một Cột.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Văn Miếu – Quốc Tử Giám.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_A1_THONG_TIN_DU_LIEU",
+    "questiontext": "Trong Tin học, dữ liệu được hiểu là gì?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 1), thông tin được ghi lên vật mang tin trở thành dữ liệu; dữ liệu thể hiện dưới dạng các con số, văn bản, hình ảnh, âm thanh... (chưa qua xử lí để tạo thành hiểu biết mới).",
+    "answers": [
+      {
+        "text": "Là kết quả hiểu biết cuối cùng sau khi bộ não đã xử lí thông tin.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là một phần mềm dùng để xử lí thông tin trên máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là một thiết bị vào dùng để đưa thông tin vào máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là các con số, văn bản, hình ảnh, âm thanh,... được ghi lại để xử lí hoặc truyền tải.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_A1_THONG_TIN_DU_LIEU",
+    "questiontext": "Trong cấu trúc các thành phần thực hiện quá trình xử lí thông tin của máy tính, bộ phận nào đảm nhiệm chức năng xử lí thông tin và điều khiển mọi hoạt động?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 2, Hình 1.2): thiết bị vào (bàn phím, chuột) để thu nhận thông tin; bộ nhớ để lưu trữ thông tin; bộ xử lí (CPU) để xử lí thông tin và điều khiển hoạt động; thiết bị ra (màn hình, máy in) để truyền, hiển thị thông tin.",
+    "answers": [
+      {
+        "text": "Màn hình.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bộ xử lí (CPU).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Bàn phím.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Máy in.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_A2_DON_VI_DO_THONG_TIN",
+    "questiontext": "Mọi dạng thông tin (số, văn bản, hình ảnh, âm thanh) đều được máy tính biểu diễn, lưu trữ và xử lí dưới dạng nào?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 3), trong máy tính, tất cả thông tin dạng số, văn bản, hình ảnh, âm thanh,... đều được chuyển đổi thành dãy bit chỉ gồm hai kí hiệu 0 và 1.",
+    "answers": [
+      {
+        "text": "Dãy bit chỉ gồm hai kí hiệu 0 và 1.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Các dòng chữ tiếng Việt và sóng âm thanh trực tiếp.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Các trang văn bản viết tay và bức tranh giấy.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Các chữ số thập phân từ 0 đến 9 không cần mã hoá.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B1_MANG_MAY_TINH",
+    "questiontext": "Thiết bị nào sau đây là thiết bị kết nối dùng để nối các máy tính với nhau trong mạng máy tính có dây?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 4, tr. 18), bộ chuyển mạch (Switch), bộ chia (Hub), bộ định tuyến (Router), cáp mạng là các thiết bị kết nối. Chuột, máy in và loa không phải là thiết bị kết nối mạng trung gian.",
+    "answers": [
+      {
+        "text": "Chuột máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Máy in.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bộ chuyển mạch (Switch).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Loa máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B1_MANG_MAY_TINH",
+    "questiontext": "Vì sao trong phòng thực hành Tin học của trường học người ta thường kết nối các máy tính thành một mạng máy tính?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 4), lợi ích chính của mạng máy tính là giúp người dùng liên lạc, trao đổi thông tin, chia sẻ dữ liệu (tệp bài học, bài tập), dùng chung các thiết bị (như máy in) và giúp giáo viên quản lí tập trung hiệu quả.",
+    "answers": [
+      {
+        "text": "Để chia sẻ dữ liệu, dùng chung thiết bị (như máy in) và quản lí tập trung.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Để bắt buộc mọi tài liệu đều phải in ra giấy mới đọc được.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Để tách riêng từng máy tính hoạt động độc lập, không trao đổi dữ liệu với nhau.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Để làm tăng chi phí mua thêm thiết bị cho từng máy.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B1_INTERNET",
+    "questiontext": "Vì sao khi sử dụng Internet để tìm kiếm thông tin phục vụ học tập, học sinh cần cẩn trọng và chọn lọc?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 7 & Bài 9), thông tin trên Internet đến từ rất nhiều nguồn khác nhau, có cả thông tin bổ ích lẫn thông tin chưa kiểm duyệt, không chính xác hoặc độc hại; vì vậy cần cẩn thận kiểm tra độ tin cậy.",
+    "answers": [
+      {
+        "text": "Vì mọi lần tìm kiếm trên Internet đều bị tính chi phí rất cao.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì Internet chỉ chứa các thông tin phục vụ mục đích giải trí.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì các trang web trên Internet rất khó mở bằng trình duyệt.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì không phải thông tin nào trên Internet cũng chính xác và đáng tin cậy.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_WWW_TRINH_DUYET",
+    "questiontext": "Chức năng chính của phần mềm trình duyệt web là gì?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 6), trình duyệt web là phần mềm ứng dụng giúp người sử dụng truy cập, hiển thị các trang web và di chuyển theo các liên kết trên Internet.",
+    "answers": [
+      {
+        "text": "Thiết kế và tạo hình ảnh động.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Truy cập và hiển thị các trang web trên Internet.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Soạn thảo, căn lề và in ấn văn bản hành chính.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Phát nhạc lưu sẵn trên máy tính khi không có mạng.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_MAY_TIM_KIEM",
+    "questiontext": "Trong các công cụ sau đây, đâu là một máy tìm kiếm phổ biến trên Internet?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 7), các máy tìm kiếm phổ biến gồm Google (www.google.com), Bing (www.bing.com), Yahoo (www.yahoo.com), Cốc Cốc (www.coccoc.com). PowerPoint, Paint và Word là các phần mềm ứng dụng văn phòng/đồ hoạ.",
+    "answers": [
+      {
+        "text": "Microsoft PowerPoint.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Paint.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Google.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Microsoft Word.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Địa chỉ thư điện tử nào sau đây được viết đúng cấu trúc quy định?",
+    "generalfeedback": "Địa chỉ thư điện tử có dạng <tên đăng nhập>@<địa chỉ máy chủ thư điện tử>, ví dụ minhan6a@gmail.com. Các dạng thiếu kí tự @ (minhan6a.vn, www.minhan6a.com) hoặc đảo ngược vị trí máy chủ và tên đăng nhập (gmail.com@minhan6a) đều sai.",
+    "answers": [
+      {
+        "text": "minhan6a.vn",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "minhan6a@gmail.com",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "www.minhan6a.com",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "gmail.com@minhan6a",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Chức năng chính của dịch vụ thư điện tử (email) là gì?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 8), thư điện tử dùng để soạn thảo, gửi, nhận, chuyển tiếp, lưu trữ và quản lí thư thông qua mạng Internet bằng phương tiện điện tử.",
+    "answers": [
+      {
+        "text": "Nhắn tin SMS qua sóng điện thoại không cần Internet.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Gửi thư viết tay bằng giấy thông qua bưu điện.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Gửi và nhận thư thông qua mạng Internet bằng phương tiện điện tử.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chuyển tiền trực tiếp giữa các tài khoản ngân hàng.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_C1_MAY_TIM_KIEM",
+    "questiontext": "Khi tìm kiếm thông tin trên Internet bằng máy tìm kiếm, việc lựa chọn từ khoá ngắn gọn và cụ thể có tác dụng gì?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 7), lựa chọn từ khoá phù hợp, cụ thể giúp thu hẹp phạm vi tìm kiếm, rút gọn danh sách kết quả và trả về thông tin chính xác, sát nhu cầu hơn.",
+    "answers": [
+      {
+        "text": "Giúp rút gọn phạm vi và làm chính xác hơn các kết quả tìm kiếm.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ hiển thị các bài đăng từ mạng xã hội.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Làm xuất hiện thêm nhiều trang web không liên quan đến chủ đề.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Làm chậm tốc độ xử lí của máy tìm kiếm.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Vì sao người dùng không nên mở tệp đính kèm trong các bức thư điện tử gửi từ người lạ hoặc không rõ nguồn gốc?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 8 & Bài 9), một trong những nhược điểm và nguy cơ lớn của thư điện tử là thư từ người lạ có thể đính kèm virus máy tính hoặc phần mềm độc hại gây mất dữ liệu, hỏng hệ thống.",
+    "answers": [
+      {
+        "text": "Vì tệp đính kèm sẽ làm hỏng ngay bàn phím và chuột máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì hệ thống thư điện tử không cho phép tải xuống tệp đính kèm.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì mọi tệp đính kèm đều làm đầy ngay toàn bộ hộp thư đến.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì tệp đính kèm lạ có nguy cơ chứa virus hoặc phần mềm độc hại.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B1_MANG_MAY_TINH",
+    "questiontext": "Trong giờ thực hành Tin học, giáo viên yêu cầu kết nối các máy tính trong phòng để chia sẻ tài liệu và dùng chung thiết bị: Bộ chuyển mạch (Switch) là thiết bị kết nối mạng giúp các máy tính giao tiếp, chia sẻ dữ liệu và dùng chung máy in với nhau.",
+    "generalfeedback": "Đúng. Switch là thiết bị kết nối mạng trung gian phổ biến trong mạng có dây, giúp nối các máy tính và thiết bị đầu cuối (như máy in) để trao đổi dữ liệu và dùng chung thiết bị.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_B1_MANG_MAY_TINH",
+    "questiontext": "Trong giờ thực hành Tin học, giáo viên yêu cầu kết nối các máy tính trong phòng để chia sẻ tài liệu và dùng chung thiết bị: Mọi máy tính đều có thể tự kết nối mạng không dây (Wi-Fi) mà không cần bất kì thiết bị thu sóng hỗ trợ nào.",
+    "generalfeedback": "Sai. Để kết nối mạng không dây (Wi-Fi), máy tính bắt buộc phải có thiết bị thu phát sóng không dây (như card Wi-Fi tích hợp sẵn trên laptop hoặc USB Wi-Fi gắn thêm cho máy tính để bàn).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B1_INTERNET",
+    "questiontext": "Trong giờ thực hành Tin học, giáo viên yêu cầu kết nối các máy tính trong phòng để chia sẻ tài liệu và truy cập Internet: Internet là mạng kết nối toàn cầu giữa nhiều mạng máy tính; khi có kết nối Internet, học sinh có thể chia sẻ tệp tin qua Google Drive hoặc thư điện tử.",
+    "generalfeedback": "Đúng. Internet là mạng của các mạng máy tính trên phạm vi toàn cầu, cung cấp nhiều dịch vụ như lưu trữ đám mây (Google Drive), thư điện tử (Email) giúp chia sẻ tệp tin nhanh chóng.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "van_dung",
+    "metadata_code": "TIN6_B1_INTERNET",
+    "questiontext": "Trong giờ thực hành Tin học, phòng máy tính của trường chỉ kết nối mạng nội bộ với nhau và chưa kết nối với Internet: Trong điều kiện chỉ có mạng nội bộ (không có Internet), học sinh vẫn có thể sử dụng dịch vụ Gmail để gửi email cho bạn bè ở nhà.",
+    "generalfeedback": "Sai. Dịch vụ thư điện tử trên Internet như Gmail yêu cầu máy tính phải có kết nối Internet để liên lạc với máy chủ thư điện tử; nếu chỉ có mạng nội bộ (không kết nối Internet) thì không thể gửi email qua Gmail.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_WWW_TRINH_DUYET",
+    "questiontext": "Trong buổi học về mạng thông tin toàn cầu (World Wide Web), học sinh thực hành truy cập các trang web học tập: Trình duyệt web là phần mềm ứng dụng giúp người dùng truy cập và xem các trang web trên Internet.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 6 (Bài 6), để truy cập các website trên Internet, người sử dụng cần dùng phần mềm trình duyệt web như Google Chrome, Firefox, Edge, Safari, Cốc Cốc.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_WWW_TRINH_DUYET",
+    "questiontext": "Trong buổi học về mạng thông tin toàn cầu (World Wide Web), học sinh thực hành truy cập các trang web học tập: Địa chỉ của một trang web thường bắt đầu bằng https://, http:// hoặc www.",
+    "generalfeedback": "Đúng. Địa chỉ trang web thường có phần mở đầu giao thức https:// hoặc http:// và tên miền (thường bắt đầu bằng www, ví dụ https://www.google.com hoặc https://vi.wikipedia.org).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_C1_WWW_TRINH_DUYET",
+    "questiontext": "Trong buổi học về mạng thông tin toàn cầu (World Wide Web), học sinh thực hành truy cập các trang web học tập: Khi nháy chuột vào một liên kết trên trang web, trình duyệt sẽ tự động chuyển đến vị trí khác hoặc trang web khác được liên kết trỏ tới.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 6 (Bài 6), các trang web kết nối với nhau bởi các siêu liên kết; nháy chuột vào liên kết sẽ chuyển tới trang web hoặc nội dung được xác định bởi liên kết đó (hoạt động duyệt web).",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "van_dung",
+    "metadata_code": "TIN6_C1_WWW_TRINH_DUYET",
+    "questiontext": "Trong buổi học về mạng thông tin toàn cầu (World Wide Web), học sinh thực hành truy cập các trang web học tập: Một trang web chỉ có thể hiển thị văn bản chữ viết, không thể chứa hình ảnh, âm thanh hay video.",
+    "generalfeedback": "Sai. Theo SGK Tin học 6 (Bài 6), mỗi trang web là một trang siêu văn bản, có khả năng tích hợp nhiều dạng dữ liệu khác nhau gồm văn bản, hình ảnh, âm thanh, video và các siêu liên kết.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_MAY_TIM_KIEM",
+    "questiontext": "Trong giờ học tìm kiếm thông tin trên Internet, cô giáo yêu cầu học sinh tìm tài liệu về \"tác hại của ô nhiễm môi trường\": Để tìm kiếm thông tin trên Internet, người dùng chỉ có thể sử dụng duy nhất máy tìm kiếm Google.",
+    "generalfeedback": "Sai. Ngoài Google, người dùng còn có thể sử dụng nhiều máy tìm kiếm khác như Bing, Yahoo, Cốc Cốc,... với cách dùng tương tự nhau.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_MAY_TIM_KIEM",
+    "questiontext": "Trong giờ học tìm kiếm thông tin trên Internet, cô giáo yêu cầu học sinh tìm tài liệu về \"tác hại của ô nhiễm môi trường\": Nhập từ khoá ngắn gọn, đúng trọng tâm như \"tác hại ô nhiễm môi trường\" sẽ tìm được kết quả nhanh và chính xác hơn việc gõ cả câu mô tả dài dòng hoặc thêm nhiều từ không liên quan.",
+    "generalfeedback": "Đúng. Chọn từ khoá ngắn gọn, sát trọng tâm giúp máy tìm kiếm lọc ra các liên kết phù hợp nhanh và chính xác hơn; gõ câu dài dòng hoặc từ không liên quan sẽ làm loãng kết quả.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_C1_MAY_TIM_KIEM",
+    "questiontext": "Trong giờ học tìm kiếm thông tin trên Internet, cô giáo yêu cầu học sinh tìm tài liệu học tập: Khi đặt một cụm từ khoá trong cặp dấu ngoặc kép (ví dụ \"vai trò của tầng ozon\"), máy tìm kiếm sẽ thu hẹp phạm vi và tìm các trang chứa chính xác cả cụm từ đó.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 6 (Bài 7, Hình 3.5), đặt cụm từ khoá trong dấu ngoặc kép giúp thu hẹp phạm vi tìm kiếm và trả về các trang có chứa đúng nguyên vẹn cụm từ đó.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "van_dung",
+    "metadata_code": "TIN6_C1_MAY_TIM_KIEM",
+    "questiontext": "Trong giờ học tìm kiếm thông tin trên Internet, một học sinh gõ cụm từ viết sai chính tả vào trong cặp dấu ngoặc kép (ví dụ \"cac dang toan lop 6\" không dấu): Dù cụm từ trong dấu ngoặc kép bị viết sai chính tả, máy tìm kiếm vẫn luôn trả về kết quả chính xác như khi gõ đúng chính tả.",
+    "generalfeedback": "Sai. Vì dấu ngoặc kép yêu cầu máy tìm kiếm khớp CHÍNH XÁC từng kí tự của cụm từ bên trong, nên nếu viết sai chính tả trong dấu ngoặc kép sẽ khiến kết quả tìm kiếm bị sai lệch hoặc rất ít kết quả đúng.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Bạn Lan mới tạo tài khoản Gmail và nhận được một email từ người lạ yêu cầu gửi mật khẩu với lí do \"kiểm tra bảo mật\": Người dùng không bao giờ được cung cấp mật khẩu tài khoản email của mình cho người khác, kể cả khi được yêu cầu qua email.",
+    "generalfeedback": "Đúng. Mật khẩu là thông tin bảo mật cá nhân tối quan trọng, tuyệt đối không tiết lộ cho người lạ qua email, tin nhắn hay bất kì hình thức nào để tránh bị chiếm đoạt tài khoản.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Bạn Lan mới tạo tài khoản Gmail và nhận được một email từ người lạ yêu cầu gửi mật khẩu với lí do \"kiểm tra bảo mật\": Các nhà cung cấp dịch vụ email uy tín như Google (Gmail) thường xuyên yêu cầu người dùng gửi lại mật khẩu qua email để kiểm tra hệ thống.",
+    "generalfeedback": "Sai. Các nhà cung cấp dịch vụ uy tín như Google không bao giờ gửi email yêu cầu người dùng cung cấp mật khẩu. Những bức thư yêu cầu mật khẩu đều là thư giả mạo nhằm lừa đảo, đánh cắp tài khoản.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Bạn Lan mới tạo tài khoản Gmail và nhận được một email từ người lạ yêu cầu gửi mật khẩu với lí do \"kiểm tra bảo mật\": Lan nên đánh dấu và báo cáo email đáng ngờ đó là thư rác (spam) thay vì trả lời hoặc nháy vào liên kết bên trong.",
+    "generalfeedback": "Đúng. Khi nhận được thư lừa đảo hoặc đáng ngờ, cần không trả lời, không mở liên kết/tệp đính kèm, đồng thời báo cáo thư rác (spam) và hỏi ý kiến người lớn nếu cần.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "van_dung",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Khi sử dụng tài khoản thư điện tử cá nhân: Việc đặt mật khẩu mạnh, giữ bí mật mật khẩu và đăng xuất khỏi hộp thư sau khi sử dụng trên máy tính công cộng là trách nhiệm bảo vệ tài khoản của chính người dùng.",
+    "generalfeedback": "Đúng. Theo SGK Tin học 6 (Bài 8 & Bài 9), mỗi người dùng cần tự có ý thức bảo vệ tài khoản của mình bằng cách đặt mật khẩu mạnh, không tiết lộ mật khẩu và luôn đăng xuất khi dùng xong.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Trong giờ Tin học, học sinh sử dụng thư điện tử để nộp bài tập nhóm cho giáo viên: Mọi địa chỉ thư điện tử (email) đều bắt buộc phải bắt đầu bằng cụm chữ \"www\".",
+    "generalfeedback": "Sai. Cụm chữ \"www\" thường dùng ở đầu tên miền của địa chỉ website, còn địa chỉ thư điện tử có dạng <tên đăng nhập>@<địa chỉ máy chủ thư điện tử> (ví dụ: minh6a@gmail.com) và không bắt đầu bằng \"www\".",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "nhan_biet",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Trong giờ Tin học, học sinh sử dụng thư điện tử để nộp bài tập nhóm cho giáo viên: Thư điện tử chỉ cho phép gửi nội dung chữ viết thuần tuý, không thể gửi kèm hình ảnh hoặc tệp văn bản bài tập.",
+    "generalfeedback": "Sai. Theo SGK Tin học 6 (Bài 8, tr. 33 & 35), một ưu điểm nổi bật của thư điện tử là cho phép đính kèm nhiều loại tệp khác nhau như văn bản (Word, PDF), hình ảnh, âm thanh,... thông qua nút Đính kèm tệp.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Trong giờ Tin học, học sinh sử dụng thư điện tử để nộp bài tập nhóm cho giáo viên: Trước khi nhấn nút Gửi, cần ghi rõ tiêu đề, nội dung lịch sự và kiểm tra kĩ địa chỉ email người nhận để tránh lỗi nhập sai địa chỉ.",
+    "generalfeedback": "Đúng. Nhập sai địa chỉ email là lỗi thường gặp khi gửi thư điện tử; do đó cần ghi rõ tiêu đề, nội dung và kiểm tra cẩn thận địa chỉ người nhận cùng tệp đính kèm trước khi nhấn Gửi.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "truefalse",
+    "level": "van_dung",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Bạn Minh lỡ nhập sai địa chỉ người nhận khi gửi bài tập nhóm qua email và muốn kiểm tra lại bức thư vừa gửi: Hệ thống thư điện tử không cho phép người dùng xem lại nội dung các thư đã gửi đi.",
+    "generalfeedback": "Sai. Trong hộp thư điện tử luôn có mục \"Đã gửi\" lưu trữ danh sách các thư đã gửi đi; người dùng có thể mở mục \"Đã gửi\" để kiểm tra lại nội dung, địa chỉ nhận, rút lại thư (nếu nhà cung cấp hỗ trợ kịp thời) hoặc gửi lại đến địa chỉ chính xác.",
+    "answers": [
+      {
+        "text": "Đúng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Sai",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B1_MANG_MAY_TINH",
+    "questiontext": "Theo SGK Tin học 6 (Bài 4), một mạng máy tính hoàn chỉnh gồm 3 thành phần chính nào sau đây?",
+    "generalfeedback": "Khi trả lời câu tự luận \"Nêu các thành phần chính của mạng máy tính\", học sinh cần nêu đủ 3 thành phần: (1) Các thiết bị đầu cuối; (2) Các thiết bị kết nối; (3) Phần mềm mạng.",
+    "answers": [
+      {
+        "text": "Các thiết bị đầu cuối; các thiết bị kết nối; phần mềm mạng.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Màn hình; bàn phím và chuột máy tính; loa ngoài.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Trình duyệt web; máy tìm kiếm; hộp thư điện tử.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bộ xử lí CPU; ổ đĩa cứng; phần mềm soạn thảo văn bản.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "TIN6_B1_MANG_MAY_TINH",
+    "questiontext": "Khi lấy ví dụ minh hoạ cho từng thành phần chính của mạng máy tính, cách phân loại nào sau đây là CHÍNH XÁC?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 4, tr. 18): thiết bị đầu cuối gồm máy tính, điện thoại thông minh, máy in, máy quét, máy ảnh...; thiết bị kết nối gồm đường truyền dữ liệu (có dây, không dây), bộ chia (Hub), bộ chuyển mạch (Switch), bộ định tuyến (Router), điểm truy cập không dây (Access Point); phần mềm mạng gồm ứng dụng truyền thông và phần mềm điều khiển truyền dữ liệu.",
+    "answers": [
+      {
+        "text": "Thiết bị đầu cuối: Switch, Router, cáp mạng; Thiết bị kết nối: máy tính, điện thoại, máy in.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thiết bị đầu cuối: máy tính, điện thoại, máy in, máy ảnh; Thiết bị kết nối: đường truyền dữ liệu, bộ chia (Hub), bộ chuyển mạch (Switch), bộ định tuyến (Router); Phần mềm mạng: ứng dụng truyền thông và phần mềm điều khiển truyền dữ liệu.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Thiết bị đầu cuối: phần mềm mạng và trình duyệt web; Thiết bị kết nối: bàn phím và chuột máy tính.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thiết bị đầu cuối: máy tính để bàn; Thiết bị kết nối: máy in và máy quét; Phần mềm mạng: phần mềm vẽ Paint.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN6_B1_MANG_MAY_TINH",
+    "questiontext": "Gia đình em có 1 máy tính để bàn, 1 máy tính xách tay (laptop) và 2 điện thoại thông minh. Phương án thiết lập mạng gia đình nào sau đây giúp các thiết bị kết nối chia sẻ dữ liệu và truy cập Internet hợp lí nhất?",
+    "generalfeedback": "Để thiết lập mạng gia đình: dùng bộ định tuyến không dây (Router Wi-Fi) nối với modem Internet của nhà mạng (ISP) để truy cập Internet; máy tính để bàn kết nối bằng cáp mạng LAN vào Router cho ổn định (hoặc gắn thêm thiết bị thu Wi-Fi), còn laptop và hai điện thoại kết nối qua sóng Wi-Fi từ Router.",
+    "answers": [
+      {
+        "text": "Nối bộ định tuyến không dây (Router) với modem của nhà mạng; máy tính để bàn nối bằng cáp mạng LAN vào Router, còn laptop và 2 điện thoại kết nối qua sóng Wi-Fi từ Router.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Cắm dây cáp mạng LAN trực tiếp từ 2 điện thoại thông minh sang máy tính để bàn mà không cần Router hay modem.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ cần đặt cả 4 thiết bị trong cùng một phòng và bật nguồn điện là chúng tự động tạo thành mạng và truy cập được Internet.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đăng kí 4 đường truyền cáp quang riêng biệt cho từng thiết bị mà không cần dùng bộ định tuyến.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN6_B1_INTERNET",
+    "questiontext": "Sau khi thiết lập xong mạng gia đình có kết nối Internet cho máy tính và điện thoại, nhóm biện pháp nào sau đây giúp sử dụng mạng AN TOÀN và HIỆU QUẢ?",
+    "generalfeedback": "Khi trình bày phần sử dụng mạng gia đình an toàn và hiệu quả, cần nêu: đặt mật khẩu Wi-Fi mạnh (tránh người lạ truy cập trái phép), cài đặt phần mềm diệt virus cho thiết bị, và không chia sẻ thông tin cá nhân lên các trang web không đáng tin cậy.",
+    "answers": [
+      {
+        "text": "Tắt mật khẩu Wi-Fi để mọi người xung quanh cùng truy cập tự do và tắt phần mềm diệt virus cho máy chạy nhanh hơn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đặt mật khẩu Wi-Fi bảo mật, cài đặt phần mềm diệt virus bảo vệ thiết bị và không chia sẻ thông tin cá nhân lên các trang web không tin cậy.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ đặt mật khẩu Wi-Fi đơn giản như \"12345678\" cho dễ nhớ và tải mọi phần mềm miễn phí không rõ nguồn gốc.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Truy cập Internet liên tục nhiều giờ không nghỉ và mở mọi đường liên kết lạ để kiểm tra tốc độ mạng.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN6_C1_MAY_TIM_KIEM",
+    "questiontext": "Trình tự 4 bước nào sau đây là ĐÚNG để tìm kiếm video hướng dẫn cách cắm hoa (hoặc cách làm thủ công) trên Internet?",
+    "generalfeedback": "Quy trình 4 bước chuẩn khi làm bài tự luận tìm kiếm video trên Internet: Bước 1: Khởi động trình duyệt web → Bước 2: Truy cập máy tìm kiếm (như google.com) → Bước 3: Nhập từ khoá phù hợp (ví dụ \"Cách cắm hoa\") rồi nhấn Enter → Bước 4: Chọn thẻ Video và nháy vào liên kết video muốn xem.",
+    "answers": [
+      {
+        "text": "Bước 1: Nhập từ khoá \"Cách cắm hoa\" → Bước 2: Khởi động trình duyệt web → Bước 3: Chọn thẻ Video → Bước 4: Truy cập máy tìm kiếm.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bước 1: Khởi động trình duyệt web → Bước 2: Truy cập máy tìm kiếm → Bước 3: Nhập từ khoá \"Cách cắm hoa\" rồi nhấn Enter → Bước 4: Chọn liên kết dạng Video muốn xem.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Bước 1: Mở phần mềm Microsoft Word → Bước 2: Gõ \"Cách cắm hoa\" → Bước 3: Nhấn nút Đính kèm → Bước 4: Chọn thẻ Video.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bước 1: Truy cập hộp thư Gmail → Bước 2: Chọn Soạn thư → Bước 3: Nhập từ khoá \"Cách cắm hoa\" → Bước 4: Nhấn nút Gửi.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN6_C1_MAY_TIM_KIEM",
+    "questiontext": "Khi được giao nhiệm vụ tìm kiếm thông tin trên Internet cho bài thuyết trình nhóm, cách sử dụng từ khoá nào sau đây giúp tìm kiếm nhanh chóng và chính xác nhất?",
+    "generalfeedback": "Để tìm kiếm hiệu quả trên các máy tìm kiếm (Google, Bing, Cốc Cốc...): chọn từ khoá ngắn gọn, đúng trọng tâm chủ đề (ví dụ \"bảo vệ môi trường lớp 6\"), có thể đặt cụm từ trong dấu ngoặc kép \"...\" để tìm chính xác cả cụm từ hoặc dùng thêm từ khoá liên quan để mở rộng.",
+    "answers": [
+      {
+        "text": "Gõ cả một đoạn văn dài nhiều câu mô tả suy nghĩ cá nhân vào ô tìm kiếm.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ nhập một từ rất chung chung như \"bài tập\" để máy tìm kiếm tự đoán nội dung.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chọn từ khoá ngắn gọn, đúng trọng tâm chủ đề; sử dụng máy tìm kiếm (Google, Bing, Cốc Cốc...) và đặt cụm từ trong dấu ngoặc kép khi cần tìm chính xác cụm từ.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Cố tình viết sai chính tả hoặc thêm nhiều từ không liên quan vào trong dấu ngoặc kép.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN6_C1_MAY_TIM_KIEM",
+    "questiontext": "Sau khi máy tìm kiếm trả về danh sách nhiều liên kết kết quả, bước xử lí và chọn lọc thông tin nào sau đây là ĐÚNG để bài thuyết trình nhóm có chất lượng và đáng tin cậy?",
+    "generalfeedback": "Sau khi có danh sách kết quả tìm kiếm, cần lọc theo định dạng phù hợp (Tất cả, Hình ảnh, Tin tức, Video) và chọn đọc thông tin từ các nguồn uy tín như báo điện tử chính thống, trang giáo dục (.edu.vn), trang cơ quan nhà nước (.gov.vn), loại bỏ nguồn tin không đáng tin cậy.",
+    "answers": [
+      {
+        "text": "Sao chép toàn bộ nội dung của trang đầu tiên mà không cần đọc kiểm tra nguồn gốc.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ lấy thông tin từ các bình luận ẩn danh trên mạng xã hội vì ngắn gọn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Lọc đúng dạng nội dung cần thiết (Tin tức, Hình ảnh, Video) và ưu tiên chọn đọc các trang uy tín (báo điện tử chính thống, trang giáo dục, trang cơ quan nhà nước), loại bỏ tin không đáng tin cậy.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Bỏ qua toàn bộ các trang có đuôi .gov.vn hoặc .edu.vn vì chỉ dành cho người lớn.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Để bắt đầu gửi một tấm ảnh cho bạn hoặc nộp tệp bài tập cho giáo viên qua hộp thư điện tử (Gmail), em cần thực hiện hai bước mở đầu nào sau đây?",
+    "generalfeedback": "Hai bước đầu tiên trong quy trình gửi thư điện tử: Bước 1: Đăng nhập vào hộp thư điện tử bằng tài khoản cá nhân và nháy chuột vào nút \"Soạn thư\"; Bước 2: Nhập chính xác địa chỉ email người nhận vào ô \"Người nhận\", ghi tiêu đề rõ ràng vào ô \"Chủ đề\" (ví dụ: \"Nộp bài Tin học – lớp 6A\") và viết nội dung thư ngắn gọn, lịch sự.",
+    "answers": [
+      {
+        "text": "Bước 1: Đăng nhập hộp thư và nháy nút \"Soạn thư\" → Bước 2: Nhập đúng địa chỉ người nhận vào ô \"Người nhận\", nhập tiêu đề rõ ràng vào ô \"Chủ đề\" và soạn nội dung thư lịch sự.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Bước 1: Mở mục \"Thư rác\" → Bước 2: Chỉ cần gõ tên người nhận không cần địa chỉ email và để trống ô Chủ đề.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bước 1: Nháy nút \"Đăng xuất\" → Bước 2: Nhập mật khẩu của mình vào ô \"Chủ đề\" để người nhận xác minh.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Bước 1: Mở mục \"Đã gửi\" → Bước 2: Gõ địa chỉ website có chữ www vào ô \"Người nhận\".",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Sau khi đã điền đầy đủ Người nhận, Chủ đề và nội dung thư, thao tác nào sau đây giúp em gửi kèm một tấm ảnh hoặc tệp bài tập (Word, PDF) và hoàn tất việc gửi thư?",
+    "generalfeedback": "Bước 3 & Bước 4 của quy trình gửi thư kèm tệp: Nháy chọn biểu tượng chiếc ghim giấy \"Đính kèm tệp\", tìm và chọn đúng tệp ảnh/bài tập trên máy tính để tải lên, kiểm tra lại địa chỉ và tệp đính kèm rồi nháy nút \"Gửi\".",
+    "answers": [
+      {
+        "text": "Chụp ảnh màn hình máy tính bằng điện thoại rồi tắt trình duyệt web.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Nháy chọn biểu tượng \"Đính kèm tệp\" (hình chiếc ghim giấy), chọn đúng tệp ảnh hoặc tệp bài tập cần gửi, kiểm tra lại rồi nháy chuột vào nút \"Gửi\".",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Gõ tên tệp ảnh vào ô \"Chủ đề\" rồi nhấn phím Delete trên bàn phím.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Nháy chuột vào nút \"Gửi\" trước rồi mới chọn biểu tượng \"Đính kèm tệp\" sau.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "TIN6_C1_THU_DIEN_TU",
+    "questiontext": "Sau khi đã nhấn nút \"Gửi\" để hoàn tất việc nộp bài tập qua thư điện tử trên máy tính phòng thực hành Tin học của trường, thao tác an toàn nào sau đây em cần thực hiện ngay trước khi rời khỏi máy?",
+    "generalfeedback": "Theo SGK Tin học 6 (Bài 8, tr. 35 & Bài 9, tr. 39), khi sử dụng hộp thư điện tử trên máy tính dùng chung (phòng thực hành, máy công cộng), bắt buộc phải nháy chọn nút \"Đăng xuất\" khỏi tài khoản sau khi dùng xong để tránh người khác truy cập và lợi dụng hộp thư của mình.",
+    "answers": [
+      {
+        "text": "Giữ nguyên trạng thái đăng nhập để tiết học sau vào hộp thư nhanh hơn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Ghi lại tên đăng nhập và mật khẩu email ra tờ giấy dán ngay trên màn hình.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Mở thử toàn bộ thư từ người lạ trong Hộp thư đến để dọn dẹp hộp thư.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Nháy chuột vào biểu tượng tài khoản và chọn nút \"Đăng xuất\" để thoát hoàn toàn khỏi hộp thư điện tử.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  }
+]

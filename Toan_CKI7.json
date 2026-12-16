@@ -61,7 +61,7 @@
     "type": "multichoice",
     "level": "nhan_biet",
     "metadata_code": "TOAN7_CH2_SO_THAP_PHAN_VO_HAN_TUAN_HOAN",
-    "questiontext": "Trong các số sau, số nào là số thập phân vô hạn tuần hoàn?",
+    "questiontext": "Hãy chỉ ra số thập phân vô hạn tuần hoàn trong bốn số thực cho dưới đây:",
     "generalfeedback": "Số thập phân vô hạn tuần hoàn có phần thập phân kéo dài vô hạn và lặp lại mãi theo một chu kì (được viết gọn trong dấu ngoặc đơn). Ở đây \\(0{,}3(12) = 0{,}3121212\\dots\\) có chu kì là \\(12\\). Các số \\(-0{,}75\\); \\(2\\frac{1}{4} = 2{,}25\\); \\(0{,}31212\\) đều là số thập phân hữu hạn.",
     "answers": [
       {
@@ -521,7 +521,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN7_CH1_QUY_TAC_CHUYEN_VE",
-    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 15] Tìm giá trị của \\(x\\) biết \\(\\frac{1}{4}x - \\frac{3}{2} = \\frac{1}{8}\\) (kết quả viết dưới dạng số thập phân).",
+    "questiontext": "Tìm giá trị của \\(x\\) biết \\(\\frac{1}{4}x - \\frac{3}{2} = \\frac{1}{8}\\) (kết quả viết dưới dạng số thập phân).",
     "generalfeedback": "Áp dụng quy tắc chuyển vế: \\(\\frac{1}{4}x = \\frac{1}{8} + \\frac{3}{2} = \\frac{1}{8} + \\frac{12}{8} = \\frac{13}{8}\\). Suy ra \\(x = \\frac{13}{8} : \\frac{1}{4} = \\frac{13}{8} \\cdot 4 = \\frac{13}{2} = 6{,}5\\). Lỗi thường gặp là chuyển vế quên đổi dấu (ra \\(-5{,}5\\)) hoặc nhân nhầm với \\(\\frac{1}{4}\\) thay vì chia.",
     "answers": [
       {
@@ -550,7 +550,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN7_CH2_GIA_TRI_TUYET_DOI",
-    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 16] Tìm giá trị của \\(x > 0\\) biết \\(\\left|2x + \\frac{1}{5}\\right| = \\frac{7}{10}\\) (kết quả viết dưới dạng số thập phân).",
+    "questiontext": "Tìm giá trị của \\(x > 0\\) biết \\(\\left|2x + \\frac{1}{5}\\right| = \\frac{7}{10}\\) (kết quả viết dưới dạng số thập phân).",
     "generalfeedback": "Vì \\(x > 0\\) nên \\(2x + \\frac{1}{5} > 0\\), do đó \\(\\left|2x + \\frac{1}{5}\\right| = 2x + \\frac{1}{5}\\). Ta giải \\(2x + \\frac{1}{5} = \\frac{7}{10} \\Rightarrow 2x = \\frac{7}{10} - \\frac{2}{10} = \\frac{5}{10} = \\frac{1}{2} \\Rightarrow x = \\frac{1}{4} = 0{,}25\\) (thỏa mãn \\(x > 0\\)). Lưu ý không cộng nhầm \\(\\frac{7}{10} + \\frac{1}{5}\\) (ra \\(0{,}45\\)) hoặc quên chia cho \\(2\\) (ra \\(0{,}5\\)).",
     "answers": [
       {
@@ -579,7 +579,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TOAN7_CH4_TONG_CAC_GOC_TAM_GIAC",
-    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 17] Cho \\(\\triangle DEF\\) có \\(\\widehat{D} = 55^{\\circ}\\) và \\(\\widehat{F} = 50^{\\circ}\\). Số đo góc \\(\\widehat{E}\\) bằng bao nhiêu độ?",
+    "questiontext": "Cho \\(\\triangle DEF\\) có \\(\\widehat{D} = 55^{\\circ}\\) và \\(\\widehat{F} = 50^{\\circ}\\). Số đo góc \\(\\widehat{E}\\) bằng bao nhiêu độ?",
     "generalfeedback": "Áp dụng định lí tổng ba góc trong một tam giác bằng \\(180^{\\circ}\\): \\(\\widehat{D} + \\widehat{E} + \\widehat{F} = 180^{\\circ} \\Rightarrow \\widehat{E} = 180^{\\circ} - (55^{\\circ} + 50^{\\circ}) = 180^{\\circ} - 105^{\\circ} = 75^{\\circ}\\).",
     "answers": [
       {
@@ -608,7 +608,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN7_CH5_BIEU_DO_HINH_QUAT_TRON",
-    "questiontext": "[Ôn tập dạng Trả lời ngắn – Câu 18] Kết quả điểm kiểm tra cuối học kì môn Toán của một trường THCS được biểu thị trong biểu đồ hình quạt tròn ở hình bên (Điểm Tốt chiếm \\(35\\%\\), Điểm Khá chiếm \\(45\\%\\), phần còn lại là Điểm Đạt). Biết trường có \\(600\\) học sinh, hỏi số học sinh đạt điểm Khá của trường đó bằng bao nhiêu? [img:ck1_toan7_image66.png]",
+    "questiontext": "Kết quả điểm kiểm tra cuối học kì môn Toán của một trường THCS được biểu thị trong biểu đồ hình quạt tròn ở hình bên (Điểm Tốt chiếm \\(35\\%\\), Điểm Khá chiếm \\(45\\%\\), phần còn lại là Điểm Đạt). Biết trường có \\(600\\) học sinh, hỏi số học sinh đạt điểm Khá của trường đó bằng bao nhiêu? [img:ck1_toan7_image66.png]",
     "generalfeedback": "Quan sát chú giải trên hình image66.png: phần gạch chéo đậm là Điểm Khá, chiếm \\(45\\%\\) tổng số học sinh. Với \\(600\\) học sinh, số học sinh đạt điểm Khá là: \\(600 \\cdot 45\\% = 600 \\cdot \\frac{45}{100} = 270\\) (học sinh). Lưu ý không nhầm sang Điểm Tốt (\\(210\\) HS) hay Điểm Đạt (\\(20\\% = 120\\) HS).",
     "imgs": [
       "ck1_toan7_image66.png"
@@ -640,7 +640,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TOAN7_CH1_PHEP_TINH_SO_HUU_TI",
-    "questiontext": "[Ôn tập Tự luận – Bài 1a, Bước 1] Để tính một cách hợp lí biểu thức \\(A = \\frac{11}{17} \\cdot \\frac{27}{16} - \\frac{11}{17} \\cdot \\frac{11}{16}\\), bước biến đổi đầu tiên áp dụng tính chất phân phối của phép nhân đối với phép trừ nào sau đây là đúng?",
+    "questiontext": "Để tính một cách hợp lí biểu thức \\(A = \\frac{11}{17} \\cdot \\frac{27}{16} - \\frac{11}{17} \\cdot \\frac{11}{16}\\), bước biến đổi đầu tiên áp dụng tính chất phân phối của phép nhân đối với phép trừ nào sau đây là đúng?",
     "generalfeedback": "Nhận thấy hai tích đều có thừa số chung là \\(\\frac{11}{17}\\). Áp dụng tính chất phân phối \\(a \\cdot b - a \\cdot c = a \\cdot (b - c)\\), ta đặt \\(\\frac{11}{17}\\) ra ngoài ngoặc: \\(A = \\frac{11}{17} \\cdot \\left(\\frac{27}{16} - \\frac{11}{16}\\right)\\).",
     "answers": [
       {
@@ -669,7 +669,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TOAN7_CH1_PHEP_TINH_SO_HUU_TI",
-    "questiontext": "[Ôn tập Tự luận – Bài 1a, Bước 2] Tiếp tục thực hiện phép tính cho biểu thức \\(A = \\frac{11}{17} \\cdot \\frac{27}{16} - \\frac{11}{17} \\cdot \\frac{11}{16}\\), giá trị cuối cùng của \\(A\\) bằng bao nhiêu?",
+    "questiontext": "Tiếp tục thực hiện phép tính cho biểu thức \\(A = \\frac{11}{17} \\cdot \\frac{27}{16} - \\frac{11}{17} \\cdot \\frac{11}{16}\\), giá trị cuối cùng của \\(A\\) bằng bao nhiêu?",
     "generalfeedback": "Ta có: \\(A = \\frac{11}{17} \\cdot \\left(\\frac{27}{16} - \\frac{11}{16}\\right) = \\frac{11}{17} \\cdot \\frac{16}{16} = \\frac{11}{17} \\cdot 1 = \\frac{11}{17}\\).",
     "answers": [
       {
@@ -698,7 +698,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_SO_HOC",
-    "questiontext": "[Ôn tập Tự luận – Bài 1b, Bước 1] Để tính giá trị biểu thức \\(B = \\sqrt{9} - \\sqrt{49} + 0{,}25\\), sau khi tính các căn bậc hai số học và đổi số thập phân sang phân số tối giản, biểu thức \\(B\\) trở thành biểu thức nào sau đây?",
+    "questiontext": "Để tính giá trị biểu thức \\(B = \\sqrt{9} - \\sqrt{49} + 0{,}25\\), sau khi tính các căn bậc hai số học và đổi số thập phân sang phân số tối giản, biểu thức \\(B\\) trở thành biểu thức nào sau đây?",
     "generalfeedback": "Theo định nghĩa căn bậc hai số học (SGK Toán 7 Tập 1, Bài 6): \\(\\sqrt{9} = 3\\) (vì \\(3 > 0\\) và \\(3^2 = 9\\)), \\(\\sqrt{49} = 7\\) (vì \\(7 > 0\\) và \\(7^2 = 49\\)), và \\(0{,}25 = \\frac{25}{100} = \\frac{1}{4}\\). Do đó \\(B = 3 - 7 + \\frac{1}{4}\\).",
     "answers": [
       {
@@ -727,7 +727,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_SO_HOC",
-    "questiontext": "[Ôn tập Tự luận – Bài 1b, Bước 2] Quy đồng và hoàn tất phép tính cho biểu thức \\(B = \\sqrt{9} - \\sqrt{49} + 0{,}25\\), kết quả cuối cùng của \\(B\\) là",
+    "questiontext": "Quy đồng và hoàn tất phép tính cho biểu thức \\(B = \\sqrt{9} - \\sqrt{49} + 0{,}25\\), kết quả cuối cùng của \\(B\\) là",
     "generalfeedback": "Ta có: \\(B = 3 - 7 + \\frac{1}{4} = -4 + \\frac{1}{4} = \\frac{-16}{4} + \\frac{1}{4} = -\\frac{15}{4}\\). Cẩn thận tránh nhầm dấu thành \\(-\\frac{17}{4}\\) (nếu làm \\(-4 - \\frac{1}{4}\\)) hoặc \\(\\frac{17}{4}\\).",
     "answers": [
       {
@@ -756,7 +756,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TOAN7_CH4_TAM_GIAC_VUONG_CAN",
-    "questiontext": "[Ôn tập Tự luận – Bài 2a, Bước 1] Cho \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)). Kẻ \\(NE \\perp MP\\) tại \\(E\\) và \\(PF \\perp MN\\) tại \\(F\\). Biết \\(NE\\) và \\(PF\\) cắt nhau tại \\(O\\). Để chứng minh \\(\\triangle MNE = \\triangle MPF\\), cặp điều kiện và trường hợp bằng nhau của tam giác vuông nào sau đây là chính xác?",
+    "questiontext": "Cho \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)). Kẻ \\(NE \\perp MP\\) tại \\(E\\) và \\(PF \\perp MN\\) tại \\(F\\). Biết \\(NE\\) và \\(PF\\) cắt nhau tại \\(O\\). Để chứng minh \\(\\triangle MNE = \\triangle MPF\\), cặp điều kiện và trường hợp bằng nhau của tam giác vuông nào sau đây là chính xác?",
     "generalfeedback": "Xét \\(\\triangle MNE\\) (vuông tại \\(E\\)) và \\(\\triangle MPF\\) (vuông tại \\(F\\)): ta có cạnh huyền \\(MN = MP\\) (vì \\(\\triangle MNP\\) cân tại \\(M\\)) và góc nhọn \\(\\widehat{NME} = \\widehat{PMF}\\) (góc \\(\\widehat{M}\\) chung). Do đó \\(\\triangle MNE = \\triangle MPF\\) theo trường hợp cạnh huyền – góc nhọn (ch – gn).",
     "answers": [
       {
@@ -785,7 +785,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TOAN7_CH4_TAM_GIAC_VUONG_CAN",
-    "questiontext": "[Ôn tập Tự luận – Bài 2b, Bước 2] Cho \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)). Kẻ \\(NE \\perp MP\\) tại \\(E\\), \\(PF \\perp MN\\) tại \\(F\\); \\(NE\\) cắt \\(PF\\) tại \\(O\\). Biết đã chứng minh được \\(\\triangle MNE = \\triangle MPF\\). Để chứng minh \\(ON = OP\\), bước suy luận trung gian về góc nào sau đây là đúng?",
+    "questiontext": "Cho \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)). Kẻ \\(NE \\perp MP\\) tại \\(E\\), \\(PF \\perp MN\\) tại \\(F\\); \\(NE\\) cắt \\(PF\\) tại \\(O\\). Biết đã chứng minh được \\(\\triangle MNE = \\triangle MPF\\). Để chứng minh \\(ON = OP\\), bước suy luận trung gian về góc nào sau đây là đúng?",
     "generalfeedback": "Từ \\(\\triangle MNE = \\triangle MPF\\) suy ra \\(\\widehat{MNE} = \\widehat{MPF}\\) (hai góc tương ứng). Lại có \\(\\widehat{MNP} = \\widehat{MPN}\\) (vì \\(\\triangle MNP\\) cân tại \\(M\\)). Vì tia \\(NE\\) nằm giữa \\(NM, NP\\) và tia \\(PF\\) nằm giữa \\(PM, PN\\) nên \\(\\widehat{MNP} = \\widehat{MNE} + \\widehat{ENP}\\) và \\(\\widehat{MPN} = \\widehat{MPF} + \\widehat{FPN}\\), suy ra \\(\\widehat{ENP} = \\widehat{FPN}\\) (hay \\(\\widehat{ONP} = \\widehat{OPN}\\)).",
     "answers": [
       {
@@ -814,7 +814,7 @@
     "type": "multichoice",
     "level": "thong_hieu",
     "metadata_code": "TOAN7_CH4_TAM_GIAC_CAN",
-    "questiontext": "[Ôn tập Tự luận – Bài 2b, Bước 3] Trong bài toán \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)), \\(NE \\perp MP\\) tại \\(E\\), \\(PF \\perp MN\\) tại \\(F\\), \\(NE\\) cắt \\(PF\\) tại \\(O\\). Từ kết quả \\(\\widehat{ONP} = \\widehat{OPN}\\) đã suy ra ở bước trước, lập luận nào giúp kết luận \\(ON = OP\\)?",
+    "questiontext": "Trong bài toán \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)), \\(NE \\perp MP\\) tại \\(E\\), \\(PF \\perp MN\\) tại \\(F\\), \\(NE\\) cắt \\(PF\\) tại \\(O\\). Từ kết quả \\(\\widehat{ONP} = \\widehat{OPN}\\) đã suy ra ở bước trước, lập luận nào giúp kết luận \\(ON = OP\\)?",
     "generalfeedback": "Theo dấu hiệu nhận biết tam giác cân (SGK Toán 7 Tập 1, Bài 16): một tam giác có hai góc bằng nhau thì tam giác đó là tam giác cân. Trong \\(\\triangle ONP\\) có \\(\\widehat{ONP} = \\widehat{OPN}\\) nên \\(\\triangle ONP\\) cân tại \\(O\\), suy ra hai cạnh bên \\(ON = OP\\).",
     "answers": [
       {
@@ -843,7 +843,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN7_CH4_TAM_GIAC_VUONG_CAN",
-    "questiontext": "[Ôn tập Tự luận – Bài 2c, Bước 4] Cho \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)). Kẻ \\(NE \\perp MP\\) tại \\(E\\), \\(PF \\perp MN\\) tại \\(F\\), \\(NE\\) cắt \\(PF\\) tại \\(O\\). Biết từ \\(\\triangle MNE = \\triangle MPF\\) ta đã có \\(ME = MF\\). Để chứng minh \\(MO\\) là tia phân giác của \\(\\widehat{NMP}\\), ta xét hai tam giác vuông \\(\\triangle MFO\\) (vuông tại \\(F\\)) và \\(\\triangle MEO\\) (vuông tại \\(E\\)) rồi chứng minh chúng bằng nhau theo trường hợp nào?",
+    "questiontext": "Cho \\(\\triangle MNP\\) cân tại \\(M\\) (\\(\\widehat{M} < 90^{\\circ}\\)). Kẻ \\(NE \\perp MP\\) tại \\(E\\), \\(PF \\perp MN\\) tại \\(F\\), \\(NE\\) cắt \\(PF\\) tại \\(O\\). Biết từ \\(\\triangle MNE = \\triangle MPF\\) ta đã có \\(ME = MF\\). Để chứng minh \\(MO\\) là tia phân giác của \\(\\widehat{NMP}\\), ta xét hai tam giác vuông \\(\\triangle MFO\\) (vuông tại \\(F\\)) và \\(\\triangle MEO\\) (vuông tại \\(E\\)) rồi chứng minh chúng bằng nhau theo trường hợp nào?",
     "generalfeedback": "Xét \\(\\triangle MFO\\) (vuông tại \\(F\\)) và \\(\\triangle MEO\\) (vuông tại \\(E\\)) có: cạnh huyền \\(MO\\) chung và cạnh góc vuông \\(MF = ME\\) (do \\(\\triangle MNE = \\triangle MPF\\)). Do đó \\(\\triangle MFO = \\triangle MEO\\) theo trường hợp cạnh huyền – cạnh góc vuông (ch – cgv). Suy ra \\(\\widehat{FMO} = \\widehat{EMO}\\) (hai góc tương ứng), mà tia \\(MO\\) nằm giữa hai tia \\(MN, MP\\) nên \\(MO\\) là tia phân giác của \\(\\widehat{NMP}\\).",
     "answers": [
       {
@@ -872,7 +872,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_GIA_TRI_TUYET_DOI",
-    "questiontext": "[Ôn tập Tự luận – Bài 3, Bước 1] Tìm các số thực \\(x, y, z\\) thoả mãn \\(\\sqrt{(x-4)^2} + \\sqrt{(y+2)^2} + |x + y + z| = 0\\). Dựa vào tính chất không âm của căn bậc hai số học và giá trị tuyệt đối, điều kiện tương đương nào sau đây là đúng?",
+    "questiontext": "Tìm các số thực \\(x, y, z\\) thoả mãn \\(\\sqrt{(x-4)^2} + \\sqrt{(y+2)^2} + |x + y + z| = 0\\). Dựa vào tính chất không âm của căn bậc hai số học và giá trị tuyệt đối, điều kiện tương đương nào sau đây là đúng?",
     "generalfeedback": "Với mọi số thực \\(x, y, z\\), ta luôn có \\(\\sqrt{(x-4)^2} \\ge 0\\), \\(\\sqrt{(y+2)^2} \\ge 0\\) và \\(|x + y + z| \\ge 0\\). Do đó tổng của ba số không âm này luôn \\(\\ge 0\\). Để tổng bằng \\(0\\) thì ĐỒNG THỜI cả ba số hạng phải bằng \\(0\\): \\(\\sqrt{(x-4)^2} = 0\\), \\(\\sqrt{(y+2)^2} = 0\\) và \\(|x + y + z| = 0\\).",
     "answers": [
       {
@@ -901,7 +901,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_GIA_TRI_TUYET_DOI",
-    "questiontext": "[Ôn tập Tự luận – Bài 3, Bước 2] Tiếp tục giải bài toán tìm các số thực \\(x, y, z\\) thoả mãn \\(\\sqrt{(x-4)^2} + \\sqrt{(y+2)^2} + |x + y + z| = 0\\). Từ hai điều kiện \\(\\sqrt{(x-4)^2} = 0\\) và \\(\\sqrt{(y+2)^2} = 0\\), ta tìm được giá trị của \\(x\\) và \\(y\\) là",
+    "questiontext": "Tiếp tục giải bài toán tìm các số thực \\(x, y, z\\) thoả mãn \\(\\sqrt{(x-4)^2} + \\sqrt{(y+2)^2} + |x + y + z| = 0\\). Từ hai điều kiện \\(\\sqrt{(x-4)^2} = 0\\) và \\(\\sqrt{(y+2)^2} = 0\\), ta tìm được giá trị của \\(x\\) và \\(y\\) là",
     "generalfeedback": "Giải \\(\\sqrt{(x-4)^2} = 0 \\Rightarrow (x-4)^2 = 0 \\Rightarrow x - 4 = 0 \\Rightarrow x = 4\\). Giải \\(\\sqrt{(y+2)^2} = 0 \\Rightarrow (y+2)^2 = 0 \\Rightarrow y + 2 = 0 \\Rightarrow y = -2\\). Chú ý đổi dấu đúng khi chuyển vế.",
     "answers": [
       {
@@ -930,7 +930,7 @@
     "type": "multichoice",
     "level": "van_dung",
     "metadata_code": "TOAN7_CH2_CAN_BAC_HAI_GIA_TRI_TUYET_DOI",
-    "questiontext": "[Ôn tập Tự luận – Bài 3, Bước 3] Cho bài toán tìm các số thực \\(x, y, z\\) thoả mãn \\(\\sqrt{(x-4)^2} + \\sqrt{(y+2)^2} + |x + y + z| = 0\\). Thay \\(x = 4\\) và \\(y = -2\\) vào điều kiện \\(|x + y + z| = 0\\), ta tìm được bộ ba số \\((x; y; z)\\) thoả mãn bài toán là",
+    "questiontext": "Cho bài toán tìm các số thực \\(x, y, z\\) thoả mãn \\(\\sqrt{(x-4)^2} + \\sqrt{(y+2)^2} + |x + y + z| = 0\\). Thay \\(x = 4\\) và \\(y = -2\\) vào điều kiện \\(|x + y + z| = 0\\), ta tìm được bộ ba số \\((x; y; z)\\) thoả mãn bài toán là",
     "generalfeedback": "Từ \\(|x + y + z| = 0\\) suy ra \\(x + y + z = 0\\). Thay \\(x = 4\\) và \\(y = -2\\) vào ta được \\(4 + (-2) + z = 0 \\Rightarrow 2 + z = 0 \\Rightarrow z = -2\\). Vậy bộ ba số cần tìm là \\(x = 4\\), \\(y = -2\\), \\(z = -2\\).",
     "answers": [
       {
@@ -1075,7 +1075,7 @@
     "type": "multichoice",
     "level": "nhan_biet",
     "metadata_code": "TOAN7_CH2_SO_THAP_PHAN_VO_HAN_TUAN_HOAN",
-    "questiontext": "Trong các số sau, số nào là <b>số thập phân vô hạn tuần hoàn</b>?",
+    "questiontext": "Số nào dưới đây được viết dưới dạng <b>số thập phân vô hạn tuần hoàn</b>?",
     "generalfeedback": "Số \\(1{,}(36) = 1{,}363636\\dots\\) có chu kì \\(36\\) lặp lại vô hạn nên là số thập phân vô hạn tuần hoàn; các số \\(-0{,}75\\), \\(\\frac{3}{4} = 0{,}75\\) là số thập phân hữu hạn, còn \\(\\sqrt{2}\\) là số vô tỉ (thập phân vô hạn không tuần hoàn).",
     "answers": [
       {
