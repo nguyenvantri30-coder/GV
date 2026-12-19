@@ -942,7 +942,7 @@
       </div>
 
       <div class="form-group" id="groupKt15p" style="display:none;">
-        <label>Chọn Bài Kiểm tra lấy điểm (Số lượt làm bài ghi rõ bên dưới):</label>
+        <label id="kt15pLabel">Chọn Bài Kiểm tra lấy điểm:</label>
         <select id="kt15pSelect" class="form-control" disabled onchange="onKt15pChanged()">
           <option value="">-- Vui lòng chọn Môn & Khối trước --</option>
         </select>
@@ -1081,7 +1081,7 @@
         </div>
       </div>
       <div id="cameraOptionalBanner" style="display:none;background:#ecfdf5;border:1.5px solid #6ee7b7;color:#065f46;border-radius:10px;padding:12px 14px;margin-bottom:14px;font-size:13.5px;font-weight:600;">
-        ✅ Bài kiểm tra 15 phút: Không yêu cầu bật Camera giám sát khuôn mặt để các em thuận tiện làm bài. (Mỗi học sinh được phép làm tối đa 5 lần cho 1 bài 15 phút).
+        ✅ Bài kiểm tra lấy điểm: Không yêu cầu bật Camera giám sát khuôn mặt để các em thuận tiện làm bài.
       </div>
 
       <button id="startBtn" class="btn-main" onclick="startQuiz()" disabled>BẮT ĐẦU LÀM BÀI</button>
@@ -2090,15 +2090,26 @@
       const sibCard = document.getElementById("siblingChallengeCard");
 
       if (camGroup) camGroup.style.display = camDisabled ? "none" : "block";
+      const ktLabelEl = document.getElementById("kt15pLabel");
+      if (ktLabelEl) {
+        const selKt = getSelectedKt15pItem();
+        ktLabelEl.textContent = selKt
+          ? `Chọn Bài Kiểm tra lấy điểm (Tối đa ${getKtItemMaxAttempts(selKt)} lần làm bài / bài):`
+          : "Chọn Bài Kiểm tra lấy điểm:";
+      }
       if (camBanner) {
         camBanner.style.display = camDisabled ? "block" : "none";
         if (ktActive) {
           const ktItem = getSelectedKt15pItem();
-          const durMin = getKtItemDurationMinutes(ktItem);
-          const qCnt = getKtItemQuestionCount(ktItem);
-          const maxAtt = getKtItemMaxAttempts(ktItem);
-          const examLbl = getKtItemLabel(ktItem);
-          camBanner.textContent = `✅ Bài kiểm tra ${examLbl} (${qCnt} câu - ${durMin} phút): Không yêu cầu bật Camera giám sát khuôn mặt để các em thuận tiện làm bài. (Mỗi học sinh được phép làm tối đa ${maxAtt} lần; hệ thống ẩn đáp án và lời giải sau khi nộp bài).`;
+          if (ktItem) {
+            const durMin = getKtItemDurationMinutes(ktItem);
+            const qCnt = getKtItemQuestionCount(ktItem);
+            const maxAtt = getKtItemMaxAttempts(ktItem);
+            const examLbl = getKtItemLabel(ktItem);
+            camBanner.textContent = `✅ Bài kiểm tra ${examLbl} (${qCnt} câu - ${durMin} phút): Không yêu cầu bật Camera giám sát khuôn mặt để các em thuận tiện làm bài. (Mỗi học sinh được phép làm tối đa ${maxAtt} lần; hệ thống ẩn đáp án và lời giải sau khi nộp bài).`;
+          } else {
+            camBanner.textContent = "✅ Bài kiểm tra lấy điểm: Không yêu cầu bật Camera giám sát khuôn mặt để các em thuận tiện làm bài. (Vui lòng chọn Môn & Khối để xem thời gian và số lượt làm bài).";
+          }
         } else if (camDisabled) {
           camBanner.textContent = "✅ Ôn luyện Đề cương: Tạm tắt giám sát khuôn mặt bằng Camera để các em thuận tiện ôn tập. Các cơ chế giám sát khác (chống chuyển tab/rời màn hình, chặn sao chép, xác thực thiết bị) vẫn hoạt động bình thường.";
         }
