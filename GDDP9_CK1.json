@@ -1,0 +1,1202 @@
+[
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_01",
+    "lesson": "Chủ đề 1: Lịch sử - Địa lí Lâm Đồng",
+    "questiontext": "Chi bộ Đảng Cộng sản đầu tiên tại Đà Lạt được thành lập vào tháng 4 năm 1930 tại địa điểm nào?",
+    "generalfeedback": "Chi bộ Đảng Cộng sản đầu tiên tại Đà Lạt được thành lập vào tháng 4 năm 1930 tại Khách sạn Palace.",
+    "answers": [
+      {
+        "text": "Nhà máy chè Cầu Đất",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Khách sạn Palace",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Đồn bảo an Phan Thiết",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Nhà ngục Đắk Mil",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_02",
+    "lesson": "Chủ đề 1: Lịch sử - Địa lí Lâm Đồng",
+    "questiontext": "Trong cuộc Tổng tiến công và nổi dậy Mùa Xuân năm 1975, Tuyên Đức (Đà Lạt) được hoàn toàn giải phóng vào ngày nào?",
+    "generalfeedback": "Trong cuộc Tổng tiến công và nổi dậy Mùa Xuân năm 1975, Tuyên Đức (Đà Lạt) được hoàn toàn giải phóng vào ngày 03/4/1975.",
+    "answers": [
+      {
+        "text": "23/3/1975",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "28/3/1975",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "03/4/1975",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "19/4/1975",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_03",
+    "lesson": "Chủ đề 1: Lịch sử - Địa lí Lâm Đồng",
+    "questiontext": "Di tích lịch sử cách mạng nào ở Đà Lạt được công nhận là Di tích quốc gia năm 2009, từng giam giữ hơn 600 thiếu niên yêu nước từ khắp miền Nam?",
+    "generalfeedback": "Nhà lao thiếu nhi Đà Lạt là di tích lịch sử cách mạng được công nhận là Di tích quốc gia năm 2009, từng giam giữ hơn 600 thiếu niên yêu nước.",
+    "answers": [
+      {
+        "text": "Nhà lao thiếu nhi Đà Lạt",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Dinh Bảo Đại I",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Khách sạn Palace",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Nhà máy chè Cầu Đất",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_04",
+    "lesson": "Chủ đề 1: Lịch sử - Địa lí Lâm Đồng",
+    "questiontext": "Di sản thiên nhiên nào trên địa bàn tỉnh Lâm Đồng (sau hợp nhất) được UNESCO công nhận là Công viên Địa chất toàn cầu vào năm 2020?",
+    "generalfeedback": "Công viên Địa chất Đắk Nông được UNESCO công nhận là Công viên Địa chất toàn cầu vào năm 2020.",
+    "answers": [
+      {
+        "text": "Công viên Hoa Đà Lạt",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Công viên Địa chất Đắk Nông",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Vườn quốc gia Bidoup - Núi Bà",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Khu dự trữ sinh quyển Langbiang",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_05",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Tác giả của truyện ngắn <i>Chuyện ở Bon U2</i> là ai?",
+    "generalfeedback": "Truyện ngắn Chuyện ở Bon U2 do tác giả Phạm Thị Viết sáng tác.",
+    "answers": [
+      {
+        "text": "Trịnh Chu",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Hồ Việt Khuê",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Phạm Thị Viết",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Nguyễn Quốc Học",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_06",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Trong bút kí <i>Chim núi bay về cội</i>, tác giả Trịnh Chu đã khám phá và miêu tả loại hình nghệ thuật truyền thống nào của người Cơ Ho?",
+    "generalfeedback": "Trong bút kí Chim núi bay về cội, tác giả Trịnh Chu khám phá và miêu tả điệu múa xoang truyền thống của người Cơ Ho.",
+    "answers": [
+      {
+        "text": "Hát Tăm Pớt",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Múa xoang",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Kèn Đing Năm",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chiêng tre Ching Kram",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_07",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Nguyên nhân chính dẫn đến cảnh nghèo túng và bế tắc của gia đình H Yoan trong truyện ngắn <i>Chuyện ở Bon U2</i> là gì?",
+    "generalfeedback": "Nguyên nhân chính là do người chồng (Y Roát) lười biếng, nghiện rượu, vô trách nhiệm và bán mất bò hỗ trợ của Nhà nước.",
+    "answers": [
+      {
+        "text": "Do thiên tai, hạn hán làm mất mùa cà phê và tiêu.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Do người chồng (Y Roát) lười biếng, nghiện rượu, vô trách nhiệm và bán mất bò hỗ trợ của Nhà nước.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Do cả hai vợ chồng không chịu làm ăn, ỷ lại vào tiền trợ cấp của địa phương.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Do H Yoan chi tiêu lãng phí, không biết cách tính toán kinh tế gia đình.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_08",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Qua chi tiết bàn thờ người cha hi sinh ở biên giới Tây Nam và tấm bảng “Tổ quốc ghi công” trong truyện ngắn <i>Lá thư trong vỏ ốc</i>, tác giả muốn gửi gắm thông điệp gì đến thế hệ trẻ?",
+    "generalfeedback": "Tác giả gửi gắm lòng biết ơn sâu sắc trước sự hi sinh của các anh hùng liệt sĩ và ý thức bảo vệ chủ quyền biên giới Tổ quốc.",
+    "answers": [
+      {
+        "text": "Cần chăm chỉ học tập để được đi du lịch nhiều nơi.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Lòng biết ơn sâu sắc trước sự hi sinh của các anh hùng liệt sĩ và ý thức bảo vệ chủ quyền biên giới Tổ quốc.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tình yêu thương động vật và bảo vệ môi trường biển.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tinh thần vượt khó trong kinh doanh vật lưu niệm.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_09",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Vật liệu chủ yếu được đồng bào dân tộc thiểu số tại chỗ ở Lâm Đồng (như người Mạ, Mnông) sử dụng để làm nhà dài, nhà sàn truyền thống là gì?",
+    "generalfeedback": "Nhà dài, nhà sàn truyền thống của người Mạ, Mnông chủ yếu làm bằng gỗ, tre, nứa và mái tranh.",
+    "answers": [
+      {
+        "text": "Bê tông, cốt thép và kính cường lực",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Gạch nung liên kết bằng nhựa thực vật",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Gỗ, tre, nứa, mái tranh",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Gạch đỏ và mái ngói đá xanh nhập khẩu",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_10",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Nhóm đền tháp Pô Sah Inư ở phường Phú Thủy được xây dựng vào khoảng thời gian nào và thuộc phong cách nghệ thuật Chăm cổ nào?",
+    "generalfeedback": "Nhóm đền tháp Pô Sah Inư được xây dựng vào thế kỉ VIII - IX, thuộc phong cách nghệ thuật Chăm cổ Hòa Lai.",
+    "answers": [
+      {
+        "text": "Thế kỉ VIII - IX, phong cách Hòa Lai",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Thế kỉ XIX, phong cách Nguyễn",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Năm 1927 - 1935, phong cách Tân cổ điển Pháp",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Năm 1932 - 1938, phong cách De Stijl",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_11",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Công trình kiến trúc nào sau đây do hai kiến trúc sư người Pháp là Moncet và Reveron thiết kế, được xây dựng từ năm 1932 đến 1938?",
+    "generalfeedback": "Ga Đà Lạt do hai kiến trúc sư người Pháp Moncet và Reveron thiết kế, xây dựng từ năm 1932 đến 1938.",
+    "answers": [
+      {
+        "text": "Dinh Bảo Đại I",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Trường Cao đẳng Đà Lạt",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đình làng Đức Thắng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Ga Đà Lạt",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_12",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Điểm nhấn kiến trúc nổi bật nhất của Trường Cao đẳng Đà Lạt (biểu tượng của tri thức) là gì?",
+    "generalfeedback": "Điểm nhấn kiến trúc nổi bật nhất của Trường Cao đẳng Đà Lạt là tháp chuông cao 54 m.",
+    "answers": [
+      {
+        "text": "Ba chóp mái hình dãy Langbiang",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Cổng Tam quan ba lối vào",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tháp chuông cao 54 m",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Đường hầm nối liền hai phòng làm việc",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_13",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Ba chóp mái phía trước của Ga Đà Lạt được thiết kế cách điệu từ hình ảnh nào để tạo dấu ấn bản địa rõ nét?",
+    "generalfeedback": "Ba chóp mái của Ga Đà Lạt được thiết kế cách điệu từ dãy núi Langbiang và hình ảnh nhà rông Tây Nguyên.",
+    "answers": [
+      {
+        "text": "Ba ngọn sóng biển Phan Thiết và mái đình làng Việt",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Dãy núi Langbiang và hình ảnh nhà rông Tây Nguyên",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Ba tầng của tháp Chăm Pô Sah Inư",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Ba quả đồi thông bao quanh Dinh Bảo Đại I",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_14",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Hệ khung kết cấu gỗ “tứ trụ”, mái lợp ngói âm dương và bố cục theo kiểu chữ Tam là đặc điểm kiến trúc tiêu biểu của công trình nào?",
+    "generalfeedback": "Hệ khung kết cấu gỗ tứ trụ, mái ngói âm dương và bố cục kiểu chữ Tam là đặc điểm tiêu biểu của Đình làng Đức Thắng.",
+    "answers": [
+      {
+        "text": "Đình làng Đức Thắng",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Nhà dài người Mnông",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tháp nước Phan Thiết",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Dinh Bảo Đại I",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "GDDP9_CK1_15",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Khi thực hành làm mô hình kiến trúc (như mô hình nhà dài, đình làng hoặc Ga Đà Lạt) bằng bìa các-tông (cardboard), thứ tự các bước thực hiện đúng là gì?",
+    "generalfeedback": "Thứ tự đúng: Chuẩn bị vật liệu → Vẽ và cắt các bộ phận (mái, hiên, thân nhà) → Ghép nhà vào nền → Chỉnh sửa và hoàn thiện sản phẩm.",
+    "answers": [
+      {
+        "text": "Ghép nhà vào nền → Chuẩn bị vật liệu → Vẽ và cắt bộ phận → Chỉnh sửa, hoàn thiện.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vẽ và cắt bộ phận → Chuẩn bị vật liệu → Chỉnh sửa, hoàn thiện → Ghép nhà vào nền.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chuẩn bị vật liệu → Vẽ và cắt các bộ phận (mái, hiên, thân nhà) → Ghép nhà vào nền → Chỉnh sửa và hoàn thiện sản phẩm.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chuẩn bị vật liệu → Chỉnh sửa và hoàn thiện → Ghép nhà vào nền → Vẽ và cắt bộ phận.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "GDDP9_CK1_16",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Trong dự án “Chúng em là đại sứ kiến trúc Lâm Đồng”, việc làm nào sau đây thể hiện hiệu quả nhất năng lực chia sẻ nội dung số để quảng bá vẻ đẹp kiến trúc địa phương?",
+    "generalfeedback": "Thiết kế video ngắn/poster chính xác kèm thông tin, lời mời gọi và hashtag rồi đăng công khai trên Fanpage trường/mạng xã hội giúp lan tỏa hiệu quả nhất.",
+    "answers": [
+      {
+        "text": "Thiết kế poster trên Canva rồi lưu giữ trong thư mục cá nhân trên máy tính không cho ai xem.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chụp ảnh công trình kiến trúc của tỉnh khác rồi đăng lên mạng xã hội kèm dòng giới thiệu về Đà Lạt.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thiết kế video ngắn/poster chính xác về Ga Đà Lạt, viết lời mời gọi hấp dẫn kèm hashtag (như #GaDaLat, #KienTrucLamDong) và đăng tải công khai trên Fanpage trường/mạng xã hội.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ chép tay lại thông tin kiến trúc vào vở bài tập cá nhân.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_17",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Trong truyện ngắn <i>Chuyện ở Bon U2</i>, nhân vật H Nét giữ vai trò gì và đã giúp đỡ H Yoan như thế nào?",
+    "generalfeedback": "H Nét là Hội trưởng Hội Phụ nữ bon, người đã động viên và giúp H Yoan làm thủ tục giãn nợ ngân hàng.",
+    "answers": [
+      {
+        "text": "Là Hội trưởng Hội Phụ nữ bon, người đã động viên và giúp H Yoan làm thủ tục giãn nợ ngân hàng.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Là nhân viên ngân hàng trực tiếp xuống thu hồi sổ đỏ của các hộ dân trong bon.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là cán bộ thú y đến chữa bệnh cho đàn gia súc của bon U2.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Là người hàng xóm đứng ra mua lại con bò của gia đình Y Roát để trả nợ.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_18",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Tác phẩm <i>Lá thư trong vỏ ốc</i> của nhà văn Hồ Việt Khuê kể về câu chuyện nào sau đây?",
+    "generalfeedback": "Tác phẩm Lá thư trong vỏ ốc kể về tình bạn trong sáng giữa Hằng và cô bé Vân ở vùng biển Chùa Hang.",
+    "answers": [
+      {
+        "text": "Tình bạn trong sáng giữa Hằng và cô bé Vân ở vùng biển Chùa Hang.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Kỉ niệm học tập tại Trường Trung học Yersin ở Đà Lạt thời xưa.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Hành trình tìm kiếm báu vật trên đỉnh núi Langbiang của hai anh em.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Cuộc sống khó khăn của người phụ nữ ở bon U2 do chồng nghiện rượu.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_19",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Theo tác giả Trịnh Chu trong bút kí <i>Chim núi bay về cội</i>, nhận định nào sau đây là đúng về điệu múa xoang của người Cơ Ho?",
+    "generalfeedback": "Người Cơ Ho không quan niệm múa xoang là nghệ thuật bắt buộc phải có diễn viên chuyên nghiệp trên sân khấu; đó là điệu múa cộng đồng truyền thống gắn với lễ hội của người dân.",
+    "answers": [
+      {
+        "text": "Đây là nghi thức chỉ dành riêng cho học sinh biểu diễn trong phòng học.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đây là điệu múa hiện đại mới du nhập từ châu Âu vào thế kỉ XX.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đây là điệu múa cộng đồng truyền thống, không bắt buộc phải có diễn viên chuyên nghiệp biểu diễn trên sân khấu mới giữ được giá trị.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Đây là loại hình nghệ thuật chuyên nghiệp, chỉ được phép do nghệ sĩ sân khấu biểu diễn.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "GDDP9_CK1_20",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Từ câu chuyện của nhân vật H Yoan trong <i>Chuyện ở Bon U2</i>, có thể rút ra bài học nào về công cuộc xóa đói giảm nghèo ở buôn làng?",
+    "generalfeedback": "Công cuộc xóa đói giảm nghèo chỉ thực sự thành công khi người dân không cam chịu bao che cho cái xấu và biết tự lực vươn lên làm chủ cuộc sống.",
+    "answers": [
+      {
+        "text": "Chỉ cần bán hết tài sản sẵn có của hộ gia đình để trả nợ một lần là đủ.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Người dân nên im lặng, chấp nhận mọi sai trái của người thân để giữ hòa khí gia đình.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ thực sự thành công khi người dân không cam chịu bao che cho cái xấu và biết tự lực vươn lên làm chủ cuộc sống.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ cần chờ nguồn tiền hỗ trợ từ Nhà nước mà không cần thay đổi thói quen sinh hoạt.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_21",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Đình làng Đức Thắng được xây dựng vào thế kỉ nào và mang những họa tiết trang trí tiêu biểu nào?",
+    "generalfeedback": "Đình làng Đức Thắng được xây dựng vào thế kỉ XIX, mang đậm nét văn hóa làng Việt với các họa tiết tứ linh, tứ quý, “lưỡng long triều nhật”.",
+    "answers": [
+      {
+        "text": "Năm 1932 - 1938, với các ô kính màu theo trường phái De Stijl.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thế kỉ XIX, với các họa tiết tứ linh, tứ quý, “lưỡng long triều nhật”.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Năm 1940, với hoa văn Tân cổ điển Pháp và trần thạch cao.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thế kỉ VIII - IX, với các phù điêu thần Shiva và vũ nữ Chăm.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_22",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Nhóm đền tháp Pô Sah Inư gồm bao nhiêu tháp, tháp chính cao bao nhiêu mét và cửa chính quay về hướng nào?",
+    "generalfeedback": "Nhóm đền tháp Pô Sah Inư gồm 3 tháp, trong đó tháp chính cao 16 m, quay cửa chính về hướng Đông.",
+    "answers": [
+      {
+        "text": "Gồm 3 tháp, tháp chính cao 16 m, quay cửa chính về hướng Đông.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Gồm 4 tháp, tháp chính cao 12 m, quay cửa chính về hướng Nam.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Gồm 2 tháp, tháp chính cao 20 m, quay cửa chính về hướng Bắc.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Gồm 5 tháp, tháp chính cao 54 m, quay cửa chính về hướng Tây.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_23",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Nhận định nào sau đây là <b>đúng</b> về vật liệu xây dựng của Đình làng Đức Thắng và nhóm đền tháp Pô Sah Inư?",
+    "generalfeedback": "Không phải cả hai công trình đều xây hoàn toàn bằng gạch đỏ nhập khẩu từ châu Âu; Đình làng Đức Thắng nổi bật với khung gỗ tứ trụ và mái ngói âm dương, còn Pô Sah Inư là kiến trúc đền tháp Chăm cổ.",
+    "answers": [
+      {
+        "text": "Cả hai công trình đều được xây dựng chủ yếu bằng bê tông cốt thép và kính cường lực.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Cả hai công trình đều được xây dựng hoàn toàn bằng gạch đỏ nhập khẩu từ châu Âu.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Cả hai công trình đều được làm hoàn toàn bằng tre, nứa và mái tranh như nhà dài.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đình làng Đức Thắng sử dụng kết cấu gỗ, mái ngói âm dương truyền thống Việt; nhóm tháp Pô Sah Inư là kiến trúc Chăm cổ, không xây hoàn toàn bằng gạch đỏ nhập khẩu từ châu Âu.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "GDDP9_CK1_24",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Để góp phần bảo tồn các di tích kiến trúc cổ như tháp Pô Sah Inư trong thời đại ngày nay, học sinh có thể thực hiện việc làm nào sau đây?",
+    "generalfeedback": "Học sinh có thể tham gia giữ gìn vệ sinh khi tham quan và làm các sản phẩm truyền thông (slide, poster) giới thiệu giá trị lịch sử của công trình.",
+    "answers": [
+      {
+        "text": "Giữ gìn vệ sinh khi tham quan và làm các sản phẩm truyền thông (slide, poster) giới thiệu giá trị lịch sử của công trình.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Không quan tâm, coi việc bảo tồn di tích chỉ là trách nhiệm của khách du lịch.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tự ý tháo gỡ gạch cổ đem về nhà làm vật trang trí.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Viết tên, vẽ kí hiệu cá nhân lên tường gạch cổ để làm kỉ niệm.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_25",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Tiền thân của Trường Cao đẳng Đà Lạt (giai đoạn 1927 - 1935) là ngôi trường nào?",
+    "generalfeedback": "Tiền thân của Trường Cao đẳng Đà Lạt là Trường Trung học Yersin (1927 - 1935).",
+    "answers": [
+      {
+        "text": "Trường Tiểu học Phan Thiết",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Trường Trung học Yersin",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Trường Trung học Bảo Lộc",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Trường Quốc học Huế",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_26",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Dãy lớp học của Trường Cao đẳng Đà Lạt được thiết kế theo bố cục hình khối như thế nào?",
+    "generalfeedback": "Dãy lớp học của Trường Cao đẳng Đà Lạt được thiết kế hình vòng cung ba tầng, kết hợp với các khối nhà tạo thành tổng thể hình chữ U.",
+    "answers": [
+      {
+        "text": "Hình tròn khép kín có giếng trời ở giữa và ba chóp nhọn phía trước.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Một khối vuông một tầng duy nhất, mái lợp tranh truyền thống.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Hình tháp cao thu nhỏ dần theo từng tầng kiểu Chăm cổ.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Hình vòng cung ba tầng, kết hợp với các khối nhà tạo thành tổng thể hình chữ U.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_27",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Nhận định nào sau đây là <b>đúng</b> về việc sử dụng cửa kính tại Ga Đà Lạt?",
+    "generalfeedback": "Ga Đà Lạt không chỉ sử dụng tường gạch kín hoàn toàn; công trình có sử dụng cửa kính để lấy sáng cho không gian phòng chờ và tạo vẻ đẹp kiến trúc.",
+    "answers": [
+      {
+        "text": "Ga Đà Lạt được bao bọc hoàn toàn bằng mái lá cọ để chắn gió.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Ga Đà Lạt chỉ sử dụng tường gạch kín hoàn toàn, không có cửa kính lấy sáng nhằm giữ ấm.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Ga Đà Lạt không dùng tường gạch kín hoàn toàn mà có hệ thống cửa kính để lấy sáng cho phòng chờ.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Ga Đà Lạt không có phòng chờ và hoàn toàn lộ thiên.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_28",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Yếu tố nào đã tạo nên sức hút du lịch đặc trưng cho các công trình kiến trúc tiêu biểu ở Lâm Đồng?",
+    "generalfeedback": "Sự kết hợp giữa phong cách kiến trúc phương Tây (De Stijl, Tân cổ điển Pháp) với yếu tố bản địa (dáng núi Langbiang, nhà rông, cảnh quan đồi thông) tạo nên sức hút du lịch đặc trưng cho Lâm Đồng.",
+    "answers": [
+      {
+        "text": "Sự kết hợp giữa phong cách kiến trúc phương Tây (De Stijl, Tân cổ điển Pháp) với các yếu tố bản địa (dáng núi Langbiang, nhà rông, cảnh quan đồi thông).",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Sự sao chép hoàn toàn nguyên mẫu các tòa nhà cao tầng ở các khu công nghiệp lớn.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ xây dựng các công trình giống hệt nhau để tiết kiệm chi phí thiết kế.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Việc loại bỏ hoàn toàn cảnh quan đồi thông và yếu tố văn hóa bản địa.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_29",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Dinh Bảo Đại I có vị trí và lịch sử xây dựng ban đầu như thế nào?",
+    "generalfeedback": "Dinh Bảo Đại I tọa lạc trên một ngọn đồi có rừng thông bao quanh ở độ cao khoảng 1550 m, ban đầu do triệu phú người Pháp Robert Clément Bourgery xây dựng năm 1940.",
+    "answers": [
+      {
+        "text": "Tọa lạc ven biển Phan Thiết, được xây dựng vào thế kỉ VIII - IX.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tọa lạc trên đồi thông ở độ cao khoảng 1550 m, ban đầu do triệu phú người Pháp Robert Clément Bourgery xây dựng năm 1940.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Do hai kiến trúc sư Moncet và Reveron xây dựng năm 1932 làm nhà ga xe lửa.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Xây dựng vào thế kỉ XIX theo bố cục đình làng Việt chữ Tam.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_30",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Đặc điểm nào sau đây đúng với nhà dài truyền thống của đồng bào Mnông, Mạ?",
+    "generalfeedback": "Nhà dài truyền thống của đồng bào Mnông, Mạ có kết cấu bền chắc, phù hợp với điều kiện tự nhiên và đời sống sinh hoạt cộng đồng.",
+    "answers": [
+      {
+        "text": "Không thích nghi được với khí hậu và địa hình vùng cao Lâm Đồng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Được xây dựng hoàn toàn bằng thép và kính nhiều tầng như chung cư hiện đại.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ dành cho một cá nhân sinh sống, không phục vụ sinh hoạt cộng đồng.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Có kết cấu bền chắc, phù hợp với điều kiện tự nhiên và đời sống sinh hoạt cộng đồng.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_31",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Nhận định nào sau đây phản ánh đúng về các công trình kiến trúc mới tại Lâm Đồng hiện nay (khách sạn, khu nghỉ dưỡng, quán cà phê)?",
+    "generalfeedback": "Các công trình kiến trúc mới tại Lâm Đồng không quay lưng lại với thiên nhiên mà thường hướng tới sự hài hòa với cảnh quan và kết hợp vật liệu như gỗ, kính.",
+    "answers": [
+      {
+        "text": "Nhiều công trình hướng tới sự hài hòa với thiên nhiên và kết hợp linh hoạt các vật liệu như gỗ, kính.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Tất cả đều bị cấm xây dựng cửa sổ để tránh ánh sáng mặt trời.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Hoàn toàn chỉ sử dụng vật liệu đất nện và không trang trí thẩm mỹ.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Tất cả đều quay lưng lại với thiên nhiên và loại bỏ hoàn toàn các vật liệu như gỗ, kính.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "van_dung",
+    "metadata_code": "GDDP9_CK1_32",
+    "lesson": "Chủ đề 3: Kiến trúc Lâm Đồng",
+    "questiontext": "Việc mô phỏng các công trình kiến trúc Lâm Đồng bằng vật liệu tái chế (bìa các-tông) mang lại ý nghĩa thiết thực nào sau đây?",
+    "generalfeedback": "Việc mô phỏng công trình kiến trúc bằng bìa các-tông vừa giúp rèn luyện tư duy hình khối, vừa nâng cao ý thức bảo vệ môi trường và trân trọng di sản địa phương.",
+    "answers": [
+      {
+        "text": "Thay thế hoàn toàn việc tham quan và học tập lịch sử địa phương.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Làm giảm hứng thú sáng tạo của học sinh khi học môn Giáo dục địa phương.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chỉ giúp tăng lượng rác thải sinh hoạt trong lớp học.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vừa giúp rèn luyện tư duy hình khối, vừa nâng cao ý thức bảo vệ môi trường và trân trọng di sản địa phương.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_33",
+    "lesson": "Chủ đề 1: Lịch sử - Địa lí Lâm Đồng",
+    "questiontext": "Năm 1930, Chi bộ Đảng Cộng sản đầu tiên tại Đà Lạt được thành lập gồm bao nhiêu đảng viên?",
+    "generalfeedback": "Chi bộ Đảng Cộng sản đầu tiên tại Đà Lạt (tháng 4/1930) được thành lập gồm 3 đảng viên.",
+    "answers": [
+      {
+        "text": "3 đảng viên",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "7 đảng viên",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "5 đảng viên",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "9 đảng viên",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_34",
+    "lesson": "Chủ đề 1: Lịch sử - Địa lí Lâm Đồng",
+    "questiontext": "Theo tài liệu Giáo dục địa phương lớp 9 (Chủ đề 1, trang 21), tổng sản phẩm trên địa bàn (GRDP) theo giá hiện hành năm 2024 của tỉnh Lâm Đồng đạt bao nhiêu tỉ đồng?",
+    "generalfeedback": "Theo tài liệu Giáo dục địa phương lớp 9 (Chủ đề 1, trang 21), GRDP theo giá hiện hành năm 2024 của tỉnh Lâm Đồng đạt 310.439,0 tỉ đồng.",
+    "answers": [
+      {
+        "text": "349.103,0 tỉ đồng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "210.439,0 tỉ đồng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "410.934,0 tỉ đồng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "310.439,0 tỉ đồng",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_35",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Trong truyện ngắn <i>Chuyện ở Bon U2</i>, nhân vật người chồng vô trách nhiệm, nghiện rượu và bán mất bò hỗ trợ của Nhà nước tên là gì?",
+    "generalfeedback": "Nhân vật người chồng vô trách nhiệm, nghiện rượu và bán mất bò hỗ trợ của Nhà nước trong Chuyện ở Bon U2 tên là Y Roát.",
+    "answers": [
+      {
+        "text": "Y Rơng",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Y Roát",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Ma Yuni",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "K'Sơn",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_36",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Trong truyện ngắn <i>Lá thư trong vỏ ốc</i>, món đồ nào được ba má của bé Vân dùng làm “hộp thư” kỉ niệm để trao gửi thư cho nhau?",
+    "generalfeedback": "Món đồ được ba má bé Vân dùng làm “hộp thư” kỉ niệm để trao gửi thư cho nhau là vỏ ốc.",
+    "answers": [
+      {
+        "text": "Chiếc hộp gỗ nhỏ",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Chiếc lọ thủy tinh",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Cuốn sổ tay cũ",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vỏ ốc",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_37",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Trong bút kí <i>Chim núi bay về cội</i>, người Cơ Ho coi điều gì là “một trạng thái lưỡng thể” (vừa bảo bọc, nuôi dưỡng, vừa uy hiếp, đe dọa) trùm lên toàn bộ cuộc sống của họ?",
+    "generalfeedback": "Người Cơ Ho coi rừng là “một trạng thái lưỡng thể” (vừa bảo bọc, nuôi dưỡng, vừa uy hiếp, đe dọa) trùm lên toàn bộ cuộc sống của họ.",
+    "answers": [
+      {
+        "text": "Con đường quốc lộ",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Thành phố",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Biển cả",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Rừng",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_38",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Trong truyện ngắn <i>Chuyện ở Bon U2</i>, vì sao 21 hộ gia đình khác đã trả hết nợ gốc và lãi nhưng vẫn chưa thể rút sổ đỏ thế chấp từ ngân hàng về?",
+    "generalfeedback": "Vì chương trình vay tập thể có ràng buộc trách nhiệm cộng đồng, còn vướng lại 1 hộ chưa trả nợ (hộ H Yoan).",
+    "answers": [
+      {
+        "text": "Vì ngân hàng đã làm thất lạc toàn bộ sổ đỏ thế chấp của các hộ dân.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì chính quyền xã tạm giữ sổ đỏ để thu thêm thuế đất nông nghiệp.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì 21 hộ gia đình đó chưa đủ điều kiện về độ tuổi để nhận lại sổ đỏ.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vì chương trình vay tập thể (ràng buộc trách nhiệm cộng đồng), còn vướng lại 1 hộ chưa trả nợ (hộ H Yoan).",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "thong_hieu",
+    "metadata_code": "GDDP9_CK1_39",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Trong tình huống truyện ngắn <i>Chuyện ở Bon U2</i>, sau khi được H Nét giúp đỡ, H Yoan đã quyết định không làm gì đối với thói hư tật xấu của chồng mình (Y Roát)?",
+    "generalfeedback": "Sau khi được H Nét giúp đỡ, H Yoan quyết định không bao che (không thỏa hiệp) với thói hư tật xấu của chồng mình.",
+    "answers": [
+      {
+        "text": "Không đi họp cộng đồng với 21 hộ gia đình khác trong bon.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Không nhận sự hỗ trợ làm thủ tục giãn nợ từ Hội Phụ nữ bon.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Không bao che (không thỏa hiệp) với thói hư tật xấu của chồng.",
+        "fraction": 100,
+        "feedback": ""
+      },
+      {
+        "text": "Không cho chồng tiếp tục sinh sống trong buôn làng nữa.",
+        "fraction": 0,
+        "feedback": ""
+      }
+    ]
+  },
+  {
+    "type": "multichoice",
+    "level": "nhan_biet",
+    "metadata_code": "GDDP9_CK1_40",
+    "lesson": "Chủ đề 2: Văn xuôi Lâm Đồng",
+    "questiontext": "Theo bút kí <i>Chim núi bay về cội</i>, điệu múa xoang nguyên thủy của người Cơ Ho diễn ra vào thời điểm nào trong năm?",
+    "generalfeedback": "Điệu múa xoang nguyên thủy của người Cơ Ho diễn ra vào mùa lễ hội, khi mùa canh tác lúa rẫy năm trước đã xong và vụ mùa sau chưa đến.",
+    "answers": [
+      {
+        "text": "Chỉ diễn ra vào đêm giao thừa dương lịch hằng năm.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Đúng vào giữa mùa gieo trồng lúa rẫy khi công việc đồng áng bận rộn nhất.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vào những ngày mưa bão kéo dài giữa mùa mưa Tây Nguyên.",
+        "fraction": 0,
+        "feedback": ""
+      },
+      {
+        "text": "Vào mùa lễ hội, khi mùa canh tác lúa rẫy năm trước đã xong và vụ mùa sau chưa đến.",
+        "fraction": 100,
+        "feedback": ""
+      }
+    ]
+  }
+]

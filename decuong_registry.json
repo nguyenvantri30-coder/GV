@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:33:00+07:00",
+  "updated_at": "2026-12-19T23:35:00+07:00",
   "registry": [
     {
       "subject_key": "Toan_hoc_Khối_6",
@@ -228,6 +228,19 @@
       "max_attempts": 5,
       "require_camera": false,
       "title": "Kiểm tra 15 phút - GDĐP 9 (Chủ đề Văn xuôi Lâm Đồng)"
+    },
+    {
+      "subject_key": "GDDP_Khối_9",
+      "subject_name": "Giáo dục địa phương",
+      "grade": 9,
+      "semester": "CK1_EXAM",
+      "filename": "GDDP9_CK1.json",
+      "total_questions": 40,
+      "duration_minutes": 45,
+      "max_attempts": 5,
+      "require_camera": false,
+      "exam_mode": "graded",
+      "title": "Bài kiểm tra Cuối Kì I - GDĐP 9 (40 câu trắc nghiệm - 45 phút)"
     }
   ]
 }

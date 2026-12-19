@@ -928,7 +928,7 @@
       <div class="form-group">
         <label>Chế độ ôn tập & kiểm tra:</label>
         <select id="modeSelect" class="form-control" onchange="onModeChanged()">
-          <option value="KT15P" selected>⏱️ Bài Kiểm tra 15 phút (Đánh giá thường xuyên - Không cần Camera)</option>
+          <option value="KT15P" selected>⏱️ Bài Kiểm tra Lấy điểm (15 phút / Cuối Kì I - Không cần Camera)</option>
           <option value="DECUONG">📑 Đề cương Ôn tập Tổng hợp (GK1, CK1, GK2, CK2)</option>
           <option value="LESSON">📖 Ôn tập theo từng Bài học (Tiết PPCT)</option>
         </select>
@@ -942,7 +942,7 @@
       </div>
 
       <div class="form-group" id="groupKt15p" style="display:none;">
-        <label>Chọn Bài Kiểm tra 15 phút (Tối đa 5 lần làm bài / bài):</label>
+        <label>Chọn Bài Kiểm tra lấy điểm (Tối đa 5 lần làm bài / bài):</label>
         <select id="kt15pSelect" class="form-control" disabled onchange="onKt15pChanged()">
           <option value="">-- Vui lòng chọn Môn & Khối trước --</option>
         </select>
@@ -1268,6 +1268,15 @@
         { key: "15P_2", filename: "Tin8_15p_2.json", title: "Bài kiểm tra 15 phút số 2 (Bài 5 → Bài 8a)" }
       ],
       "GDDP9": [
+        {
+          key: "CK1_EXAM",
+          filename: "GDDP9_CK1.json",
+          title: "Bài kiểm tra Cuối Kì I - GDĐP 9 (40 câu - 45 phút)",
+          durationMinutes: 45,
+          questionCount: 40,
+          maxAttempts: 5,
+          examLabel: "Cuối Kì I"
+        },
         { key: "15P_1", filename: "GDDP9_15p_1.json", title: "Bài kiểm tra 15 phút - Chủ đề Văn xuôi Lâm Đồng" }
       ]
     };
@@ -1307,6 +1316,22 @@
     function getKt15pListForSubject(subKey) {
       const code = getSubjectGradeCode(subKey);
       return KT15P_CATALOG[code] || [];
+    }
+
+    function getKtItemMaxAttempts(item) {
+      return (item && item.maxAttempts) ? item.maxAttempts : MAX_KT15P_ATTEMPTS;
+    }
+
+    function getKtItemDurationMinutes(item) {
+      return (item && item.durationMinutes) ? item.durationMinutes : 15;
+    }
+
+    function getKtItemQuestionCount(item) {
+      return (item && item.questionCount) ? item.questionCount : 15;
+    }
+
+    function getKtItemLabel(item) {
+      return (item && item.examLabel) ? item.examLabel : "15 phút";
     }
 
     function isKt15pActive() {
@@ -1622,7 +1647,7 @@
       // Tìm tổng số câu hỏi của bài học từ catalog hoặc bộ nhớ
       let totalQuestionsInBank = 0;
       if (keys.isKt15p) {
-        totalQuestionsInBank = 15;
+        totalQuestionsInBank = getKtItemQuestionCount(getSelectedKt15pItem());
       } else if (keys.mode === "LESSON") {
         const lesFile = document.getElementById("lessonSelect")?.value || "";
         const lessons = catalog?.subjects?.[keys.subKey]?.lessons || [];
@@ -1698,20 +1723,23 @@
       }
 
       if (keys.isKt15p && keys.ktExamKey) {
+        const ktItem = getSelectedKt15pItem();
+        const maxAtt = getKtItemMaxAttempts(ktItem);
+        const examLbl = getKtItemLabel(ktItem);
         const used = getKt15pAttemptCount(keys.studentKey, keys.ktExamKey);
-        const rem = Math.max(0, MAX_KT15P_ATTEMPTS - used);
-        const limitMsg = used >= MAX_KT15P_ATTEMPTS
-          ? `⛔ Đã làm ${used}/${MAX_KT15P_ATTEMPTS} lần — Hết lượt làm bài cho đề 15 phút này!`
-          : `⏱️ Số lần làm bài 15p: Đã làm ${used}/${MAX_KT15P_ATTEMPTS} lần (Còn lại ${rem} lần)`;
+        const rem = Math.max(0, maxAtt - used);
+        const limitMsg = used >= maxAtt
+          ? `⛔ Đã làm ${used}/${maxAtt} lần — Hết lượt làm bài kiểm tra ${examLbl} này!`
+          : `⏱️ Số lần làm bài ${examLbl}: Đã làm ${used}/${maxAtt} lần (Còn lại ${rem} lần)`;
         if (attemptBox) {
           attemptBox.style.display = "block";
           attemptBox.textContent = limitMsg;
-          attemptBox.style.background = used >= MAX_KT15P_ATTEMPTS ? "#fee2e2" : "#ebf8ff";
-          attemptBox.style.color = used >= MAX_KT15P_ATTEMPTS ? "#991b1b" : "#1e40af";
+          attemptBox.style.background = used >= maxAtt ? "#fee2e2" : "#ebf8ff";
+          attemptBox.style.color = used >= maxAtt ? "#991b1b" : "#1e40af";
         }
         if (ktInfoEl) {
           ktInfoEl.textContent = limitMsg;
-          ktInfoEl.style.color = used >= MAX_KT15P_ATTEMPTS ? "var(--danger)" : "#0f6cbf";
+          ktInfoEl.style.color = used >= maxAtt ? "var(--danger)" : "#0f6cbf";
         }
       } else if (attemptBox) {
         attemptBox.style.display = "none";
@@ -1729,9 +1757,9 @@
         q._qKey = getQuestionKey(q);
       });
 
-      // 2. Lấy số lượng câu hỏi học sinh muốn luyện tập (bài 15p cố định 15 câu)
+      // 2. Lấy số lượng câu hỏi học sinh muốn luyện tập (bài kiểm tra lấy điểm cố định theo đề)
       const numChoice = (studentInfo && studentInfo.isKt15p)
-        ? "15"
+        ? String(studentInfo.targetQuestionCount || 15)
         : (document.getElementById("numQuestionsSelect") ? document.getElementById("numQuestionsSelect").value : "15");
       const targetCount = (numChoice === "ALL") ? processed.length : Math.min(parseInt(numChoice) || 15, processed.length);
 
@@ -2065,7 +2093,12 @@
       if (camBanner) {
         camBanner.style.display = camDisabled ? "block" : "none";
         if (ktActive) {
-          camBanner.textContent = "✅ Bài kiểm tra 15 phút: Không yêu cầu bật Camera giám sát khuôn mặt để các em thuận tiện làm bài. (Mỗi học sinh được phép làm tối đa 5 lần cho 1 bài 15 phút).";
+          const ktItem = getSelectedKt15pItem();
+          const durMin = getKtItemDurationMinutes(ktItem);
+          const qCnt = getKtItemQuestionCount(ktItem);
+          const maxAtt = getKtItemMaxAttempts(ktItem);
+          const examLbl = getKtItemLabel(ktItem);
+          camBanner.textContent = `✅ Bài kiểm tra ${examLbl} (${qCnt} câu - ${durMin} phút): Không yêu cầu bật Camera giám sát khuôn mặt để các em thuận tiện làm bài. (Mỗi học sinh được phép làm tối đa ${maxAtt} lần; hệ thống ẩn đáp án và lời giải sau khi nộp bài).`;
         } else if (camDisabled) {
           camBanner.textContent = "✅ Ôn luyện Đề cương: Tạm tắt giám sát khuôn mặt bằng Camera để các em thuận tiện ôn tập. Các cơ chế giám sát khác (chống chuyển tab/rời màn hình, chặn sao chép, xác thực thiết bị) vẫn hoạt động bình thường.";
         }
@@ -2076,7 +2109,8 @@
       if (ktActive && numSel) numSel.value = "15";
 
       if (document.getElementById("startScreen")?.style?.display !== "none" && timerTxt) {
-        timerTxt.textContent = ktActive ? "15:00" : "45:00";
+        const ktItem = ktActive ? getSelectedKt15pItem() : null;
+        timerTxt.textContent = ktActive ? `${getKtItemDurationMinutes(ktItem)}:00` : "45:00";
       }
       if (camDisabled) {
         if (cameraStream) stopCameraStream();
@@ -2491,15 +2525,16 @@
         }
       }
 
-      // Kiểm tra giới hạn tối đa 5 lần làm bài 15 phút cho mỗi học sinh
+      // Kiểm tra giới hạn số lần làm bài kiểm tra lấy điểm cho mỗi học sinh
       if (ktActive && !isAdminMode && contentReady && lop && isStudentVerified) {
         const stuKey = getCurrentStudentKey();
         const ktItem = getSelectedKt15pItem();
         if (stuKey && ktItem) {
+          const maxAtt = getKtItemMaxAttempts(ktItem);
           const used = getKt15pAttemptCount(stuKey, ktItem.filename.replace(/\.json$/i, ""));
-          if (used >= MAX_KT15P_ATTEMPTS) {
+          if (used >= maxAtt) {
             btn.disabled = true;
-            btn.textContent = `⛔ ĐÃ HẾT LƯỢT LÀM BÀI (${used}/${MAX_KT15P_ATTEMPTS} LẦN)`;
+            btn.textContent = `⛔ ĐÃ HẾT LƯỢT LÀM BÀI (${used}/${maxAtt} LẦN)`;
             return;
           }
         }
@@ -3428,15 +3463,17 @@
 
       if (ktActive) {
         if (!ktItem) {
-          alert("Môn/khối này chưa có bài kiểm tra 15 phút. Vui lòng chọn chế độ khác!");
+          alert("Môn/khối này chưa có bài kiểm tra lấy điểm. Vui lòng chọn chế độ khác!");
           return;
         }
         if (!isAdminMode) {
           const stuKey = getCurrentStudentKey();
           const examKey = ktItem.filename.replace(/\.json$/i, "");
+          const maxAtt = getKtItemMaxAttempts(ktItem);
+          const examLbl = getKtItemLabel(ktItem);
           const used = getKt15pAttemptCount(stuKey, examKey);
-          if (used >= MAX_KT15P_ATTEMPTS) {
-            alert(`⛔ Em đã làm đủ tối đa ${MAX_KT15P_ATTEMPTS}/${MAX_KT15P_ATTEMPTS} lần cho bài kiểm tra 15 phút này!`);
+          if (used >= maxAtt) {
+            alert(`⛔ Em đã làm đủ tối đa ${maxAtt}/${maxAtt} lần cho bài kiểm tra ${examLbl} này!`);
             checkCanStart();
             return;
           }
@@ -3617,10 +3654,14 @@
           decuongType: (!ktActive && mode === "DECUONG") ? document.getElementById("decuongSelect").value : "",
           isKt15p: ktActive,
           kt15pFilename: ktItem ? ktItem.filename : "",
-          kt15pKey: ktItem ? ktItem.key : ""
+          kt15pKey: ktItem ? ktItem.key : "",
+          durationMinutes: ktActive ? getKtItemDurationMinutes(ktItem) : 45,
+          targetQuestionCount: ktActive ? getKtItemQuestionCount(ktItem) : 15,
+          maxAttempts: ktActive ? getKtItemMaxAttempts(ktItem) : MAX_KT15P_ATTEMPTS,
+          examLabel: ktActive ? getKtItemLabel(ktItem) : ""
         };
 
-        timeLeft = ktActive ? (15 * 60) : (45 * 60);
+        timeLeft = (ktActive ? studentInfo.durationMinutes : 45) * 60;
         quizStartTime = Date.now();
         safeSetItem("quiz_hoten", hoten);
         safeSetItem("quiz_lop", lop);
@@ -4370,21 +4411,23 @@
         }
       }
 
-      // Cập nhật số lần làm bài kiểm tra 15 phút (tối đa 5 lần / bài)
+      // Cập nhật số lần làm bài kiểm tra lấy điểm
       const resAttemptEl = document.getElementById("resultAttemptLimitTxt");
       if (studentInfo?.isKt15p && studentInfo?.kt15pFilename) {
         const examKey = studentInfo.kt15pFilename.replace(/\.json$/i, "");
+        const maxAtt = studentInfo.maxAttempts || MAX_KT15P_ATTEMPTS;
+        const examLbl = studentInfo.examLabel || "15 phút";
         if (!isAdminMode) {
           const stuKey = getCurrentStudentKey();
           const usedCount = incrementKt15pAttemptCount(stuKey, examKey);
           studentInfo.lastAttemptNum = usedCount;
           if (resAttemptEl) {
             resAttemptEl.style.display = "block";
-            if (usedCount >= MAX_KT15P_ATTEMPTS) {
-              resAttemptEl.textContent = `⛔ Em đã hoàn thành ${usedCount}/${MAX_KT15P_ATTEMPTS} lượt (đã hết lượt làm lại bài 15 phút này).`;
+            if (usedCount >= maxAtt) {
+              resAttemptEl.textContent = `⛔ Em đã hoàn thành ${usedCount}/${maxAtt} lượt (đã hết lượt làm lại bài kiểm tra ${examLbl} này).`;
               resAttemptEl.style.color = "#991b1b";
             } else {
-              resAttemptEl.textContent = `⏱️ Lượt làm bài 15 phút: Đã làm ${usedCount}/${MAX_KT15P_ATTEMPTS} lần (Còn lại ${MAX_KT15P_ATTEMPTS - usedCount} lần).`;
+              resAttemptEl.textContent = `⏱️ Lượt làm bài ${examLbl}: Đã làm ${usedCount}/${maxAtt} lần (Còn lại ${maxAtt - usedCount} lần).`;
               resAttemptEl.style.color = "#1e40af";
             }
           }
@@ -4432,17 +4475,18 @@
         });
         if (retryQuizBtn) {
           if (studentInfo?.isKt15p && !isAdminMode) {
+            const maxAtt = studentInfo.maxAttempts || MAX_KT15P_ATTEMPTS;
             const used = getCurrentStudentKt15pAttempts();
-            if (used >= MAX_KT15P_ATTEMPTS) {
+            if (used >= maxAtt) {
               retryQuizBtn.disabled = true;
               retryQuizBtn.style.opacity = "0.5";
               retryQuizBtn.style.cursor = "not-allowed";
-              retryQuizBtn.textContent = `⛔ ĐÃ HẾT ${MAX_KT15P_ATTEMPTS}/${MAX_KT15P_ATTEMPTS} LƯỢT LÀM BÀI`;
+              retryQuizBtn.textContent = `⛔ ĐÃ HẾT ${maxAtt}/${maxAtt} LƯỢT LÀM BÀI`;
             } else {
               retryQuizBtn.disabled = false;
               retryQuizBtn.style.opacity = "1";
               retryQuizBtn.style.cursor = "pointer";
-              retryQuizBtn.textContent = `🔄 LÀM LẠI ĐỀ NÀY (Còn ${MAX_KT15P_ATTEMPTS - used}/${MAX_KT15P_ATTEMPTS} lượt)`;
+              retryQuizBtn.textContent = `🔄 LÀM LẠI ĐỀ NÀY (Còn ${maxAtt - used}/${maxAtt} lượt)`;
             }
           } else {
             retryQuizBtn.disabled = false;
@@ -4456,7 +4500,7 @@
 
       try {
         statusTxt.textContent = studentInfo?.isKt15p
-          ? "⏳ Đang đồng bộ điểm bài kiểm tra 15 phút về máy chủ..."
+          ? `⏳ Đang đồng bộ điểm bài kiểm tra ${studentInfo.examLabel || "15 phút"} về máy chủ...`
           : (isSessionCameraDisabled()
             ? "⏳ Đang đồng bộ kết quả ôn luyện đề cương về máy chủ..."
             : "⏳ Đang đồng bộ điểm và ảnh xác thực về máy chủ...");
@@ -4587,7 +4631,7 @@
 
         // Send to Google Sheet (Chuẩn 9 cột đồng bộ với 5 sheet mới)
         const reportLessonTitle = (studentInfo?.isKt15p && studentInfo?.lastAttemptNum)
-          ? `${studentInfo.lessonTitle} (Lần ${studentInfo.lastAttemptNum}/${MAX_KT15P_ATTEMPTS})`
+          ? `${studentInfo.lessonTitle} (Lần ${studentInfo.lastAttemptNum}/${studentInfo.maxAttempts || MAX_KT15P_ATTEMPTS})`
           : studentInfo.lessonTitle;
         const fd = new FormData();
         fd.append("mode", studentInfo.mode || "LESSON");
@@ -4633,7 +4677,8 @@
         faceMonitorInterval = null;
       }
       const ktActive = isKt15pActive();
-      timeLeft = ktActive ? (15 * 60) : (45 * 60);
+      const homeMins = ktActive ? getKtItemDurationMinutes(getSelectedKt15pItem()) : 45;
+      timeLeft = homeMins * 60;
 
       document.getElementById("resultOverlay").style.display = "none";
       const revBanner = document.getElementById("reviewBanner");
@@ -4663,7 +4708,7 @@
       isSubmitted = false;
       userAnswers = {};
       currentQuestions = [];
-      document.getElementById("timerTxt").textContent = ktActive ? "15:00" : "45:00";
+      document.getElementById("timerTxt").textContent = `${homeMins}:00`;
       document.getElementById("topLessonTitle").textContent = "Đề Cương Ôn Tập";
 
       document.getElementById("startScreen").style.display = "block";
@@ -4679,15 +4724,17 @@
         return;
       }
       if (studentInfo?.isKt15p && !isAdminMode) {
+        const maxAtt = studentInfo.maxAttempts || MAX_KT15P_ATTEMPTS;
+        const examLbl = studentInfo.examLabel || "15 phút";
         const used = getCurrentStudentKt15pAttempts();
-        if (used >= MAX_KT15P_ATTEMPTS) {
-          alert(`⛔ Em đã làm đủ tối đa ${MAX_KT15P_ATTEMPTS}/${MAX_KT15P_ATTEMPTS} lần cho bài kiểm tra 15 phút này!`);
+        if (used >= maxAtt) {
+          alert(`⛔ Em đã làm đủ tối đa ${maxAtt}/${maxAtt} lần cho bài kiểm tra ${examLbl} này!`);
           goHome();
           return;
         }
       }
       if (timer) clearInterval(timer);
-      timeLeft = studentInfo?.isKt15p ? (15 * 60) : (45 * 60);
+      timeLeft = studentInfo?.isKt15p ? ((studentInfo.durationMinutes || 15) * 60) : (45 * 60);
       isSubmitted = false;
       userAnswers = {};
 
